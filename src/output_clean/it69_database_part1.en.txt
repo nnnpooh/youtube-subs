@@ -1,0 +1,1276 @@
+So, good afternoon. So, welcome to
+another session for the information
+technology for the IE. So, today there
+will be the last topic for before the
+midterm. So, hopefully we can go through
+this one
+rather smoothly. And then
+you know, next week will be just
+practice and things like that. So,
+hopefully we can do that.
+Okay. So, the database is almost like
+the last missing piece before we can,
+you know, can say that we have built the
+the real application, okay? And I'm sure
+you know why, right? But let me just
+uh
+just uh articulate it out for you. So,
+the first thing is your application
+right now doesn't have data persistence.
+I noticed that in some of your project,
+you know, the the latest one, you use
+local storage. And that's fine, right?
+But that's only
+uh that's the data that has been stored
+onto the user's web browser. So, if that
+same user use another web browser, then
+the data is actually gone. Okay, so
+that's not
+uh I mean, it's the data persistence,
+but not across all the browser for the
+same users. So, what we want is actually
+the data will be persistence, you know,
+whenever the app is refreshed, whenever
+you use it somewhere else. And that's
+what we want.
+The next one is the data integrity. So,
+you know, uh this one is more like if
+you store your data in the Excel
+spreadsheet, then nobody is going to
+enforce you to store the data correctly.
+And that's fine because you look at it
+on your uh on your own. But then if you
+want to store data to be used in the
+application, it needs to be in a
+consistent format so that when you write
+code,
+it doesn't break down. It doesn't cause
+the uh the error. So, the data you you
+might want data to be in a consistent
+format. And database very good for doing
+that. And then, you know, data security
+nowadays is like one of the most
+important thing. So, database actually,
+when I talk about the database in in our
+in my sense right now, um the the the
+data storage is only one part. But then,
+the database that we're using today, for
+example, comes with the
+the user management within the database
+itself. So, they have the row
+permission, who the specification of who
+is allowed to do what inside your data.
+So, that's
+very very important for data security.
+Like, you don't want one user to be able
+to look at other other users' data. And
+you can enforce that in the database
+itself. Okay, so that's what what makes
+thing different from an Excel
+spreadsheet, for example. Like, in Excel
+spreadsheet, if you give that file to
+your colleague, your colleague can can
+look at it. But in the database system
+that we're using today, for example, you
+can say who has access to see what data.
+That's very important, okay? And the
+next thing is the data scalability. So,
+it stay fast with a lot of
+data in your uh in your in your in your
+storage, okay? And a good example is if
+you use Excel and you have more than uh
+maybe 100,000 rows in your Excel, you
+can be pretty sure that it will take
+maybe like 10 seconds before something
+happen on your screen. It will just
+freeze your Excel every time you open
+that file. It will be pretty big. I'm
+sure you have uh came across that
+scenario, right? But 10,000 rows of data
+in the database management system
+nowadays,
+it's very very small. Like, you can go
+up to many many millions rows, and it
+still perform very very well. Okay, so
+the uh the amount of
+data that the database can handle
+without any hiccup, it's going to exceed
+what your applications, like 99% of your
+application that you you you might want
+to write in this course. So, and in
+probably in a lot of your app in a lot
+of your problem. So, if you use the
+database management system that we're
+using for some today and also later on,
+then you can pretty be pretty sure that,
+you know, it will support your stuff for
+a long time basically.
+Okay?
+Uh so, in order to go a little bit
+deeper, you have to know about the type
+of the database. There are two main
+types, okay? So, the first one is called
+SQL, okay? Some people pronounce it as a
+sequel.
+Okay, so whatever you want. So, you
+know, I typically refer to this type of
+database as a sequel database, okay? And
+you know, this one is very familiar to
+you, I'm pretty sure if you see it
+because the way that it store your data
+is rows and columns, exactly like what
+you would do in your Excel file. Okay?
+So, no different, but it just the gives
+you more control, more features for you
+to handle your data, okay? And the other
+thing is that it's relational, meaning
+that you can have in one database, it's
+like one Excel file, and you can have
+multiple table. So, think about one
+Excel file having multiple sheet.
+One database can have multiple table,
+right? But then each table actually can
+be related. Okay? So, you can say that
+one column is related to the other
+column, okay? A very, you know, common
+example would be if you have data that
+belong to several users, you can say
+that this column is linked to the user
+account so that you can kind of see, you
+know, like which data belong to who and
+things like that. So, it's the
+relational
+things that kind of
+the name that come from here. So, the
+SQL database sometimes is called the
+relational database, too, because of
+that particular feature. It's and it's
+very very common to have different table
+that has relational relational
+relationship between the tables, okay?
+And the other one is kind of like the
+opposite of that. So, NoSQL, that's
+a lot of people usually pronounce. So,
+this one it's more like a
+the opposite of the structure. So, this
+one is more like the unstructured
+database. So, in the SQL, for example,
+you have table, which is quite rigid in
+terms of your data. You have to make
+sure you have columns, you have rows,
+right? But sometimes the data can come
+in in a much
+less structured than that. For example,
+in in when you want to store your social
+network friends, sometimes it doesn't
+make sense to store in a table-like
+manner. It more it's make more sense to
+store in a graph-like pattern. So, then
+there are many many more database that
+doesn't inherently use the structure
+like a table, rows, and column as as
+their inherent structure of data, okay?
+So, so the rest of the database that
+doesn't use the table, for say, they are
+kind of grouped together and we call
+them the NoSQL database. Okay? So, there
+are many many examples of it because
+there are many many situation, like many
+type of how you would store the data.
+Like how how many how many ways you can
+kind of structure your data. So, there
+are like document-based, there are
+key-value, there are column Y, and the
+graph database, and things like that.
+So, you can look it up online. You see
+what kind of you know, which one are
+what type
+like what are the subtype of the NoSQL
+database and what are they useful for,
+okay?
+Um so and again the other thing is that
+there there are non-relational meaning
+that the the inherent data doesn't
+really have like relationship to one
+another. You can kind of specify it but
+it's secondary. It's not the primary way
+of doing it. I that that's what I would
+say, okay? So
+my recommendation is that
+if you're a beginner, you should always
+explore SQL first, okay? And once this
+one you you hit the limit of you know, I
+need I need another type another way of
+storing the data, then you can you you
+can explore the NoSQL, okay? That that's
+my recommendation. And you know I have
+been working in this field for like 5
+years and all of my apps can use
+relational database, no problem. Okay,
+so I would say that in all of your
+things that you want to do, if you ever
+need to do it
+the SQL database should handle it
+nowadays. Okay, so there are there might
+be some edge cases that you say that
+that might you know benefit from using
+the NoSQL, okay? But usually
+you know when people use NoSQL,
+the data structure is only one thing but
+usually there is another more I guess
+more
+limit limitation like scalability and
+other things that has to come into
+consideration between before you switch
+to the NoSQL. So again,
+my recommendation, stay with SQL as much
+as you want. Uh you can and then you can
+explore other things later, okay? And in
+this class, we're going to stay with the
+SQL database.
+Okay? So in SQL database, there are many
+players in the field
+and I would say that these are one of
+the common names, okay? If you are new
+to this, then this might not ring any
+bells. Uh but uh we are using PostgreSQL
+uh for all of the things that we do in
+this class, okay?
+And then for the NoSQL database, there
+are this thing, okay?
+Again, if you might look kind of a
+uh alienates to you, but yeah, if you
+kind of look around, yeah, you you
+should see this name coming up, okay?
+All right. So, let's uh you know, you
+you can trust my word for it, but I
+guess you can look at the results in
+terms of the popularity. Just check it
+out to see what uh
+what are the most popular database
+nowadays, right? You don't have to trust
+my word for it. Just look at the
+results.
+Okay? Again, what you are looking at is
+called the Stack Overflow survey uh
+2025, so it's only a year ago. Again,
+this one uh this survey uh cover, you
+know, a lot of people in the uh
+developer community, so it's very I
+think it will be it's pretty much it's
+relatively trustworthy, okay? [snorts]
+All right. So, I'm looking at the
+database uh category, and let's see what
+names come up.
+Right?
+PostgreSQL, and this one this this is
+why we're using this one because it's
+probably the most popular
+uh SQL database today, right?
+And the second uh the second uh rank is
+MySQL. Again, that's one is the SQL
+database, okay?
+SQLite is SQL database.
+This one, SQL database.
+This two,
+this is NoSQL database.
+And then this one, we're back to SQL
+database.
+This one is NoSQL. All of this.
+Okay?
+And as you can see, like what I what I
+was recommending you to use a SQL
+database first because as you can see
+that the fourth, you know, like among
+the the five most popular database, one
+is only the NoSQL one. And the reddest
+one is quite unique because it's
+actually the in-memory database. It's
+used for speed. It's not used for data
+persistence. It's kind of like a
+different use case for it. Okay, but you
+know, when people talk about storing the
+data in a normal regular, you know, like
+99% of the of the problem, people turn
+into the SQL database rather than the
+NoSQL database.
+Okay?
+All right, so that's why today we're
+going to start with using
+PostgreSQL, okay?
+And today we're going to use the cloud
+service because setting up Postgres
+takes a bit of work and we are going to
+do that after the midterm. So after the
+midterm, you're going to do everything
+on your computer from scratch, okay? But
+now to make things faster, we're going
+to use the cloud service. And this one
+is uh
+uh it's used in production in a lot of
+company, okay? So it's very reliable.
+And then it also gives you a little bit
+of free tier that you can kind of play
+around with. So not a bad idea to to
+explore anyway, okay? So let's go.
+So and hopefully if you guys have
+account there already from my video,
+that would be great. But I will just go
+through it one more time just to make
+sure my video includes it, okay?
+So
+all you need to do, first you need to
+sign in or sign up. So I'm going to do
+that. Sign in.
+Okay, I already have uh
+GitHub account, but you will probably
+use your email and password.
+Okay? Uh can I can I see the hand? No no
+penalty at all. Do I need to go slowly
+or can I I skim through it? Do you guys
+Do you have Do you already have account
+there?
+Okay. Okay, then I will just not talk
+too much about it. Okay. Thank you.
+Thank you for doing this.
+Make thing uh
+quicker.
+If not, you can uh
+sign up for this uh service, too. Okay?
+Oh, something's wrong with my thing.
+Okay, hold on.
+Pretty sure.
+Okay. And uh to get started, you need to
+create an organization. And then, once
+you create the organization, you're
+going to create a project. I think it it
+will uh
+it will ask you to create the project
+right after the organization
+automatically. So, right now, I already
+have this organization. I'm going to go
+into it.
+Okay?
+And inside my organization, I have one
+project called to-do test.
+Okay? So, I'm going to go inside that
+particular project. So, you have to kind
+of visualize where you are. You inside
+the organization and inside the project
+of that
+organization.
+Okay? And
+uh you're going to be greeted with
+something like this. Okay? So, first, I
+would like to clear all the stuff that I
+that I did uh test on my own. So, you
+know, I already have stuff inside, like
+I already have table. Okay? So, I'm
+going to delete it. And then, I'm going
+to start a new one with you guys.
+Okay.
+All right. So, I need everyone to be in
+this uh in this place first before we
+continue. So, I'm
+Okay. So, this page is kind of like your
+uh I guess the uh the admin for your
+your database. So, right now, you
+already have a database. So, think about
+this is like you already have an Excel
+file,
+but you haven't create any sheets yet.
+Okay, so we're going to create the sheet
+in the Excel file. And but then in the
+in terms of this we call it the table.
+So, let's create the table so that we
+can store some data, shall we?
+Okay, so the link
+you you might want to first try the
+table editor.
+Okay.
+Okay, it should be empty, but if it's
+not empty, you can delete it. Okay, so
+first we're going to do it manually
+by
+um
+add new table, which is
+Wait, where where's my button?
+Where's my button gone?
+Um table editor.
+Oh, new table here. Okay, cannot find
+it. Sorry, right here.
+Just add it like a normal thing like a
+normal
+um
+adding data, right? So, you can you can
+name it anything. I'm going to I'm going
+to name it test.
+Okay, because we're not using it yet,
+but we're just going to try something.
+So, the name So, like a name of your
+Excel sheet, basically.
+And um so for now, as I mentioned in the
+video two, I'm going to disable this
+option for now, because I don't want to
+I don't want it to cause more
+complication later. But in the real
+production, you should not disable it.
+Uh this this uh feature is called the
+row security uh row level security. It's
+like the way to say who is go who is
+allowed to read which row in your table.
+So, the uh the permission is very very
+fine-grained. Like in the same table,
+you have different permission per row.
+And we're going to disable this one for
+now just to make sure there's no prob uh
+problem down the line. But it's you
+know, it's very very not recommended.
+That's why it keeps uh
+asking us
+if we're sure. Okay.
+So, right now uh in all of the table,
+there has to be some mandatory columns.
+Uh the first one is going to be like ID,
+so you just leave it here. And also
+created at is leave is there just to,
+uh, you know, give you information of,
+you know, when this data created. So, it
+doesn't hurt to have it. So, we're going
+to leave it like this. Okay. And then
+we're going to add one column just to
+just try it. It's our own data
+basically. So, we're going to add new
+column. Okay. And this one we can just,
+you know, just
+name it anything like, for example, like
+username.
+So, think about maybe this one is a
+table that, uh, store the username.
+Okay.
+And again, once you create the name,
+then you have to to pick the type, okay?
+And that's one of the thing that the
+database will, you know, uh, ask you to
+to pick right away. And this one will
+kind of force the data consistency like
+I mentioned at the beginning. Uh,
+usually if you just want to store
+string, then you will will go for
+varchar.
+So, that's one is the go-to places for
+the typical string, okay? But if you,
+uh, we will try more columns soon, but
+first one will will do varchar.
+Okay. And And this one is saying that
+what is the default value. So, if you
+creating the row without any without
+specify what this column's value is,
+what is it going to be? So, now it's
+like empty. But you can always do
+something like this like, uh,
+no user something like if you if it
+makes sense for that particular columns
+to create like a default data if the
+user doesn't specify it, then you can do
+so. Okay. But I'm going to I'm going to
+leave it like now because it doesn't
+make sense to, you know, inject a string
+like username if there's no username.
+Like you to typically should enforce it.
+Okay.
+And, uh,
+yeah, I think that's it. Okay.
+Okay. So, I'm I'm going to leave it like
+now. I think now might be better. Okay.
+Like this. Okay. And then I'm going to
+add Let's add new column, maybe like
+age. Okay, so age uh
+the the data type should not be varchar
+anymore. I think it should be
+integer.
+So, this is like uh programming, right?
+So, you can do int, okay? And even uh
+the int itself
+there are many options. And these
+options will uh determine the size of
+your data, too. Okay, so int two will
+will will be uh int two is the smallest,
+meaning that if your data is not uh
+large in the range, then you can choose
+int two. But if you, you know, if like
+in uh if your data need a larger ranges,
+then you uh you need int eight. So,
+eight byte or bit, I'm not sure. Eight
+byte integer, okay? So, we'll just go
+for int eight, okay? Just to be just to
+make sure, okay?
+And just leave it as now, okay?
+Okay.
+And maybe just try something else, like
+maybe
+uh
+amount. I don't know. User money, like
+balance or maybe balance, I'm not sure.
+Okay.
+And then balance is like number with uh
+uh uh decimals. So, then that that one
+can be float, okay?
+And again, for the uh for the float, you
+can also choose the one with the uh
+smaller size or larger size, depending
+on the range of your data.
+Okay? So, you know, in in the real uh
+production database, then this this
+decision come from, you know, uh it will
+impact the size of your data, like the
+size of your database. So, if you have
+like 1 million users the choice of int
+eight and int four might actually matter
+in terms of the the storage that you
+have to provide, okay?
+Okay, so that one should be good for
+now. So, I'm going to hit saved.
+Okay.
+&gt;&gt; Okay.
+And again, it uh it goes uh quite quite
+a long way to show us that, you know,
+it's uh
+it's very unsecure right now because we
+this table the row level security. So,
+it's very recommended as you can see,
+right? But we're we're we're we're we
+don't have to worry about this right
+now.
+Okay. So, right now we have kind of like
+an Excel sheet. Okay, so we're going to
+create the data like typing the data,
+but we don't do that. We have to insert
+row.
+Okay, so that's like typing in the row
+in the Excel.
+Okay.
+And again, now it will uh show you all
+the columns that has the you specify,
+right? And some of them doesn't need to
+be filled in because this one is
+automatically generated, so just leave
+it blank, okay?
+Same thing with this one. This one will
+be automatically generated, too, okay?
+So, that So, your job is actually to
+just fill in something like this, okay?
+I'm not sure that um maybe the order may
+be different, but I'm going to fill in
+my age, so that will be I don't know 40
+or something.
+And then username,
+right?
+And then balance, okay? I don't know.
+Just
+Okay, and then hit saved.
+And there you go.
+Now I create a row in my database table.
+Okay?
+And you can imagine that your
+application like nobody's going to come
+here and create the data manually. Like
+usually all of this is done through your
+application where users sign in, you
+know, fill in that information, and then
+it send the data back to this service,
+and then you can inspect the data that's
+that's been modified or added, okay?
+So, you don't probably need to do this
+that much, okay?
+All right, so what what what don't we
+uh test some more? So, you can you can
+try create new rows, but now you can
+leave some of the field empty to see
+what it does to your row, okay?
+Uh I can create new rows.
+But now I want to kind of test it a
+little bit like I want to leave the age
+empty.
+I want to just type like
+hahaha like this, okay?
+Let's see what happen.
+Okay? So, right now uh it doesn't let me
+add the data because it's empty. Uh
+sorry, it's uh some of the field is
+empty. So, I guess I have to satisfy the
+constraint, so I have to go back and add
+my age.
+So, yours might be different depending
+on uh the option. Okay, so in the
+database world um some of the field can
+be empty, some of the field cannot be
+empty, and that's uh specifying through
+the column setting.
+Okay, so you can you can make that
+explicit or you can say
+if no if not if uh if it's not um if
+it's empty, then just give me error and
+things like that. So, you can kind of
+make sure that your data is uh is
+properly uh I guess satisfied.
+Okay, I'm not sure maybe I just make the
+age my primary key or something. That's
+why maybe different from yours.
+Yeah. I think this is why, okay? So, I
+guess my age is not nullable, okay? This
+is why.
+Um I've I don't know maybe because I was
+clicking something else while I was
+making my age column. So,
+because my age column doesn't have
+nullable, so when I was creating a new
+row, I didn't put in the value for age
+and it give me error. But for you guys,
+if your column is nullable, meaning that
+you can leave it blank. Okay, so that's
+uh
+that's a very good option, right? When
+you're designing your how you keep your
+data, you want to you might want to pay
+attention to if your data can be null or
+not. Okay, and as you can see it can be
+unique too, like username. Maybe you
+want to enforce more things like
+username.
+It needs to be unique, right? Cuz
+username, you don't want the same
+username. And this one's pretty good.
+Like if you if you do this and then you
+save your data.
+Okay.
+And then
+maybe I'll just say nullable here, too.
+Just to make sure.
+Oop.
+Okay. If I try to create the the same
+username, so run one more time, then it
+should give me error now.
+And you run. Okay, I'll just put some
+A's in here. Okay.
+Okay, right here it give me the error.
+So, as you can see that all of these
+things kind of important for data
+integrity.
+Okay. And again, if you want to you
+know, manage your data from here, you
+can you can you certainly can like a
+normal I guess
+pretty intuitive way. Like you want to
+delete, just delete. If you want to
+edit, just click and edit. Okay.
+Although, as I mentioned, you're not
+going to be doing all of this from here
+as much. You should be doing it from
+your application. That's the whole
+point. Or else you would be better off
+just using Google Sheets. Much easier.
+Okay.
+All right, and nothing's going to stop
+you from creating more table, right? So,
+you can always create more tables, okay?
+Create more things to collect and things
+like that, okay? So, why don't we, you
+know, give you some minutes to try
+different things in here?
+Okay, so I heard some some comments
+about the primary, okay? Again, primary
+actually, I should tell you this one,
+too. It's kind of important, okay?
+All right, so when you when you, you
+know, create any table,
+uh there has to be at least one column
+that's called the primary columns.
+The primary column is like an index
+column. You remember if you when you
+learn Panda in Python?
+And there's an index, and I was telling
+that your index is how the program going
+to use to access your data. Like, where
+is it? Where is that index? Same thing.
+Uh in the database, that column, you can
+choose which column acts as the index of
+your table.
+Okay? And bit in I guess behind the
+scene, uh the engine will optimize the
+look up in that particular columns. You
+can choose that column as kind of like
+the best the the fastest way to look up
+your data because it's optimized for
+that particular ordering of that column,
+okay? So, you have to choose at least
+one, and I say at least. So, you can
+choose more than one column to be your
+primary, and that is called the
+composite primary. Sometimes for
+example, I might choose like username
+and age as the uh the the the composite
+primary. And the reason that I want to
+do that is that maybe if I want to have
+duplicate in my username, and I don't I
+want to keep my username as my primary,
+I need another column to distinguish
+because the primary key needs to be
+unique. So, sometimes you might need two
+columns to make your data unique along
+the row directions. Okay, so that's why
+I think I accidentally clicked this one.
+I I clicked age to be my primary.
+And this way my database actually used
+two piece of information to look things
+up.
+So, you can do that, too. You can have
+multiple columns as your primary key.
+Okay, but typically we use one. Okay, so
+I'm just going to deselect it.
+Okay, but you need one. If you don't
+have one, it will just throw errors at
+you. We can try that, too.
+There you go. If you don't have any
+primary column,
+you cannot save it.
+Okay.
+So, uh I hope you have some uh hands-on,
+uh you know, using some of these tools.
+But as I was saying, this is for the
+developer who use code. So, there has to
+be a program or a a language to handle
+all of this without the mouse. And there
+is. It's called the SQL language. Okay?
+So, the SQL language is almost universal
+in terms of the relational database
+management. Okay? It's slightly
+different among different type of uh
+database, meaning that if you are going
+to use, for example,
+like PostgreSQL, MySQL, like all of
+this,
+the the syntax might differ a little
+bit, but the general structure and like
+the the syntax like the overall syntax
+looks the same. So, even though I'm
+teaching you the syntax for PostgreSQL,
+it will translate like almost 99% to
+MySQL and the rest of your database uh
+type like this. Okay, so it's not like
+universal in a sense that everybody use
+the same syntax, but it's very, very
+close
+uh to to one another. Okay?
+And
+uh you can look it up uh online or I
+have some of the things that uh you
+might need. Okay? And then the nice
+thing about the SQL language is that it
+is read like English." Like it's very
+decorative. Like if you even though you
+don't know anything about
+like this language before, you can kind
+of guess what this one is doing because
+it's designed so that you guys can read
+it right away, right? This one, I'm
+going to create a table if it doesn't
+exist. Like I don't know what to explain
+further than this. This is as clear as
+as it is, right? And then the name of
+the table is called the to-do. So so
+right So today we're going to build the
+application called to-dos, right? And
+then it's going to keep the data
+persistently on the on this database. So
+the table name is called to-do with S,
+okay? And as you can kind of guess,
+these are the name of the columns. Okay,
+the name of the column is called ID
+and then title and then created at.
+Okay? And the rest
+uh it's uh it's a little bit you have to
+kind of know what it is, but you can
+kind of guess, right? First, you have
+the first column, uh serial, meaning
+that it's running number starting from I
+guess zero and then just keep, you know,
+incrementing. So you don't need to come
+up with the ID, it's just incrementing
+the the integer. Okay, that's that's
+that's what the serial mean, okay?
+And then the primary key, I just told
+you, right? You need one column to have
+the to be primary primary column. And
+this is saying that the ID is a primary
+column. It's an index column.
+And then the title column, the type is
+varchar, which is used varchar just a
+moment ago, okay? But we have some
+further options. So this one means that
+the maximum length of your string is 50.
+So this one is good because sometimes,
+you know, people spam too much and you
+can you know you can
+get into situation where they spam like
+the entire Wikipedia into your field. If
+you don't restrict varchar, it's quite
+dangerous to get hacked. You may not
+Maybe not hacked, but get abused
+basically. People just cram all the text
+into your field and then your database
+just blow up. So, we usually specify the
+maximum length of your string
+at this one. And again, not now. So, not
+now means that you cannot have empty
+data in here, which is makes sense,
+right? I don't I need to do. So, I need
+to do something. Okay?
+And then created at. Okay, so the time,
+right? And this one
+time stamp see it's the time zone time
+zone time this is time zone based time.
+Okay, you have to look that up, but you
+can see time stamp meaning the stamp of
+time, right? And not now. So, doesn't
+cannot be now, but the default value is
+right now. Okay. So, I mean, I can you
+can read it pretty easily. I think you
+know, and then after a while you should
+be very comfortable with it you know,
+time. Okay, and AI is very good at
+writing SQL statement. You can use AI,
+no problem. Okay, all you need to do is
+just you know, pay attention to the
+syntax what it is. Okay?
+So, we I want to run this statement. I
+don't want to use mouse anymore to
+create new table. So, I'm going to copy
+this one. Okay?
+And I'm going to go here.
+And then see this one? It's called the
+SQL editor.
+So, this is where you can run your code
+against the SQL language.
+Okay?
+And here I can just paste it in here.
+And
+after that you can just run your
+statement. See what happened. Okay?
+There you go.
+Okay. And uh
+Okay, it's just warning you again about
+the row level security. Just ignore it
+for now. Okay, so it goes a long way to
+make sure so you enable it, right? But
+I'm going to run without the row level
+security. That's fine.
+Okay? And if it's success, then that
+means that your your operation is done.
+Uh no row return is that it's because
+you don't need you don't ask us for
+anything, so that's why it's no row
+return. But now, let's go back to your
+table editor and see what happened.
+There you go. You got a new table.
+Okay? So, why don't we create another
+table called I don't know, whatever.
+Try it. Just create more table.
+So, we're going to go back to the um SQL
+editor one more time, okay? And now, if
+it's here, then you can we use it. We
+can do I don't know, test two.
+Right? Maybe we can create a new columns
+called title two something. Just change
+things a little bit, but yeah, mostly
+you need to change the uh the name of
+the table, okay? If it's not, it's
+probably going to skip this statement.
+Okay. Okay, so I'm going to run one more
+time and run without the RLS. I know.
+You don't need to keep telling me that,
+okay?
+Okay, and then it's successful, right?
+So, I'm going to go back to the table
+editor and now I have three tables.
+Okay.
+So, that's how typically how the
+developer deals with database. We're
+going to type codes in rather than use
+mouse and keyboard, because as you will
+see very soon, like after mid-term,
+uh if you spin up your own database on
+your computer, you're not going to have
+like this very nice interface like this.
+It's going to be kind of
+a little bit more intim- intimidating,
+all right?
+Okay. So, next stop,
+let's delete the table, but we're not
+going to use mouse and
+use mouse anymore. We're going to use
+the SQL command called drop table if
+exists. All right, I don't know how to
+explain further. It's just that, okay?
+Uh you have to uh use the name of your
+table, okay?
+Okay, so I come to my table SQL editor.
+And here is when it's actually if you
+want to keep your history, you can do
+so. Uh you can uh create the new query.
+So, just create a new one.
+Uh or add here, maybe. Yeah, like that.
+And then just run it.
+So, just add uh create a new tab, maybe.
+And then uh you can run your uh your
+statement here.
+All right, so I go back to my table
+editor and my to-do table is gone. Okay,
+so I'm going to go ahead and kind of
+delete everything because in the end,
+all you need is one table called to-dos,
+okay? So, I'm going to go back and
+make sure I delete test.
+Right? And you know what? You can even
+chain your statement. Like I can do uh I
+don't know, a test two, right? I think I
+have two things. So, you can do two
+commands. Like if your pro like
+developer need to do a lot of things in
+one go, you can do that, too.
+There you go. And I go back here and
+everything's gone, okay?
+Just like that.
+Okay? Uh but in the end, uh if you
+already delete your to-do data, then can
+you create it back again? Because we
+need it, all right? So, I'm going to go
+back to my SQL editor and go back to
+this one. So, to-do.
+Okay, but uh make sure that you have the
+the same column name if you accidentally
+uh you happen to change it. So, just to
+be just to be sure, I will just copy
+this one one more time.
+Paste it back here and then run it one
+more time. So,
+again you should uh you should have at
+least have the to-do table. Okay?
+So, that we can go on with the example.
+Okay.
+All right. I have my to-do table, right?
+Okay. So, the next one very common, you
+need to query. So, I want to view the
+data from the table. That's something we
+always need to do when you write
+application. So, let's do this one.
+Okay.
+One line.
+Okay. So, go back here.
+And new query and just run it.
+Okay.
+So, right now it's running. It's
+successful, but there's no data. All
+right. So, you don't see anything. So,
+why don't we
+go back to my to-do table and create
+this couple of data so that we can see
+if we can query it. Okay.
+So, let's go back to the table editor
+one more time. And now in the to-do
+table, can you create couple rows for
+me? So, insert a row and just type
+something in like uh first to-do.
+And save. So, all you need it just a
+title because the rest is
+automatically filled in.
+So, I can just do second to-do like
+that.
+And insert another table.
+Third to-do.
+Okay. So, I need I need some data so
+that you can
+you can query the data
+with the SQL statement.
+Okay.
+And now if you already have your data,
+then you can go back to the editor and
+run this query uh this statement one
+more time and you should see your data
+now, okay? Right here. There you go.
+Okay? And this one is super common in
+all the application, connect to the
+database, and you know, pull the data
+from the database so that I can show it
+to my users, things like that.
+Okay? And uh you know, this one is uh
+it's fine, but it's uh it doesn't give
+us too much fine-grain control. So, you
+can try another version where you can
+select uh particular columns. So,
+I'm I'm just going to comment it out
+first, okay? So, to comment it out it's
+like this one.
+Again, I don't remember it off my off
+the top of my head. I just use control
+and forward slash, the same thing as VS
+Code. For uh it's kind of nice in here.
+I can toggle, okay?
+All right, so another another one that
+gives you more control is this one right
+here, okay? So, I'm going to
+uh
+select just only just ID and title,
+okay? And run it again.
+Hm?
+Oh, okay. I don't I cannot have the uh
+uh
+the the the commas in here.
+Okay?
+So, as you can see that if I do this, I
+only get two columns. So, uh typically
+uh if your data has lots of columns,
+then you don't need to get all the
+columns, then you can choose something
+like this. So, the thing that you might
+need to to uh if you get an error like I
+just did because I have an extra commas
+in here. So, the syntax has to be
+precise. So, sometimes you might run
+into some syntax error, but AI is very
+good at uh correcting your your stuff
+too. So, just ask Gemini or something.
+Uh if you need to do it on your own,
+okay? I did it I do this all the time.
+Sometimes I have It's weird syntax that
+you know, take me some time to find it.
+That's the fastest AI.
+Okay.
+Okay, so you can create table, delete
+table,
+uh get the data, okay? What else can we
+do?
+We can create the data, okay? So, this
+one also uh
+very important because we want to create
+the data using uh programs, right?
+Let's copy the first one
+into it. Okay, so new query, okay?
+Again, if you read the
+uh if you read the the uh the uh the
+syntax, it's pretty straightforward,
+right? Insert into the table, right?
+With the following value, okay? And this
+one I'm telling the uh I guess the the
+engine that the only thing that I'm
+going to insert into it is in the column
+called title. So, the title is the name
+of the column, right? And that
+particular value is this one right here,
+okay?
+Um it doesn't matter if you put this
+into a separate line or one line. You
+can put everything into one line, too.
+It doesn't matter, okay? But, this one
+it's just for uh it's just for a
+formatting stuff. That's all, okay? It
+can be like this, too. Like everything
+can be in one line
+like this, too. Doesn't really matter,
+okay?
+I'm just going to run it.
+Done.
+Okay, so don't worry about the uh the
+line breaks or anything. It doesn't
+really matter. Just for formatting,
+that's all, okay?
+And now you should be able to check your
+data, okay? And before you go to the
+table editor, you know, just use a
+query, right? I can go back here.
+And maybe I'll just use the the one on
+on the top, okay? I can run one more
+time.
+And now I have more stuff.
+Okay? So, generally uh it would be you
+know, you can just do everything from
+the uh SQL statement like this. You want
+to see your data? Just run another que-
+uh it's called a query. Just run another
+query.
+Right? I can always go back to my uh the
+insert statement. I can insert uh one
+more
+uh three more columns uh three more
+rows. Come back here, run another one.
+And now I get more stuff.
+Okay?
+Something like that. Okay, so uh kind of
+So, try to try this approach, you know,
+instead of going to the table editor.
+And you should uh you get yourself more
+familiar with the SQL statement running,
+okay?
+And then, you know, you can try more.
+Like, you can try the the fourth to-do.
+Finally.
+Like, you can add more stuff, right? And
+then run one more time.
+Uh but keep in mind that uh the syntax,
+especially the comma, has to be has to
+be precise, okay? Sometimes you have
+extra,
+it doesn't let you do it, okay? Like, if
+I add one more commas in here, it
+doesn't it will give me error. Like,
+this comma
+cannot be here. Yeah, it will uh but but
+then the the error should be pretty uh
+self-explanatory, right?
+Okay? And if you want to insert uh more
+thing, so sometimes your row will
+contain more than, you know, two one
+piece of information, you can do
+something like this. So, this one I can
+choose uh to uh specify my ID.
+And if you if I try this one, I think
+it's going to error. Let's try it, okay?
+Can you guess why? If I try this one,
+it's going to error.
+Okay, so again, this one I'm adding new
+rows, but then I want the ID to be two,
+three, and four respectively. I think it
+will error.
+Exactly. Okay. And the error
+it's called duplicate key, right?
+Remember the primary key?
+That's called the ID. Like we just set
+it to be ID. So, you cannot have
+duplicate value in your duplicate in
+your primary columns. So, if you try to
+add number two, three, four, it does not
+work cuz you already have two three and
+four
+for me. I already have the row with two
+and three and four in the ID. So, if I
+change this to be something else, then I
+think it should work.
+Just add like something in here.
+Just run it.
+There you go. It works, right? And now
+if I go back to my queries
+Mhm.
+Then
+it would just be 22 23 24, right?
+Something like that. And the the
+database is actually smart enough like
+if you add one more without specify the
+ID, it will increment 25. Like it just
+pick the largest one and keep
+incrementing. So, it's not going to
+error out on you like, you know, I I
+already have 22. It's going to create
+22. Nope. So, it's built for like heavy
+production stuff. So, a lot of the
+default has been taken care of. Like it
+like I I ran into many many situations
+where I have a pleasant surprise that,
+you know, it's already taken care of
+that problem for me like by default.
+Like I don't have to do anything, but it
+did the right thing when I'm not even
+realizing it the many many time because
+the database technology has been around
+for more than 40 years and it's very
+very battle tested in the real
+production system. Okay.
+Okay. The last thing that we can do is
+we can delete, right? We already delete
+the row.
+I I'm sorry. We already delete the
+entire table, but we want to delete just
+one row, uh we can do something like
+this, okay? So, again, the syntax very
+self-explanatory. We're going to delete
+from the table called to-do.
+Uh choosing particular ID. So, that
+would be kind of like the the most the
+typical one. You you if you know the ID,
+which is the primary key, that's always
+the best choice because it's the fastest
+one to do. The IDs always look up very
+very fast because the primary key.
+So, let's try that.
+Okay.
+So, I'm going to run another queries.
+Okay, and just run it.
+Okay, and now it's going to uh
+it's going to tell me that this
+particular statement is destructive.
+Like, are you sure?
+Yes, we are. But, again, in real
+production, you don't want to do
+something like this without permission.
+Right? So, uh but we're just going to
+run it anyway.
+Okay.
+Okay, and if this one run correctly,
+then I should not see the ID of one in
+my queries anymore. So, let me just do
+that.
+And again, uh this my table or my data
+start from ID number two.
+Okay, something like that.
+And if you try to run this one one more
+time, it should error out, right? You
+can imagine there's no such row.
+So, see what happened here.
+Okay, wait. Done?
+I didn't expect that. But, so I guess I
+didn't expect that. But, actually, it
+doesn't return me error, okay?
+Okay, new things for me. I thought it
+would error it out because it cannot
+find the data. So, it's just not going
+to error. Okay, that's fine.
+Okay.
+But, um
+if you cannot do the ID selection for
+some reason, then there are many
+reasons, then you have to do a search
+like this. So, this one is slower, okay?
+So, you want to avoid it if possible. If
+you can get the the value from the
+primary key, that's the best. Or, if
+not, do something like this. So, I'm
+going to search for the row that has a
+title called first to-do and then delete
+it. Okay?
+slower
+Okay, something like that. Okay?
+And run it.
+And then I go back to my queries again.
+I should not see my first to-do. Okay,
+so you kind of have to have to take my
+word for it. I don't have first to-do in
+here anymore. Okay? So, it does uh
+delete multiple rows. So, that delete
+statement can be pretty powerful and
+pretty scary if you actually have to
+deal with the real data. Okay, so you
+can I don't know if you have heard like
+there are many incidents nowadays that
+people accidentally delete all the
+databases and or even the AI just
+accidentally delete the production
+system database. The AI can execute like
+one line and then it all the database
+gone. Okay? So, it's a very very uh
+uh I guess very nerve-racking if you
+need to do with the real data with the
+all of these programs. Okay?
+Okay. So, I'm going to give you a
+10-minute break and then uh the last
+part we're going to do it with the
+application itself. Okay, so come back
+in 10 minutes. Okay?

@@ -5,6 +5,7 @@ description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.13"
 dependencies = [
+    "curl-cffi>=0.10,<0.16",
     "google-genai>=2.17.0",
     "python-dotenv>=1.2.2",
     "yt-dlp>=2026.7.4",

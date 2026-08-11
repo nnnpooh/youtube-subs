@@ -1,0 +1,644 @@
+All right. So, for the uh the next part,
+uh
+we are going to connect to the database
+from our application so that we can say
+that our application is it's actually
+fully working, okay? At least, you know,
+without the database, I wouldn't I
+wouldn't say it's a real application
+yet, okay? Uh again, so we're going to
+use the view uh framework that we kind
+of learned for the past 2 weeks, and
+then we're going [snorts] to connect to
+the Supabase to fetch the data. So,
+basically, the to-do apps, okay? So, So,
+verify this with me uh before you do
+this, you got to have the table called
+the to-dos
+first, okay? And the column should be
+exactly like this, okay? If you happen
+to change the column name, can you
+change it back into ID, title, and
+created at, okay? And if you have some
+data, that's good. Just leave it here,
+and then we're going to see if you can
+fetch it from our application.
+Okay? So, before we do that, uh I also
+asked you to do this. I'm I'm going to
+do it again in this uh clip, too, just
+to make sure that you know where to get
+your data. So, you need some credentials
+in order to
+uh access your database, and then I'm
+going to
+uh I guess I'm going to
+put it down into my notes here. So, you
+need the project ID.
+If you already have it, just bear with
+me, okay? URL and API key. So, there are
+three pieces of information you need for
+this exercise, okay?
+So, for the project ID, we can go to uh
+settings,
+and then the project ID right here.
+Okay? It will be uh kind of like the uh
+a lot of random characters like this,
+okay? So, copy
+and put it back in your uh text file
+like this.
+Okay, so the next stuff is the URL. So,
+URL is going to be in the data API. So,
+this one is it's of weird like here.
+Uh
+And then the API is right here. Okay, so
+data API.
+Mhm.
+Again, for the data API,
+uh it has to end with like superbase.co,
+so that I noted this pattern.
+Okay. And the last thing that we're
+going to use is API key. So, API key is
+in your project setting.
+And API key. Okay, so there are three
+places that you have to go, basically.
+Okay.
+The first one is for project ID.
+The third one is the URL, and then the
+second one is the API key.
+I should switch the order, I know. It's
+kind of It's kind of weird. So, the API
+key
+uh what you want is the publishable key,
+so that's the one.
+So, I'm going to copy
+and then put it here.
+Yeah, like that. So, you need three
+pieces of information here.
+Okay, just to make sure that you guys uh
+know where it is.
+Project setting uh general
+API key and the data API. So, that's the
+three places you need to go.
+And again, all of this information
+should be kept private. If you, you
+know, in your real production, if you
+ever leak all of this, you need to
+rotate your key. People do that all the
+time. Like, if your uh I guess your
+production server get hacked, you have
+to rotate the key. Like, so API key is
+something that
+you might want to make sure that you uh
+rotate it properly.
+But again, this is a publishable key,
+should be uh relatively safe.
+&gt;&gt; [snorts]
+&gt;&gt; Okay, uh, for those who already got the
+information, you can go ahead and set up
+your view project.
+Right? Yeah.
+Right, okay. So, this one it's uh,
+the same thing as we have done before
+for the past 2 weeks. So, first, you can
+bring up your terminal.
+Uh, and then you can find the location
+that you want your folder to be. So, for
+me, I want it to go to my desktop
+because I know that my desktop is not
+get backed up by OneDrive. So, be
+careful with that, okay? You want to
+choose the place that is not backed up
+to the cloud, okay?
+And then we're going to run pnpm create
+wheat at latest, okay?
+You will be doing this almost every week
+from now on, okay? So, you want to be
+very familiar with this commands.
+Okay, the project name
+uh, can be anything. I'm just going to
+do like view
+database.
+Doesn't have to be something like this,
+can be anything.
+Okay?
+And then we're going to choose view,
+okay? So, make sure you did the the
+right frameworks, okay? View it is.
+And then uh, TypeScript's the best,
+okay?
+And then, you can uh install, okay? And
+that's it, okay?
+Okay? And again,
+uh you can you can test if uh your stuff
+is run correctly
+by just
+going to the the link, and you should
+see a typic a typical uh scaffold uh
+website for you.
+All right? Uh the next step is right
+now, uh we are running uh our server on
+your terminal, which we don't want. We
+want to run it in the VS code, so that
+we can see our code. So, I'm going to
+stop my server. Control C
+to stop my server, control and C, right?
+And if you can type something, that
+means that the process is killed. So,
+you can
+go ahead and close your um
+I guess you can close your this Oh, and
+before you do that, I I I guess you can
+close it, okay?
+Because I think I just told you the the
+the way to That's just too complicated.
+Usually, if you open VS code, right?
+You can just open the folder. That's the
+That's command that says open your
+folder
+right here.
+And now, you can locate your folder. So,
+last I think last week or
+uh the la- last time we were we here, I
+told you to use a command like code dot
+or something. I think that might be too
+complicated. So,
+the easiest way is just open VS code,
+and then use the find fo- open folder,
+and then locate that folder that you
+just created. So, you going to have to
+know where it is, okay?
+So, because this one works for Mac and
+PC. So, I think I will just tell you to
+choose this one in
+So, So, right now for me I I know that
+my stuff is in my desktop. Right? You
+have to know where where you are
+that when you create that folder, okay?
+So, I'm going to choose desktop and then
+view database, select folder, and I'm
+in.
+Right? So, you want to locate your
+folder first.
+Okay? And you should see exactly this
+list of file, okay? If you don't, then
+you're in the wrong folder.
+Okay? You have to see something like
+exactly like this, okay?
+All right. So, we're going to
+we're going to run a couple commands.
+So, we have to bring up the terminal.
+So, this one we're going to use the VS
+Code terminal cuz it's convenient.
+Okay?
+Then bring up the terminal, please.
+Okay? And we're going to run a couple
+commands in here. So, go back to my
+slides and
+um use the second command.
+So, this one we are going to install the
+library. This thing This is the extra
+library that come from Superbase so that
+we can interact with our database very
+easily. It's called the SDK client.
+Okay?
+So,
+copy and paste it in here.
+The only thing is you need to be at the
+right location. Basically, you have to
+be inside your folder, okay? At your
+folder, right location, so that when you
+bring up the terminal, it's uh it
+chooses the right location to run this
+command.
+Okay?
+There you go. It's done.
+Okay?
+So typically, if you uh use the the
+cloud service like this, they typically
+it tells you to install something that
+you can use to interface with that
+service. That's always the case.
+Okay? That that's typical. Okay, so
+because we're using the Superbase, if
+you look at the documentation from
+Superbase, it will tell you that in
+order to connect, you're going to use
+the uh
+our library to connect to our service.
+Okay?
+All right. There are one more things you
+can do uh you should do here, too. Okay?
+There are two things in here uh
+for details. Okay, you don't need to
+know this, but uh typically, SDK or the
+first library is for using in the apps.
+Okay? The second things that I
+installed, this one is called the CLI
+tools, so command line interface tools.
+Okay?
+Uh so the second one allow us to run
+some command from here, so that uh we
+can kind of manage things from here. So
+it's for the convenience rather than
+necessity during the application
+development. Okay?
+You don't You don't have to know this,
+but just for the just for the details
+that I I need to tell you what what it
+is. Okay?
+Okay, so there are two things, right? I
+already installed two things in here.
+Okay, so
+the library and the command line
+interface. Okay?
+All right. So next up
+is we are going to uh
+execute a command to log in. Okay? So So
+right now, think about this. We're in
+here, right? I want to
+go I want to connect to my service
+online, but we're not in the web
+browser, so we need to log in one more
+time. This one is a different
+environment from the browser. So, I'm
+going to call this command.
+So, pnpm exec Superbase login. And this
+command works because we already
+installed the command line interface
+tool. So, the the late the the the
+previous command that you just run make
+it so that this command works. Okay?
+All right.
+So, you might not you might have not
+done something like this, but this is
+very common when you are working on the
+terminal and you want to access
+something online, you need to log in
+from the terminal. And the way you do it
+is that you have to press enter.
+So, so press enter
+one more time.
+All right.
+Press enter.
+And then it's going to open the web
+browser.
+It's going to tell you the code.
+You're going to copy the code and paste
+it back to the terminal.
+Like this this kind of back and forth
+thing is very common for the command
+line interface tool. So, you get used to
+this if you start using a lot of cloud
+services.
+So, copy.
+And then I'm going to go back to my VS
+code and then see, it tells me to enter
+your verification code. So, let's do
+that. So, control V.
+And then enter.
+And now I'm in. Okay?
+Like it might not look like you're
+logged in, but you're actually logged in
+from your terminal. So, cool. You never
+tried it before. So.
+It's going to
+that's how we do it. Okay? So, uh behind
+the scene
+it's actually creating a folder in your
+user account uh uh somewhere. I maybe
+hidden folder and then it store the the
+secret in there. So, that's how the
+login works. Okay?
+Okay, you can always log in again if you
+want, okay? I can execute the log in
+command multiple time.
+Doesn't really matter, right? It And
+then it's going to ask me to do it one
+more time, which is uh
+to- totally fine, right? I can always
+log in multiple times. If you're not
+sure,
+you can log in again.
+No problem. Okay?
+And actually, you can uh I mean, if
+you're a a more advanced user, actually,
+you can manage your account from here
+instead of going to the web browser,
+okay? And that's become useful once you
+start to automate things. But we're not
+going to do that in this class, but just
+kind of, you know, tell you why why this
+tool exists anyway.
+Okay? Uh well, we're going to use one
+thing from uh from from this tools,
+which is uh to get the the type from us
+from uh that
+uh the database type from uh from the
+service. So,
+so this is the command that I want you
+to run, and this one only works after
+you log in, okay? If you don't log in
+successfully, this command does not
+work, okay? And this command will be
+different uh depending on your project
+ID. So, before you paste this in, you
+can you have to modify a couple things
+with me.
+So, I'm I'm going to copy this thing
+here, and I'm going to paste it down in
+my text file.
+Okay?
+And what you need to do is can you
+change your uh project uh ID
+to be the one on your own, okay? So,
+right here.
+See this one?
+You have to put your project ID
+here.
+Okay? So, between the quotation.
+It has to be your project ID, not my
+project ID.
+Okay, so change it, please.
+Okay, let me show you how it works,
+okay?
+Copy, paste in here. Again, make sure
+it's between the quotation, like that.
+Like I still keep the quotation, okay?
+And then and then I'm going to copy the
+whole thing.
+And then I'm going to paste it in my
+terminal.
+And this one only works after you logged
+in.
+Done, okay?
+Okay, and if it works, you should see
+this file right here, okay? So this is a
+new file that comes up from uh
+uh running uh the last command, like
+pnpm exec supabase gen types, okay?
+Um the reason that I that I run this
+file uh this command is that I want to
+know what my database type is. So this
+is going to help us doing our coding
+because you don't have to keep guessing
+anymore what's the name of our column,
+what is the type of our column, what is
+the data that's going to be returned. If
+you run this command and you get this
+type.ts right here, you can use the
+information here to tell TypeScript what
+kind of
+data that we're expecting, what kind of
+column names that we have. So you're
+going to see I'm going to show you later
+that that's going to help us make less
+mistakes uh once we start coding.
+Okay, so that's that's the whole point
+of doing all of this complicating
+complicated
+uh process, okay?
+All right, so I I I want to make sure
+that you guys are here, everyone on the
+same page. So, I'm going to
+Okay, so I guess we have passed the most
+confusing part, I guess. The rest should
+be relatively straightforward. So, the
+next thing is we are going to create a
+file called .env.local
+in the VS code, okay?
+Go to VS code and make sure that you are
+in the uh the root folder.
+&gt;&gt; [snorts]
+&gt;&gt; That means that you're not you're not in
+here. Like if you click right here, then
+you're in the source folder, right? Make
+sure that you are kind of outside,
+right? And then create a new file.
+Okay?
+And then the name is .env.local.
+So, notice that that should be a dot in
+front. Okay, that's important. If you
+don't have the dots, it means doesn't
+mean what I want you to to have. It mean
+different things, okay?
+Okay? And then
+once you have this, can you copy this
+thing
+uh the content from
+uh page this page and paste it in here.
+Okay, so notice that you need
+two lines in here, okay?
+And this is going to be your secret,
+basically. So, everyone will have a
+different content, okay? So, we're going
+to replace uh the URL and the the
+publishable key, and that's exactly what
+you have in your note, okay?
+So, for example, this one will be here.
+Like this.
+Okay, so notice that you don't need the
+quotation or anything. Usually, we just
+type things in here, like this.
+And then uh the key
+It's best to not
+Okay?
+So, uh just make sure that you don't
+have space at the end. Like it's
+would be uh
+would be safer to make sure that that's
+all that's
+that's all the strings in here. Like if
+you put a space in here, then it might
+kind of throw things off. Like notice
+that if I just put the space on it, it
+might mean different things. Like you
+might include your space in your key,
+and that's wrong. So, make sure that you
+don't have space exactly just your key.
+Like this.
+Okay.
+&gt;&gt; [snorts]
+&gt;&gt; Okay.
+Uh almost done. But for some reasons,
+okay? Uh it just happened this year.
+Last year, I don't have to do this. But
+this year, I have to
+change my uh URL a little bit. I don't
+need
+this part.
+Sorry. It's a little bit complicated. I
+tried it. It doesn't work. But if I
+delete this part, only have the kind of
+like the root URL, it works.
+Okay. So, I Things change every year,
+basically. Okay. I just have to try it.
+So, I tried it, and if I only keep up to
+the the the root part, it worked. Okay.
+So,
+please do that, too. Okay? And the last
+thing, don't forget to save it, okay?
+You don't want unsaved files because it
+doesn't mean anything, right? You need
+to save it.
+&gt;&gt; [snorts]
+&gt;&gt; Okay.
+Next stop, we are going to uh create a
+new file. And this file is called So now
+it's inside Okay.
+Are you good? Okay, let let me let me
+make sure you're Okay.
+Next up, we are going to create a new
+file. So this one is going to be in the
+source folder. So when I when I write
+something like this, you have to know
+the location. So right now, I'm going to
+be in my source. Okay? I'm not in the
+outside. I'm in my source. Okay?
+And I'm going to create a new file. So
+notice that right now the new file it's
+happening inside the source folder.
+So this one is going to be called db.ts.
+Okay?
+Essentially, this file will contain a
+JavaScript code. Okay? So it's a
+TypeScript file.
+And we're going to copy the content.
+Okay? I'll I'll explain what it is.
+Looks complicated, I'm sure. Okay? I'll
+I'll go through it for you.
+Okay, but first you got to you got to
+create the file at the right location.
+Okay? So this one inside the source
+folder.
+So one thing you can you can check is if
+you collapse the source folder, you
+should not see db.ts.
+It should be
+available when you expand the source
+folder. Okay? So that's how you check.
+All right. So let me go through this one
+a little bit, right? So first, we are
+going to import. So this is what we
+install. I told you about the library
+that I have to install because I'm using
+Superbase service. So this is the the
+the the code that I can use to connect
+to my database, right? And then the
+credential, the things that you put into
+your .env.local
+it's actually going to come from here.
+So this part is this actually it looks
+complicated, but there's nothing
+universal about this. This one I have to
+write it like this because I'm using
+wheat. So, the the fact that you just
+type p n p m create wheat at latest, we
+are using the wheat built tool already.
+And this is what wheat tell us to do if
+you want to get that information from
+.env.local.
+So, .env.local is kind of like the the
+go-to place when you want to store
+secret. And then in order to access the
+secret, uh this is how we do it. So,
+nothing universal about this at all. You
+just have to open the documentation and
+and copy and paste the way that they do
+this, okay? So, I'm going to So,
+basically I'm I'm getting the URL and
+getting the key. So, each of you will
+have different URL. I I'm sure they will
+be the same URL, maybe different URL,
+and then different key, right? And then
+I'm going to use that information,
+right? These two information will go
+into this function. So, this is another
+function that I import from my library,
+from the library that I install. And
+then this function needs the connection
+URL and also needs the key so that when
+we call this client, it knows where to
+go, right? It knows where the the
+service, and then it also has your
+credential. It already has your key. So,
+then it can get the data from your
+database.
+So, this is a very typical way of how
+you would, you know, programmatically
+connect to the service from the
+application. Like you will see this all
+the time if you use any of the service.
+Like if you want to have like AI chatbot
+in your in your application,
+you do something like this. The key and
+the URL and then create some type of a
+client from the library that you that
+you were told to do, okay? So, in the
+end, what we're going to use is this one
+right here. So, this one is like the
+entry point for connecting to the
+service. So, this one is the object that
+you can use to interface with the cloud
+service, okay? And again, in order to
+use any of this, you have to read the
+documentation. There is nothing
+universal about how to use any of this.
+So, it depends on the vendor.
+All right.
+Okay.
+Uh the next thing is we're almost done,
+okay? Okay, so
+today, I think we are going to test
+if it works. And unfortunately, I guess
+we have to meet again next week because
+I haven't taught you anything yet. I'm
+just getting you set up and we already
+ran out of time. So, but at least I want
+to verify that it's correct first, okay?
+That you can get connection. So, why
+don't we go into this link, okay?
+And we are going to copy everything in
+here. I'll I'll teach you what this is
+next time, okay? But right now, we're
+going to copy and paste just to make
+sure that we can connect to our
+database, okay?
+So, I'm going to copy the whole thing
+and I'm going to paste it in my
+app.view. Remember, the entry point for
+everything in our application is in
+app.view. So, that's the Vue.js
+framework. So, delete and paste.
+Okay?
+Saved.
+And
+can you PNPM Oh, actually, one more
+thing. Just to make sure, you should
+clear the style.css, this file.
+This file will contain a lot of the
+things that we don't need. It might
+clash with what I'm writing to you. So,
+can you just clear this file for me?
+Make sure that you don't have any extra
+styling, okay?
+And
+we can test it here. So, I'm going to go
+for P and PM run dev.
+And the moment of truth. Can you just
+try to see if it works? Okay?
+There you go.
+This is my to-do from my cloud service.
+This is my real data from my cloud
+database.
+So, if you have this
+uh at least we know that your setup is
+correct, okay? And
+unfortunately, [snorts]
+next time you have to come back and
+actually learn how to do this
+uh from scratch, okay? Cuz that's my
+point. Okay, but first, can you uh
+Okay, let let me let me pause the
+recording.
+I think I paused the recording.
+There you go.
