@@ -1,0 +1,4880 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:02.760 --> 00:00:04.990 align:start position:0%
+ 
+Okay,<00:00:03.520><c> uh</c><00:00:03.600><c> let's</c><00:00:03.760><c> continue.</c>
+
+00:00:04.990 --> 00:00:05.000 align:start position:0%
+Okay, uh let's continue.
+ 
+
+00:00:05.000 --> 00:00:07.630 align:start position:0%
+Okay, uh let's continue.
+Uh<00:00:05.320><c> for</c><00:00:05.480><c> the</c><00:00:05.600><c> last</c><00:00:05.920><c> part</c><00:00:06.160><c> of</c><00:00:06.280><c> today,</c><00:00:06.960><c> okay,</c><00:00:07.120><c> so</c>
+
+00:00:07.630 --> 00:00:07.640 align:start position:0%
+Uh for the last part of today, okay, so
+ 
+
+00:00:07.640 --> 00:00:09.390 align:start position:0%
+Uh for the last part of today, okay, so
+hang<00:00:07.840><c> it</c><00:00:07.960><c> out</c><00:00:08.120><c> hang</c><00:00:08.360><c> hang</c><00:00:08.680><c> hang</c><00:00:08.840><c> with</c><00:00:09.000><c> me</c><00:00:09.200><c> hang</c>
+
+00:00:09.390 --> 00:00:09.400 align:start position:0%
+hang it out hang hang hang with me hang
+ 
+
+00:00:09.400 --> 00:00:11.110 align:start position:0%
+hang it out hang hang hang with me hang
+on<00:00:09.520><c> with</c><00:00:09.680><c> me</c><00:00:09.800><c> for</c><00:00:09.960><c> a</c><00:00:10.000><c> bit,</c><00:00:10.360><c> okay?</c><00:00:10.640><c> I</c><00:00:10.760><c> know</c><00:00:10.920><c> this</c>
+
+00:00:11.110 --> 00:00:11.120 align:start position:0%
+on with me for a bit, okay? I know this
+ 
+
+00:00:11.120 --> 00:00:13.510 align:start position:0%
+on with me for a bit, okay? I know this
+is<00:00:11.640><c> uh</c><00:00:12.000><c> getting</c><00:00:12.240><c> late</c><00:00:12.720><c> and</c><00:00:12.880><c> it's</c><00:00:13.000><c> just</c><00:00:13.200><c> kind</c><00:00:13.400><c> of</c>
+
+00:00:13.510 --> 00:00:13.520 align:start position:0%
+is uh getting late and it's just kind of
+ 
+
+00:00:13.520 --> 00:00:14.790 align:start position:0%
+is uh getting late and it's just kind of
+tiring.
+
+00:00:14.790 --> 00:00:14.800 align:start position:0%
+tiring.
+ 
+
+00:00:14.800 --> 00:00:17.190 align:start position:0%
+tiring.
+So,<00:00:15.080><c> I'm</c><00:00:15.160><c> going</c><00:00:15.280><c> to</c><00:00:15.400><c> go</c><00:00:15.600><c> through</c><00:00:16.600><c> uh</c><00:00:16.840><c> hopefully</c>
+
+00:00:17.190 --> 00:00:17.200 align:start position:0%
+So, I'm going to go through uh hopefully
+ 
+
+00:00:17.200 --> 00:00:20.030 align:start position:0%
+So, I'm going to go through uh hopefully
+one<00:00:17.360><c> example</c><00:00:18.120><c> so</c><00:00:18.280><c> that</c><00:00:18.520><c> you</c><00:00:18.600><c> can</c><00:00:18.760><c> start</c><00:00:19.080><c> to</c><00:00:19.200><c> see</c>
+
+00:00:20.030 --> 00:00:20.040 align:start position:0%
+one example so that you can start to see
+ 
+
+00:00:20.040 --> 00:00:22.310 align:start position:0%
+one example so that you can start to see
+the<00:00:20.200><c> usefulness</c><00:00:20.880><c> of</c><00:00:21.080><c> writing</c><00:00:21.360><c> JavaScript</c><00:00:22.160><c> to</c>
+
+00:00:22.310 --> 00:00:22.320 align:start position:0%
+the usefulness of writing JavaScript to
+ 
+
+00:00:22.320 --> 00:00:24.830 align:start position:0%
+the usefulness of writing JavaScript to
+get<00:00:22.520><c> some</c><00:00:22.760><c> interactivity</c><00:00:24.000><c> in</c><00:00:24.200><c> your</c><00:00:24.640><c> in</c><00:00:24.760><c> your</c>
+
+00:00:24.830 --> 00:00:24.840 align:start position:0%
+get some interactivity in your in your
+ 
+
+00:00:24.840 --> 00:00:27.150 align:start position:0%
+get some interactivity in your in your
+website,<00:00:25.400><c> right?</c><00:00:26.040><c> And</c><00:00:26.200><c> in</c><00:00:26.280><c> order</c><00:00:26.440><c> to</c><00:00:26.560><c> do</c><00:00:26.720><c> that,</c>
+
+00:00:27.150 --> 00:00:27.160 align:start position:0%
+website, right? And in order to do that,
+ 
+
+00:00:27.160 --> 00:00:28.390 align:start position:0%
+website, right? And in order to do that,
+you<00:00:27.280><c> need</c><00:00:27.440><c> to</c><00:00:27.560><c> know</c><00:00:27.760><c> a</c><00:00:27.840><c> little</c><00:00:28.040><c> bit</c><00:00:28.200><c> more</c>
+
+00:00:28.390 --> 00:00:28.400 align:start position:0%
+you need to know a little bit more
+ 
+
+00:00:28.400 --> 00:00:31.750 align:start position:0%
+you need to know a little bit more
+things,<00:00:29.160><c> events.</c><00:00:30.040><c> Okay,</c><00:00:30.280><c> so</c><00:00:30.920><c> a</c><00:00:31.000><c> lot</c><00:00:31.160><c> of</c><00:00:31.440><c> a</c><00:00:31.520><c> lot</c>
+
+00:00:31.750 --> 00:00:31.760 align:start position:0%
+things, events. Okay, so a lot of a lot
+ 
+
+00:00:31.760 --> 00:00:33.630 align:start position:0%
+things, events. Okay, so a lot of a lot
+of<00:00:31.920><c> new</c><00:00:32.080><c> concepts</c><00:00:32.599><c> today.</c>
+
+00:00:33.630 --> 00:00:33.640 align:start position:0%
+of new concepts today.
+ 
+
+00:00:33.640 --> 00:00:38.390 align:start position:0%
+of new concepts today.
+Events<00:00:34.200><c> is</c><00:00:34.440><c> probably</c><00:00:35.480><c> uh</c><00:00:35.840><c> the</c><00:00:36.680><c> the</c><00:00:36.800><c> core</c><00:00:37.760><c> uh</c>
+
+00:00:38.390 --> 00:00:38.400 align:start position:0%
+Events is probably uh the the core uh
+ 
+
+00:00:38.400 --> 00:00:41.230 align:start position:0%
+Events is probably uh the the core uh
+primitive<00:00:39.160><c> to</c><00:00:39.320><c> make</c><00:00:40.000><c> any</c><00:00:40.360><c> interactivity</c>
+
+00:00:41.230 --> 00:00:41.240 align:start position:0%
+primitive to make any interactivity
+ 
+
+00:00:41.240 --> 00:00:43.670 align:start position:0%
+primitive to make any interactivity
+happening<00:00:41.720><c> on</c><00:00:41.840><c> the</c><00:00:41.960><c> web</c><00:00:42.120><c> page,</c><00:00:42.720><c> okay?</c>
+
+00:00:43.670 --> 00:00:43.680 align:start position:0%
+happening on the web page, okay?
+ 
+
+00:00:43.680 --> 00:00:45.990 align:start position:0%
+happening on the web page, okay?
+So,<00:00:43.880><c> what</c><00:00:44.120><c> is</c><00:00:44.640><c> events?</c>
+
+00:00:45.990 --> 00:00:46.000 align:start position:0%
+So, what is events?
+ 
+
+00:00:46.000 --> 00:00:49.950 align:start position:0%
+So, what is events?
+Okay?<00:00:46.800><c> So,</c><00:00:47.080><c> events</c><00:00:47.880><c> are</c><00:00:48.400><c> action,</c><00:00:49.360><c> okay?</c><00:00:49.680><c> So,</c>
+
+00:00:49.950 --> 00:00:49.960 align:start position:0%
+Okay? So, events are action, okay? So,
+ 
+
+00:00:49.960 --> 00:00:51.190 align:start position:0%
+Okay? So, events are action, okay? So,
+and<00:00:50.520><c> you</c><00:00:50.600><c> know,</c>
+
+00:00:51.190 --> 00:00:51.200 align:start position:0%
+and you know,
+ 
+
+00:00:51.200 --> 00:00:52.950 align:start position:0%
+and you know,
+this<00:00:51.440><c> is</c><00:00:51.560><c> kind</c><00:00:51.720><c> of</c><00:00:51.800><c> like</c><00:00:51.920><c> the</c><00:00:52.080><c> official</c><00:00:52.920><c> uh</c>
+
+00:00:52.950 --> 00:00:52.960 align:start position:0%
+this is kind of like the official uh
+ 
+
+00:00:52.960 --> 00:00:56.390 align:start position:0%
+this is kind of like the official uh
+definition,<00:00:54.080><c> but</c><00:00:54.240><c> I</c><00:00:54.320><c> think</c><00:00:54.600><c> of</c><00:00:54.880><c> events</c><00:00:55.520><c> as</c><00:00:55.840><c> the</c>
+
+00:00:56.390 --> 00:00:56.400 align:start position:0%
+definition, but I think of events as the
+ 
+
+00:00:56.400 --> 00:00:59.790 align:start position:0%
+definition, but I think of events as the
+data<00:00:57.160><c> that</c><00:00:57.400><c> get</c><00:00:57.640><c> creating</c><00:00:58.720><c> when</c><00:00:59.320><c> something</c>
+
+00:00:59.790 --> 00:00:59.800 align:start position:0%
+data that get creating when something
+ 
+
+00:00:59.800 --> 00:01:02.470 align:start position:0%
+data that get creating when something
+happen<00:01:00.360><c> on</c><00:01:00.520><c> the</c><00:01:00.640><c> web</c><00:01:00.960><c> on</c><00:01:01.120><c> the</c><00:01:01.200><c> web</c><00:01:01.400><c> page,</c><00:01:02.040><c> okay?</c>
+
+00:01:02.470 --> 00:01:02.480 align:start position:0%
+happen on the web on the web page, okay?
+ 
+
+00:01:02.480 --> 00:01:04.790 align:start position:0%
+happen on the web on the web page, okay?
+But<00:01:02.680><c> the</c><00:01:03.040><c> uh</c><00:01:03.200><c> it</c><00:01:03.280><c> was</c><00:01:03.400><c> called</c><00:01:03.720><c> actions.</c><00:01:04.680><c> I</c>
+
+00:01:04.790 --> 00:01:04.800 align:start position:0%
+But the uh it was called actions. I
+ 
+
+00:01:04.800 --> 00:01:09.110 align:start position:0%
+But the uh it was called actions. I
+think<00:01:05.000><c> about</c><00:01:05.280><c> it</c><00:01:05.440><c> as</c><00:01:05.800><c> data,</c><00:01:06.840><c> okay?</c><00:01:07.720><c> So,</c><00:01:08.600><c> uh</c>
+
+00:01:09.110 --> 00:01:09.120 align:start position:0%
+think about it as data, okay? So, uh
+ 
+
+00:01:09.120 --> 00:01:12.990 align:start position:0%
+think about it as data, okay? So, uh
+either<00:01:09.440><c> way,</c><00:01:10.280><c> when</c><00:01:10.960><c> you</c><00:01:11.200><c> interact</c><00:01:11.840><c> on</c><00:01:12.000><c> the</c><00:01:12.120><c> web</c>
+
+00:01:12.990 --> 00:01:13.000 align:start position:0%
+either way, when you interact on the web
+ 
+
+00:01:13.000 --> 00:01:13.630 align:start position:0%
+either way, when you interact on the web
+uh
+
+00:01:13.630 --> 00:01:13.640 align:start position:0%
+uh
+ 
+
+00:01:13.640 --> 00:01:15.710 align:start position:0%
+uh
+without<00:01:14.000><c> you</c><00:01:14.120><c> knowing</c><00:01:14.560><c> it,</c><00:01:14.920><c> right?</c><00:01:15.400><c> There's</c><00:01:15.680><c> a</c>
+
+00:01:15.710 --> 00:01:15.720 align:start position:0%
+without you knowing it, right? There's a
+ 
+
+00:01:15.720 --> 00:01:18.750 align:start position:0%
+without you knowing it, right? There's a
+lot<00:01:16.120><c> of</c><00:01:16.600><c> data</c><00:01:17.120><c> being</c><00:01:17.400><c> generated</c><00:01:18.520><c> in</c><00:01:18.640><c> the</c>
+
+00:01:18.750 --> 00:01:18.760 align:start position:0%
+lot of data being generated in the
+ 
+
+00:01:18.760 --> 00:01:20.590 align:start position:0%
+lot of data being generated in the
+background.<00:01:19.800><c> Like</c><00:01:20.080><c> when</c><00:01:20.200><c> you</c><00:01:20.320><c> move</c><00:01:20.480><c> your</c>
+
+00:01:20.590 --> 00:01:20.600 align:start position:0%
+background. Like when you move your
+ 
+
+00:01:20.600 --> 00:01:22.950 align:start position:0%
+background. Like when you move your
+mouse<00:01:21.000><c> on</c><00:01:21.200><c> the</c><00:01:21.280><c> website,</c><00:01:22.360><c> when</c><00:01:22.520><c> you</c><00:01:22.640><c> click</c>
+
+00:01:22.950 --> 00:01:22.960 align:start position:0%
+mouse on the website, when you click
+ 
+
+00:01:22.960 --> 00:01:25.470 align:start position:0%
+mouse on the website, when you click
+something,<00:01:23.920><c> when</c><00:01:24.200><c> you</c><00:01:24.400><c> use</c><00:01:24.640><c> the</c><00:01:24.720><c> scroll</c><00:01:25.080><c> view,</c>
+
+00:01:25.470 --> 00:01:25.480 align:start position:0%
+something, when you use the scroll view,
+ 
+
+00:01:25.480 --> 00:01:27.590 align:start position:0%
+something, when you use the scroll view,
+when<00:01:25.640><c> you</c><00:01:25.760><c> type</c><00:01:26.000><c> on</c><00:01:26.120><c> the</c><00:01:26.240><c> keyboard,</c><00:01:27.280><c> when</c><00:01:27.480><c> the</c>
+
+00:01:27.590 --> 00:01:27.600 align:start position:0%
+when you type on the keyboard, when the
+ 
+
+00:01:27.600 --> 00:01:31.150 align:start position:0%
+when you type on the keyboard, when the
+mouse<00:01:28.000><c> go</c><00:01:28.400><c> on</c><00:01:28.680><c> the</c><00:01:29.480><c> particular</c><00:01:30.080><c> elements,</c>
+
+00:01:31.150 --> 00:01:31.160 align:start position:0%
+mouse go on the particular elements,
+ 
+
+00:01:31.160 --> 00:01:33.590 align:start position:0%
+mouse go on the particular elements,
+there<00:01:31.400><c> are</c><00:01:31.520><c> many</c><00:01:31.880><c> many</c><00:01:32.160><c> things</c><00:01:32.560><c> many</c><00:01:32.840><c> data</c>
+
+00:01:33.590 --> 00:01:33.600 align:start position:0%
+there are many many things many data
+ 
+
+00:01:33.600 --> 00:01:35.630 align:start position:0%
+there are many many things many data
+that<00:01:33.760><c> being</c><00:01:33.960><c> generated</c><00:01:34.800><c> according</c><00:01:35.280><c> to</c><00:01:35.440><c> the</c>
+
+00:01:35.630 --> 00:01:35.640 align:start position:0%
+that being generated according to the
+ 
+
+00:01:35.640 --> 00:01:39.750 align:start position:0%
+that being generated according to the
+action<00:01:36.000><c> that</c><00:01:36.160><c> you</c><00:01:36.280><c> do,</c><00:01:37.000><c> right?</c><00:01:37.640><c> And</c><00:01:38.640><c> your</c><00:01:38.920><c> code</c>
+
+00:01:39.750 --> 00:01:39.760 align:start position:0%
+action that you do, right? And your code
+ 
+
+00:01:39.760 --> 00:01:43.150 align:start position:0%
+action that you do, right? And your code
+or<00:01:39.920><c> the</c><00:01:40.080><c> JavaScript</c><00:01:40.960><c> can</c><00:01:41.160><c> actually</c><00:01:42.400><c> uh</c><00:01:42.560><c> listen</c>
+
+00:01:43.150 --> 00:01:43.160 align:start position:0%
+or the JavaScript can actually uh listen
+ 
+
+00:01:43.160 --> 00:01:45.750 align:start position:0%
+or the JavaScript can actually uh listen
+to<00:01:43.320><c> that</c><00:01:43.520><c> particular</c><00:01:44.040><c> data</c><00:01:45.000><c> and</c><00:01:45.160><c> then</c><00:01:45.400><c> react</c>
+
+00:01:45.750 --> 00:01:45.760 align:start position:0%
+to that particular data and then react
+ 
+
+00:01:45.760 --> 00:01:47.310 align:start position:0%
+to that particular data and then react
+to<00:01:45.840><c> them.</c><00:01:46.280><c> And</c><00:01:46.440><c> that's</c><00:01:46.720><c> what</c><00:01:46.960><c> makes</c><00:01:47.200><c> the</c>
+
+00:01:47.310 --> 00:01:47.320 align:start position:0%
+to them. And that's what makes the
+ 
+
+00:01:47.320 --> 00:01:50.630 align:start position:0%
+to them. And that's what makes the
+interactivity<00:01:48.480><c> happening.</c><00:01:49.560><c> Okay?</c><00:01:50.160><c> So,</c><00:01:50.280><c> that</c>
+
+00:01:50.630 --> 00:01:50.640 align:start position:0%
+interactivity happening. Okay? So, that
+ 
+
+00:01:50.640 --> 00:01:53.230 align:start position:0%
+interactivity happening. Okay? So, that
+is<00:01:50.880><c> the</c><00:01:51.040><c> core</c><00:01:51.440><c> primitive</c><00:01:52.000><c> for</c><00:01:52.200><c> interactivity.</c>
+
+00:01:53.230 --> 00:01:53.240 align:start position:0%
+is the core primitive for interactivity.
+ 
+
+00:01:53.240 --> 00:01:55.150 align:start position:0%
+is the core primitive for interactivity.
+You<00:01:53.280><c> have</c><00:01:53.360><c> to</c><00:01:53.440><c> know</c><00:01:53.560><c> about</c><00:01:53.760><c> the</c><00:01:53.920><c> events,</c><00:01:54.360><c> okay?</c>
+
+00:01:55.150 --> 00:01:55.160 align:start position:0%
+You have to know about the events, okay?
+ 
+
+00:01:55.160 --> 00:01:57.870 align:start position:0%
+You have to know about the events, okay?
+So,<00:01:55.280><c> for</c><00:01:55.480><c> example,</c><00:01:56.480><c> if</c><00:01:56.680><c> you</c><00:01:56.840><c> click</c><00:01:57.280><c> a</c><00:01:57.360><c> button</c>
+
+00:01:57.870 --> 00:01:57.880 align:start position:0%
+So, for example, if you click a button
+ 
+
+00:01:57.880 --> 00:01:59.350 align:start position:0%
+So, for example, if you click a button
+on<00:01:58.000><c> the</c><00:01:58.120><c> web</c><00:01:58.320><c> page,</c>
+
+00:01:59.350 --> 00:01:59.360 align:start position:0%
+on the web page,
+ 
+
+00:01:59.360 --> 00:02:01.710 align:start position:0%
+on the web page,
+uh<00:01:59.640><c> the</c><00:01:59.760><c> web</c><00:02:00.000><c> browser</c><00:02:00.840><c> knows</c><00:02:01.400><c> that</c><00:02:01.560><c> you're</c>
+
+00:02:01.710 --> 00:02:01.720 align:start position:0%
+uh the web browser knows that you're
+ 
+
+00:02:01.720 --> 00:02:04.110 align:start position:0%
+uh the web browser knows that you're
+clicking,<00:02:02.240><c> right?</c><00:02:02.720><c> So,</c><00:02:02.920><c> it</c><00:02:03.120><c> generates</c><00:02:03.720><c> that</c>
+
+00:02:04.110 --> 00:02:04.120 align:start position:0%
+clicking, right? So, it generates that
+ 
+
+00:02:04.120 --> 00:02:07.270 align:start position:0%
+clicking, right? So, it generates that
+click<00:02:04.479><c> data.</c><00:02:05.479><c> And</c><00:02:05.720><c> then</c><00:02:05.920><c> your</c><00:02:06.160><c> code,</c><00:02:07.040><c> you</c><00:02:07.120><c> can</c>
+
+00:02:07.270 --> 00:02:07.280 align:start position:0%
+click data. And then your code, you can
+ 
+
+00:02:07.280 --> 00:02:09.310 align:start position:0%
+click data. And then your code, you can
+write<00:02:07.479><c> the</c><00:02:07.600><c> code</c><00:02:08.080><c> in</c><00:02:08.160><c> such</c><00:02:08.399><c> a</c><00:02:08.440><c> way</c><00:02:08.640><c> that</c><00:02:08.960><c> it</c><00:02:09.080><c> can</c>
+
+00:02:09.310 --> 00:02:09.320 align:start position:0%
+write the code in such a way that it can
+ 
+
+00:02:09.320 --> 00:02:11.630 align:start position:0%
+write the code in such a way that it can
+react<00:02:09.880><c> to</c><00:02:10.000><c> that</c><00:02:10.280><c> particular</c><00:02:10.800><c> click</c><00:02:11.160><c> event,</c>
+
+00:02:11.630 --> 00:02:11.640 align:start position:0%
+react to that particular click event,
+ 
+
+00:02:11.640 --> 00:02:14.110 align:start position:0%
+react to that particular click event,
+like<00:02:12.200><c> when</c><00:02:12.360><c> you</c><00:02:12.520><c> click</c><00:02:12.840><c> something</c><00:02:13.440><c> and</c><00:02:13.640><c> then</c>
+
+00:02:14.110 --> 00:02:14.120 align:start position:0%
+like when you click something and then
+ 
+
+00:02:14.120 --> 00:02:16.470 align:start position:0%
+like when you click something and then
+navigate<00:02:14.680><c> to</c><00:02:14.840><c> another</c><00:02:15.200><c> page.</c><00:02:16.040><c> That's</c><00:02:16.400><c> a</c>
+
+00:02:16.470 --> 00:02:16.480 align:start position:0%
+navigate to another page. That's a
+ 
+
+00:02:16.480 --> 00:02:19.990 align:start position:0%
+navigate to another page. That's a
+typical<00:02:17.320><c> example.</c><00:02:18.200><c> Or</c><00:02:18.480><c> you</c><00:02:18.560><c> can</c><00:02:19.160><c> display</c><00:02:19.760><c> some</c>
+
+00:02:19.990 --> 00:02:20.000 align:start position:0%
+typical example. Or you can display some
+ 
+
+00:02:20.000 --> 00:02:21.670 align:start position:0%
+typical example. Or you can display some
+information.
+
+00:02:21.670 --> 00:02:21.680 align:start position:0%
+information.
+ 
+
+00:02:21.680 --> 00:02:25.030 align:start position:0%
+information.
+Okay?<00:02:22.560><c> And</c><00:02:22.920><c> people</c><00:02:23.440><c> usually</c><00:02:24.200><c> uh</c><00:02:24.280><c> associate</c>
+
+00:02:25.030 --> 00:02:25.040 align:start position:0%
+Okay? And people usually uh associate
+ 
+
+00:02:25.040 --> 00:02:27.990 align:start position:0%
+Okay? And people usually uh associate
+events<00:02:25.480><c> with</c><00:02:25.760><c> mouse</c><00:02:26.600><c> because</c><00:02:27.080><c> we</c><00:02:27.240><c> use</c><00:02:27.520><c> mouse</c><00:02:27.880><c> a</c>
+
+00:02:27.990 --> 00:02:28.000 align:start position:0%
+events with mouse because we use mouse a
+ 
+
+00:02:28.000 --> 00:02:30.070 align:start position:0%
+events with mouse because we use mouse a
+lot<00:02:28.440><c> with</c><00:02:28.560><c> the</c><00:02:28.640><c> web</c><00:02:28.880><c> browser,</c><00:02:29.320><c> right?</c><00:02:29.920><c> But</c>
+
+00:02:30.070 --> 00:02:30.080 align:start position:0%
+lot with the web browser, right? But
+ 
+
+00:02:30.080 --> 00:02:32.030 align:start position:0%
+lot with the web browser, right? But
+that's<00:02:30.360><c> not</c><00:02:30.600><c> the</c><00:02:30.760><c> only</c><00:02:31.040><c> thing.</c><00:02:31.400><c> It's</c><00:02:31.600><c> actually</c>
+
+00:02:32.030 --> 00:02:32.040 align:start position:0%
+that's not the only thing. It's actually
+ 
+
+00:02:32.040 --> 00:02:34.310 align:start position:0%
+that's not the only thing. It's actually
+far<00:02:32.600><c> from</c><00:02:32.880><c> it.</c><00:02:33.040><c> There's</c><00:02:33.280><c> so</c><00:02:33.440><c> many</c><00:02:33.680><c> things</c><00:02:34.040><c> that</c>
+
+00:02:34.310 --> 00:02:34.320 align:start position:0%
+far from it. There's so many things that
+ 
+
+00:02:34.320 --> 00:02:36.870 align:start position:0%
+far from it. There's so many things that
+browser<00:02:35.160><c> detects</c><00:02:35.600><c> from</c><00:02:35.800><c> you</c><00:02:36.440><c> while</c><00:02:36.680><c> you're</c>
+
+00:02:36.870 --> 00:02:36.880 align:start position:0%
+browser detects from you while you're
+ 
+
+00:02:36.880 --> 00:02:39.630 align:start position:0%
+browser detects from you while you're
+using<00:02:37.240><c> it.</c><00:02:37.880><c> Uh</c><00:02:38.280><c> certainly</c><00:02:38.920><c> the</c><00:02:39.080><c> mouse</c><00:02:39.440><c> and</c><00:02:39.560><c> the</c>
+
+00:02:39.630 --> 00:02:39.640 align:start position:0%
+using it. Uh certainly the mouse and the
+ 
+
+00:02:39.640 --> 00:02:41.510 align:start position:0%
+using it. Uh certainly the mouse and the
+keyboard<00:02:40.120><c> would</c><00:02:40.200><c> be</c><00:02:40.360><c> one</c><00:02:40.560><c> of</c><00:02:40.640><c> them.</c><00:02:41.360><c> But</c>
+
+00:02:41.510 --> 00:02:41.520 align:start position:0%
+keyboard would be one of them. But
+ 
+
+00:02:41.520 --> 00:02:43.270 align:start position:0%
+keyboard would be one of them. But
+actually,<00:02:42.000><c> like</c><00:02:42.240><c> even</c><00:02:42.440><c> if</c><00:02:42.520><c> you</c><00:02:42.680><c> resize</c><00:02:43.200><c> the</c>
+
+00:02:43.270 --> 00:02:43.280 align:start position:0%
+actually, like even if you resize the
+ 
+
+00:02:43.280 --> 00:02:44.430 align:start position:0%
+actually, like even if you resize the
+window,
+
+00:02:44.430 --> 00:02:44.440 align:start position:0%
+window,
+ 
+
+00:02:44.440 --> 00:02:46.430 align:start position:0%
+window,
+the<00:02:44.800><c> the</c><00:02:44.920><c> browser</c><00:02:45.360><c> knows</c><00:02:45.920><c> what</c><00:02:46.160><c> is</c><00:02:46.320><c> the</c>
+
+00:02:46.430 --> 00:02:46.440 align:start position:0%
+the the browser knows what is the
+ 
+
+00:02:46.440 --> 00:02:48.990 align:start position:0%
+the the browser knows what is the
+current<00:02:46.840><c> size</c><00:02:47.160><c> of</c><00:02:47.240><c> the</c><00:02:47.360><c> windows,</c><00:02:48.120><c> okay?</c>
+
+00:02:48.990 --> 00:02:49.000 align:start position:0%
+current size of the windows, okay?
+ 
+
+00:02:49.000 --> 00:02:51.270 align:start position:0%
+current size of the windows, okay?
+If<00:02:49.520><c> the</c><00:02:49.680><c> web</c><00:02:49.920><c> page</c><00:02:50.240><c> finished</c><00:02:50.600><c> loading,</c><00:02:51.080><c> that's</c>
+
+00:02:51.270 --> 00:02:51.280 align:start position:0%
+If the web page finished loading, that's
+ 
+
+00:02:51.280 --> 00:02:53.990 align:start position:0%
+If the web page finished loading, that's
+another<00:02:51.720><c> event</c><00:02:52.200><c> that</c><00:02:52.440><c> you</c><00:02:52.560><c> can</c><00:02:52.880><c> react</c><00:02:53.240><c> to.</c><00:02:53.880><c> If</c>
+
+00:02:53.990 --> 00:02:54.000 align:start position:0%
+another event that you can react to. If
+ 
+
+00:02:54.000 --> 00:02:57.150 align:start position:0%
+another event that you can react to. If
+the<00:02:54.120><c> form</c><00:02:54.560><c> is</c><00:02:54.800><c> submitted,</c><00:02:55.800><c> and</c><00:02:56.080><c> if</c><00:02:56.280><c> you</c>
+
+00:02:57.150 --> 00:02:57.160 align:start position:0%
+the form is submitted, and if you
+ 
+
+00:02:57.160 --> 00:02:59.310 align:start position:0%
+the form is submitted, and if you
+interact<00:02:57.720><c> with</c><00:02:57.840><c> the</c><00:02:57.959><c> video,</c><00:02:58.680><c> the</c><00:02:58.800><c> browser</c>
+
+00:02:59.310 --> 00:02:59.320 align:start position:0%
+interact with the video, the browser
+ 
+
+00:02:59.320 --> 00:03:01.830 align:start position:0%
+interact with the video, the browser
+actually<00:02:59.640><c> knows,</c><00:03:00.160><c> right?</c><00:03:01.000><c> If</c><00:03:01.280><c> an</c><00:03:01.480><c> error</c><00:03:01.720><c> has</c>
+
+00:03:01.830 --> 00:03:01.840 align:start position:0%
+actually knows, right? If an error has
+ 
+
+00:03:01.840 --> 00:03:03.710 align:start position:0%
+actually knows, right? If an error has
+occurred,<00:03:02.320><c> okay?</c><00:03:02.480><c> So,</c><00:03:02.800><c> a</c><00:03:02.880><c> lot</c><00:03:03.080><c> of</c><00:03:03.160><c> things</c><00:03:03.440><c> that</c>
+
+00:03:03.710 --> 00:03:03.720 align:start position:0%
+occurred, okay? So, a lot of things that
+ 
+
+00:03:03.720 --> 00:03:06.390 align:start position:0%
+occurred, okay? So, a lot of things that
+you<00:03:03.840><c> can</c><00:03:04.560><c> you</c><00:03:04.680><c> can</c><00:03:05.040><c> uh</c><00:03:05.120><c> take</c><00:03:05.239><c> a</c><00:03:05.320><c> look</c><00:03:05.519><c> at,</c><00:03:05.720><c> okay?</c>
+
+00:03:06.390 --> 00:03:06.400 align:start position:0%
+you can you can uh take a look at, okay?
+ 
+
+00:03:06.400 --> 00:03:10.350 align:start position:0%
+you can you can uh take a look at, okay?
+And<00:03:07.239><c> to</c><00:03:07.560><c> appreciate</c><00:03:08.720><c> the</c><00:03:09.360><c> information</c><00:03:10.160><c> that's</c>
+
+00:03:10.350 --> 00:03:10.360 align:start position:0%
+And to appreciate the information that's
+ 
+
+00:03:10.360 --> 00:03:12.310 align:start position:0%
+And to appreciate the information that's
+being<00:03:10.560><c> generated</c><00:03:11.160><c> while</c><00:03:11.400><c> using</c><00:03:11.760><c> web</c><00:03:11.959><c> browser,</c>
+
+00:03:12.310 --> 00:03:12.320 align:start position:0%
+being generated while using web browser,
+ 
+
+00:03:12.320 --> 00:03:16.590 align:start position:0%
+being generated while using web browser,
+you<00:03:12.360><c> can</c><00:03:12.519><c> look</c><00:03:12.680><c> at</c><00:03:12.800><c> the</c><00:03:13.040><c> event</c><00:03:13.640><c> reference.</c>
+
+00:03:16.590 --> 00:03:16.600 align:start position:0%
+ 
+ 
+
+00:03:16.600 --> 00:03:18.070 align:start position:0%
+ 
+Okay?
+
+00:03:18.070 --> 00:03:18.080 align:start position:0%
+Okay?
+ 
+
+00:03:18.080 --> 00:03:21.470 align:start position:0%
+Okay?
+And<00:03:19.120><c> it's</c><00:03:19.280><c> a</c><00:03:19.320><c> lot,</c><00:03:19.880><c> I</c><00:03:20.000><c> would</c><00:03:20.160><c> say,</c><00:03:20.560><c> okay?</c><00:03:21.239><c> So,</c>
+
+00:03:21.470 --> 00:03:21.480 align:start position:0%
+And it's a lot, I would say, okay? So,
+ 
+
+00:03:21.480 --> 00:03:24.990 align:start position:0%
+And it's a lot, I would say, okay? So,
+these<00:03:21.959><c> are</c><00:03:22.519><c> the</c><00:03:22.720><c> type</c><00:03:23.160><c> of</c><00:03:23.360><c> events</c><00:03:23.800><c> that</c><00:03:24.040><c> occur</c>
+
+00:03:24.990 --> 00:03:25.000 align:start position:0%
+these are the type of events that occur
+ 
+
+00:03:25.000 --> 00:03:27.870 align:start position:0%
+these are the type of events that occur
+when<00:03:25.400><c> you</c><00:03:25.680><c> interact</c><00:03:26.280><c> with</c><00:03:26.440><c> the</c><00:03:27.239><c> web</c><00:03:27.440><c> page,</c>
+
+00:03:27.870 --> 00:03:27.880 align:start position:0%
+when you interact with the web page,
+ 
+
+00:03:27.880 --> 00:03:29.990 align:start position:0%
+when you interact with the web page,
+okay?<00:03:28.680><c> And</c><00:03:29.040><c> you</c><00:03:29.120><c> know,</c><00:03:29.280><c> I</c><00:03:29.360><c> just</c><00:03:29.600><c> want</c><00:03:29.880><c> the</c>
+
+00:03:29.990 --> 00:03:30.000 align:start position:0%
+okay? And you know, I just want the
+ 
+
+00:03:30.000 --> 00:03:32.670 align:start position:0%
+okay? And you know, I just want the
+click,<00:03:30.600><c> right?</c><00:03:31.360><c> So,</c><00:03:31.720><c> if</c><00:03:31.920><c> I</c><00:03:31.959><c> want</c><00:03:32.120><c> to</c><00:03:32.239><c> click,</c><00:03:32.600><c> I</c>
+
+00:03:32.670 --> 00:03:32.680 align:start position:0%
+click, right? So, if I want to click, I
+ 
+
+00:03:32.680 --> 00:03:35.390 align:start position:0%
+click, right? So, if I want to click, I
+have<00:03:32.920><c> to</c><00:03:33.040><c> look</c><00:03:33.239><c> at</c><00:03:33.400><c> the</c><00:03:33.680><c> mouse</c><00:03:34.200><c> events.</c>
+
+00:03:35.390 --> 00:03:35.400 align:start position:0%
+have to look at the mouse events.
+ 
+
+00:03:35.400 --> 00:03:37.949 align:start position:0%
+have to look at the mouse events.
+So,<00:03:35.600><c> let</c><00:03:35.760><c> me</c><00:03:36.040><c> let</c><00:03:36.200><c> me</c><00:03:36.280><c> go</c><00:03:36.400><c> to</c><00:03:36.519><c> mouse,</c><00:03:37.040><c> okay?</c><00:03:37.800><c> So,</c>
+
+00:03:37.949 --> 00:03:37.959 align:start position:0%
+So, let me let me go to mouse, okay? So,
+ 
+
+00:03:37.959 --> 00:03:40.070 align:start position:0%
+So, let me let me go to mouse, okay? So,
+this<00:03:38.200><c> is</c><00:03:38.320><c> the</c><00:03:38.480><c> events</c><00:03:38.920><c> that</c><00:03:39.400><c> like</c><00:03:39.640><c> happen</c><00:03:39.959><c> with</c>
+
+00:03:40.070 --> 00:03:40.080 align:start position:0%
+this is the events that like happen with
+ 
+
+00:03:40.080 --> 00:03:42.150 align:start position:0%
+this is the events that like happen with
+the<00:03:40.200><c> mouse</c><00:03:40.519><c> cursor,</c><00:03:41.000><c> right?</c><00:03:41.640><c> And</c><00:03:41.959><c> I'm</c><00:03:42.040><c> going</c>
+
+00:03:42.150 --> 00:03:42.160 align:start position:0%
+the mouse cursor, right? And I'm going
+ 
+
+00:03:42.160 --> 00:03:44.670 align:start position:0%
+the mouse cursor, right? And I'm going
+to<00:03:42.280><c> say</c><00:03:43.120><c> this</c><00:03:43.320><c> one.</c>
+
+00:03:44.670 --> 00:03:44.680 align:start position:0%
+to say this one.
+ 
+
+00:03:44.680 --> 00:03:45.710 align:start position:0%
+to say this one.
+Okay?
+
+00:03:45.710 --> 00:03:45.720 align:start position:0%
+Okay?
+ 
+
+00:03:45.720 --> 00:03:47.550 align:start position:0%
+Okay?
+And<00:03:46.040><c> even</c><00:03:46.320><c> with</c><00:03:46.440><c> just</c><00:03:46.640><c> a</c><00:03:46.680><c> mouse,</c><00:03:47.080><c> like</c><00:03:47.280><c> there's</c>
+
+00:03:47.550 --> 00:03:47.560 align:start position:0%
+And even with just a mouse, like there's
+ 
+
+00:03:47.560 --> 00:03:50.470 align:start position:0%
+And even with just a mouse, like there's
+so<00:03:47.800><c> many</c><00:03:48.120><c> events</c><00:03:48.600><c> that</c><00:03:49.040><c> it</c><00:03:49.200><c> can</c><00:03:49.720><c> uh</c><00:03:49.800><c> it</c><00:03:49.920><c> can</c><00:03:50.040><c> do,</c>
+
+00:03:50.470 --> 00:03:50.480 align:start position:0%
+so many events that it can uh it can do,
+ 
+
+00:03:50.480 --> 00:03:53.550 align:start position:0%
+so many events that it can uh it can do,
+right?<00:03:51.120><c> But</c><00:03:51.320><c> what</c><00:03:51.519><c> we</c><00:03:51.680><c> want</c><00:03:52.200><c> actually</c><00:03:52.960><c> the</c><00:03:53.360><c> the</c>
+
+00:03:53.550 --> 00:03:53.560 align:start position:0%
+right? But what we want actually the the
+ 
+
+00:03:53.560 --> 00:03:55.310 align:start position:0%
+right? But what we want actually the the
+the<00:03:53.720><c> very</c><00:03:54.040><c> basic</c><00:03:54.480><c> thing</c><00:03:54.680><c> that</c><00:03:54.800><c> people</c>
+
+00:03:55.310 --> 00:03:55.320 align:start position:0%
+the very basic thing that people
+ 
+
+00:03:55.320 --> 00:03:57.550 align:start position:0%
+the very basic thing that people
+recognize<00:03:55.920><c> is</c><00:03:56.080><c> the</c><00:03:56.200><c> click</c><00:03:56.560><c> event.</c>
+
+00:03:57.550 --> 00:03:57.560 align:start position:0%
+recognize is the click event.
+ 
+
+00:03:57.560 --> 00:04:00.870 align:start position:0%
+recognize is the click event.
+Okay?<00:03:58.280><c> So,</c><00:03:58.480><c> actually,</c><00:03:59.560><c> when</c><00:03:59.720><c> you</c><00:03:59.840><c> click</c><00:04:00.320><c> on</c>
+
+00:04:00.870 --> 00:04:00.880 align:start position:0%
+Okay? So, actually, when you click on
+ 
+
+00:04:00.880 --> 00:04:04.110 align:start position:0%
+Okay? So, actually, when you click on
+any<00:04:01.720><c> of</c><00:04:01.880><c> the</c><00:04:02.000><c> elements</c><00:04:02.520><c> on</c><00:04:02.680><c> the</c><00:04:02.800><c> website,</c>
+
+00:04:04.110 --> 00:04:04.120 align:start position:0%
+any of the elements on the website,
+ 
+
+00:04:04.120 --> 00:04:06.030 align:start position:0%
+any of the elements on the website,
+even<00:04:04.440><c> though</c><00:04:04.680><c> it</c><00:04:04.840><c> doesn't</c><00:04:05.360><c> respond</c><00:04:05.920><c> it</c>
+
+00:04:06.030 --> 00:04:06.040 align:start position:0%
+even though it doesn't respond it
+ 
+
+00:04:06.040 --> 00:04:07.870 align:start position:0%
+even though it doesn't respond it
+doesn't<00:04:06.360><c> seem</c><00:04:06.520><c> like</c><00:04:06.680><c> it's</c><00:04:06.880><c> response</c><00:04:07.400><c> to</c><00:04:07.560><c> you,</c>
+
+00:04:07.870 --> 00:04:07.880 align:start position:0%
+doesn't seem like it's response to you,
+ 
+
+00:04:07.880 --> 00:04:09.990 align:start position:0%
+doesn't seem like it's response to you,
+actually<00:04:08.240><c> the</c><00:04:08.360><c> browser</c><00:04:08.800><c> know</c><00:04:09.520><c> that</c><00:04:09.680><c> you</c><00:04:09.760><c> click</c>
+
+00:04:09.990 --> 00:04:10.000 align:start position:0%
+actually the browser know that you click
+ 
+
+00:04:10.000 --> 00:04:12.310 align:start position:0%
+actually the browser know that you click
+here,<00:04:10.800><c> right?</c><00:04:11.000><c> Even</c><00:04:11.200><c> if</c><00:04:11.280><c> you</c><00:04:11.400><c> click</c><00:04:11.760><c> on</c><00:04:12.120><c> some</c>
+
+00:04:12.310 --> 00:04:12.320 align:start position:0%
+here, right? Even if you click on some
+ 
+
+00:04:12.320 --> 00:04:13.910 align:start position:0%
+here, right? Even if you click on some
+of<00:04:12.440><c> the</c><00:04:12.680><c> background,</c>
+
+00:04:13.910 --> 00:04:13.920 align:start position:0%
+of the background,
+ 
+
+00:04:13.920 --> 00:04:15.790 align:start position:0%
+of the background,
+it<00:04:14.040><c> actually</c><00:04:14.320><c> know</c><00:04:14.800><c> like</c><00:04:15.040><c> what</c><00:04:15.320><c> is</c><00:04:15.600><c> the</c>
+
+00:04:15.790 --> 00:04:15.800 align:start position:0%
+it actually know like what is the
+ 
+
+00:04:15.800 --> 00:04:18.630 align:start position:0%
+it actually know like what is the
+element<00:04:16.200><c> that</c><00:04:16.320><c> you're</c><00:04:16.440><c> clicking</c><00:04:16.840><c> on,</c><00:04:17.280><c> okay?</c>
+
+00:04:18.630 --> 00:04:18.640 align:start position:0%
+element that you're clicking on, okay?
+ 
+
+00:04:18.640 --> 00:04:20.550 align:start position:0%
+element that you're clicking on, okay?
+So,<00:04:18.920><c> let's</c><00:04:19.160><c> see</c><00:04:19.320><c> what</c><00:04:19.560><c> the</c><00:04:19.680><c> click</c><00:04:20.000><c> event</c><00:04:20.320><c> looks</c>
+
+00:04:20.550 --> 00:04:20.560 align:start position:0%
+So, let's see what the click event looks
+ 
+
+00:04:20.560 --> 00:04:22.630 align:start position:0%
+So, let's see what the click event looks
+like,<00:04:20.880><c> okay?</c>
+
+00:04:22.630 --> 00:04:22.640 align:start position:0%
+like, okay?
+ 
+
+00:04:22.640 --> 00:04:23.990 align:start position:0%
+like, okay?
+It's<00:04:22.760><c> actually</c>
+
+00:04:23.990 --> 00:04:24.000 align:start position:0%
+It's actually
+ 
+
+00:04:24.000 --> 00:04:27.390 align:start position:0%
+It's actually
+just<00:04:24.160><c> a</c><00:04:24.240><c> data.</c><00:04:25.280><c> It's</c><00:04:25.480><c> a</c><00:04:25.680><c> It's</c><00:04:25.919><c> a</c><00:04:26.000><c> data</c><00:04:27.040><c> that</c>
+
+00:04:27.390 --> 00:04:27.400 align:start position:0%
+just a data. It's a It's a data that
+ 
+
+00:04:27.400 --> 00:04:29.710 align:start position:0%
+just a data. It's a It's a data that
+contain<00:04:27.919><c> a</c><00:04:28.000><c> lot</c><00:04:28.240><c> of</c><00:04:28.360><c> properties,</c><00:04:29.240><c> okay?</c><00:04:29.480><c> So,</c>
+
+00:04:29.710 --> 00:04:29.720 align:start position:0%
+contain a lot of properties, okay? So,
+ 
+
+00:04:29.720 --> 00:04:32.390 align:start position:0%
+contain a lot of properties, okay? So,
+it's<00:04:29.880><c> an</c><00:04:30.040><c> object</c><00:04:30.600><c> again</c><00:04:31.320><c> with</c><00:04:31.560><c> that</c><00:04:31.800><c> contain</c><00:04:32.280><c> a</c>
+
+00:04:32.390 --> 00:04:32.400 align:start position:0%
+it's an object again with that contain a
+ 
+
+00:04:32.400 --> 00:04:36.510 align:start position:0%
+it's an object again with that contain a
+lot<00:04:32.760><c> of</c><00:04:33.200><c> keys</c><00:04:33.720><c> and</c><00:04:33.880><c> values</c><00:04:34.880><c> that</c><00:04:35.120><c> you</c><00:04:35.280><c> can</c><00:04:35.520><c> use</c>
+
+00:04:36.510 --> 00:04:36.520 align:start position:0%
+lot of keys and values that you can use
+ 
+
+00:04:36.520 --> 00:04:39.030 align:start position:0%
+lot of keys and values that you can use
+to<00:04:36.760><c> do</c><00:04:37.040><c> something</c><00:04:37.600><c> interactive</c><00:04:38.280><c> to</c><00:04:38.440><c> your</c><00:04:38.840><c> web</c>
+
+00:04:39.030 --> 00:04:39.040 align:start position:0%
+to do something interactive to your web
+ 
+
+00:04:39.040 --> 00:04:40.430 align:start position:0%
+to do something interactive to your web
+application.
+
+00:04:40.430 --> 00:04:40.440 align:start position:0%
+application.
+ 
+
+00:04:40.440 --> 00:04:41.430 align:start position:0%
+application.
+Okay?
+
+00:04:41.430 --> 00:04:41.440 align:start position:0%
+Okay?
+ 
+
+00:04:41.440 --> 00:04:43.990 align:start position:0%
+Okay?
+And<00:04:41.560><c> again,</c><00:04:41.960><c> you</c><00:04:42.120><c> don't</c><00:04:42.400><c> you</c><00:04:42.560><c> probably</c><00:04:43.440><c> won't</c>
+
+00:04:43.990 --> 00:04:44.000 align:start position:0%
+And again, you don't you probably won't
+ 
+
+00:04:44.000 --> 00:04:47.110 align:start position:0%
+And again, you don't you probably won't
+use<00:04:44.280><c> this</c><00:04:44.680><c> reference</c><00:04:45.760><c> on</c><00:04:45.960><c> your</c><00:04:46.240><c> first</c><00:04:46.680><c> time</c>
+
+00:04:47.110 --> 00:04:47.120 align:start position:0%
+use this reference on your first time
+ 
+
+00:04:47.120 --> 00:04:48.470 align:start position:0%
+use this reference on your first time
+JavaScript
+
+00:04:48.470 --> 00:04:48.480 align:start position:0%
+JavaScript
+ 
+
+00:04:48.480 --> 00:04:51.310 align:start position:0%
+JavaScript
+learning,<00:04:49.160><c> but</c><00:04:49.640><c> once</c><00:04:49.960><c> you</c><00:04:50.040><c> start</c><00:04:50.320><c> to</c><00:04:50.440><c> get</c><00:04:51.240><c> uh</c>
+
+00:04:51.310 --> 00:04:51.320 align:start position:0%
+learning, but once you start to get uh
+ 
+
+00:04:51.320 --> 00:04:53.510 align:start position:0%
+learning, but once you start to get uh
+you<00:04:51.400><c> know,</c><00:04:51.520><c> like</c><00:04:51.720><c> more</c><00:04:51.880><c> specific</c><00:04:52.440><c> into</c>
+
+00:04:53.510 --> 00:04:53.520 align:start position:0%
+you know, like more specific into
+ 
+
+00:04:53.520 --> 00:04:55.909 align:start position:0%
+you know, like more specific into
+certain<00:04:53.880><c> type</c><00:04:54.120><c> of</c><00:04:54.240><c> behavior,</c><00:04:55.160><c> you</c><00:04:55.280><c> might</c><00:04:55.600><c> come</c>
+
+00:04:55.909 --> 00:04:55.919 align:start position:0%
+certain type of behavior, you might come
+ 
+
+00:04:55.919 --> 00:04:58.190 align:start position:0%
+certain type of behavior, you might come
+to<00:04:56.080><c> this</c><00:04:56.400><c> and</c><00:04:56.640><c> check</c><00:04:56.919><c> out</c><00:04:57.120><c> some</c><00:04:57.280><c> of</c><00:04:57.400><c> the</c>
+
+00:04:58.190 --> 00:04:58.200 align:start position:0%
+to this and check out some of the
+ 
+
+00:04:58.200 --> 00:05:01.670 align:start position:0%
+to this and check out some of the
+functionality<00:04:58.919><c> that</c><00:04:59.080><c> you</c><00:04:59.160><c> can</c><00:04:59.320><c> use,</c><00:04:59.880><c> okay?</c>
+
+00:05:01.670 --> 00:05:01.680 align:start position:0%
+functionality that you can use, okay?
+ 
+
+00:05:01.680 --> 00:05:04.830 align:start position:0%
+functionality that you can use, okay?
+So,<00:05:02.320><c> in</c><00:05:02.480><c> order</c><00:05:02.680><c> for</c><00:05:03.080><c> us</c><00:05:03.600><c> to</c>
+
+00:05:04.830 --> 00:05:04.840 align:start position:0%
+So, in order for us to
+ 
+
+00:05:04.840 --> 00:05:07.950 align:start position:0%
+So, in order for us to
+to<00:05:05.040><c> use</c><00:05:05.440><c> events,</c><00:05:06.120><c> we</c><00:05:06.280><c> have</c><00:05:06.520><c> to</c><00:05:07.240><c> construct</c>
+
+00:05:07.950 --> 00:05:07.960 align:start position:0%
+to use events, we have to construct
+ 
+
+00:05:07.960 --> 00:05:11.310 align:start position:0%
+to use events, we have to construct
+something<00:05:08.320><c> called</c><00:05:08.560><c> the</c><00:05:08.720><c> event</c><00:05:09.680><c> handler.</c>
+
+00:05:11.310 --> 00:05:11.320 align:start position:0%
+something called the event handler.
+ 
+
+00:05:11.320 --> 00:05:12.230 align:start position:0%
+something called the event handler.
+Okay?
+
+00:05:12.230 --> 00:05:12.240 align:start position:0%
+Okay?
+ 
+
+00:05:12.240 --> 00:05:15.270 align:start position:0%
+Okay?
+It's<00:05:12.600><c> a</c><00:05:12.680><c> very</c><00:05:13.040><c> fancy</c><00:05:13.560><c> name</c><00:05:13.880><c> for</c><00:05:14.240><c> a</c><00:05:14.320><c> function.</c>
+
+00:05:15.270 --> 00:05:15.280 align:start position:0%
+It's a very fancy name for a function.
+ 
+
+00:05:15.280 --> 00:05:17.590 align:start position:0%
+It's a very fancy name for a function.
+It's<00:05:15.480><c> a</c><00:05:15.560><c> function,</c><00:05:16.160><c> basically,</c><00:05:16.720><c> okay?</c><00:05:17.440><c> But,</c>
+
+00:05:17.590 --> 00:05:17.600 align:start position:0%
+It's a function, basically, okay? But,
+ 
+
+00:05:17.600 --> 00:05:21.230 align:start position:0%
+It's a function, basically, okay? But,
+it's<00:05:17.760><c> a</c><00:05:17.840><c> function</c><00:05:18.560><c> that</c><00:05:19.160><c> expect</c><00:05:20.080><c> a</c><00:05:20.200><c> little</c><00:05:20.440><c> bit</c>
+
+00:05:21.230 --> 00:05:21.240 align:start position:0%
+it's a function that expect a little bit
+ 
+
+00:05:21.240 --> 00:05:23.990 align:start position:0%
+it's a function that expect a little bit
+uh<00:05:21.320><c> something</c><00:05:22.240><c> as</c><00:05:22.400><c> a</c><00:05:22.480><c> function</c><00:05:22.919><c> that</c><00:05:23.160><c> fired</c>
+
+00:05:23.990 --> 00:05:24.000 align:start position:0%
+uh something as a function that fired
+ 
+
+00:05:24.000 --> 00:05:26.670 align:start position:0%
+uh something as a function that fired
+when<00:05:24.200><c> the</c><00:05:24.400><c> events</c><00:05:24.919><c> occur,</c><00:05:25.840><c> and</c><00:05:26.000><c> the</c><00:05:26.120><c> function</c>
+
+00:05:26.670 --> 00:05:26.680 align:start position:0%
+when the events occur, and the function
+ 
+
+00:05:26.680 --> 00:05:30.630 align:start position:0%
+when the events occur, and the function
+has<00:05:26.960><c> some</c><00:05:27.240><c> access</c><00:05:28.080><c> to</c><00:05:28.320><c> the</c><00:05:28.880><c> data</c><00:05:29.880><c> that</c><00:05:30.400><c> being</c>
+
+00:05:30.630 --> 00:05:30.640 align:start position:0%
+has some access to the data that being
+ 
+
+00:05:30.640 --> 00:05:32.870 align:start position:0%
+has some access to the data that being
+generated<00:05:31.520><c> according</c><00:05:32.000><c> to</c><00:05:32.120><c> that</c><00:05:32.320><c> particular</c>
+
+00:05:32.870 --> 00:05:32.880 align:start position:0%
+generated according to that particular
+ 
+
+00:05:32.880 --> 00:05:33.950 align:start position:0%
+generated according to that particular
+action,
+
+00:05:33.950 --> 00:05:33.960 align:start position:0%
+action,
+ 
+
+00:05:33.960 --> 00:05:37.150 align:start position:0%
+action,
+okay?<00:05:34.760><c> But,</c><00:05:35.280><c> it</c><00:05:35.400><c> is</c><00:05:35.520><c> a</c><00:05:35.600><c> fancy</c><00:05:36.040><c> way</c><00:05:36.320><c> of</c>
+
+00:05:37.150 --> 00:05:37.160 align:start position:0%
+okay? But, it is a fancy way of
+ 
+
+00:05:37.160 --> 00:05:39.790 align:start position:0%
+okay? But, it is a fancy way of
+write<00:05:37.520><c> a</c><00:05:37.600><c> function</c><00:05:38.440><c> that</c><00:05:38.840><c> respond</c><00:05:39.440><c> to</c><00:05:39.600><c> that</c>
+
+00:05:39.790 --> 00:05:39.800 align:start position:0%
+write a function that respond to that
+ 
+
+00:05:39.800 --> 00:05:42.830 align:start position:0%
+write a function that respond to that
+particular<00:05:40.400><c> events,</c><00:05:41.160><c> okay?</c><00:05:42.080><c> Uh</c><00:05:42.360><c> some</c><00:05:42.560><c> people</c>
+
+00:05:42.830 --> 00:05:42.840 align:start position:0%
+particular events, okay? Uh some people
+ 
+
+00:05:42.840 --> 00:05:46.030 align:start position:0%
+particular events, okay? Uh some people
+call<00:05:43.160><c> it</c><00:05:43.520><c> events</c><00:05:44.120><c> handler,</c><00:05:45.320><c> or</c><00:05:45.640><c> some</c><00:05:45.800><c> people</c>
+
+00:05:46.030 --> 00:05:46.040 align:start position:0%
+call it events handler, or some people
+ 
+
+00:05:46.040 --> 00:05:49.550 align:start position:0%
+call it events handler, or some people
+call<00:05:46.240><c> it</c><00:05:46.600><c> event</c><00:05:47.360><c> listeners.</c><00:05:48.280><c> Okay,</c><00:05:48.520><c> both</c><00:05:48.800><c> name</c>
+
+00:05:49.550 --> 00:05:49.560 align:start position:0%
+call it event listeners. Okay, both name
+ 
+
+00:05:49.560 --> 00:05:53.390 align:start position:0%
+call it event listeners. Okay, both name
+are<00:05:49.720><c> valid.</c><00:05:50.800><c> Okay,</c><00:05:51.320><c> events</c><00:05:51.720><c> handler</c><00:05:52.800><c> events</c>
+
+00:05:53.390 --> 00:05:53.400 align:start position:0%
+are valid. Okay, events handler events
+ 
+
+00:05:53.400 --> 00:05:54.750 align:start position:0%
+are valid. Okay, events handler events
+listener.
+
+00:05:54.750 --> 00:05:54.760 align:start position:0%
+listener.
+ 
+
+00:05:54.760 --> 00:05:55.750 align:start position:0%
+listener.
+Okay?
+
+00:05:55.750 --> 00:05:55.760 align:start position:0%
+Okay?
+ 
+
+00:05:55.760 --> 00:05:56.990 align:start position:0%
+Okay?
+And<00:05:55.880><c> today</c>
+
+00:05:56.990 --> 00:05:57.000 align:start position:0%
+And today
+ 
+
+00:05:57.000 --> 00:05:58.830 align:start position:0%
+And today
+let's<00:05:57.200><c> do</c><00:05:57.360><c> one</c><00:05:57.560><c> of</c><00:05:57.640><c> them.</c><00:05:58.120><c> Okay?</c><00:05:58.440><c> And</c><00:05:58.600><c> next</c>
+
+00:05:58.830 --> 00:05:58.840 align:start position:0%
+let's do one of them. Okay? And next
+ 
+
+00:05:58.840 --> 00:06:01.230 align:start position:0%
+let's do one of them. Okay? And next
+time<00:05:59.040><c> we'll</c><00:05:59.160><c> do</c><00:05:59.280><c> more.</c><00:06:00.000><c> Okay?</c>
+
+00:06:01.230 --> 00:06:01.240 align:start position:0%
+time we'll do more. Okay?
+ 
+
+00:06:01.240 --> 00:06:03.030 align:start position:0%
+time we'll do more. Okay?
+All<00:06:01.320><c> right,</c><00:06:01.520><c> so</c><00:06:01.760><c> help</c><00:06:02.000><c> me</c><00:06:02.120><c> with</c><00:06:02.240><c> this.</c><00:06:02.800><c> Okay,</c>
+
+00:06:03.030 --> 00:06:03.040 align:start position:0%
+All right, so help me with this. Okay,
+ 
+
+00:06:03.040 --> 00:06:05.830 align:start position:0%
+All right, so help me with this. Okay,
+so<00:06:03.240><c> you</c><00:06:03.360><c> can</c><00:06:03.600><c> use</c><00:06:03.840><c> your</c><00:06:04.200><c> your</c><00:06:04.480><c> existing</c>
+
+00:06:05.830 --> 00:06:05.840 align:start position:0%
+so you can use your your existing
+ 
+
+00:06:05.840 --> 00:06:07.990 align:start position:0%
+so you can use your your existing
+uh<00:06:05.920><c> HTML</c><00:06:06.440><c> page.</c><00:06:07.000><c> Okay?</c><00:06:07.280><c> If</c><00:06:07.440><c> you</c><00:06:07.560><c> still</c><00:06:07.800><c> have</c>
+
+00:06:07.990 --> 00:06:08.000 align:start position:0%
+uh HTML page. Okay? If you still have
+ 
+
+00:06:08.000 --> 00:06:09.390 align:start position:0%
+uh HTML page. Okay? If you still have
+it.<00:06:08.480><c> Okay?</c>
+
+00:06:09.390 --> 00:06:09.400 align:start position:0%
+it. Okay?
+ 
+
+00:06:09.400 --> 00:06:11.030 align:start position:0%
+it. Okay?
+I<00:06:09.480><c> have</c><00:06:09.640><c> this</c><00:06:09.800><c> one</c><00:06:09.960><c> over</c><00:06:10.080><c> here.</c><00:06:10.720><c> I'm</c><00:06:10.800><c> going</c><00:06:10.920><c> to</c>
+
+00:06:11.030 --> 00:06:11.040 align:start position:0%
+I have this one over here. I'm going to
+ 
+
+00:06:11.040 --> 00:06:14.110 align:start position:0%
+I have this one over here. I'm going to
+add<00:06:11.280><c> a</c><00:06:11.360><c> button</c>
+
+00:06:14.110 --> 00:06:14.120 align:start position:0%
+ 
+ 
+
+00:06:14.120 --> 00:06:16.670 align:start position:0%
+ 
+at<00:06:14.360><c> the</c><00:06:14.760><c> at</c><00:06:14.880><c> the</c><00:06:15.240><c> end.</c>
+
+00:06:16.670 --> 00:06:16.680 align:start position:0%
+at the at the end.
+ 
+
+00:06:16.680 --> 00:06:19.990 align:start position:0%
+at the at the end.
+Okay,<00:06:16.920><c> so</c><00:06:17.240><c> add</c><00:06:17.440><c> button</c><00:06:17.840><c> for</c><00:06:17.960><c> me.</c>
+
+00:06:19.990 --> 00:06:20.000 align:start position:0%
+Okay, so add button for me.
+ 
+
+00:06:20.000 --> 00:06:22.350 align:start position:0%
+Okay, so add button for me.
+And<00:06:20.120><c> if</c><00:06:20.280><c> I</c><00:06:20.360><c> were</c><00:06:20.480><c> to</c><00:06:20.640><c> check</c><00:06:20.880><c> my</c><00:06:21.320><c> website,</c><00:06:22.200><c> I</c>
+
+00:06:22.350 --> 00:06:22.360 align:start position:0%
+And if I were to check my website, I
+ 
+
+00:06:22.360 --> 00:06:24.550 align:start position:0%
+And if I were to check my website, I
+should<00:06:22.600><c> have</c><00:06:22.760><c> some</c><00:06:23.000><c> button.</c><00:06:23.960><c> If</c><00:06:24.200><c> I</c><00:06:24.320><c> didn't</c>
+
+00:06:24.550 --> 00:06:24.560 align:start position:0%
+should have some button. If I didn't
+ 
+
+00:06:24.560 --> 00:06:26.510 align:start position:0%
+should have some button. If I didn't
+close<00:06:24.840><c> this</c><00:06:24.960><c> already,</c><00:06:25.400><c> so</c><00:06:25.600><c> let</c><00:06:25.760><c> me</c><00:06:26.120><c> uh</c><00:06:26.200><c> turn</c><00:06:26.400><c> it</c>
+
+00:06:26.510 --> 00:06:26.520 align:start position:0%
+close this already, so let me uh turn it
+ 
+
+00:06:26.520 --> 00:06:31.110 align:start position:0%
+close this already, so let me uh turn it
+on<00:06:26.600><c> again.</c>
+
+00:06:31.110 --> 00:06:31.120 align:start position:0%
+ 
+ 
+
+00:06:31.120 --> 00:06:33.670 align:start position:0%
+ 
+Okay,<00:06:31.440><c> I</c><00:06:31.560><c> have</c><00:06:31.800><c> a</c><00:06:31.880><c> button</c><00:06:32.240><c> right</c><00:06:32.360><c> here.</c>
+
+00:06:33.670 --> 00:06:33.680 align:start position:0%
+Okay, I have a button right here.
+ 
+
+00:06:33.680 --> 00:06:53.150 align:start position:0%
+Okay, I have a button right here.
+Okay?
+
+00:06:53.150 --> 00:06:53.160 align:start position:0%
+ 
+ 
+
+00:06:53.160 --> 00:06:56.190 align:start position:0%
+ 
+Okay,<00:06:53.560><c> and</c><00:06:54.200><c> we</c><00:06:54.400><c> are</c><00:06:54.560><c> going</c><00:06:54.919><c> to</c><00:06:55.280><c> attach</c><00:06:56.040><c> the</c>
+
+00:06:56.190 --> 00:06:56.200 align:start position:0%
+Okay, and we are going to attach the
+ 
+
+00:06:56.200 --> 00:06:58.310 align:start position:0%
+Okay, and we are going to attach the
+JavaScript<00:06:56.919><c> to</c><00:06:57.040><c> it</c><00:06:57.160><c> now.</c><00:06:57.440><c> So,</c><00:06:58.000><c> we're</c><00:06:58.120><c> going</c><00:06:58.240><c> to</c>
+
+00:06:58.310 --> 00:06:58.320 align:start position:0%
+JavaScript to it now. So, we're going to
+ 
+
+00:06:58.320 --> 00:07:00.870 align:start position:0%
+JavaScript to it now. So, we're going to
+follow<00:06:59.400><c> uh</c><00:06:59.480><c> something</c><00:06:59.800><c> we</c><00:06:59.880><c> did</c><00:07:00.120><c> last</c><00:07:00.360><c> time.</c>
+
+00:07:00.870 --> 00:07:00.880 align:start position:0%
+follow uh something we did last time.
+ 
+
+00:07:00.880 --> 00:07:03.030 align:start position:0%
+follow uh something we did last time.
+Okay?<00:07:01.120><c> So,</c><00:07:01.280><c> first</c><00:07:02.080><c> we're</c><00:07:02.200><c> going</c><00:07:02.400><c> to</c><00:07:02.520><c> create</c><00:07:02.960><c> a</c>
+
+00:07:03.030 --> 00:07:03.040 align:start position:0%
+Okay? So, first we're going to create a
+ 
+
+00:07:03.040 --> 00:07:12.350 align:start position:0%
+Okay? So, first we're going to create a
+new<00:07:03.320><c> file</c><00:07:03.680><c> called</c><00:07:03.960><c> script</c><00:07:04.840><c> .js.</c>
+
+00:07:12.350 --> 00:07:12.360 align:start position:0%
+ 
+ 
+
+00:07:12.360 --> 00:07:14.230 align:start position:0%
+ 
+Okay,<00:07:12.640><c> and</c><00:07:13.000><c> usually</c><00:07:13.360><c> the</c><00:07:13.480><c> first</c><00:07:13.800><c> thing</c><00:07:13.960><c> that</c><00:07:14.160><c> I</c>
+
+00:07:14.230 --> 00:07:14.240 align:start position:0%
+Okay, and usually the first thing that I
+ 
+
+00:07:14.240 --> 00:07:17.430 align:start position:0%
+Okay, and usually the first thing that I
+do,<00:07:14.600><c> I</c><00:07:14.720><c> want</c><00:07:15.000><c> uh</c><00:07:15.200><c> check</c><00:07:15.800><c> if</c><00:07:16.520><c> the</c><00:07:16.840><c> script</c><00:07:17.320><c> is</c>
+
+00:07:17.430 --> 00:07:17.440 align:start position:0%
+do, I want uh check if the script is
+ 
+
+00:07:17.440 --> 00:07:20.350 align:start position:0%
+do, I want uh check if the script is
+actually<00:07:17.800><c> run.</c><00:07:18.680><c> So,</c><00:07:18.880><c> I'm</c><00:07:19.000><c> going</c><00:07:19.120><c> to</c><00:07:19.240><c> write</c>
+
+00:07:20.350 --> 00:07:20.360 align:start position:0%
+actually run. So, I'm going to write
+ 
+
+00:07:20.360 --> 00:07:24.190 align:start position:0%
+actually run. So, I'm going to write
+uh<00:07:20.880><c> a</c><00:07:20.960><c> JavaScript</c><00:07:21.840><c> uh</c><00:07:22.040><c> syntax</c><00:07:22.720><c> uh</c><00:07:23.080><c> uh</c><00:07:23.480><c> uh</c><00:07:23.960><c> call</c>
+
+00:07:24.190 --> 00:07:24.200 align:start position:0%
+uh a JavaScript uh syntax uh uh uh call
+ 
+
+00:07:24.200 --> 00:07:25.590 align:start position:0%
+uh a JavaScript uh syntax uh uh uh call
+alert.
+
+00:07:25.590 --> 00:07:25.600 align:start position:0%
+alert.
+ 
+
+00:07:25.600 --> 00:07:26.310 align:start position:0%
+alert.
+Okay?
+
+00:07:26.310 --> 00:07:26.320 align:start position:0%
+Okay?
+ 
+
+00:07:26.320 --> 00:07:27.670 align:start position:0%
+Okay?
+Oh,<00:07:26.600><c> not</c><00:07:26.760><c> this</c><00:07:26.919><c> one.</c>
+
+00:07:27.670 --> 00:07:27.680 align:start position:0%
+Oh, not this one.
+ 
+
+00:07:27.680 --> 00:07:29.909 align:start position:0%
+Oh, not this one.
+Alert.
+
+00:07:29.909 --> 00:07:29.919 align:start position:0%
+Alert.
+ 
+
+00:07:29.919 --> 00:07:30.590 align:start position:0%
+Alert.
+Okay?
+
+00:07:30.590 --> 00:07:30.600 align:start position:0%
+Okay?
+ 
+
+00:07:30.600 --> 00:07:32.150 align:start position:0%
+Okay?
+And<00:07:30.760><c> then</c><00:07:31.080><c> hi.</c>
+
+00:07:32.150 --> 00:07:32.160 align:start position:0%
+And then hi.
+ 
+
+00:07:32.160 --> 00:07:34.830 align:start position:0%
+And then hi.
+Okay?<00:07:32.840><c> Like</c><00:07:33.000><c> last</c><00:07:33.240><c> time.</c><00:07:33.680><c> Again,</c>
+
+00:07:34.830 --> 00:07:34.840 align:start position:0%
+Okay? Like last time. Again,
+ 
+
+00:07:34.840 --> 00:07:37.909 align:start position:0%
+Okay? Like last time. Again,
+alert<00:07:35.720><c> is</c><00:07:36.040><c> a</c><00:07:36.120><c> special</c><00:07:36.600><c> function</c><00:07:37.200><c> that</c><00:07:37.640><c> only</c>
+
+00:07:37.909 --> 00:07:37.919 align:start position:0%
+alert is a special function that only
+ 
+
+00:07:37.919 --> 00:07:40.470 align:start position:0%
+alert is a special function that only
+valid<00:07:38.640><c> inside</c><00:07:39.080><c> the</c><00:07:39.160><c> web</c><00:07:39.360><c> browser.</c><00:07:39.919><c> If</c><00:07:40.080><c> you</c><00:07:40.160><c> try</c>
+
+00:07:40.470 --> 00:07:40.480 align:start position:0%
+valid inside the web browser. If you try
+ 
+
+00:07:40.480 --> 00:07:43.070 align:start position:0%
+valid inside the web browser. If you try
+to<00:07:40.720><c> write</c><00:07:41.040><c> alert</c><00:07:41.760><c> in</c><00:07:42.000><c> Quokka,</c><00:07:42.720><c> it</c><00:07:42.840><c> doesn't</c>
+
+00:07:43.070 --> 00:07:43.080 align:start position:0%
+to write alert in Quokka, it doesn't
+ 
+
+00:07:43.080 --> 00:07:45.270 align:start position:0%
+to write alert in Quokka, it doesn't
+work,<00:07:43.280><c> too.</c><00:07:43.960><c> This</c><00:07:44.160><c> is</c><00:07:44.440><c> uh</c><00:07:44.520><c> specific</c><00:07:45.040><c> to</c><00:07:45.160><c> the</c>
+
+00:07:45.270 --> 00:07:45.280 align:start position:0%
+work, too. This is uh specific to the
+ 
+
+00:07:45.280 --> 00:07:48.470 align:start position:0%
+work, too. This is uh specific to the
+blouse<00:07:45.680><c> the</c><00:07:45.800><c> browser</c><00:07:46.240><c> only,</c><00:07:46.880><c> okay?</c>
+
+00:07:48.470 --> 00:07:48.480 align:start position:0%
+blouse the browser only, okay?
+ 
+
+00:07:48.480 --> 00:07:50.910 align:start position:0%
+blouse the browser only, okay?
+Okay,<00:07:48.800><c> so</c><00:07:49.080><c> I'm</c><00:07:49.240><c> expecting</c><00:07:49.880><c> that</c><00:07:50.400><c> uh</c><00:07:50.600><c> you</c><00:07:50.720><c> know,</c>
+
+00:07:50.910 --> 00:07:50.920 align:start position:0%
+Okay, so I'm expecting that uh you know,
+ 
+
+00:07:50.920 --> 00:07:53.230 align:start position:0%
+Okay, so I'm expecting that uh you know,
+this<00:07:51.360><c> script</c><00:07:51.720><c> should</c><00:07:51.920><c> run</c><00:07:52.280><c> whenever</c><00:07:52.640><c> my</c><00:07:52.840><c> page</c>
+
+00:07:53.230 --> 00:07:53.240 align:start position:0%
+this script should run whenever my page
+ 
+
+00:07:53.240 --> 00:07:55.870 align:start position:0%
+this script should run whenever my page
+starts.<00:07:53.720><c> So,</c><00:07:54.200><c> I</c><00:07:54.320><c> need</c><00:07:54.520><c> to</c><00:07:54.640><c> have</c><00:07:54.880><c> some</c><00:07:55.160><c> link</c>
+
+00:07:55.870 --> 00:07:55.880 align:start position:0%
+starts. So, I need to have some link
+ 
+
+00:07:55.880 --> 00:07:58.910 align:start position:0%
+starts. So, I need to have some link
+into<00:07:56.680><c> the</c><00:07:56.800><c> HTML,</c><00:07:57.560><c> okay?</c><00:07:58.320><c> So,</c><00:07:58.480><c> I'm</c><00:07:58.560><c> going</c><00:07:58.680><c> to</c><00:07:58.760><c> go</c>
+
+00:07:58.910 --> 00:07:58.920 align:start position:0%
+into the HTML, okay? So, I'm going to go
+ 
+
+00:07:58.920 --> 00:08:01.590 align:start position:0%
+into the HTML, okay? So, I'm going to go
+into<00:07:59.240><c> my</c><00:08:00.000><c> header</c><00:08:00.320><c> tab.</c>
+
+00:08:01.590 --> 00:08:01.600 align:start position:0%
+into my header tab.
+ 
+
+00:08:01.600 --> 00:08:02.390 align:start position:0%
+into my header tab.
+Okay?
+
+00:08:02.390 --> 00:08:02.400 align:start position:0%
+Okay?
+ 
+
+00:08:02.400 --> 00:08:04.950 align:start position:0%
+Okay?
+And<00:08:02.600><c> I'm</c><00:08:02.680><c> going</c><00:08:02.800><c> to</c><00:08:02.880><c> write</c><00:08:03.120><c> script.</c>
+
+00:08:04.950 --> 00:08:04.960 align:start position:0%
+And I'm going to write script.
+ 
+
+00:08:04.960 --> 00:08:06.310 align:start position:0%
+And I'm going to write script.
+Okay?
+
+00:08:06.310 --> 00:08:06.320 align:start position:0%
+Okay?
+ 
+
+00:08:06.320 --> 00:08:07.990 align:start position:0%
+Okay?
+Source<00:08:06.880><c> equal</c>
+
+00:08:07.990 --> 00:08:08.000 align:start position:0%
+Source equal
+ 
+
+00:08:08.000 --> 00:08:09.830 align:start position:0%
+Source equal
+script.js
+
+00:08:09.830 --> 00:08:09.840 align:start position:0%
+script.js
+ 
+
+00:08:09.840 --> 00:08:12.790 align:start position:0%
+script.js
+defer.
+
+00:08:12.790 --> 00:08:12.800 align:start position:0%
+ 
+ 
+
+00:08:12.800 --> 00:08:14.470 align:start position:0%
+ 
+Okay,<00:08:12.919><c> so</c><00:08:13.040><c> that's</c><00:08:13.480><c> uh</c><00:08:13.720><c> that's</c><00:08:13.919><c> the</c><00:08:14.000><c> syntax</c>
+
+00:08:14.470 --> 00:08:14.480 align:start position:0%
+Okay, so that's uh that's the syntax
+ 
+
+00:08:14.480 --> 00:08:16.270 align:start position:0%
+Okay, so that's uh that's the syntax
+that<00:08:14.640><c> we</c><00:08:14.760><c> did</c><00:08:14.919><c> last</c><00:08:15.160><c> time,</c><00:08:15.640><c> okay?</c><00:08:15.880><c> Although</c>
+
+00:08:16.270 --> 00:08:16.280 align:start position:0%
+that we did last time, okay? Although
+ 
+
+00:08:16.280 --> 00:08:17.950 align:start position:0%
+that we did last time, okay? Although
+last<00:08:16.560><c> time</c><00:08:16.800><c> you</c><00:08:16.880><c> might</c><00:08:17.120><c> just</c><00:08:17.280><c> been</c><00:08:17.520><c> copy</c><00:08:17.840><c> and</c>
+
+00:08:17.950 --> 00:08:17.960 align:start position:0%
+last time you might just been copy and
+ 
+
+00:08:17.960 --> 00:08:20.430 align:start position:0%
+last time you might just been copy and
+paste,<00:08:18.280><c> right?</c><00:08:18.960><c> But</c><00:08:19.280><c> today</c><00:08:19.560><c> maybe</c><00:08:19.800><c> it's</c><00:08:20.200><c> uh</c>
+
+00:08:20.430 --> 00:08:20.440 align:start position:0%
+paste, right? But today maybe it's uh
+ 
+
+00:08:20.440 --> 00:08:22.390 align:start position:0%
+paste, right? But today maybe it's uh
+you<00:08:20.520><c> know,</c><00:08:20.680><c> you</c><00:08:20.800><c> can</c><00:08:21.320><c> uh</c><00:08:21.440><c> you</c><00:08:21.560><c> can</c><00:08:21.720><c> type</c><00:08:22.040><c> to</c><00:08:22.160><c> see</c>
+
+00:08:22.390 --> 00:08:22.400 align:start position:0%
+you know, you can uh you can type to see
+ 
+
+00:08:22.400 --> 00:08:25.550 align:start position:0%
+you know, you can uh you can type to see
+if<00:08:22.960><c> uh</c><00:08:23.440><c> if</c><00:08:23.600><c> that's</c><00:08:24.080><c> uh</c><00:08:24.160><c> help</c><00:08:24.400><c> you</c><00:08:25.120><c> uh</c><00:08:25.280><c> kind</c><00:08:25.440><c> of</c>
+
+00:08:25.550 --> 00:08:25.560 align:start position:0%
+if uh if that's uh help you uh kind of
+ 
+
+00:08:25.560 --> 00:08:27.150 align:start position:0%
+if uh if that's uh help you uh kind of
+connect<00:08:25.919><c> it</c><00:08:26.040><c> more,</c><00:08:26.280><c> okay?</c>
+
+00:08:27.150 --> 00:08:27.160 align:start position:0%
+connect it more, okay?
+ 
+
+00:08:27.160 --> 00:08:28.670 align:start position:0%
+connect it more, okay?
+Again,<00:08:27.520><c> I</c><00:08:27.600><c> don't</c><00:08:27.800><c> type</c><00:08:28.000><c> the</c><00:08:28.120><c> whole</c><00:08:28.320><c> thing.</c><00:08:28.600><c> I</c>
+
+00:08:28.670 --> 00:08:28.680 align:start position:0%
+Again, I don't type the whole thing. I
+ 
+
+00:08:28.680 --> 00:08:30.430 align:start position:0%
+Again, I don't type the whole thing. I
+just<00:08:28.880><c> do</c><00:08:29.040><c> script</c>
+
+00:08:30.430 --> 00:08:30.440 align:start position:0%
+just do script
+ 
+
+00:08:30.440 --> 00:08:32.589 align:start position:0%
+just do script
+and<00:08:30.640><c> then</c><00:08:31.080><c> you</c><00:08:31.200><c> notice</c><00:08:31.600><c> that</c><00:08:31.800><c> it</c><00:08:31.919><c> already</c><00:08:32.400><c> kind</c>
+
+00:08:32.589 --> 00:08:32.599 align:start position:0%
+and then you notice that it already kind
+ 
+
+00:08:32.599 --> 00:08:34.510 align:start position:0%
+and then you notice that it already kind
+of<00:08:32.680><c> suggests</c><00:08:33.120><c> something,</c><00:08:33.440><c> right?</c><00:08:34.039><c> I</c><00:08:34.120><c> can</c><00:08:34.280><c> do</c>
+
+00:08:34.510 --> 00:08:34.520 align:start position:0%
+of suggests something, right? I can do
+ 
+
+00:08:34.520 --> 00:08:36.270 align:start position:0%
+of suggests something, right? I can do
+tab<00:08:35.200><c> like</c><00:08:35.320><c> this</c>
+
+00:08:36.270 --> 00:08:36.280 align:start position:0%
+tab like this
+ 
+
+00:08:36.280 --> 00:08:38.230 align:start position:0%
+tab like this
+and<00:08:36.440><c> then</c><00:08:36.800><c> it's</c><00:08:37.080><c> kind</c><00:08:37.240><c> of</c><00:08:37.440><c> auto</c><00:08:37.680><c> complete</c><00:08:38.120><c> for</c>
+
+00:08:38.230 --> 00:08:38.240 align:start position:0%
+and then it's kind of auto complete for
+ 
+
+00:08:38.240 --> 00:08:39.029 align:start position:0%
+and then it's kind of auto complete for
+me.
+
+00:08:39.029 --> 00:08:39.039 align:start position:0%
+me.
+ 
+
+00:08:39.039 --> 00:08:43.029 align:start position:0%
+me.
+So,<00:08:39.280><c> I</c><00:08:39.360><c> do</c><00:08:39.560><c> source</c><00:08:40.039><c> equal</c><00:08:40.800><c> script.js.</c>
+
+00:08:43.029 --> 00:08:43.039 align:start position:0%
+So, I do source equal script.js.
+ 
+
+00:08:43.039 --> 00:08:44.870 align:start position:0%
+So, I do source equal script.js.
+Okay,<00:08:43.320><c> and</c><00:08:43.479><c> then</c><00:08:43.640><c> defer.</c>
+
+00:08:44.870 --> 00:08:44.880 align:start position:0%
+Okay, and then defer.
+ 
+
+00:08:44.880 --> 00:08:45.829 align:start position:0%
+Okay, and then defer.
+Okay?
+
+00:08:45.829 --> 00:08:45.839 align:start position:0%
+Okay?
+ 
+
+00:08:45.839 --> 00:08:47.870 align:start position:0%
+Okay?
+You<00:08:45.920><c> kind</c><00:08:46.160><c> of</c><00:08:46.240><c> need</c><00:08:46.440><c> this</c><00:08:46.640><c> defer</c><00:08:47.160><c> thing</c><00:08:47.720><c> in</c>
+
+00:08:47.870 --> 00:08:47.880 align:start position:0%
+You kind of need this defer thing in
+ 
+
+00:08:47.880 --> 00:08:50.510 align:start position:0%
+You kind of need this defer thing in
+here.<00:08:48.560><c> Uh</c><00:08:48.839><c> I'll</c><00:08:49.000><c> explain</c><00:08:49.400><c> later</c><00:08:49.960><c> why</c><00:08:50.200><c> you</c><00:08:50.320><c> need</c>
+
+00:08:50.510 --> 00:08:50.520 align:start position:0%
+here. Uh I'll explain later why you need
+ 
+
+00:08:50.520 --> 00:08:53.710 align:start position:0%
+here. Uh I'll explain later why you need
+this<00:08:50.720><c> keyword,</c><00:08:51.200><c> okay?</c><00:08:52.080><c> But</c><00:08:52.280><c> just</c><00:08:52.920><c> uh</c><00:08:53.320><c> trust</c><00:08:53.600><c> me</c>
+
+00:08:53.710 --> 00:08:53.720 align:start position:0%
+this keyword, okay? But just uh trust me
+ 
+
+00:08:53.720 --> 00:09:04.470 align:start position:0%
+this keyword, okay? But just uh trust me
+on<00:08:53.839><c> this.</c><00:08:54.480><c> You</c><00:08:54.560><c> need</c><00:08:54.760><c> defer.</c>
+
+00:09:04.470 --> 00:09:04.480 align:start position:0%
+ 
+ 
+
+00:09:04.480 --> 00:09:06.430 align:start position:0%
+ 
+Okay,<00:09:04.800><c> also</c><00:09:05.040><c> let</c><00:09:05.200><c> me</c><00:09:05.280><c> check</c><00:09:05.560><c> my</c><00:09:05.760><c> website</c><00:09:06.280><c> real</c>
+
+00:09:06.430 --> 00:09:06.440 align:start position:0%
+Okay, also let me check my website real
+ 
+
+00:09:06.440 --> 00:09:09.310 align:start position:0%
+Okay, also let me check my website real
+quick,<00:09:06.839><c> okay?</c><00:09:07.240><c> So,</c><00:09:07.360><c> right</c><00:09:07.560><c> now</c><00:09:07.800><c> if</c><00:09:08.000><c> I</c><00:09:08.120><c> were</c><00:09:08.280><c> to</c>
+
+00:09:09.310 --> 00:09:09.320 align:start position:0%
+quick, okay? So, right now if I were to
+ 
+
+00:09:09.320 --> 00:09:11.190 align:start position:0%
+quick, okay? So, right now if I were to
+uh<00:09:09.480><c> refresh</c><00:09:09.920><c> my</c><00:09:10.040><c> page,</c><00:09:10.440><c> then</c><00:09:10.680><c> it</c><00:09:10.800><c> should</c><00:09:11.120><c> uh</c>
+
+00:09:11.190 --> 00:09:11.200 align:start position:0%
+uh refresh my page, then it should uh
+ 
+
+00:09:11.200 --> 00:09:13.150 align:start position:0%
+uh refresh my page, then it should uh
+have<00:09:11.440><c> some</c><00:09:11.880><c> dialog</c><00:09:12.200><c> box</c><00:09:12.440><c> coming</c><00:09:12.720><c> up.</c><00:09:12.839><c> So,</c><00:09:12.920><c> that</c>
+
+00:09:13.150 --> 00:09:13.160 align:start position:0%
+have some dialog box coming up. So, that
+ 
+
+00:09:13.160 --> 00:09:15.870 align:start position:0%
+have some dialog box coming up. So, that
+means<00:09:13.960><c> that</c><00:09:14.160><c> my</c><00:09:14.320><c> JavaScript</c><00:09:14.960><c> is</c><00:09:15.120><c> working,</c>
+
+00:09:15.870 --> 00:09:15.880 align:start position:0%
+means that my JavaScript is working,
+ 
+
+00:09:15.880 --> 00:09:28.829 align:start position:0%
+means that my JavaScript is working,
+okay?
+
+00:09:28.829 --> 00:09:28.839 align:start position:0%
+ 
+ 
+
+00:09:28.839 --> 00:09:29.910 align:start position:0%
+ 
+Okay.
+
+00:09:29.910 --> 00:09:29.920 align:start position:0%
+Okay.
+ 
+
+00:09:29.920 --> 00:09:33.590 align:start position:0%
+Okay.
+So,<00:09:30.720><c> let's</c><00:09:31.000><c> write</c><00:09:31.360><c> some</c><00:09:32.000><c> events</c><00:09:32.760><c> handler,</c>
+
+00:09:33.590 --> 00:09:33.600 align:start position:0%
+So, let's write some events handler,
+ 
+
+00:09:33.600 --> 00:09:35.110 align:start position:0%
+So, let's write some events handler,
+shall<00:09:33.800><c> we?</c><00:09:34.200><c> Okay?</c>
+
+00:09:35.110 --> 00:09:35.120 align:start position:0%
+shall we? Okay?
+ 
+
+00:09:35.120 --> 00:09:36.110 align:start position:0%
+shall we? Okay?
+So,<00:09:35.200><c> the</c><00:09:35.320><c> first</c><00:09:35.560><c> thing</c><00:09:35.680><c> that</c><00:09:35.839><c> I'm</c><00:09:35.960><c> going</c><00:09:36.080><c> to</c>
+
+00:09:36.110 --> 00:09:36.120 align:start position:0%
+So, the first thing that I'm going to
+ 
+
+00:09:36.120 --> 00:09:37.550 align:start position:0%
+So, the first thing that I'm going to
+show<00:09:36.360><c> you</c><00:09:36.520><c> is</c><00:09:36.640><c> like</c>
+
+00:09:37.550 --> 00:09:37.560 align:start position:0%
+show you is like
+ 
+
+00:09:37.560 --> 00:09:41.350 align:start position:0%
+show you is like
+Uh<00:09:38.080><c> you</c><00:09:38.200><c> know,</c><00:09:38.600><c> I</c><00:09:38.720><c> want</c><00:09:39.280><c> people</c><00:09:39.720><c> to</c><00:09:40.720><c> uh</c><00:09:41.080><c> I</c><00:09:41.160><c> want</c>
+
+00:09:41.350 --> 00:09:41.360 align:start position:0%
+Uh you know, I want people to uh I want
+ 
+
+00:09:41.360 --> 00:09:44.910 align:start position:0%
+Uh you know, I want people to uh I want
+my<00:09:41.640><c> So,</c><00:09:41.920><c> I</c><00:09:42.000><c> want</c><00:09:42.240><c> my</c><00:09:43.000><c> web</c><00:09:43.240><c> page</c><00:09:43.600><c> to</c><00:09:43.800><c> respond</c><00:09:44.320><c> to</c>
+
+00:09:44.910 --> 00:09:44.920 align:start position:0%
+my So, I want my web page to respond to
+ 
+
+00:09:44.920 --> 00:09:46.990 align:start position:0%
+my So, I want my web page to respond to
+the<00:09:45.040><c> click</c><00:09:45.440><c> event,</c><00:09:46.080><c> right?</c><00:09:46.280><c> So,</c><00:09:46.400><c> when</c><00:09:46.600><c> I</c><00:09:46.680><c> click</c>
+
+00:09:46.990 --> 00:09:47.000 align:start position:0%
+the click event, right? So, when I click
+ 
+
+00:09:47.000 --> 00:09:49.230 align:start position:0%
+the click event, right? So, when I click
+something,<00:09:47.920><c> I</c><00:09:48.080><c> want</c><00:09:48.240><c> something</c><00:09:48.520><c> to</c><00:09:48.640><c> happen,</c>
+
+00:09:49.230 --> 00:09:49.240 align:start position:0%
+something, I want something to happen,
+ 
+
+00:09:49.240 --> 00:09:51.350 align:start position:0%
+something, I want something to happen,
+right?<00:09:49.480><c> How</c><00:09:49.560><c> do</c><00:09:49.720><c> I</c><00:09:49.800><c> do</c><00:09:49.960><c> it?</c><00:09:50.680><c> So,</c><00:09:50.840><c> first</c><00:09:51.160><c> thing</c>
+
+00:09:51.350 --> 00:09:51.360 align:start position:0%
+right? How do I do it? So, first thing
+ 
+
+00:09:51.360 --> 00:09:54.510 align:start position:0%
+right? How do I do it? So, first thing
+is<00:09:51.680><c> I</c><00:09:51.760><c> need</c><00:09:52.000><c> to</c><00:09:52.520><c> select</c><00:09:53.480><c> the</c><00:09:53.600><c> button</c><00:09:54.040><c> first.</c>
+
+00:09:54.510 --> 00:09:54.520 align:start position:0%
+is I need to select the button first.
+ 
+
+00:09:54.520 --> 00:09:56.750 align:start position:0%
+is I need to select the button first.
+Okay,<00:09:54.640><c> so</c><00:09:54.840><c> I</c><00:09:54.920><c> want</c><00:09:55.240><c> to</c><00:09:55.400><c> have</c><00:09:55.720><c> a</c><00:09:55.800><c> button.</c><00:09:56.280><c> Like,</c>
+
+00:09:56.750 --> 00:09:56.760 align:start position:0%
+Okay, so I want to have a button. Like,
+ 
+
+00:09:56.760 --> 00:09:59.230 align:start position:0%
+Okay, so I want to have a button. Like,
+how<00:09:56.960><c> do</c><00:09:57.200><c> I</c><00:09:57.320><c> target</c><00:09:57.920><c> my</c><00:09:58.120><c> button?</c>
+
+00:09:59.230 --> 00:09:59.240 align:start position:0%
+how do I target my button?
+ 
+
+00:09:59.240 --> 00:10:00.710 align:start position:0%
+how do I target my button?
+And<00:09:59.520><c> this</c><00:09:59.680><c> is</c><00:09:59.800><c> going</c><00:09:59.920><c> to</c><00:10:00.000><c> come</c><00:10:00.200><c> back</c><00:10:00.440><c> to</c><00:10:00.560><c> the</c>
+
+00:10:00.710 --> 00:10:00.720 align:start position:0%
+And this is going to come back to the
+ 
+
+00:10:00.720 --> 00:10:03.270 align:start position:0%
+And this is going to come back to the
+DOM<00:10:01.000><c> navigation</c><00:10:01.800><c> before</c><00:10:02.080><c> the</c><00:10:02.200><c> break,</c><00:10:02.600><c> okay?</c>
+
+00:10:03.270 --> 00:10:03.280 align:start position:0%
+DOM navigation before the break, okay?
+ 
+
+00:10:03.280 --> 00:10:05.470 align:start position:0%
+DOM navigation before the break, okay?
+So,<00:10:03.400><c> first</c><00:10:03.720><c> I'm</c><00:10:03.760><c> going</c><00:10:03.880><c> to</c><00:10:03.960><c> say</c><00:10:04.160><c> const</c>
+
+00:10:05.470 --> 00:10:05.480 align:start position:0%
+So, first I'm going to say const
+ 
+
+00:10:05.480 --> 00:10:07.510 align:start position:0%
+So, first I'm going to say const
+Let<00:10:05.760><c> me</c><00:10:05.880><c> just</c><00:10:06.320><c> take</c><00:10:06.520><c> this</c><00:10:06.680><c> one</c><00:10:06.840><c> out.</c><00:10:07.000><c> Const</c>
+
+00:10:07.510 --> 00:10:07.520 align:start position:0%
+Let me just take this one out. Const
+ 
+
+00:10:07.520 --> 00:10:11.230 align:start position:0%
+Let me just take this one out. Const
+btn,<00:10:08.640><c> button.</c><00:10:09.440><c> Okay,</c><00:10:09.720><c> I</c><00:10:09.840><c> can</c><00:10:10.000><c> always</c><00:10:10.280><c> creating</c>
+
+00:10:11.230 --> 00:10:11.240 align:start position:0%
+btn, button. Okay, I can always creating
+ 
+
+00:10:11.240 --> 00:10:14.630 align:start position:0%
+btn, button. Okay, I can always creating
+a<00:10:11.320><c> new</c><00:10:11.560><c> variable</c><00:10:12.240><c> in</c><00:10:12.360><c> this</c><00:10:12.520><c> file,</c><00:10:12.920><c> okay?</c><00:10:13.800><c> Equal</c>
+
+00:10:14.630 --> 00:10:14.640 align:start position:0%
+a new variable in this file, okay? Equal
+ 
+
+00:10:14.640 --> 00:10:17.070 align:start position:0%
+a new variable in this file, okay? Equal
+document<00:10:15.720><c> because</c><00:10:16.120><c> again,</c><00:10:16.480><c> this</c><00:10:16.680><c> one</c><00:10:16.960><c> is</c>
+
+00:10:17.070 --> 00:10:17.080 align:start position:0%
+document because again, this one is
+ 
+
+00:10:17.080 --> 00:10:18.790 align:start position:0%
+document because again, this one is
+going<00:10:17.200><c> to</c><00:10:17.240><c> be</c><00:10:17.360><c> run</c><00:10:17.720><c> on</c><00:10:17.840><c> the</c><00:10:17.920><c> web</c><00:10:18.120><c> browser.</c><00:10:18.680><c> You</c>
+
+00:10:18.790 --> 00:10:18.800 align:start position:0%
+going to be run on the web browser. You
+ 
+
+00:10:18.800 --> 00:10:23.790 align:start position:0%
+going to be run on the web browser. You
+can<00:10:18.960><c> have</c><00:10:19.280><c> access</c><00:10:19.640><c> to</c><00:10:19.760><c> document</c><00:10:20.760><c> .</c><00:10:21.720><c> query</c>
+
+00:10:23.790 --> 00:10:23.800 align:start position:0%
+can have access to document . query
+ 
+
+00:10:23.800 --> 00:10:25.310 align:start position:0%
+can have access to document . query
+selector.
+
+00:10:25.310 --> 00:10:25.320 align:start position:0%
+selector.
+ 
+
+00:10:25.320 --> 00:10:26.990 align:start position:0%
+selector.
+Okay,<00:10:25.680><c> and</c><00:10:25.880><c> this</c><00:10:26.040><c> is</c><00:10:26.200><c> particularly</c><00:10:26.680><c> useful</c>
+
+00:10:26.990 --> 00:10:27.000 align:start position:0%
+Okay, and this is particularly useful
+ 
+
+00:10:27.000 --> 00:10:33.190 align:start position:0%
+Okay, and this is particularly useful
+because<00:10:27.440><c> I</c><00:10:27.600><c> want</c><00:10:28.120><c> to</c><00:10:28.320><c> select</c><00:10:29.600><c> button.</c>
+
+00:10:33.190 --> 00:10:33.200 align:start position:0%
+ 
+ 
+
+00:10:33.200 --> 00:10:34.510 align:start position:0%
+ 
+Okay.
+
+00:10:34.510 --> 00:10:34.520 align:start position:0%
+Okay.
+ 
+
+00:10:34.520 --> 00:10:36.270 align:start position:0%
+Okay.
+And<00:10:34.960><c> let's</c><00:10:35.120><c> just</c><00:10:35.320><c> check</c><00:10:35.520><c> it</c><00:10:35.680><c> out</c><00:10:35.840><c> to</c><00:10:35.960><c> see</c><00:10:36.120><c> if</c>
+
+00:10:36.270 --> 00:10:36.280 align:start position:0%
+And let's just check it out to see if
+ 
+
+00:10:36.280 --> 00:10:38.030 align:start position:0%
+And let's just check it out to see if
+this<00:10:36.480><c> one</c><00:10:36.720><c> works</c><00:10:37.000><c> or</c><00:10:37.080><c> not.</c><00:10:37.400><c> You</c><00:10:37.520><c> can</c><00:10:37.720><c> always</c>
+
+00:10:38.030 --> 00:10:38.040 align:start position:0%
+this one works or not. You can always
+ 
+
+00:10:38.040 --> 00:10:39.470 align:start position:0%
+this one works or not. You can always
+console
+
+00:10:39.470 --> 00:10:39.480 align:start position:0%
+console
+ 
+
+00:10:39.480 --> 00:10:41.550 align:start position:0%
+console
+.log<00:10:40.480><c> button.</c>
+
+00:10:41.550 --> 00:10:41.560 align:start position:0%
+.log button.
+ 
+
+00:10:41.560 --> 00:10:44.510 align:start position:0%
+.log button.
+Okay?<00:10:42.280><c> This</c><00:10:42.480><c> is</c><00:10:42.600><c> something</c><00:10:42.920><c> I</c><00:10:43.080><c> usually</c><00:10:43.520><c> do.</c>
+
+00:10:44.510 --> 00:10:44.520 align:start position:0%
+Okay? This is something I usually do.
+ 
+
+00:10:44.520 --> 00:10:46.510 align:start position:0%
+Okay? This is something I usually do.
+Okay,<00:10:44.800><c> so</c><00:10:45.120><c> when</c><00:10:45.400><c> you</c><00:10:45.720><c> select</c><00:10:46.120><c> something,</c>
+
+00:10:46.510 --> 00:10:46.520 align:start position:0%
+Okay, so when you select something,
+ 
+
+00:10:46.520 --> 00:10:48.270 align:start position:0%
+Okay, so when you select something,
+let's<00:10:46.680><c> just</c><00:10:47.040><c> check</c><00:10:47.280><c> it</c><00:10:47.400><c> out</c><00:10:47.680><c> to</c><00:10:47.800><c> see</c><00:10:48.000><c> what</c><00:10:48.120><c> it</c>
+
+00:10:48.270 --> 00:10:48.280 align:start position:0%
+let's just check it out to see what it
+ 
+
+00:10:48.280 --> 00:10:49.790 align:start position:0%
+let's just check it out to see what it
+is,<00:10:48.480><c> right?</c>
+
+00:10:49.790 --> 00:10:49.800 align:start position:0%
+is, right?
+ 
+
+00:10:49.800 --> 00:10:53.829 align:start position:0%
+is, right?
+And<00:10:50.760><c> we</c><00:10:50.920><c> don't</c><00:10:51.480><c> run</c><00:10:51.760><c> this</c><00:10:52.040><c> file</c><00:10:52.720><c> in</c><00:10:52.920><c> Quokka</c>
+
+00:10:53.829 --> 00:10:53.839 align:start position:0%
+And we don't run this file in Quokka
+ 
+
+00:10:53.839 --> 00:10:56.950 align:start position:0%
+And we don't run this file in Quokka
+because<00:10:54.320><c> in</c><00:10:54.520><c> Quokka</c><00:10:55.640><c> it's</c><00:10:55.800><c> not</c><00:10:56.040><c> web</c><00:10:56.280><c> browser.</c>
+
+00:10:56.950 --> 00:10:56.960 align:start position:0%
+because in Quokka it's not web browser.
+ 
+
+00:10:56.960 --> 00:10:58.670 align:start position:0%
+because in Quokka it's not web browser.
+So,<00:10:57.200><c> if</c><00:10:57.320><c> you</c><00:10:57.440><c> run</c><00:10:57.640><c> it,</c><00:10:57.920><c> it's</c><00:10:58.040><c> going</c><00:10:58.160><c> to</c><00:10:58.280><c> say</c>
+
+00:10:58.670 --> 00:10:58.680 align:start position:0%
+So, if you run it, it's going to say
+ 
+
+00:10:58.680 --> 00:11:00.710 align:start position:0%
+So, if you run it, it's going to say
+error.<00:10:59.680><c> It</c><00:10:59.920><c> doesn't</c><00:11:00.200><c> really</c><00:11:00.400><c> know</c><00:11:00.560><c> what</c>
+
+00:11:00.710 --> 00:11:00.720 align:start position:0%
+error. It doesn't really know what
+ 
+
+00:11:00.720 --> 00:11:02.950 align:start position:0%
+error. It doesn't really know what
+document<00:11:01.240><c> is,</c><00:11:01.640><c> okay?</c><00:11:01.839><c> So,</c><00:11:02.040><c> you</c><00:11:02.280><c> have</c><00:11:02.640><c> to</c><00:11:02.760><c> run</c>
+
+00:11:02.950 --> 00:11:02.960 align:start position:0%
+document is, okay? So, you have to run
+ 
+
+00:11:02.960 --> 00:11:04.070 align:start position:0%
+document is, okay? So, you have to run
+this<00:11:03.160><c> one</c>
+
+00:11:04.070 --> 00:11:04.080 align:start position:0%
+this one
+ 
+
+00:11:04.080 --> 00:11:05.910 align:start position:0%
+this one
+in<00:11:04.320><c> the</c><00:11:04.440><c> web</c><00:11:04.640><c> browser,</c><00:11:05.120><c> meaning</c><00:11:05.400><c> that</c><00:11:05.800><c> you</c>
+
+00:11:05.910 --> 00:11:05.920 align:start position:0%
+in the web browser, meaning that you
+ 
+
+00:11:05.920 --> 00:11:08.070 align:start position:0%
+in the web browser, meaning that you
+just<00:11:06.520><c> open</c><00:11:06.839><c> your</c><00:11:06.960><c> web</c><00:11:07.160><c> page</c><00:11:07.600><c> like</c><00:11:07.760><c> this,</c>
+
+00:11:08.070 --> 00:11:08.080 align:start position:0%
+just open your web page like this,
+ 
+
+00:11:08.080 --> 00:11:10.270 align:start position:0%
+just open your web page like this,
+right?<00:11:08.800><c> And</c><00:11:09.000><c> then</c><00:11:09.120><c> you</c><00:11:09.200><c> look</c><00:11:09.440><c> into</c><00:11:09.880><c> your</c>
+
+00:11:10.270 --> 00:11:10.280 align:start position:0%
+right? And then you look into your
+ 
+
+00:11:10.280 --> 00:11:12.030 align:start position:0%
+right? And then you look into your
+console,<00:11:11.040><c> and</c><00:11:11.160><c> you're</c><00:11:11.240><c> going</c><00:11:11.360><c> to</c><00:11:11.480><c> see</c><00:11:11.680><c> that</c>
+
+00:11:12.030 --> 00:11:12.040 align:start position:0%
+console, and you're going to see that
+ 
+
+00:11:12.040 --> 00:11:15.350 align:start position:0%
+console, and you're going to see that
+this<00:11:12.280><c> one</c><00:11:13.120><c> is</c><00:11:13.440><c> the</c><00:11:13.560><c> console.log</c>
+
+00:11:15.350 --> 00:11:15.360 align:start position:0%
+this one is the console.log
+ 
+
+00:11:15.360 --> 00:11:19.390 align:start position:0%
+this one is the console.log
+uh<00:11:16.280><c> uh</c><00:11:16.760><c> line</c><00:11:17.360><c> that</c><00:11:17.520><c> I</c><00:11:17.600><c> do.</c><00:11:18.280><c> So,</c><00:11:18.520><c> it's</c><00:11:18.680><c> going</c><00:11:18.800><c> to</c>
+
+00:11:19.390 --> 00:11:19.400 align:start position:0%
+uh uh line that I do. So, it's going to
+ 
+
+00:11:19.400 --> 00:11:21.030 align:start position:0%
+uh uh line that I do. So, it's going to
+automatically
+
+00:11:21.030 --> 00:11:21.040 align:start position:0%
+automatically
+ 
+
+00:11:21.040 --> 00:11:23.510 align:start position:0%
+automatically
+console.log<00:11:22.000><c> my</c><00:11:22.200><c> button</c><00:11:22.600><c> for</c><00:11:22.760><c> me.</c>
+
+00:11:23.510 --> 00:11:23.520 align:start position:0%
+console.log my button for me.
+ 
+
+00:11:23.520 --> 00:11:25.430 align:start position:0%
+console.log my button for me.
+So,<00:11:23.720><c> that</c><00:11:23.920><c> means</c><00:11:24.160><c> that</c><00:11:24.839><c> uh</c><00:11:24.920><c> my</c><00:11:25.080><c> code</c><00:11:25.320><c> is</c>
+
+00:11:25.430 --> 00:11:25.440 align:start position:0%
+So, that means that uh my code is
+ 
+
+00:11:25.440 --> 00:11:28.190 align:start position:0%
+So, that means that uh my code is
+working,<00:11:26.080><c> okay?</c>
+
+00:11:28.190 --> 00:11:28.200 align:start position:0%
+working, okay?
+ 
+
+00:11:28.200 --> 00:11:30.310 align:start position:0%
+working, okay?
+So,<00:11:28.400><c> maybe</c><00:11:28.640><c> it's</c><00:11:28.760><c> time</c><00:11:29.000><c> for</c><00:11:29.080><c> me</c><00:11:29.200><c> to</c><00:11:29.320><c> do</c><00:11:29.680><c> a</c><00:11:29.800><c> split</c>
+
+00:11:30.310 --> 00:11:30.320 align:start position:0%
+So, maybe it's time for me to do a split
+ 
+
+00:11:30.320 --> 00:11:32.390 align:start position:0%
+So, maybe it's time for me to do a split
+screen<00:11:30.640><c> like</c><00:11:30.800><c> this,</c><00:11:31.280><c> okay?</c><00:11:32.000><c> Makes</c><00:11:32.280><c> more</c>
+
+00:11:32.390 --> 00:11:32.400 align:start position:0%
+screen like this, okay? Makes more
+ 
+
+00:11:32.400 --> 00:11:35.390 align:start position:0%
+screen like this, okay? Makes more
+sense.<00:11:32.680><c> So,</c><00:11:33.160><c> see</c><00:11:33.280><c> if</c><00:11:33.440><c> I</c><00:11:33.720><c> if</c><00:11:33.880><c> I</c><00:11:34.000><c> were</c><00:11:34.120><c> to</c>
+
+00:11:35.390 --> 00:11:35.400 align:start position:0%
+sense. So, see if I if I were to
+ 
+
+00:11:35.400 --> 00:11:37.630 align:start position:0%
+sense. So, see if I if I were to
+refresh<00:11:36.360><c> like</c><00:11:36.560><c> every</c><00:11:36.800><c> time</c><00:11:37.200><c> it's</c><00:11:37.360><c> going</c><00:11:37.520><c> to</c>
+
+00:11:37.630 --> 00:11:37.640 align:start position:0%
+refresh like every time it's going to
+ 
+
+00:11:37.640 --> 00:11:40.230 align:start position:0%
+refresh like every time it's going to
+run<00:11:37.880><c> the</c><00:11:38.000><c> first</c><00:11:38.320><c> line</c><00:11:39.080><c> and</c><00:11:39.200><c> the</c><00:11:39.280><c> second</c><00:11:39.600><c> line</c>
+
+00:11:40.230 --> 00:11:40.240 align:start position:0%
+run the first line and the second line
+ 
+
+00:11:40.240 --> 00:11:42.710 align:start position:0%
+run the first line and the second line
+and<00:11:40.360><c> then</c><00:11:40.480><c> give</c><00:11:40.680><c> me</c><00:11:40.760><c> this</c><00:11:41.320><c> every</c><00:11:41.560><c> time.</c><00:11:42.120><c> So,</c><00:11:42.600><c> so</c>
+
+00:11:42.710 --> 00:11:42.720 align:start position:0%
+and then give me this every time. So, so
+ 
+
+00:11:42.720 --> 00:11:44.190 align:start position:0%
+and then give me this every time. So, so
+that's<00:11:43.000><c> the</c><00:11:43.560><c> uh</c>
+
+00:11:44.190 --> 00:11:44.200 align:start position:0%
+that's the uh
+ 
+
+00:11:44.200 --> 00:11:45.790 align:start position:0%
+that's the uh
+that's<00:11:44.360><c> the</c><00:11:44.480><c> workflow</c><00:11:44.960><c> that</c><00:11:45.240><c> you're</c><00:11:45.320><c> going</c><00:11:45.440><c> to</c>
+
+00:11:45.790 --> 00:11:45.800 align:start position:0%
+that's the workflow that you're going to
+ 
+
+00:11:45.800 --> 00:11:48.670 align:start position:0%
+that's the workflow that you're going to
+do<00:11:46.240><c> when</c><00:11:46.400><c> you</c><00:11:46.760><c> develop</c><00:11:47.280><c> like</c><00:11:47.480><c> a</c><00:11:47.760><c> JavaScript</c><00:11:48.520><c> on</c>
+
+00:11:48.670 --> 00:11:48.680 align:start position:0%
+do when you develop like a JavaScript on
+ 
+
+00:11:48.680 --> 00:11:50.430 align:start position:0%
+do when you develop like a JavaScript on
+the<00:11:48.800><c> web</c><00:11:49.000><c> page</c><00:11:49.240><c> like</c><00:11:49.440><c> this.</c><00:11:49.800><c> Okay,</c><00:11:50.000><c> you</c><00:11:50.160><c> have</c>
+
+00:11:50.430 --> 00:11:50.440 align:start position:0%
+the web page like this. Okay, you have
+ 
+
+00:11:50.440 --> 00:11:53.190 align:start position:0%
+the web page like this. Okay, you have
+to<00:11:50.560><c> do</c><00:11:50.760><c> it</c><00:11:51.280><c> through</c><00:11:51.520><c> the</c><00:11:51.640><c> web</c><00:11:52.200><c> web</c><00:11:52.400><c> browser,</c>
+
+00:11:53.190 --> 00:11:53.200 align:start position:0%
+to do it through the web web browser,
+ 
+
+00:11:53.200 --> 00:11:55.110 align:start position:0%
+to do it through the web web browser,
+not<00:11:53.440><c> Quokka</c><00:11:53.920><c> anymore.</c>
+
+00:11:55.110 --> 00:11:55.120 align:start position:0%
+not Quokka anymore.
+ 
+
+00:11:55.120 --> 00:11:58.030 align:start position:0%
+not Quokka anymore.
+Because<00:11:55.440><c> of</c><00:11:55.600><c> the</c><00:11:56.200><c> the</c><00:11:56.360><c> DOM</c><00:11:56.760><c> API.</c>
+
+00:11:58.030 --> 00:11:58.040 align:start position:0%
+Because of the the DOM API.
+ 
+
+00:11:58.040 --> 00:12:03.590 align:start position:0%
+Because of the the DOM API.
+Yeah.
+
+00:12:03.590 --> 00:12:03.600 align:start position:0%
+ 
+ 
+
+00:12:03.600 --> 00:12:05.390 align:start position:0%
+ 
+Okay.
+
+00:12:05.390 --> 00:12:05.400 align:start position:0%
+Okay.
+ 
+
+00:12:05.400 --> 00:12:07.670 align:start position:0%
+Okay.
+And<00:12:05.520><c> the</c><00:12:05.640><c> next</c><00:12:05.920><c> stop</c><00:12:06.240><c> is</c><00:12:06.640><c> I'm</c><00:12:06.840><c> going</c><00:12:07.120><c> to</c><00:12:07.320><c> write</c>
+
+00:12:07.670 --> 00:12:07.680 align:start position:0%
+And the next stop is I'm going to write
+ 
+
+00:12:07.680 --> 00:12:10.350 align:start position:0%
+And the next stop is I'm going to write
+a<00:12:07.760><c> function.</c><00:12:08.640><c> It's</c><00:12:08.800><c> called</c><00:12:09.080><c> the</c><00:12:09.360><c> events</c>
+
+00:12:10.350 --> 00:12:10.360 align:start position:0%
+a function. It's called the events
+ 
+
+00:12:10.360 --> 00:12:12.830 align:start position:0%
+a function. It's called the events
+handler.<00:12:11.400><c> Okay?</c><00:12:11.960><c> So,</c><00:12:12.080><c> that's</c><00:12:12.360><c> the</c><00:12:12.440><c> part</c><00:12:12.680><c> that</c>
+
+00:12:12.830 --> 00:12:12.840 align:start position:0%
+handler. Okay? So, that's the part that
+ 
+
+00:12:12.840 --> 00:12:15.830 align:start position:0%
+handler. Okay? So, that's the part that
+I<00:12:12.880><c> want.</c><00:12:13.680><c> Okay.</c>
+
+00:12:15.830 --> 00:12:15.840 align:start position:0%
+I want. Okay.
+ 
+
+00:12:15.840 --> 00:12:16.430 align:start position:0%
+I want. Okay.
+Okay.
+
+00:12:16.430 --> 00:12:16.440 align:start position:0%
+Okay.
+ 
+
+00:12:16.440 --> 00:12:18.550 align:start position:0%
+Okay.
+So,<00:12:16.520><c> first</c><00:12:16.760><c> I'm</c><00:12:16.880><c> going</c><00:12:17.000><c> to</c><00:12:17.040><c> write</c><00:12:17.160><c> function.</c>
+
+00:12:18.550 --> 00:12:18.560 align:start position:0%
+So, first I'm going to write function.
+ 
+
+00:12:18.560 --> 00:12:20.110 align:start position:0%
+So, first I'm going to write function.
+Okay.
+
+00:12:20.110 --> 00:12:20.120 align:start position:0%
+Okay.
+ 
+
+00:12:20.120 --> 00:12:23.150 align:start position:0%
+Okay.
+This<00:12:20.240><c> function</c><00:12:20.920><c> is</c><00:12:21.040><c> called</c><00:12:21.760><c> random.</c>
+
+00:12:23.150 --> 00:12:23.160 align:start position:0%
+This function is called random.
+ 
+
+00:12:23.160 --> 00:12:25.110 align:start position:0%
+This function is called random.
+Uh<00:12:23.280><c> sorry,</c><00:12:23.600><c> it's</c><00:12:23.760><c> called</c><00:12:24.160><c> click</c><00:12:24.680><c> function</c>
+
+00:12:25.110 --> 00:12:25.120 align:start position:0%
+Uh sorry, it's called click function
+ 
+
+00:12:25.120 --> 00:12:29.510 align:start position:0%
+Uh sorry, it's called click function
+call<00:12:25.800><c> click</c><00:12:26.240><c> handler.</c>
+
+00:12:29.510 --> 00:12:29.520 align:start position:0%
+ 
+ 
+
+00:12:29.520 --> 00:12:31.830 align:start position:0%
+ 
+Okay.
+
+00:12:31.830 --> 00:12:31.840 align:start position:0%
+ 
+ 
+
+00:12:31.840 --> 00:12:34.470 align:start position:0%
+ 
+Again,<00:12:32.720><c> this</c><00:12:32.880><c> is</c><00:12:33.000><c> the</c><00:12:33.080><c> syntax</c><00:12:33.600><c> that</c><00:12:33.720><c> you</c><00:12:34.400><c> uh</c>
+
+00:12:34.470 --> 00:12:34.480 align:start position:0%
+Again, this is the syntax that you uh
+ 
+
+00:12:34.480 --> 00:12:37.590 align:start position:0%
+Again, this is the syntax that you uh
+would<00:12:34.680><c> write</c><00:12:34.920><c> function</c><00:12:35.520><c> on</c><00:12:36.040><c> the</c><00:12:36.160><c> JavaScript.</c>
+
+00:12:37.590 --> 00:12:37.600 align:start position:0%
+would write function on the JavaScript.
+ 
+
+00:12:37.600 --> 00:12:39.750 align:start position:0%
+would write function on the JavaScript.
+Okay?<00:12:38.120><c> Just</c><00:12:38.680><c> name,</c>
+
+00:12:39.750 --> 00:12:39.760 align:start position:0%
+Okay? Just name,
+ 
+
+00:12:39.760 --> 00:12:42.390 align:start position:0%
+Okay? Just name,
+parenthesis,<00:12:40.640><c> and</c><00:12:40.839><c> then</c><00:12:41.120><c> the</c><00:12:41.280><c> body</c><00:12:42.200><c> go</c>
+
+00:12:42.390 --> 00:12:42.400 align:start position:0%
+parenthesis, and then the body go
+ 
+
+00:12:42.400 --> 00:12:50.670 align:start position:0%
+parenthesis, and then the body go
+between<00:12:43.440><c> uh</c><00:12:43.560><c> the</c><00:12:43.760><c> curly</c><00:12:44.080><c> braces.</c>
+
+00:12:50.670 --> 00:12:50.680 align:start position:0%
+ 
+ 
+
+00:12:50.680 --> 00:12:51.390 align:start position:0%
+ 
+Okay.
+
+00:12:51.390 --> 00:12:51.400 align:start position:0%
+Okay.
+ 
+
+00:12:51.400 --> 00:12:53.710 align:start position:0%
+Okay.
+So,<00:12:51.920><c> even</c><00:12:52.200><c> before</c><00:12:52.600><c> I</c><00:12:52.680><c> type</c><00:12:53.000><c> anything</c><00:12:53.320><c> else,</c><00:12:53.640><c> I</c>
+
+00:12:53.710 --> 00:12:53.720 align:start position:0%
+So, even before I type anything else, I
+ 
+
+00:12:53.720 --> 00:12:55.350 align:start position:0%
+So, even before I type anything else, I
+want<00:12:53.960><c> to</c><00:12:54.040><c> check</c>
+
+00:12:55.350 --> 00:12:55.360 align:start position:0%
+want to check
+ 
+
+00:12:55.360 --> 00:12:57.110 align:start position:0%
+want to check
+if<00:12:55.600><c> this</c><00:12:55.839><c> is</c><00:12:56.040><c> working</c><00:12:56.360><c> or</c><00:12:56.480><c> not.</c><00:12:56.680><c> So,</c><00:12:56.880><c> my</c>
+
+00:12:57.110 --> 00:12:57.120 align:start position:0%
+if this is working or not. So, my
+ 
+
+00:12:57.120 --> 00:12:59.829 align:start position:0%
+if this is working or not. So, my
+function<00:12:57.560><c> is</c><00:12:57.680><c> going</c><00:12:57.800><c> to</c><00:12:57.839><c> be</c><00:12:57.960><c> super</c><00:12:58.520><c> simple.</c>
+
+00:12:59.829 --> 00:12:59.839 align:start position:0%
+function is going to be super simple.
+ 
+
+00:12:59.839 --> 00:13:02.829 align:start position:0%
+function is going to be super simple.
+It's<00:12:59.960><c> going</c><00:13:00.080><c> to</c><00:13:00.200><c> say</c><00:13:00.800><c> alert</c>
+
+00:13:02.829 --> 00:13:02.839 align:start position:0%
+It's going to say alert
+ 
+
+00:13:02.839 --> 00:13:07.110 align:start position:0%
+It's going to say alert
+"You<00:13:03.360><c> clicked</c><00:13:04.160><c> a</c><00:13:04.240><c> button."</c>
+
+00:13:07.110 --> 00:13:07.120 align:start position:0%
+ 
+ 
+
+00:13:07.120 --> 00:13:08.110 align:start position:0%
+ 
+Okay.
+
+00:13:08.110 --> 00:13:08.120 align:start position:0%
+Okay.
+ 
+
+00:13:08.120 --> 00:13:11.110 align:start position:0%
+Okay.
+So,<00:13:08.280><c> I'm</c><00:13:08.400><c> not</c><00:13:08.640><c> I'm</c><00:13:08.720><c> not</c><00:13:09.000><c> following</c><00:13:09.680><c> the</c><00:13:10.280><c> uh</c>
+
+00:13:11.110 --> 00:13:11.120 align:start position:0%
+So, I'm not I'm not following the uh
+ 
+
+00:13:11.120 --> 00:13:13.510 align:start position:0%
+So, I'm not I'm not following the uh
+the<00:13:11.280><c> the</c><00:13:11.400><c> example</c><00:13:12.160><c> in</c><00:13:12.320><c> my</c><00:13:12.520><c> slide</c><00:13:13.000><c> just</c><00:13:13.200><c> yet,</c>
+
+00:13:13.510 --> 00:13:13.520 align:start position:0%
+the the example in my slide just yet,
+ 
+
+00:13:13.520 --> 00:13:15.150 align:start position:0%
+the the example in my slide just yet,
+but<00:13:13.680><c> I'm</c><00:13:13.800><c> just</c><00:13:13.960><c> going</c><00:13:14.080><c> to</c><00:13:14.160><c> show</c><00:13:14.320><c> you</c><00:13:14.440><c> something</c>
+
+00:13:15.150 --> 00:13:15.160 align:start position:0%
+but I'm just going to show you something
+ 
+
+00:13:15.160 --> 00:13:16.670 align:start position:0%
+but I'm just going to show you something
+simpler.<00:13:15.680><c> Okay?</c>
+
+00:13:16.670 --> 00:13:16.680 align:start position:0%
+simpler. Okay?
+ 
+
+00:13:16.680 --> 00:13:19.190 align:start position:0%
+simpler. Okay?
+So,<00:13:16.880><c> I'm</c><00:13:17.000><c> just</c><00:13:17.200><c> saying</c><00:13:17.440><c> that</c><00:13:17.920><c> okay,</c>
+
+00:13:19.190 --> 00:13:19.200 align:start position:0%
+So, I'm just saying that okay,
+ 
+
+00:13:19.200 --> 00:13:21.230 align:start position:0%
+So, I'm just saying that okay,
+I'm<00:13:19.280><c> going</c><00:13:19.400><c> to</c><00:13:19.480><c> create</c><00:13:19.720><c> a</c><00:13:19.760><c> function</c><00:13:20.600><c> that</c>
+
+00:13:21.230 --> 00:13:21.240 align:start position:0%
+I'm going to create a function that
+ 
+
+00:13:21.240 --> 00:13:22.510 align:start position:0%
+I'm going to create a function that
+alerts
+
+00:13:22.510 --> 00:13:22.520 align:start position:0%
+alerts
+ 
+
+00:13:22.520 --> 00:13:23.790 align:start position:0%
+alerts
+a<00:13:22.600><c> button</c>
+
+00:13:23.790 --> 00:13:23.800 align:start position:0%
+a button
+ 
+
+00:13:23.800 --> 00:13:25.990 align:start position:0%
+a button
+uh<00:13:23.960><c> a</c><00:13:24.000><c> dialog</c><00:13:24.400><c> box.</c><00:13:25.000><c> Okay?</c>
+
+00:13:25.990 --> 00:13:26.000 align:start position:0%
+uh a dialog box. Okay?
+ 
+
+00:13:26.000 --> 00:13:28.310 align:start position:0%
+uh a dialog box. Okay?
+So,<00:13:26.080><c> keep</c><00:13:26.280><c> in</c><00:13:26.360><c> mind</c><00:13:26.600><c> that</c><00:13:26.839><c> if</c><00:13:27.080><c> I</c><00:13:27.440><c> if</c><00:13:27.640><c> I</c><00:13:27.720><c> have</c>
+
+00:13:28.310 --> 00:13:28.320 align:start position:0%
+So, keep in mind that if I if I have
+ 
+
+00:13:28.320 --> 00:13:30.670 align:start position:0%
+So, keep in mind that if I if I have
+just<00:13:28.680><c> this</c><00:13:28.960><c> codes</c><00:13:29.360><c> in</c><00:13:29.440><c> here,</c>
+
+00:13:30.670 --> 00:13:30.680 align:start position:0%
+just this codes in here,
+ 
+
+00:13:30.680 --> 00:13:32.230 align:start position:0%
+just this codes in here,
+you're<00:13:30.800><c> not</c><00:13:30.920><c> going</c><00:13:31.040><c> to</c><00:13:31.080><c> see</c><00:13:31.400><c> the</c><00:13:31.640><c> dialog</c><00:13:32.000><c> box</c>
+
+00:13:32.230 --> 00:13:32.240 align:start position:0%
+you're not going to see the dialog box
+ 
+
+00:13:32.240 --> 00:13:34.510 align:start position:0%
+you're not going to see the dialog box
+at<00:13:32.400><c> all,</c><00:13:32.720><c> because</c><00:13:33.000><c> the</c><00:13:33.120><c> function</c><00:13:33.960><c> needs</c><00:13:34.200><c> to</c><00:13:34.320><c> be</c>
+
+00:13:34.510 --> 00:13:34.520 align:start position:0%
+at all, because the function needs to be
+ 
+
+00:13:34.520 --> 00:13:36.910 align:start position:0%
+at all, because the function needs to be
+called<00:13:35.120><c> first.</c><00:13:36.080><c> Right?</c><00:13:36.320><c> So,</c><00:13:36.440><c> right</c><00:13:36.640><c> now</c><00:13:36.840><c> I'm</c>
+
+00:13:36.910 --> 00:13:36.920 align:start position:0%
+called first. Right? So, right now I'm
+ 
+
+00:13:36.920 --> 00:13:38.590 align:start position:0%
+called first. Right? So, right now I'm
+not<00:13:37.120><c> calling</c><00:13:37.560><c> function.</c><00:13:38.000><c> I'm</c><00:13:38.120><c> just</c><00:13:38.360><c> saying</c>
+
+00:13:38.590 --> 00:13:38.600 align:start position:0%
+not calling function. I'm just saying
+ 
+
+00:13:38.600 --> 00:13:40.510 align:start position:0%
+not calling function. I'm just saying
+that<00:13:38.800><c> there's</c><00:13:39.080><c> a</c><00:13:39.640><c> there's</c><00:13:39.800><c> a</c><00:13:39.880><c> functions</c><00:13:40.400><c> in</c>
+
+00:13:40.510 --> 00:13:40.520 align:start position:0%
+that there's a there's a functions in
+ 
+
+00:13:40.520 --> 00:13:42.870 align:start position:0%
+that there's a there's a functions in
+here,<00:13:40.840><c> right?</c><00:13:41.480><c> So,</c><00:13:41.800><c> if</c><00:13:42.040><c> I</c><00:13:42.160><c> were</c><00:13:42.280><c> to</c><00:13:42.400><c> go</c><00:13:42.520><c> back</c><00:13:42.760><c> to</c>
+
+00:13:42.870 --> 00:13:42.880 align:start position:0%
+here, right? So, if I were to go back to
+ 
+
+00:13:42.880 --> 00:13:44.390 align:start position:0%
+here, right? So, if I were to go back to
+my<00:13:43.200><c> web</c><00:13:43.400><c> page</c>
+
+00:13:44.390 --> 00:13:44.400 align:start position:0%
+my web page
+ 
+
+00:13:44.400 --> 00:13:46.790 align:start position:0%
+my web page
+and<00:13:44.600><c> I</c><00:13:44.840><c> just</c><00:13:45.080><c> hit</c><00:13:45.560><c> refresh</c><00:13:45.960><c> a</c><00:13:46.040><c> lot</c><00:13:46.240><c> of</c><00:13:46.320><c> time,</c>
+
+00:13:46.790 --> 00:13:46.800 align:start position:0%
+and I just hit refresh a lot of time,
+ 
+
+00:13:46.800 --> 00:13:48.310 align:start position:0%
+and I just hit refresh a lot of time,
+nothing's<00:13:47.120><c> going</c><00:13:47.240><c> to</c><00:13:47.320><c> happen</c>
+
+00:13:48.310 --> 00:13:48.320 align:start position:0%
+nothing's going to happen
+ 
+
+00:13:48.320 --> 00:13:51.470 align:start position:0%
+nothing's going to happen
+because<00:13:48.600><c> the</c><00:13:48.720><c> function</c><00:13:49.440><c> never</c><00:13:49.760><c> runs,</c><00:13:50.440><c> right?</c>
+
+00:13:51.470 --> 00:13:51.480 align:start position:0%
+because the function never runs, right?
+ 
+
+00:13:51.480 --> 00:13:53.470 align:start position:0%
+because the function never runs, right?
+So,<00:13:51.560><c> my</c><00:13:51.720><c> goal</c><00:13:52.040><c> is</c><00:13:52.160><c> that</c><00:13:52.440><c> I</c><00:13:52.560><c> want</c><00:13:52.840><c> this</c><00:13:53.040><c> function</c>
+
+00:13:53.470 --> 00:13:53.480 align:start position:0%
+So, my goal is that I want this function
+ 
+
+00:13:53.480 --> 00:13:55.670 align:start position:0%
+So, my goal is that I want this function
+to<00:13:53.640><c> run</c><00:13:53.960><c> whenever</c><00:13:54.320><c> I</c><00:13:54.400><c> click</c><00:13:54.680><c> this</c><00:13:55.000><c> button,</c>
+
+00:13:55.670 --> 00:13:55.680 align:start position:0%
+to run whenever I click this button,
+ 
+
+00:13:55.680 --> 00:13:58.190 align:start position:0%
+to run whenever I click this button,
+right?<00:13:56.200><c> And</c><00:13:56.520><c> that's</c><00:13:56.760><c> the</c><00:13:56.920><c> job</c><00:13:57.600><c> for</c><00:13:57.760><c> something</c>
+
+00:13:58.190 --> 00:13:58.200 align:start position:0%
+right? And that's the job for something
+ 
+
+00:13:58.200 --> 00:14:01.750 align:start position:0%
+right? And that's the job for something
+called<00:13:58.520><c> the</c><00:13:58.920><c> events</c><00:13:59.960><c> listener</c><00:14:00.760><c> or</c><00:14:00.920><c> handler,</c>
+
+00:14:01.750 --> 00:14:01.760 align:start position:0%
+called the events listener or handler,
+ 
+
+00:14:01.760 --> 00:14:05.270 align:start position:0%
+called the events listener or handler,
+okay?
+
+00:14:05.270 --> 00:14:05.280 align:start position:0%
+ 
+ 
+
+00:14:05.280 --> 00:14:08.350 align:start position:0%
+ 
+So,<00:14:05.440><c> I'm</c><00:14:05.520><c> going</c><00:14:05.640><c> to</c><00:14:05.720><c> say</c><00:14:06.400><c> that</c><00:14:07.240><c> button,</c>
+
+00:14:08.350 --> 00:14:08.360 align:start position:0%
+So, I'm going to say that button,
+ 
+
+00:14:08.360 --> 00:14:09.430 align:start position:0%
+So, I'm going to say that button,
+okay?
+
+00:14:09.430 --> 00:14:09.440 align:start position:0%
+okay?
+ 
+
+00:14:09.440 --> 00:14:13.430 align:start position:0%
+okay?
+It's<00:14:09.680><c> going</c><00:14:10.120><c> to</c><00:14:10.360><c> have</c><00:14:10.840><c> the</c><00:14:11.240><c> event</c><00:14:11.920><c> listener,</c>
+
+00:14:13.430 --> 00:14:13.440 align:start position:0%
+It's going to have the event listener,
+ 
+
+00:14:13.440 --> 00:14:15.190 align:start position:0%
+It's going to have the event listener,
+okay?
+
+00:14:15.190 --> 00:14:15.200 align:start position:0%
+okay?
+ 
+
+00:14:15.200 --> 00:14:17.430 align:start position:0%
+okay?
+button.addEventListener,
+
+00:14:17.430 --> 00:14:17.440 align:start position:0%
+button.addEventListener,
+ 
+
+00:14:17.440 --> 00:14:18.470 align:start position:0%
+button.addEventListener,
+okay?
+
+00:14:18.470 --> 00:14:18.480 align:start position:0%
+okay?
+ 
+
+00:14:18.480 --> 00:14:21.190 align:start position:0%
+okay?
+In<00:14:18.640><c> here,</c><00:14:19.440><c> it's</c><00:14:19.600><c> a</c><00:14:19.680><c> function,</c><00:14:20.200><c> basically.</c><00:14:21.040><c> In</c>
+
+00:14:21.190 --> 00:14:21.200 align:start position:0%
+In here, it's a function, basically. In
+ 
+
+00:14:21.200 --> 00:14:23.950 align:start position:0%
+In here, it's a function, basically. In
+here,<00:14:21.480><c> you</c><00:14:21.600><c> give</c><00:14:21.800><c> it</c><00:14:22.080><c> two</c><00:14:22.520><c> options.</c><00:14:23.080><c> First,</c>
+
+00:14:23.950 --> 00:14:23.960 align:start position:0%
+here, you give it two options. First,
+ 
+
+00:14:23.960 --> 00:14:26.750 align:start position:0%
+here, you give it two options. First,
+what<00:14:24.280><c> kind</c><00:14:24.720><c> of</c><00:14:25.080><c> events</c><00:14:25.720><c> it</c><00:14:25.880><c> is.</c>
+
+00:14:26.750 --> 00:14:26.760 align:start position:0%
+what kind of events it is.
+ 
+
+00:14:26.760 --> 00:14:29.190 align:start position:0%
+what kind of events it is.
+And<00:14:26.880><c> that</c><00:14:27.240><c> events</c><00:14:27.840><c> has</c><00:14:28.080><c> to</c><00:14:28.200><c> come</c><00:14:28.480><c> from</c><00:14:28.880><c> the</c>
+
+00:14:29.190 --> 00:14:29.200 align:start position:0%
+And that events has to come from the
+ 
+
+00:14:29.200 --> 00:14:31.470 align:start position:0%
+And that events has to come from the
+events<00:14:29.680><c> type</c><00:14:30.280><c> that</c><00:14:30.440><c> I</c><00:14:30.480><c> just</c><00:14:30.680><c> show</c><00:14:30.920><c> you</c><00:14:31.280><c> and</c><00:14:31.440><c> I</c>
+
+00:14:31.470 --> 00:14:31.480 align:start position:0%
+events type that I just show you and I
+ 
+
+00:14:31.480 --> 00:14:33.430 align:start position:0%
+events type that I just show you and I
+just<00:14:31.720><c> close</c><00:14:32.040><c> it,</c><00:14:32.280><c> but</c><00:14:32.560><c> anyway,</c><00:14:33.040><c> I</c><00:14:33.120><c> just</c><00:14:33.320><c> do</c>
+
+00:14:33.430 --> 00:14:33.440 align:start position:0%
+just close it, but anyway, I just do
+ 
+
+00:14:33.440 --> 00:14:35.950 align:start position:0%
+just close it, but anyway, I just do
+click<00:14:33.920><c> first</c><00:14:34.280><c> just</c><00:14:34.440><c> do</c><00:14:34.520><c> click,</c><00:14:35.040><c> okay?</c>
+
+00:14:35.950 --> 00:14:35.960 align:start position:0%
+click first just do click, okay?
+ 
+
+00:14:35.960 --> 00:14:38.030 align:start position:0%
+click first just do click, okay?
+It's<00:14:36.120><c> a</c><00:14:36.200><c> click</c><00:14:36.640><c> events,</c><00:14:37.120><c> okay?</c>
+
+00:14:38.030 --> 00:14:38.040 align:start position:0%
+It's a click events, okay?
+ 
+
+00:14:38.040 --> 00:14:39.950 align:start position:0%
+It's a click events, okay?
+And<00:14:38.200><c> then</c><00:14:38.400><c> the</c><00:14:38.520><c> next</c><00:14:38.839><c> one</c><00:14:39.080><c> is</c><00:14:39.320><c> you</c><00:14:39.440><c> give</c><00:14:39.680><c> it</c><00:14:39.800><c> the</c>
+
+00:14:39.950 --> 00:14:39.960 align:start position:0%
+And then the next one is you give it the
+ 
+
+00:14:39.960 --> 00:14:42.430 align:start position:0%
+And then the next one is you give it the
+name<00:14:40.640><c> of</c><00:14:40.800><c> the</c><00:14:40.920><c> function.</c><00:14:41.600><c> It's</c><00:14:41.760><c> called</c><00:14:42.080><c> the</c>
+
+00:14:42.430 --> 00:14:42.440 align:start position:0%
+name of the function. It's called the
+ 
+
+00:14:42.440 --> 00:14:45.510 align:start position:0%
+name of the function. It's called the
+click<00:14:43.400><c> handler.</c>
+
+00:14:45.510 --> 00:14:45.520 align:start position:0%
+click handler.
+ 
+
+00:14:45.520 --> 00:14:47.230 align:start position:0%
+click handler.
+Okay?
+
+00:14:47.230 --> 00:14:47.240 align:start position:0%
+Okay?
+ 
+
+00:14:47.240 --> 00:14:50.270 align:start position:0%
+Okay?
+This<00:14:47.440><c> one</c><00:14:47.600><c> right</c><00:14:47.720><c> here.</c><00:14:48.280><c> So,</c><00:14:49.160><c> this</c><00:14:49.400><c> function,</c>
+
+00:14:50.270 --> 00:14:50.280 align:start position:0%
+This one right here. So, this function,
+ 
+
+00:14:50.280 --> 00:14:52.750 align:start position:0%
+This one right here. So, this function,
+once<00:14:50.640><c> you</c><00:14:50.800><c> put</c><00:14:51.000><c> it</c><00:14:51.120><c> in</c><00:14:51.240><c> here,</c>
+
+00:14:52.750 --> 00:14:52.760 align:start position:0%
+once you put it in here,
+ 
+
+00:14:52.760 --> 00:14:57.470 align:start position:0%
+once you put it in here,
+that<00:14:53.120><c> function</c><00:14:53.760><c> become</c><00:14:54.680><c> events</c><00:14:55.560><c> handler.</c>
+
+00:14:57.470 --> 00:14:57.480 align:start position:0%
+that function become events handler.
+ 
+
+00:14:57.480 --> 00:15:00.510 align:start position:0%
+that function become events handler.
+And<00:14:57.839><c> that's</c><00:14:58.120><c> why</c><00:14:58.560><c> I</c><00:14:58.680><c> name</c><00:14:59.080><c> my</c><00:14:59.280><c> function</c><00:15:00.120><c> click</c>
+
+00:15:00.510 --> 00:15:00.520 align:start position:0%
+And that's why I name my function click
+ 
+
+00:15:00.520 --> 00:15:01.790 align:start position:0%
+And that's why I name my function click
+handler.
+
+00:15:01.790 --> 00:15:01.800 align:start position:0%
+handler.
+ 
+
+00:15:01.800 --> 00:15:03.030 align:start position:0%
+handler.
+Although<00:15:02.080><c> you</c><00:15:02.200><c> can</c><00:15:02.320><c> name</c><00:15:02.520><c> your</c><00:15:02.640><c> function</c>
+
+00:15:03.030 --> 00:15:03.040 align:start position:0%
+Although you can name your function
+ 
+
+00:15:03.040 --> 00:15:05.390 align:start position:0%
+Although you can name your function
+anything<00:15:03.400><c> you</c><00:15:03.520><c> want,</c><00:15:04.320><c> but</c><00:15:04.560><c> for</c><00:15:04.720><c> me,</c><00:15:05.040><c> it</c><00:15:05.160><c> makes</c>
+
+00:15:05.390 --> 00:15:05.400 align:start position:0%
+anything you want, but for me, it makes
+ 
+
+00:15:05.400 --> 00:15:08.550 align:start position:0%
+anything you want, but for me, it makes
+more<00:15:05.600><c> sense</c><00:15:05.920><c> if</c><00:15:06.160><c> this</c><00:15:06.440><c> function</c><00:15:07.120><c> is</c><00:15:07.320><c> meant</c><00:15:08.400><c> to</c>
+
+00:15:08.550 --> 00:15:08.560 align:start position:0%
+more sense if this function is meant to
+ 
+
+00:15:08.560 --> 00:15:12.670 align:start position:0%
+more sense if this function is meant to
+goes<00:15:09.080><c> into</c><00:15:09.920><c> the</c><00:15:10.440><c> event</c><00:15:10.839><c> listener,</c><00:15:11.480><c> then</c><00:15:11.839><c> yes,</c>
+
+00:15:12.670 --> 00:15:12.680 align:start position:0%
+goes into the event listener, then yes,
+ 
+
+00:15:12.680 --> 00:15:15.630 align:start position:0%
+goes into the event listener, then yes,
+I<00:15:12.800><c> would</c><00:15:13.000><c> name</c><00:15:13.240><c> my</c><00:15:13.480><c> function</c><00:15:14.320><c> click</c><00:15:14.800><c> handler</c>
+
+00:15:15.630 --> 00:15:15.640 align:start position:0%
+I would name my function click handler
+ 
+
+00:15:15.640 --> 00:15:18.870 align:start position:0%
+I would name my function click handler
+because<00:15:16.040><c> it's</c><00:15:16.240><c> going</c><00:15:16.400><c> to</c><00:15:16.520><c> handle</c><00:15:17.280><c> my</c><00:15:17.839><c> click.</c>
+
+00:15:18.870 --> 00:15:18.880 align:start position:0%
+because it's going to handle my click.
+ 
+
+00:15:18.880 --> 00:15:21.950 align:start position:0%
+because it's going to handle my click.
+Mhm.
+
+00:15:21.950 --> 00:15:21.960 align:start position:0%
+ 
+ 
+
+00:15:21.960 --> 00:15:24.390 align:start position:0%
+ 
+Okay?<00:15:22.760><c> And</c><00:15:22.960><c> once</c><00:15:23.160><c> you</c><00:15:23.320><c> have</c><00:15:23.520><c> this,</c><00:15:24.000><c> please</c>
+
+00:15:24.390 --> 00:15:24.400 align:start position:0%
+Okay? And once you have this, please
+ 
+
+00:15:24.400 --> 00:15:26.270 align:start position:0%
+Okay? And once you have this, please
+save<00:15:24.720><c> this.</c><00:15:25.520><c> If</c><00:15:25.600><c> you</c><00:15:25.680><c> don't</c><00:15:25.840><c> save</c><00:15:26.080><c> this,</c>
+
+00:15:26.270 --> 00:15:26.280 align:start position:0%
+save this. If you don't save this,
+ 
+
+00:15:26.280 --> 00:15:28.070 align:start position:0%
+save this. If you don't save this,
+nothing's<00:15:26.600><c> going</c><00:15:26.720><c> to</c><00:15:26.800><c> happen.</c><00:15:27.560><c> Okay,</c><00:15:27.800><c> save</c>
+
+00:15:28.070 --> 00:15:28.080 align:start position:0%
+nothing's going to happen. Okay, save
+ 
+
+00:15:28.080 --> 00:15:31.430 align:start position:0%
+nothing's going to happen. Okay, save
+this.<00:15:28.880><c> And</c><00:15:29.040><c> now</c><00:15:29.400><c> go</c><00:15:29.600><c> back</c><00:15:30.040><c> to</c><00:15:30.200><c> your</c><00:15:30.680><c> website</c>
+
+00:15:31.430 --> 00:15:31.440 align:start position:0%
+this. And now go back to your website
+ 
+
+00:15:31.440 --> 00:15:33.590 align:start position:0%
+this. And now go back to your website
+and<00:15:31.640><c> click</c><00:15:32.040><c> it.</c><00:15:32.840><c> And</c><00:15:33.000><c> you</c><00:15:33.080><c> should</c><00:15:33.280><c> see</c><00:15:33.440><c> the</c>
+
+00:15:33.590 --> 00:15:33.600 align:start position:0%
+and click it. And you should see the
+ 
+
+00:15:33.600 --> 00:15:36.750 align:start position:0%
+and click it. And you should see the
+dialog<00:15:34.040><c> box</c><00:15:34.680><c> popping</c><00:15:35.000><c> up.</c>
+
+00:15:36.750 --> 00:15:36.760 align:start position:0%
+dialog box popping up.
+ 
+
+00:15:36.760 --> 00:15:38.230 align:start position:0%
+dialog box popping up.
+Let<00:15:36.840><c> me</c><00:15:36.920><c> show</c><00:15:37.120><c> you.</c>
+
+00:15:38.230 --> 00:15:38.240 align:start position:0%
+Let me show you.
+ 
+
+00:15:38.240 --> 00:15:39.630 align:start position:0%
+Let me show you.
+I<00:15:38.360><c> click</c><00:15:38.680><c> it.</c>
+
+00:15:39.630 --> 00:15:39.640 align:start position:0%
+I click it.
+ 
+
+00:15:39.640 --> 00:15:41.470 align:start position:0%
+I click it.
+And<00:15:39.840><c> right</c><00:15:40.000><c> away,</c><00:15:40.400><c> it</c><00:15:40.440><c> comes</c><00:15:40.680><c> up.</c>
+
+00:15:41.470 --> 00:15:41.480 align:start position:0%
+And right away, it comes up.
+ 
+
+00:15:41.480 --> 00:15:42.990 align:start position:0%
+And right away, it comes up.
+Okay?
+
+00:15:42.990 --> 00:15:43.000 align:start position:0%
+Okay?
+ 
+
+00:15:43.000 --> 00:15:45.310 align:start position:0%
+Okay?
+And<00:15:43.280><c> that</c><00:15:43.520><c> would</c><00:15:43.680><c> be</c><00:15:43.800><c> the</c><00:15:43.960><c> thing</c><00:15:44.280><c> that</c>
+
+00:15:45.310 --> 00:15:45.320 align:start position:0%
+And that would be the thing that
+ 
+
+00:15:45.320 --> 00:15:47.550 align:start position:0%
+And that would be the thing that
+much<00:15:45.720><c> closer</c><00:15:46.400><c> to</c><00:15:46.520><c> what</c><00:15:46.720><c> you</c><00:15:46.840><c> would</c><00:15:47.000><c> do</c><00:15:47.320><c> in</c><00:15:47.440><c> the</c>
+
+00:15:47.550 --> 00:15:47.560 align:start position:0%
+much closer to what you would do in the
+ 
+
+00:15:47.560 --> 00:15:49.990 align:start position:0%
+much closer to what you would do in the
+web<00:15:47.800><c> application,</c><00:15:48.520><c> right?</c><00:15:48.880><c> When</c><00:15:49.040><c> you</c><00:15:49.120><c> click</c>
+
+00:15:49.990 --> 00:15:50.000 align:start position:0%
+web application, right? When you click
+ 
+
+00:15:50.000 --> 00:15:51.430 align:start position:0%
+web application, right? When you click
+something<00:15:50.360><c> happened.</c>
+
+00:15:51.430 --> 00:15:51.440 align:start position:0%
+something happened.
+ 
+
+00:15:51.440 --> 00:15:55.030 align:start position:0%
+something happened.
+And<00:15:51.640><c> that's</c><00:15:52.120><c> the</c><00:15:52.960><c> the</c><00:15:53.120><c> algorithm</c><00:15:53.800><c> or</c><00:15:53.920><c> the</c><00:15:54.840><c> the</c>
+
+00:15:55.030 --> 00:15:55.040 align:start position:0%
+And that's the the algorithm or the the
+ 
+
+00:15:55.040 --> 00:15:56.670 align:start position:0%
+And that's the the algorithm or the the
+way<00:15:55.440><c> to</c><00:15:55.600><c> do</c><00:15:55.800><c> it.</c>
+
+00:15:56.670 --> 00:15:56.680 align:start position:0%
+way to do it.
+ 
+
+00:15:56.680 --> 00:15:59.230 align:start position:0%
+way to do it.
+Okay?
+
+00:15:59.230 --> 00:15:59.240 align:start position:0%
+ 
+ 
+
+00:15:59.240 --> 00:16:01.750 align:start position:0%
+ 
+So,<00:15:59.880><c> it</c><00:16:00.040><c> takes</c><00:16:00.320><c> some</c><00:16:00.520><c> time</c><00:16:00.840><c> to</c><00:16:01.080><c> wrap</c><00:16:01.320><c> your</c><00:16:01.480><c> head</c>
+
+00:16:01.750 --> 00:16:01.760 align:start position:0%
+So, it takes some time to wrap your head
+ 
+
+00:16:01.760 --> 00:16:04.670 align:start position:0%
+So, it takes some time to wrap your head
+around<00:16:02.120><c> this</c><00:16:02.280><c> kind</c><00:16:02.560><c> of</c><00:16:02.880><c> construction.</c><00:16:04.240><c> But</c>
+
+00:16:04.670 --> 00:16:04.680 align:start position:0%
+around this kind of construction. But
+ 
+
+00:16:04.680 --> 00:16:07.230 align:start position:0%
+around this kind of construction. But
+it's<00:16:05.080><c> super</c><00:16:05.440><c> powerful</c><00:16:06.160><c> because</c>
+
+00:16:07.230 --> 00:16:07.240 align:start position:0%
+it's super powerful because
+ 
+
+00:16:07.240 --> 00:16:09.390 align:start position:0%
+it's super powerful because
+it<00:16:07.400><c> powers</c><00:16:08.040><c> the</c><00:16:08.160><c> web</c><00:16:08.440><c> application</c><00:16:09.160><c> that</c><00:16:09.280><c> we</c>
+
+00:16:09.390 --> 00:16:09.400 align:start position:0%
+it powers the web application that we
+ 
+
+00:16:09.400 --> 00:16:12.790 align:start position:0%
+it powers the web application that we
+use<00:16:09.640><c> nowadays</c><00:16:10.800><c> using</c><00:16:11.160><c> this</c><00:16:11.400><c> type</c><00:16:11.680><c> of</c>
+
+00:16:12.790 --> 00:16:12.800 align:start position:0%
+use nowadays using this type of
+ 
+
+00:16:12.800 --> 00:16:17.750 align:start position:0%
+use nowadays using this type of
+construction<00:16:13.440><c> though.</c>
+
+00:16:17.750 --> 00:16:17.760 align:start position:0%
+ 
+ 
+
+00:16:17.760 --> 00:16:18.750 align:start position:0%
+ 
+Okay?
+
+00:16:18.750 --> 00:16:18.760 align:start position:0%
+Okay?
+ 
+
+00:16:18.760 --> 00:16:21.790 align:start position:0%
+Okay?
+So,<00:16:19.440><c> a</c><00:16:19.520><c> good</c><00:16:19.840><c> exercise</c><00:16:20.400><c> for</c><00:16:20.520><c> this</c><00:16:21.080><c> is</c><00:16:21.280><c> to</c><00:16:21.440><c> start</c>
+
+00:16:21.790 --> 00:16:21.800 align:start position:0%
+So, a good exercise for this is to start
+ 
+
+00:16:21.800 --> 00:16:23.830 align:start position:0%
+So, a good exercise for this is to start
+changing.
+
+00:16:23.830 --> 00:16:23.840 align:start position:0%
+changing.
+ 
+
+00:16:23.840 --> 00:16:26.030 align:start position:0%
+changing.
+Okay,<00:16:24.120><c> it</c><00:16:24.240><c> would</c><00:16:24.320><c> be</c><00:16:24.440><c> the</c><00:16:24.560><c> best</c><00:16:25.200><c> you</c><00:16:25.400><c> if</c><00:16:25.520><c> you</c>
+
+00:16:26.030 --> 00:16:26.040 align:start position:0%
+Okay, it would be the best you if you
+ 
+
+00:16:26.040 --> 00:16:27.470 align:start position:0%
+Okay, it would be the best you if you
+you<00:16:26.160><c> can</c><00:16:26.360><c> change</c><00:16:26.760><c> and</c><00:16:26.960><c> something</c><00:16:27.240><c> else</c>
+
+00:16:27.470 --> 00:16:27.480 align:start position:0%
+you can change and something else
+ 
+
+00:16:27.480 --> 00:16:29.390 align:start position:0%
+you can change and something else
+happening.<00:16:27.960><c> For</c><00:16:28.080><c> example,</c>
+
+00:16:29.390 --> 00:16:29.400 align:start position:0%
+happening. For example,
+ 
+
+00:16:29.400 --> 00:16:33.750 align:start position:0%
+happening. For example,
+what<00:16:29.720><c> if</c><00:16:30.000><c> I</c><00:16:30.240><c> create</c><00:16:30.560><c> another</c><00:16:30.839><c> function?</c>
+
+00:16:33.750 --> 00:16:33.760 align:start position:0%
+ 
+ 
+
+00:16:33.760 --> 00:16:35.550 align:start position:0%
+ 
+Right?<00:16:34.200><c> I</c><00:16:34.320><c> can</c><00:16:34.560><c> have</c><00:16:34.760><c> another</c><00:16:35.000><c> functions</c><00:16:35.440><c> in</c>
+
+00:16:35.550 --> 00:16:35.560 align:start position:0%
+Right? I can have another functions in
+ 
+
+00:16:35.560 --> 00:16:36.510 align:start position:0%
+Right? I can have another functions in
+here.
+
+00:16:36.510 --> 00:16:36.520 align:start position:0%
+here.
+ 
+
+00:16:36.520 --> 00:16:42.670 align:start position:0%
+here.
+And<00:16:36.800><c> I</c><00:16:36.839><c> can</c><00:16:37.040><c> say</c><00:16:38.240><c> double.</c>
+
+00:16:42.670 --> 00:16:42.680 align:start position:0%
+ 
+ 
+
+00:16:42.680 --> 00:16:44.790 align:start position:0%
+ 
+Double<00:16:42.960><c> click</c><00:16:43.440><c> handler.</c>
+
+00:16:44.790 --> 00:16:44.800 align:start position:0%
+Double click handler.
+ 
+
+00:16:44.800 --> 00:16:46.790 align:start position:0%
+Double click handler.
+Okay?
+
+00:16:46.790 --> 00:16:46.800 align:start position:0%
+Okay?
+ 
+
+00:16:46.800 --> 00:16:48.590 align:start position:0%
+Okay?
+And<00:16:46.960><c> as</c><00:16:47.040><c> you</c><00:16:47.120><c> can</c><00:16:47.280><c> imagine</c><00:16:47.720><c> that</c><00:16:48.360><c> you</c><00:16:48.440><c> know,</c>
+
+00:16:48.590 --> 00:16:48.600 align:start position:0%
+And as you can imagine that you know,
+ 
+
+00:16:48.600 --> 00:16:50.190 align:start position:0%
+And as you can imagine that you know,
+you<00:16:48.760><c> can</c><00:16:48.880><c> double</c><00:16:49.120><c> click</c><00:16:49.360><c> too,</c><00:16:49.800><c> right?</c><00:16:50.040><c> It's</c>
+
+00:16:50.190 --> 00:16:50.200 align:start position:0%
+you can double click too, right? It's
+ 
+
+00:16:50.200 --> 00:16:51.910 align:start position:0%
+you can double click too, right? It's
+something<00:16:50.560><c> that</c><00:16:50.720><c> the</c><00:16:50.839><c> browser</c><00:16:51.240><c> can</c><00:16:51.480><c> detect,</c>
+
+00:16:51.910 --> 00:16:51.920 align:start position:0%
+something that the browser can detect,
+ 
+
+00:16:51.920 --> 00:16:54.430 align:start position:0%
+something that the browser can detect,
+right?<00:16:52.800><c> So,</c><00:16:53.040><c> I'm</c><00:16:53.120><c> going</c><00:16:53.240><c> to</c><00:16:53.320><c> say</c>
+
+00:16:54.430 --> 00:16:54.440 align:start position:0%
+right? So, I'm going to say
+ 
+
+00:16:54.440 --> 00:16:55.790 align:start position:0%
+right? So, I'm going to say
+okay.
+
+00:16:55.790 --> 00:16:55.800 align:start position:0%
+okay.
+ 
+
+00:16:55.800 --> 00:16:58.030 align:start position:0%
+okay.
+Let's<00:16:56.120><c> do</c>
+
+00:16:58.030 --> 00:16:58.040 align:start position:0%
+Let's do
+ 
+
+00:16:58.040 --> 00:17:00.950 align:start position:0%
+Let's do
+add<00:16:58.680><c> event</c><00:16:59.440><c> listener.</c>
+
+00:17:00.950 --> 00:17:00.960 align:start position:0%
+add event listener.
+ 
+
+00:17:00.960 --> 00:17:02.870 align:start position:0%
+add event listener.
+Add<00:17:01.240><c> one</c><00:17:01.400><c> more</c><00:17:01.560><c> thing.</c>
+
+00:17:02.870 --> 00:17:02.880 align:start position:0%
+Add one more thing.
+ 
+
+00:17:02.880 --> 00:17:07.270 align:start position:0%
+Add one more thing.
+But<00:17:03.040><c> this</c><00:17:03.280><c> one</c><00:17:03.520><c> is</c><00:17:03.640><c> going</c><00:17:03.760><c> to</c><00:17:03.839><c> be</c><00:17:04.439><c> DBL</c><00:17:05.720><c> click.</c>
+
+00:17:07.270 --> 00:17:07.280 align:start position:0%
+But this one is going to be DBL click.
+ 
+
+00:17:07.280 --> 00:17:09.030 align:start position:0%
+But this one is going to be DBL click.
+Double<00:17:07.560><c> click,</c><00:17:08.079><c> okay?</c>
+
+00:17:09.030 --> 00:17:09.040 align:start position:0%
+Double click, okay?
+ 
+
+00:17:09.040 --> 00:17:10.510 align:start position:0%
+Double click, okay?
+And<00:17:09.480><c> what's</c><00:17:09.720><c> going</c><00:17:09.839><c> to</c><00:17:09.920><c> be</c><00:17:10.160><c> what's</c><00:17:10.319><c> going</c><00:17:10.439><c> to</c>
+
+00:17:10.510 --> 00:17:10.520 align:start position:0%
+And what's going to be what's going to
+ 
+
+00:17:10.520 --> 00:17:12.270 align:start position:0%
+And what's going to be what's going to
+happen<00:17:10.800><c> when</c><00:17:10.920><c> you</c><00:17:11.000><c> double</c><00:17:11.199><c> click?</c><00:17:11.880><c> We</c><00:17:12.079><c> going</c>
+
+00:17:12.270 --> 00:17:12.280 align:start position:0%
+happen when you double click? We going
+ 
+
+00:17:12.280 --> 00:17:13.790 align:start position:0%
+happen when you double click? We going
+to<00:17:12.400><c> attach</c>
+
+00:17:13.790 --> 00:17:13.800 align:start position:0%
+to attach
+ 
+
+00:17:13.800 --> 00:17:16.630 align:start position:0%
+to attach
+the<00:17:14.560><c> double</c><00:17:14.880><c> click</c><00:17:15.160><c> handler.</c>
+
+00:17:16.630 --> 00:17:16.640 align:start position:0%
+the double click handler.
+ 
+
+00:17:16.640 --> 00:17:18.550 align:start position:0%
+the double click handler.
+Because<00:17:17.120><c> it's</c><00:17:17.360><c> the</c>
+
+00:17:18.550 --> 00:17:18.560 align:start position:0%
+Because it's the
+ 
+
+00:17:18.560 --> 00:17:21.270 align:start position:0%
+Because it's the
+double<00:17:18.800><c> click</c><00:17:19.280><c> handler</c><00:17:19.920><c> of</c><00:17:20.079><c> that</c><00:17:20.360><c> event,</c>
+
+00:17:21.270 --> 00:17:21.280 align:start position:0%
+double click handler of that event,
+ 
+
+00:17:21.280 --> 00:17:22.550 align:start position:0%
+double click handler of that event,
+okay?
+
+00:17:22.550 --> 00:17:22.560 align:start position:0%
+okay?
+ 
+
+00:17:22.560 --> 00:17:24.670 align:start position:0%
+okay?
+So,<00:17:22.720><c> right</c><00:17:22.920><c> now</c><00:17:23.120><c> if</c><00:17:23.319><c> I</c><00:17:23.360><c> do</c><00:17:23.520><c> this,</c><00:17:23.959><c> my</c><00:17:24.160><c> button's</c>
+
+00:17:24.670 --> 00:17:24.680 align:start position:0%
+So, right now if I do this, my button's
+ 
+
+00:17:24.680 --> 00:17:26.470 align:start position:0%
+So, right now if I do this, my button's
+going<00:17:24.800><c> to</c><00:17:24.880><c> do</c><00:17:25.000><c> two</c><00:17:25.160><c> things.</c><00:17:25.800><c> If</c><00:17:25.920><c> you</c><00:17:26.040><c> click</c><00:17:26.319><c> on</c>
+
+00:17:26.470 --> 00:17:26.480 align:start position:0%
+going to do two things. If you click on
+ 
+
+00:17:26.480 --> 00:17:29.110 align:start position:0%
+going to do two things. If you click on
+it,<00:17:27.240><c> it's</c><00:17:27.439><c> going</c><00:17:27.600><c> to</c><00:17:27.720><c> fire</c><00:17:28.079><c> it</c><00:17:28.199><c> up</c>
+
+00:17:29.110 --> 00:17:29.120 align:start position:0%
+it, it's going to fire it up
+ 
+
+00:17:29.120 --> 00:17:30.710 align:start position:0%
+it, it's going to fire it up
+the<00:17:29.200><c> first</c><00:17:29.520><c> function.</c>
+
+00:17:30.710 --> 00:17:30.720 align:start position:0%
+the first function.
+ 
+
+00:17:30.720 --> 00:17:32.630 align:start position:0%
+the first function.
+But<00:17:30.840><c> if</c><00:17:30.960><c> you</c><00:17:31.080><c> double</c><00:17:31.360><c> click</c><00:17:31.640><c> on</c><00:17:31.760><c> the</c><00:17:31.880><c> button,</c>
+
+00:17:32.630 --> 00:17:32.640 align:start position:0%
+But if you double click on the button,
+ 
+
+00:17:32.640 --> 00:17:34.310 align:start position:0%
+But if you double click on the button,
+it's<00:17:32.840><c> going</c><00:17:32.960><c> to</c><00:17:33.040><c> fire</c><00:17:33.440><c> up</c><00:17:33.880><c> the</c><00:17:33.960><c> second</c>
+
+00:17:34.310 --> 00:17:34.320 align:start position:0%
+it's going to fire up the second
+ 
+
+00:17:34.320 --> 00:17:35.510 align:start position:0%
+it's going to fire up the second
+function.
+
+00:17:35.510 --> 00:17:35.520 align:start position:0%
+function.
+ 
+
+00:17:35.520 --> 00:17:39.150 align:start position:0%
+function.
+Try<00:17:35.680><c> that.</c>
+
+00:17:39.150 --> 00:17:39.160 align:start position:0%
+ 
+ 
+
+00:17:39.160 --> 00:17:41.070 align:start position:0%
+ 
+Okay,<00:17:39.360><c> don't</c><00:17:39.560><c> forget</c><00:17:39.840><c> to</c><00:17:39.960><c> save,</c><00:17:40.240><c> too.</c><00:17:40.640><c> Okay,</c>
+
+00:17:41.070 --> 00:17:41.080 align:start position:0%
+Okay, don't forget to save, too. Okay,
+ 
+
+00:17:41.080 --> 00:17:43.070 align:start position:0%
+Okay, don't forget to save, too. Okay,
+saved<00:17:41.400><c> it.</c>
+
+00:17:43.070 --> 00:17:43.080 align:start position:0%
+saved it.
+ 
+
+00:17:43.080 --> 00:17:44.550 align:start position:0%
+saved it.
+Okay,<00:17:43.240><c> let</c><00:17:43.360><c> me</c><00:17:43.440><c> let</c><00:17:43.560><c> me</c><00:17:43.640><c> show</c><00:17:43.880><c> you</c><00:17:44.080><c> if</c><00:17:44.200><c> it</c><00:17:44.320><c> works</c>
+
+00:17:44.550 --> 00:17:44.560 align:start position:0%
+Okay, let me let me show you if it works
+ 
+
+00:17:44.560 --> 00:17:46.070 align:start position:0%
+Okay, let me let me show you if it works
+or<00:17:44.640><c> not.</c><00:17:44.960><c> Okay,</c><00:17:45.280><c> if</c><00:17:45.400><c> it</c><00:17:45.520><c> doesn't</c><00:17:45.760><c> work</c><00:17:45.920><c> then</c>
+
+00:17:46.070 --> 00:17:46.080 align:start position:0%
+or not. Okay, if it doesn't work then
+ 
+
+00:17:46.080 --> 00:17:49.030 align:start position:0%
+or not. Okay, if it doesn't work then
+I'll<00:17:46.200><c> have</c><00:17:46.320><c> to</c><00:17:46.640><c> debug</c><00:17:47.000><c> it.</c><00:17:47.800><c> Okay,</c><00:17:47.920><c> but</c><00:17:48.520><c> click</c>
+
+00:17:49.030 --> 00:17:49.040 align:start position:0%
+I'll have to debug it. Okay, but click
+ 
+
+00:17:49.040 --> 00:17:51.230 align:start position:0%
+I'll have to debug it. Okay, but click
+first<00:17:49.320><c> click</c><00:17:49.920><c> and</c><00:17:50.040><c> say</c><00:17:50.200><c> you</c><00:17:50.360><c> click</c><00:17:50.600><c> a</c><00:17:50.680><c> button,</c>
+
+00:17:51.230 --> 00:17:51.240 align:start position:0%
+first click and say you click a button,
+ 
+
+00:17:51.240 --> 00:17:53.110 align:start position:0%
+first click and say you click a button,
+okay?<00:17:51.560><c> But</c><00:17:51.760><c> if</c><00:17:52.000><c> I</c>
+
+00:17:53.110 --> 00:17:53.120 align:start position:0%
+okay? But if I
+ 
+
+00:17:53.120 --> 00:17:55.510 align:start position:0%
+okay? But if I
+double<00:17:53.320><c> click,</c><00:17:53.880><c> then</c><00:17:54.440><c> wait,</c><00:17:55.040><c> I</c><00:17:55.120><c> just</c><00:17:55.280><c> said</c><00:17:55.440><c> the</c>
+
+00:17:55.510 --> 00:17:55.520 align:start position:0%
+double click, then wait, I just said the
+ 
+
+00:17:55.520 --> 00:17:57.190 align:start position:0%
+double click, then wait, I just said the
+same<00:17:55.720><c> thing,</c><00:17:55.880><c> right?</c><00:17:56.200><c> So,</c><00:17:56.640><c> let</c><00:17:56.760><c> me</c><00:17:56.880><c> just</c><00:17:57.080><c> go</c>
+
+00:17:57.190 --> 00:17:57.200 align:start position:0%
+same thing, right? So, let me just go
+ 
+
+00:17:57.200 --> 00:18:00.670 align:start position:0%
+same thing, right? So, let me just go
+change<00:17:57.520><c> it.</c><00:17:57.960><c> You</c><00:17:58.400><c> you</c><00:17:59.320><c> double</c>
+
+00:18:00.670 --> 00:18:00.680 align:start position:0%
+change it. You you double
+ 
+
+00:18:00.680 --> 00:18:03.190 align:start position:0%
+change it. You you double
+Okay,<00:18:00.960><c> double</c><00:18:02.000><c> click</c><00:18:02.280><c> a</c><00:18:02.360><c> button.</c><00:18:02.880><c> So,</c><00:18:03.040><c> it's</c>
+
+00:18:03.190 --> 00:18:03.200 align:start position:0%
+Okay, double click a button. So, it's
+ 
+
+00:18:03.200 --> 00:18:04.790 align:start position:0%
+Okay, double click a button. So, it's
+the<00:18:03.280><c> same</c><00:18:03.680><c> text,</c><00:18:04.040><c> that's</c><00:18:04.200><c> why</c><00:18:04.360><c> it</c><00:18:04.440><c> doesn't</c>
+
+00:18:04.790 --> 00:18:04.800 align:start position:0%
+the same text, that's why it doesn't
+ 
+
+00:18:04.800 --> 00:18:06.830 align:start position:0%
+the same text, that's why it doesn't
+make<00:18:05.000><c> any</c><00:18:05.120><c> difference.</c><00:18:05.960><c> See?</c><00:18:06.400><c> Wait,</c><00:18:06.680><c> you</c>
+
+00:18:06.830 --> 00:18:06.840 align:start position:0%
+make any difference. See? Wait, you
+ 
+
+00:18:06.840 --> 00:18:08.830 align:start position:0%
+make any difference. See? Wait, you
+click<00:18:07.360><c> you</c>
+
+00:18:08.830 --> 00:18:08.840 align:start position:0%
+click you
+ 
+
+00:18:08.840 --> 00:18:10.870 align:start position:0%
+click you
+Oh,<00:18:09.240><c> okay.</c><00:18:09.480><c> So,</c><00:18:09.600><c> the</c><00:18:09.800><c> click</c><00:18:10.120><c> come</c><00:18:10.360><c> first,</c><00:18:10.800><c> so</c>
+
+00:18:10.870 --> 00:18:10.880 align:start position:0%
+Oh, okay. So, the click come first, so
+ 
+
+00:18:10.880 --> 00:18:12.230 align:start position:0%
+Oh, okay. So, the click come first, so
+that's<00:18:11.160><c> why,</c><00:18:11.360><c> okay.</c>
+
+00:18:12.230 --> 00:18:12.240 align:start position:0%
+that's why, okay.
+ 
+
+00:18:12.240 --> 00:18:14.230 align:start position:0%
+that's why, okay.
+Uh<00:18:12.320><c> never</c><00:18:12.600><c> mind</c><00:18:12.880><c> because</c><00:18:13.480><c> if</c><00:18:13.640><c> it's</c><00:18:13.760><c> this</c><00:18:14.000><c> way</c>
+
+00:18:14.230 --> 00:18:14.240 align:start position:0%
+Uh never mind because if it's this way
+ 
+
+00:18:14.240 --> 00:18:15.270 align:start position:0%
+Uh never mind because if it's this way
+then
+
+00:18:15.270 --> 00:18:15.280 align:start position:0%
+then
+ 
+
+00:18:15.280 --> 00:18:18.190 align:start position:0%
+then
+uh<00:18:15.520><c> let</c><00:18:15.680><c> me</c><00:18:15.960><c> change</c><00:18:16.320><c> it.</c>
+
+00:18:18.190 --> 00:18:18.200 align:start position:0%
+uh let me change it.
+ 
+
+00:18:18.200 --> 00:18:20.230 align:start position:0%
+uh let me change it.
+Yeah,<00:18:18.440><c> so</c>
+
+00:18:20.230 --> 00:18:20.240 align:start position:0%
+Yeah, so
+ 
+
+00:18:20.240 --> 00:18:21.830 align:start position:0%
+Yeah, so
+Okay,<00:18:20.400><c> so</c><00:18:20.520><c> this</c><00:18:20.720><c> one</c><00:18:20.840><c> is</c><00:18:20.960><c> not</c><00:18:21.160><c> a</c><00:18:21.280><c> good</c><00:18:21.560><c> event</c>
+
+00:18:21.830 --> 00:18:21.840 align:start position:0%
+Okay, so this one is not a good event
+ 
+
+00:18:21.840 --> 00:18:24.110 align:start position:0%
+Okay, so this one is not a good event
+listener<00:18:22.160><c> because</c><00:18:22.560><c> it's</c><00:18:22.720><c> going</c><00:18:22.920><c> to</c><00:18:23.560><c> interfere</c>
+
+00:18:24.110 --> 00:18:24.120 align:start position:0%
+listener because it's going to interfere
+ 
+
+00:18:24.120 --> 00:18:26.670 align:start position:0%
+listener because it's going to interfere
+with<00:18:24.320><c> one</c><00:18:24.480><c> another</c><00:18:24.920><c> because</c><00:18:25.800><c> once</c><00:18:26.120><c> you</c><00:18:26.280><c> start</c>
+
+00:18:26.670 --> 00:18:26.680 align:start position:0%
+with one another because once you start
+ 
+
+00:18:26.680 --> 00:18:29.590 align:start position:0%
+with one another because once you start
+clicking<00:18:27.120><c> on</c><00:18:27.320><c> it,</c><00:18:27.680><c> then</c><00:18:28.360><c> it's</c><00:18:28.880><c> activate</c><00:18:29.400><c> that</c>
+
+00:18:29.590 --> 00:18:29.600 align:start position:0%
+clicking on it, then it's activate that
+ 
+
+00:18:29.600 --> 00:18:32.230 align:start position:0%
+clicking on it, then it's activate that
+click<00:18:29.840><c> right</c><00:18:30.080><c> away.</c><00:18:30.760><c> So,</c><00:18:30.960><c> it</c><00:18:31.160><c> never</c><00:18:31.760><c> activate</c>
+
+00:18:32.230 --> 00:18:32.240 align:start position:0%
+click right away. So, it never activate
+ 
+
+00:18:32.240 --> 00:18:34.030 align:start position:0%
+click right away. So, it never activate
+the<00:18:32.360><c> double</c><00:18:32.600><c> click.</c><00:18:32.920><c> So,</c><00:18:33.160><c> let</c><00:18:33.360><c> me</c><00:18:33.480><c> do</c><00:18:33.720><c> another</c>
+
+00:18:34.030 --> 00:18:34.040 align:start position:0%
+the double click. So, let me do another
+ 
+
+00:18:34.040 --> 00:18:35.990 align:start position:0%
+the double click. So, let me do another
+one,<00:18:34.560><c> small</c><00:18:34.800><c> fun.</c>
+
+00:18:35.990 --> 00:18:36.000 align:start position:0%
+one, small fun.
+ 
+
+00:18:36.000 --> 00:18:37.830 align:start position:0%
+one, small fun.
+This<00:18:36.200><c> one</c><00:18:36.480><c> is</c><00:18:36.600><c> going</c><00:18:36.760><c> to</c><00:18:36.840><c> be</c>
+
+00:18:37.830 --> 00:18:37.840 align:start position:0%
+This one is going to be
+ 
+
+00:18:37.840 --> 00:18:40.190 align:start position:0%
+This one is going to be
+uh<00:18:38.080><c> mouse</c>
+
+00:18:40.190 --> 00:18:40.200 align:start position:0%
+uh mouse
+ 
+
+00:18:40.200 --> 00:18:41.510 align:start position:0%
+uh mouse
+enter.
+
+00:18:41.510 --> 00:18:41.520 align:start position:0%
+enter.
+ 
+
+00:18:41.520 --> 00:18:43.430 align:start position:0%
+enter.
+Think.
+
+00:18:43.430 --> 00:18:43.440 align:start position:0%
+Think.
+ 
+
+00:18:43.440 --> 00:18:44.750 align:start position:0%
+Think.
+Let<00:18:43.520><c> me</c><00:18:43.640><c> let</c><00:18:43.760><c> me</c><00:18:43.880><c> check</c><00:18:44.120><c> if</c><00:18:44.240><c> that's</c><00:18:44.480><c> one's</c>
+
+00:18:44.750 --> 00:18:44.760 align:start position:0%
+Let me let me check if that's one's
+ 
+
+00:18:44.760 --> 00:18:46.750 align:start position:0%
+Let me let me check if that's one's
+okay.
+
+00:18:46.750 --> 00:18:46.760 align:start position:0%
+okay.
+ 
+
+00:18:46.760 --> 00:18:49.510 align:start position:0%
+okay.
+Mouse<00:18:47.000><c> enter.</c><00:18:47.520><c> Yeah,</c><00:18:47.880><c> mouse</c><00:18:48.120><c> enter,</c><00:18:48.520><c> okay.</c>
+
+00:18:49.510 --> 00:18:49.520 align:start position:0%
+Mouse enter. Yeah, mouse enter, okay.
+ 
+
+00:18:49.520 --> 00:18:51.070 align:start position:0%
+Mouse enter. Yeah, mouse enter, okay.
+Uh<00:18:49.760><c> and</c><00:18:49.880><c> then</c><00:18:50.000><c> maybe</c><00:18:50.240><c> I</c><00:18:50.280><c> should</c><00:18:50.520><c> change</c><00:18:50.800><c> to</c><00:18:50.920><c> be</c>
+
+00:18:51.070 --> 00:18:51.080 align:start position:0%
+Uh and then maybe I should change to be
+ 
+
+00:18:51.080 --> 00:18:53.110 align:start position:0%
+Uh and then maybe I should change to be
+like<00:18:51.720><c> uh</c><00:18:52.200><c> maybe</c><00:18:52.360><c> now</c><00:18:52.480><c> I</c><00:18:52.560><c> just</c><00:18:52.720><c> double</c><00:18:52.920><c> click</c>
+
+00:18:53.110 --> 00:18:53.120 align:start position:0%
+like uh maybe now I just double click
+ 
+
+00:18:53.120 --> 00:18:55.190 align:start position:0%
+like uh maybe now I just double click
+handler<00:18:53.600><c> first,</c><00:18:53.960><c> okay.</c>
+
+00:18:55.190 --> 00:18:55.200 align:start position:0%
+handler first, okay.
+ 
+
+00:18:55.200 --> 00:18:56.030 align:start position:0%
+handler first, okay.
+Okay.
+
+00:18:56.030 --> 00:18:56.040 align:start position:0%
+Okay.
+ 
+
+00:18:56.040 --> 00:18:59.110 align:start position:0%
+Okay.
+So,<00:18:56.200><c> right</c><00:18:56.400><c> now</c><00:18:56.840><c> if</c><00:18:57.080><c> I</c><00:18:57.320><c> move</c><00:18:57.600><c> my</c><00:18:57.800><c> mouse</c><00:18:58.200><c> in</c><00:18:58.320><c> it,</c>
+
+00:18:59.110 --> 00:18:59.120 align:start position:0%
+So, right now if I move my mouse in it,
+ 
+
+00:18:59.120 --> 00:19:01.910 align:start position:0%
+So, right now if I move my mouse in it,
+then<00:18:59.520><c> it</c><00:18:59.720><c> fire</c><00:19:00.080><c> up</c><00:19:00.520><c> right</c><00:19:00.680><c> away,</c><00:19:01.320><c> okay?</c>
+
+00:19:01.910 --> 00:19:01.920 align:start position:0%
+then it fire up right away, okay?
+ 
+
+00:19:01.920 --> 00:19:04.150 align:start position:0%
+then it fire up right away, okay?
+Without<00:19:02.280><c> clicking,</c><00:19:03.000><c> basically.</c>
+
+00:19:04.150 --> 00:19:04.160 align:start position:0%
+Without clicking, basically.
+ 
+
+00:19:04.160 --> 00:19:04.990 align:start position:0%
+Without clicking, basically.
+Okay.
+
+00:19:04.990 --> 00:19:05.000 align:start position:0%
+Okay.
+ 
+
+00:19:05.000 --> 00:19:08.670 align:start position:0%
+Okay.
+Like<00:19:05.120><c> that.</c>
+
+00:19:08.670 --> 00:19:08.680 align:start position:0%
+ 
+ 
+
+00:19:08.680 --> 00:19:10.270 align:start position:0%
+ 
+Okay,<00:19:08.960><c> but</c><00:19:09.160><c> now</c><00:19:09.360><c> it's</c><00:19:09.480><c> kind</c><00:19:09.640><c> of</c><00:19:09.760><c> weird</c><00:19:09.960><c> because</c>
+
+00:19:10.270 --> 00:19:10.280 align:start position:0%
+Okay, but now it's kind of weird because
+ 
+
+00:19:10.280 --> 00:19:12.150 align:start position:0%
+Okay, but now it's kind of weird because
+now<00:19:10.520><c> I</c><00:19:10.600><c> can</c><00:19:10.720><c> never</c><00:19:10.960><c> click</c><00:19:11.280><c> it.</c><00:19:11.480><c> So,</c><00:19:11.840><c> I</c><00:19:11.920><c> think</c><00:19:12.120><c> I</c>
+
+00:19:12.150 --> 00:19:12.160 align:start position:0%
+now I can never click it. So, I think I
+ 
+
+00:19:12.160 --> 00:19:14.270 align:start position:0%
+now I can never click it. So, I think I
+have<00:19:12.360><c> to</c><00:19:12.440><c> do</c><00:19:12.520><c> something</c><00:19:12.840><c> else.</c><00:19:13.400><c> Okay,</c><00:19:14.040><c> never</c>
+
+00:19:14.270 --> 00:19:14.280 align:start position:0%
+have to do something else. Okay, never
+ 
+
+00:19:14.280 --> 00:19:16.230 align:start position:0%
+have to do something else. Okay, never
+mind.<00:19:14.440><c> But,</c><00:19:15.000><c> you</c><00:19:15.120><c> get</c><00:19:15.440><c> you</c><00:19:15.560><c> get</c><00:19:15.680><c> the</c><00:19:15.880><c> idea</c>
+
+00:19:16.230 --> 00:19:16.240 align:start position:0%
+mind. But, you get you get the idea
+ 
+
+00:19:16.240 --> 00:19:19.950 align:start position:0%
+mind. But, you get you get the idea
+where<00:19:16.960><c> um</c><00:19:17.320><c> I</c><00:19:17.480><c> can</c><00:19:18.040><c> define</c><00:19:19.080><c> more</c><00:19:19.560><c> and</c><00:19:19.720><c> more</c>
+
+00:19:19.950 --> 00:19:19.960 align:start position:0%
+where um I can define more and more
+ 
+
+00:19:19.960 --> 00:19:21.910 align:start position:0%
+where um I can define more and more
+functionality<00:19:20.920><c> in</c><00:19:21.080><c> it,</c>
+
+00:19:21.910 --> 00:19:21.920 align:start position:0%
+functionality in it,
+ 
+
+00:19:21.920 --> 00:19:25.230 align:start position:0%
+functionality in it,
+right?<00:19:22.200><c> And</c><00:19:22.400><c> then</c><00:19:22.720><c> I</c><00:19:22.840><c> can</c><00:19:23.480><c> add</c><00:19:23.800><c> in</c><00:19:24.000><c> some</c><00:19:24.920><c> uh</c>
+
+00:19:25.230 --> 00:19:25.240 align:start position:0%
+right? And then I can add in some uh
+ 
+
+00:19:25.240 --> 00:19:27.670 align:start position:0%
+right? And then I can add in some uh
+function<00:19:26.040><c> to</c><00:19:26.160><c> make</c><00:19:26.360><c> the</c><00:19:26.480><c> behavior</c>
+
+00:19:27.670 --> 00:19:27.680 align:start position:0%
+function to make the behavior
+ 
+
+00:19:27.680 --> 00:19:28.430 align:start position:0%
+function to make the behavior
+uh
+
+00:19:28.430 --> 00:19:28.440 align:start position:0%
+uh
+ 
+
+00:19:28.440 --> 00:19:30.750 align:start position:0%
+uh
+what<00:19:28.520><c> I</c><00:19:28.600><c> want.</c><00:19:28.960><c> Okay.</c><00:19:29.560><c> Maybe</c><00:19:30.320><c> another</c><00:19:30.560><c> thing</c><00:19:30.720><c> I</c>
+
+00:19:30.750 --> 00:19:30.760 align:start position:0%
+what I want. Okay. Maybe another thing I
+ 
+
+00:19:30.760 --> 00:19:33.150 align:start position:0%
+what I want. Okay. Maybe another thing I
+can<00:19:31.000><c> I</c><00:19:31.080><c> can</c><00:19:31.320><c> add</c><00:19:31.560><c> is,</c><00:19:31.920><c> you</c><00:19:32.040><c> know,</c><00:19:32.520><c> instead</c><00:19:32.920><c> of</c>
+
+00:19:33.150 --> 00:19:33.160 align:start position:0%
+can I can add is, you know, instead of
+ 
+
+00:19:33.160 --> 00:19:35.190 align:start position:0%
+can I can add is, you know, instead of
+having<00:19:33.640><c> the</c><00:19:33.960><c> button,</c><00:19:34.400><c> right?</c><00:19:34.600><c> So,</c><00:19:34.680><c> but</c><00:19:35.080><c> the</c>
+
+00:19:35.190 --> 00:19:35.200 align:start position:0%
+having the button, right? So, but the
+ 
+
+00:19:35.200 --> 00:19:37.510 align:start position:0%
+having the button, right? So, but the
+button<00:19:35.560><c> click</c><00:19:35.880><c> makes</c><00:19:36.120><c> sense.</c><00:19:37.040><c> But,</c><00:19:37.200><c> maybe</c>
+
+00:19:37.510 --> 00:19:37.520 align:start position:0%
+button click makes sense. But, maybe
+ 
+
+00:19:37.520 --> 00:19:39.070 align:start position:0%
+button click makes sense. But, maybe
+I'll<00:19:37.680><c> do</c><00:19:38.520><c> uh</c>
+
+00:19:39.070 --> 00:19:39.080 align:start position:0%
+I'll do uh
+ 
+
+00:19:39.080 --> 00:19:41.950 align:start position:0%
+I'll do uh
+hover<00:19:39.960><c> hover</c><00:19:40.880><c> handler.</c>
+
+00:19:41.950 --> 00:19:41.960 align:start position:0%
+hover hover handler.
+ 
+
+00:19:41.960 --> 00:19:43.190 align:start position:0%
+hover hover handler.
+Okay.
+
+00:19:43.190 --> 00:19:43.200 align:start position:0%
+Okay.
+ 
+
+00:19:43.200 --> 00:19:44.950 align:start position:0%
+Okay.
+And<00:19:43.360><c> then</c><00:19:44.240><c> uh</c>
+
+00:19:44.950 --> 00:19:44.960 align:start position:0%
+And then uh
+ 
+
+00:19:44.960 --> 00:19:48.550 align:start position:0%
+And then uh
+you<00:19:45.600><c> hover</c><00:19:46.440><c> on</c><00:19:46.720><c> me.</c><00:19:47.320><c> Okay.</c>
+
+00:19:48.550 --> 00:19:48.560 align:start position:0%
+you hover on me. Okay.
+ 
+
+00:19:48.560 --> 00:19:50.670 align:start position:0%
+you hover on me. Okay.
+But,<00:19:48.640><c> then</c><00:19:48.840><c> this</c><00:19:49.040><c> one</c><00:19:49.440><c> I'm</c><00:19:49.520><c> going</c><00:19:49.640><c> to</c><00:19:49.720><c> say</c><00:19:50.480><c> it's</c>
+
+00:19:50.670 --> 00:19:50.680 align:start position:0%
+But, then this one I'm going to say it's
+ 
+
+00:19:50.680 --> 00:19:52.510 align:start position:0%
+But, then this one I'm going to say it's
+going<00:19:50.800><c> to</c><00:19:50.880><c> be</c><00:19:51.040><c> on</c><00:19:51.320><c> each</c><00:19:51.560><c> one.</c><00:19:52.080><c> Okay,</c><00:19:52.280><c> so</c>
+
+00:19:52.510 --> 00:19:52.520 align:start position:0%
+going to be on each one. Okay, so
+ 
+
+00:19:52.520 --> 00:19:54.710 align:start position:0%
+going to be on each one. Okay, so
+document.query
+
+00:19:54.710 --> 00:19:54.720 align:start position:0%
+document.query
+ 
+
+00:19:54.720 --> 00:19:56.910 align:start position:0%
+document.query
+selector.
+
+00:19:56.910 --> 00:19:56.920 align:start position:0%
+selector.
+ 
+
+00:19:56.920 --> 00:19:58.550 align:start position:0%
+selector.
+And<00:19:57.040><c> then</c><00:19:57.280><c> H1.</c>
+
+00:19:58.550 --> 00:19:58.560 align:start position:0%
+And then H1.
+ 
+
+00:19:58.560 --> 00:20:00.710 align:start position:0%
+And then H1.
+Right?<00:19:58.720><c> Because</c><00:19:59.000><c> we</c><00:19:59.120><c> have</c><00:19:59.360><c> H1</c><00:19:59.760><c> in</c><00:19:59.960><c> our</c><00:20:00.640><c> uh</c>
+
+00:20:00.710 --> 00:20:00.720 align:start position:0%
+Right? Because we have H1 in our uh
+ 
+
+00:20:00.720 --> 00:20:02.910 align:start position:0%
+Right? Because we have H1 in our uh
+website,<00:20:01.240><c> in</c><00:20:01.400><c> our</c><00:20:01.680><c> page,</c><00:20:02.000><c> right?</c>
+
+00:20:02.910 --> 00:20:02.920 align:start position:0%
+website, in our page, right?
+ 
+
+00:20:02.920 --> 00:20:05.110 align:start position:0%
+website, in our page, right?
+And<00:20:03.080><c> then</c><00:20:03.320><c> I'm</c><00:20:03.400><c> going</c><00:20:03.520><c> to</c><00:20:03.600><c> say</c><00:20:03.880><c> H1.</c>
+
+00:20:05.110 --> 00:20:05.120 align:start position:0%
+And then I'm going to say H1.
+ 
+
+00:20:05.120 --> 00:20:08.310 align:start position:0%
+And then I'm going to say H1.
+dot<00:20:06.040><c> addEventListener,</c><00:20:07.200><c> mouseenter,</c><00:20:08.120><c> and</c>
+
+00:20:08.310 --> 00:20:08.320 align:start position:0%
+dot addEventListener, mouseenter, and
+ 
+
+00:20:08.320 --> 00:20:11.630 align:start position:0%
+dot addEventListener, mouseenter, and
+then<00:20:08.520><c> the</c><00:20:09.400><c> hover</c><00:20:10.440><c> handler.</c>
+
+00:20:11.630 --> 00:20:11.640 align:start position:0%
+then the hover handler.
+ 
+
+00:20:11.640 --> 00:20:13.750 align:start position:0%
+then the hover handler.
+Okay.
+
+00:20:13.750 --> 00:20:13.760 align:start position:0%
+Okay.
+ 
+
+00:20:13.760 --> 00:20:14.990 align:start position:0%
+Okay.
+Okay,<00:20:13.920><c> so</c><00:20:14.080><c> I'm</c><00:20:14.160><c> going</c><00:20:14.280><c> to</c>
+
+00:20:14.990 --> 00:20:15.000 align:start position:0%
+Okay, so I'm going to
+ 
+
+00:20:15.000 --> 00:20:15.950 align:start position:0%
+Okay, so I'm going to
+say<00:20:15.080><c> it</c><00:20:15.120><c> again.</c>
+
+00:20:15.950 --> 00:20:15.960 align:start position:0%
+say it again.
+ 
+
+00:20:15.960 --> 00:20:17.070 align:start position:0%
+say it again.
+So,
+
+00:20:17.070 --> 00:20:17.080 align:start position:0%
+So,
+ 
+
+00:20:17.080 --> 00:20:20.470 align:start position:0%
+So,
+so<00:20:17.160><c> now</c><00:20:18.120><c> uh</c><00:20:18.200><c> maybe</c><00:20:18.560><c> it's</c><00:20:18.760><c> a</c><00:20:18.840><c> little</c><00:20:19.120><c> bit</c><00:20:19.320><c> more</c>
+
+00:20:20.470 --> 00:20:20.480 align:start position:0%
+so now uh maybe it's a little bit more
+ 
+
+00:20:20.480 --> 00:20:22.190 align:start position:0%
+so now uh maybe it's a little bit more
+uh<00:20:20.560><c> I</c><00:20:20.680><c> guess</c><00:20:20.880><c> I</c><00:20:20.920><c> I</c><00:20:21.080><c> can</c><00:20:21.200><c> do</c><00:20:21.280><c> it</c><00:20:21.360><c> like</c><00:20:21.520><c> this,</c><00:20:21.680><c> but</c>
+
+00:20:22.190 --> 00:20:22.200 align:start position:0%
+uh I guess I I can do it like this, but
+ 
+
+00:20:22.200 --> 00:20:23.390 align:start position:0%
+uh I guess I I can do it like this, but
+for<00:20:22.360><c> now</c>
+
+00:20:23.390 --> 00:20:23.400 align:start position:0%
+for now
+ 
+
+00:20:23.400 --> 00:20:26.750 align:start position:0%
+for now
+I<00:20:23.560><c> have</c><00:20:23.800><c> two</c><00:20:24.000><c> things.</c><00:20:24.600><c> I</c><00:20:24.880><c> target</c><00:20:25.480><c> my</c><00:20:25.720><c> H1,</c><00:20:26.600><c> and</c>
+
+00:20:26.750 --> 00:20:26.760 align:start position:0%
+I have two things. I target my H1, and
+ 
+
+00:20:26.760 --> 00:20:30.230 align:start position:0%
+I have two things. I target my H1, and
+then<00:20:27.080><c> I</c><00:20:27.400><c> add</c><00:20:27.840><c> the</c><00:20:28.080><c> event</c><00:20:28.600><c> listener</c><00:20:29.080><c> or</c><00:20:29.280><c> handler</c>
+
+00:20:30.230 --> 00:20:30.240 align:start position:0%
+then I add the event listener or handler
+ 
+
+00:20:30.240 --> 00:20:32.790 align:start position:0%
+then I add the event listener or handler
+with<00:20:30.400><c> the</c><00:20:30.520><c> functionality</c><00:20:31.400><c> of</c><00:20:32.000><c> if</c><00:20:32.160><c> you</c><00:20:32.280><c> hover</c>
+
+00:20:32.790 --> 00:20:32.800 align:start position:0%
+with the functionality of if you hover
+ 
+
+00:20:32.800 --> 00:20:34.550 align:start position:0%
+with the functionality of if you hover
+on<00:20:33.000><c> it,</c><00:20:33.240><c> then</c><00:20:33.440><c> it's</c><00:20:33.600><c> going</c><00:20:33.720><c> to</c><00:20:33.880><c> say</c><00:20:34.400><c> you</c>
+
+00:20:34.550 --> 00:20:34.560 align:start position:0%
+on it, then it's going to say you
+ 
+
+00:20:34.560 --> 00:20:36.310 align:start position:0%
+on it, then it's going to say you
+hovered<00:20:34.920><c> on</c><00:20:35.000><c> me.</c><00:20:35.320><c> Okay.</c>
+
+00:20:36.310 --> 00:20:36.320 align:start position:0%
+hovered on me. Okay.
+ 
+
+00:20:36.320 --> 00:20:38.630 align:start position:0%
+hovered on me. Okay.
+So,<00:20:36.440><c> let's</c><00:20:36.680><c> check</c><00:20:36.880><c> this</c><00:20:37.040><c> one</c><00:20:37.160><c> out.</c><00:20:37.560><c> Okay.</c>
+
+00:20:38.630 --> 00:20:38.640 align:start position:0%
+So, let's check this one out. Okay.
+ 
+
+00:20:38.640 --> 00:20:41.350 align:start position:0%
+So, let's check this one out. Okay.
+There<00:20:38.720><c> you</c><00:20:38.800><c> go.</c><00:20:39.240><c> If</c><00:20:39.440><c> I</c><00:20:39.560><c> hover</c><00:20:40.000><c> on</c><00:20:40.160><c> my</c><00:20:40.560><c> H1,</c><00:20:41.080><c> then</c>
+
+00:20:41.350 --> 00:20:41.360 align:start position:0%
+There you go. If I hover on my H1, then
+ 
+
+00:20:41.360 --> 00:20:43.430 align:start position:0%
+There you go. If I hover on my H1, then
+it's<00:20:41.520><c> going</c><00:20:41.640><c> to</c><00:20:41.720><c> say</c><00:20:41.880><c> something.</c><00:20:42.760><c> If</c><00:20:42.960><c> I</c><00:20:43.080><c> click</c>
+
+00:20:43.430 --> 00:20:43.440 align:start position:0%
+it's going to say something. If I click
+ 
+
+00:20:43.440 --> 00:20:44.790 align:start position:0%
+it's going to say something. If I click
+on<00:20:43.560><c> the</c><00:20:43.680><c> button,</c><00:20:44.200><c> it's</c><00:20:44.360><c> going</c><00:20:44.480><c> to</c><00:20:44.560><c> say</c>
+
+00:20:44.790 --> 00:20:44.800 align:start position:0%
+on the button, it's going to say
+ 
+
+00:20:44.800 --> 00:20:47.550 align:start position:0%
+on the button, it's going to say
+something.<00:20:45.640><c> Okay.</c>
+
+00:20:47.550 --> 00:20:47.560 align:start position:0%
+something. Okay.
+ 
+
+00:20:47.560 --> 00:20:50.230 align:start position:0%
+something. Okay.
+So,<00:20:47.640><c> see</c><00:20:47.880><c> if</c><00:20:48.040><c> you</c><00:20:48.160><c> can</c><00:20:49.160><c> wrap</c><00:20:49.400><c> your</c><00:20:49.560><c> head</c><00:20:49.800><c> around</c>
+
+00:20:50.230 --> 00:20:50.240 align:start position:0%
+So, see if you can wrap your head around
+ 
+
+00:20:50.240 --> 00:20:52.070 align:start position:0%
+So, see if you can wrap your head around
+this<00:20:50.440><c> type</c><00:20:50.640><c> of</c><00:20:50.760><c> construction,</c><00:20:51.600><c> and</c><00:20:51.840><c> see</c><00:20:51.960><c> if</c>
+
+00:20:52.070 --> 00:20:52.080 align:start position:0%
+this type of construction, and see if
+ 
+
+00:20:52.080 --> 00:20:54.030 align:start position:0%
+this type of construction, and see if
+you<00:20:52.200><c> can</c><00:20:52.360><c> change</c><00:20:52.680><c> things,</c><00:20:53.240><c> and,</c><00:20:53.680><c> you</c><00:20:53.800><c> know,</c>
+
+00:20:54.030 --> 00:20:54.040 align:start position:0%
+you can change things, and, you know,
+ 
+
+00:20:54.040 --> 00:20:55.190 align:start position:0%
+you can change things, and, you know,
+maybe
+
+00:20:55.190 --> 00:20:55.200 align:start position:0%
+maybe
+ 
+
+00:20:55.200 --> 00:20:57.270 align:start position:0%
+maybe
+uh<00:20:55.680><c> change</c><00:20:55.960><c> some</c><00:20:56.120><c> behavior</c><00:20:56.640><c> if</c><00:20:56.760><c> you</c><00:20:56.880><c> want.</c>
+
+00:20:57.270 --> 00:20:57.280 align:start position:0%
+uh change some behavior if you want.
+ 
+
+00:20:57.280 --> 00:20:58.310 align:start position:0%
+uh change some behavior if you want.
+Okay.
+
+00:20:58.310 --> 00:20:58.320 align:start position:0%
+Okay.
+ 
+
+00:20:58.320 --> 00:21:00.870 align:start position:0%
+Okay.
+And<00:20:58.800><c> this</c><00:20:59.000><c> would</c><00:20:59.120><c> be</c><00:20:59.320><c> a</c><00:20:59.400><c> good</c><00:20:59.640><c> time</c><00:20:59.880><c> to</c><00:21:00.040><c> ask</c><00:21:00.400><c> AI,</c>
+
+00:21:00.870 --> 00:21:00.880 align:start position:0%
+And this would be a good time to ask AI,
+ 
+
+00:21:00.880 --> 00:21:03.350 align:start position:0%
+And this would be a good time to ask AI,
+right?<00:21:01.480><c> AI</c><00:21:01.800><c> will</c><00:21:01.920><c> help</c><00:21:02.120><c> you,</c><00:21:02.440><c> like,</c><00:21:02.840><c> what</c><00:21:03.160><c> are</c>
+
+00:21:03.350 --> 00:21:03.360 align:start position:0%
+right? AI will help you, like, what are
+ 
+
+00:21:03.360 --> 00:21:05.470 align:start position:0%
+right? AI will help you, like, what are
+the<00:21:03.840><c> events</c><00:21:04.280><c> that</c><00:21:04.440><c> I</c><00:21:04.520><c> can</c><00:21:04.800><c> do?</c><00:21:05.200><c> What</c><00:21:05.320><c> are</c><00:21:05.400><c> the</c>
+
+00:21:05.470 --> 00:21:05.480 align:start position:0%
+the events that I can do? What are the
+ 
+
+00:21:05.480 --> 00:21:07.350 align:start position:0%
+the events that I can do? What are the
+fun<00:21:05.840><c> things</c><00:21:06.080><c> that</c><00:21:06.240><c> I</c><00:21:06.280><c> can</c><00:21:06.440><c> do?</c><00:21:06.800><c> AI</c><00:21:06.920><c> will</c><00:21:07.120><c> tell</c>
+
+00:21:07.350 --> 00:21:07.360 align:start position:0%
+fun things that I can do? AI will tell
+ 
+
+00:21:07.360 --> 00:21:09.030 align:start position:0%
+fun things that I can do? AI will tell
+you<00:21:07.480><c> a</c><00:21:07.560><c> lot</c><00:21:07.720><c> of</c><00:21:07.800><c> things</c><00:21:08.000><c> to</c><00:21:08.080><c> do.</c>
+
+00:21:09.030 --> 00:21:09.040 align:start position:0%
+you a lot of things to do.
+ 
+
+00:21:09.040 --> 00:21:11.150 align:start position:0%
+you a lot of things to do.
+And<00:21:09.520><c> you</c><00:21:09.600><c> know,</c><00:21:09.800><c> you</c><00:21:09.920><c> should</c><00:21:10.120><c> go</c><00:21:10.280><c> crazy</c><00:21:10.760><c> on</c><00:21:10.920><c> it.</c>
+
+00:21:11.150 --> 00:21:11.160 align:start position:0%
+And you know, you should go crazy on it.
+ 
+
+00:21:11.160 --> 00:21:13.870 align:start position:0%
+And you know, you should go crazy on it.
+Like<00:21:11.360><c> ask</c><00:21:11.600><c> a</c><00:21:11.640><c> lot</c><00:21:11.960><c> for</c><00:21:12.160><c> AI,</c><00:21:12.720><c> okay?</c><00:21:13.480><c> And</c><00:21:13.640><c> you</c><00:21:13.720><c> can</c>
+
+00:21:13.870 --> 00:21:13.880 align:start position:0%
+Like ask a lot for AI, okay? And you can
+ 
+
+00:21:13.880 --> 00:21:15.910 align:start position:0%
+Like ask a lot for AI, okay? And you can
+even<00:21:14.120><c> ask</c><00:21:14.360><c> AI</c><00:21:14.680><c> to</c><00:21:14.920><c> help</c><00:21:15.120><c> you</c><00:21:15.280><c> generate</c><00:21:15.760><c> some</c>
+
+00:21:15.910 --> 00:21:15.920 align:start position:0%
+even ask AI to help you generate some
+ 
+
+00:21:15.920 --> 00:21:18.030 align:start position:0%
+even ask AI to help you generate some
+behavior.<00:21:16.680><c> Like</c><00:21:16.880><c> maybe</c><00:21:17.080><c> you</c><00:21:17.160><c> can</c><00:21:17.360><c> learn</c><00:21:17.840><c> from</c>
+
+00:21:18.030 --> 00:21:18.040 align:start position:0%
+behavior. Like maybe you can learn from
+ 
+
+00:21:18.040 --> 00:21:20.150 align:start position:0%
+behavior. Like maybe you can learn from
+it.<00:21:18.280><c> That</c><00:21:18.440><c> would</c><00:21:18.560><c> be</c><00:21:18.760><c> a</c><00:21:18.840><c> good</c><00:21:19.600><c> uh</c><00:21:19.800><c> learning</c>
+
+00:21:20.150 --> 00:21:20.160 align:start position:0%
+it. That would be a good uh learning
+ 
+
+00:21:20.160 --> 00:21:22.310 align:start position:0%
+it. That would be a good uh learning
+companion.<00:21:21.200><c> I</c><00:21:21.320><c> don't</c><00:21:21.520><c> have</c><00:21:21.680><c> time</c><00:21:21.880><c> to</c><00:21:22.000><c> tell</c><00:21:22.200><c> you</c>
+
+00:21:22.310 --> 00:21:22.320 align:start position:0%
+companion. I don't have time to tell you
+ 
+
+00:21:22.320 --> 00:21:24.350 align:start position:0%
+companion. I don't have time to tell you
+everything.<00:21:22.880><c> That</c><00:21:22.960><c> would</c><00:21:23.040><c> be</c><00:21:23.160><c> boring</c>
+
+00:21:24.350 --> 00:21:24.360 align:start position:0%
+everything. That would be boring
+ 
+
+00:21:24.360 --> 00:21:43.510 align:start position:0%
+everything. That would be boring
+too,<00:21:24.840><c> okay?</c>
+
+00:21:43.510 --> 00:21:43.520 align:start position:0%
+ 
+ 
+
+00:21:43.520 --> 00:21:44.710 align:start position:0%
+ 
+You<00:21:43.680><c> can</c><00:21:43.800><c> have</c><00:21:44.000><c> You</c><00:21:44.120><c> can</c><00:21:44.280><c> come</c><00:21:44.480><c> up</c><00:21:44.600><c> with</c>
+
+00:21:44.710 --> 00:21:44.720 align:start position:0%
+You can have You can come up with
+ 
+
+00:21:44.720 --> 00:21:47.990 align:start position:0%
+You can have You can come up with
+something<00:21:45.800><c> creative</c><00:21:46.600><c> on</c><00:21:46.800><c> this</c><00:21:47.240><c> type</c><00:21:47.480><c> of</c>
+
+00:21:47.990 --> 00:21:48.000 align:start position:0%
+something creative on this type of
+ 
+
+00:21:48.000 --> 00:22:02.390 align:start position:0%
+something creative on this type of
+behavior.
+
+00:22:02.390 --> 00:22:02.400 align:start position:0%
+ 
+ 
+
+00:22:02.400 --> 00:22:03.870 align:start position:0%
+ 
+And<00:22:02.480><c> you</c><00:22:02.560><c> know</c><00:22:02.640><c> what?</c><00:22:02.880><c> Before</c><00:22:03.160><c> we</c><00:22:03.280><c> go,</c><00:22:03.680><c> let's</c>
+
+00:22:03.870 --> 00:22:03.880 align:start position:0%
+And you know what? Before we go, let's
+ 
+
+00:22:03.880 --> 00:22:06.150 align:start position:0%
+And you know what? Before we go, let's
+do<00:22:04.560><c> uh</c><00:22:04.680><c> my</c><00:22:04.880><c> example</c>
+
+00:22:06.150 --> 00:22:06.160 align:start position:0%
+do uh my example
+ 
+
+00:22:06.160 --> 00:22:07.750 align:start position:0%
+do uh my example
+on<00:22:06.280><c> my</c><00:22:06.440><c> page.</c>
+
+00:22:07.750 --> 00:22:07.760 align:start position:0%
+on my page.
+ 
+
+00:22:07.760 --> 00:22:08.550 align:start position:0%
+on my page.
+Okay?
+
+00:22:08.550 --> 00:22:08.560 align:start position:0%
+Okay?
+ 
+
+00:22:08.560 --> 00:22:10.870 align:start position:0%
+Okay?
+The<00:22:08.640><c> example</c><00:22:09.200><c> that</c><00:22:09.400><c> I</c><00:22:09.480><c> have</c><00:22:09.840><c> is</c><00:22:10.160><c> on</c><00:22:10.440><c> page</c>
+
+00:22:10.870 --> 00:22:10.880 align:start position:0%
+The example that I have is on page
+ 
+
+00:22:10.880 --> 00:22:14.510 align:start position:0%
+The example that I have is on page
+number<00:22:12.080><c> um</c>
+
+00:22:14.510 --> 00:22:14.520 align:start position:0%
+ 
+ 
+
+00:22:14.520 --> 00:22:17.510 align:start position:0%
+ 
+number<00:22:15.160><c> 18,</c><00:22:15.760><c> okay?</c><00:22:16.000><c> So,</c><00:22:16.400><c> you</c><00:22:16.520><c> can</c><00:22:16.720><c> copy</c><00:22:17.400><c> uh</c>
+
+00:22:17.510 --> 00:22:17.520 align:start position:0%
+number 18, okay? So, you can copy uh
+ 
+
+00:22:17.520 --> 00:22:20.030 align:start position:0%
+number 18, okay? So, you can copy uh
+number<00:22:17.800><c> 18</c><00:22:18.320><c> into</c><00:22:18.640><c> your</c><00:22:18.800><c> code</c><00:22:19.400><c> and</c><00:22:19.520><c> see</c><00:22:19.640><c> what</c><00:22:19.840><c> it</c>
+
+00:22:20.030 --> 00:22:20.040 align:start position:0%
+number 18 into your code and see what it
+ 
+
+00:22:20.040 --> 00:22:21.830 align:start position:0%
+number 18 into your code and see what it
+what<00:22:20.200><c> it</c><00:22:20.400><c> what</c><00:22:20.600><c> it</c><00:22:20.680><c> does.</c>
+
+00:22:21.830 --> 00:22:21.840 align:start position:0%
+what it what it does.
+ 
+
+00:22:21.840 --> 00:22:23.190 align:start position:0%
+what it what it does.
+Okay?
+
+00:22:23.190 --> 00:22:23.200 align:start position:0%
+Okay?
+ 
+
+00:22:23.200 --> 00:22:24.430 align:start position:0%
+Okay?
+And<00:22:23.320><c> see</c><00:22:23.400><c> if</c><00:22:23.520><c> you</c><00:22:23.600><c> can</c><00:22:23.760><c> understand</c><00:22:24.240><c> what</c><00:22:24.360><c> it</c>
+
+00:22:24.430 --> 00:22:24.440 align:start position:0%
+And see if you can understand what it
+ 
+
+00:22:24.440 --> 00:22:26.750 align:start position:0%
+And see if you can understand what it
+does<00:22:24.680><c> too</c><00:22:25.040><c> before</c><00:22:25.440><c> you</c><00:22:25.560><c> do</c><00:22:25.720><c> it,</c><00:22:25.880><c> okay?</c>
+
+00:22:26.750 --> 00:22:26.760 align:start position:0%
+does too before you do it, okay?
+ 
+
+00:22:26.760 --> 00:22:27.830 align:start position:0%
+does too before you do it, okay?
+So,
+
+00:22:27.830 --> 00:22:27.840 align:start position:0%
+So,
+ 
+
+00:22:27.840 --> 00:22:29.190 align:start position:0%
+So,
+I'm<00:22:27.960><c> going</c><00:22:28.080><c> to</c>
+
+00:22:29.190 --> 00:22:29.200 align:start position:0%
+I'm going to
+ 
+
+00:22:29.200 --> 00:22:30.270 align:start position:0%
+I'm going to
+do<00:22:29.280><c> this.</c>
+
+00:22:30.270 --> 00:22:30.280 align:start position:0%
+do this.
+ 
+
+00:22:30.280 --> 00:22:31.950 align:start position:0%
+do this.
+I<00:22:30.320><c> don't</c><00:22:30.440><c> want</c><00:22:30.600><c> to</c><00:22:30.680><c> delete</c><00:22:31.200><c> my</c><00:22:31.400><c> stuff,</c><00:22:31.680><c> right?</c>
+
+00:22:31.950 --> 00:22:31.960 align:start position:0%
+I don't want to delete my stuff, right?
+ 
+
+00:22:31.960 --> 00:22:33.110 align:start position:0%
+I don't want to delete my stuff, right?
+I'm<00:22:32.040><c> going</c><00:22:32.200><c> to</c>
+
+00:22:33.110 --> 00:22:33.120 align:start position:0%
+I'm going to
+ 
+
+00:22:33.120 --> 00:22:35.230 align:start position:0%
+I'm going to
+this<00:22:33.240><c> one,</c><00:22:33.640><c> okay?</c>
+
+00:22:35.230 --> 00:22:35.240 align:start position:0%
+this one, okay?
+ 
+
+00:22:35.240 --> 00:22:37.470 align:start position:0%
+this one, okay?
+So,<00:22:35.760><c> let</c><00:22:35.920><c> me</c><00:22:36.200><c> let</c><00:22:36.320><c> me</c><00:22:36.440><c> go</c><00:22:36.680><c> through</c><00:22:36.920><c> this</c><00:22:37.120><c> code</c>
+
+00:22:37.470 --> 00:22:37.480 align:start position:0%
+So, let me let me go through this code
+ 
+
+00:22:37.480 --> 00:22:39.470 align:start position:0%
+So, let me let me go through this code
+for<00:22:37.600><c> a</c><00:22:37.640><c> bit</c><00:22:37.880><c> and</c><00:22:38.040><c> see</c><00:22:38.120><c> if</c><00:22:38.240><c> you</c><00:22:38.360><c> can</c><00:22:39.000><c> uh</c><00:22:39.160><c> kind</c><00:22:39.320><c> of</c>
+
+00:22:39.470 --> 00:22:39.480 align:start position:0%
+for a bit and see if you can uh kind of
+ 
+
+00:22:39.480 --> 00:22:41.510 align:start position:0%
+for a bit and see if you can uh kind of
+guess<00:22:39.760><c> what</c><00:22:39.920><c> it's</c><00:22:40.040><c> doing,</c><00:22:40.320><c> right?</c><00:22:40.920><c> So,</c><00:22:41.080><c> first</c>
+
+00:22:41.510 --> 00:22:41.520 align:start position:0%
+guess what it's doing, right? So, first
+ 
+
+00:22:41.520 --> 00:22:44.670 align:start position:0%
+guess what it's doing, right? So, first
+I'm<00:22:42.280><c> selecting</c><00:22:42.800><c> my</c><00:22:42.960><c> button,</c><00:22:43.680><c> right?</c>
+
+00:22:44.670 --> 00:22:44.680 align:start position:0%
+I'm selecting my button, right?
+ 
+
+00:22:44.680 --> 00:22:46.310 align:start position:0%
+I'm selecting my button, right?
+And<00:22:44.800><c> I'm</c><00:22:45.080><c> adding</c>
+
+00:22:46.310 --> 00:22:46.320 align:start position:0%
+And I'm adding
+ 
+
+00:22:46.320 --> 00:22:48.790 align:start position:0%
+And I'm adding
+something<00:22:47.000><c> to</c><00:22:47.160><c> the</c><00:22:47.560><c> click</c><00:22:48.000><c> event.</c><00:22:48.680><c> It's</c>
+
+00:22:48.790 --> 00:22:48.800 align:start position:0%
+something to the click event. It's
+ 
+
+00:22:48.800 --> 00:22:50.790 align:start position:0%
+something to the click event. It's
+called<00:22:49.000><c> a</c><00:22:49.040><c> click</c><00:22:49.360><c> handler.</c>
+
+00:22:50.790 --> 00:22:50.800 align:start position:0%
+called a click handler.
+ 
+
+00:22:50.800 --> 00:22:52.230 align:start position:0%
+called a click handler.
+Okay?<00:22:51.360><c> And</c><00:22:51.480><c> now</c><00:22:51.600><c> you</c><00:22:51.680><c> can</c><00:22:51.840><c> see</c><00:22:51.960><c> what</c><00:22:52.120><c> it's</c>
+
+00:22:52.230 --> 00:22:52.240 align:start position:0%
+Okay? And now you can see what it's
+ 
+
+00:22:52.240 --> 00:22:53.470 align:start position:0%
+Okay? And now you can see what it's
+that,<00:22:52.480><c> right?</c>
+
+00:22:53.470 --> 00:22:53.480 align:start position:0%
+that, right?
+ 
+
+00:22:53.480 --> 00:22:55.510 align:start position:0%
+that, right?
+This<00:22:53.680><c> is</c><00:22:53.840><c> the</c><00:22:54.480><c> the</c><00:22:54.600><c> body</c><00:22:55.080><c> of</c><00:22:55.200><c> the</c><00:22:55.280><c> click</c>
+
+00:22:55.510 --> 00:22:55.520 align:start position:0%
+This is the the body of the click
+ 
+
+00:22:55.520 --> 00:22:56.670 align:start position:0%
+This is the the body of the click
+handler
+
+00:22:56.670 --> 00:22:56.680 align:start position:0%
+handler
+ 
+
+00:22:56.680 --> 00:22:58.190 align:start position:0%
+handler
+right<00:22:56.760><c> here.</c>
+
+00:22:58.190 --> 00:22:58.200 align:start position:0%
+right here.
+ 
+
+00:22:58.200 --> 00:23:01.470 align:start position:0%
+right here.
+Okay?<00:22:58.920><c> So,</c><00:22:59.080><c> first</c><00:22:59.520><c> it's</c><00:22:59.720><c> going</c><00:22:59.880><c> to</c><00:23:00.520><c> get</c><00:23:00.800><c> some</c>
+
+00:23:01.470 --> 00:23:01.480 align:start position:0%
+Okay? So, first it's going to get some
+ 
+
+00:23:01.480 --> 00:23:03.790 align:start position:0%
+Okay? So, first it's going to get some
+random<00:23:01.920><c> color,</c><00:23:02.800><c> okay?</c>
+
+00:23:03.790 --> 00:23:03.800 align:start position:0%
+random color, okay?
+ 
+
+00:23:03.800 --> 00:23:07.830 align:start position:0%
+random color, okay?
+And<00:23:03.960><c> then</c><00:23:04.360><c> it's</c><00:23:04.600><c> going</c><00:23:05.000><c> to</c><00:23:05.280><c> change</c><00:23:06.040><c> the</c><00:23:06.240><c> style</c>
+
+00:23:07.830 --> 00:23:07.840 align:start position:0%
+And then it's going to change the style
+ 
+
+00:23:07.840 --> 00:23:11.150 align:start position:0%
+And then it's going to change the style
+of<00:23:08.120><c> the</c><00:23:08.360><c> background</c><00:23:08.960><c> color</c><00:23:09.800><c> of</c><00:23:09.960><c> the</c><00:23:10.160><c> body</c><00:23:10.560><c> tag</c>
+
+00:23:11.150 --> 00:23:11.160 align:start position:0%
+of the background color of the body tag
+ 
+
+00:23:11.160 --> 00:23:13.630 align:start position:0%
+of the background color of the body tag
+to<00:23:11.280><c> be</c><00:23:11.480><c> that</c><00:23:11.840><c> particular</c><00:23:12.360><c> random</c><00:23:12.680><c> number.</c>
+
+00:23:13.630 --> 00:23:13.640 align:start position:0%
+to be that particular random number.
+ 
+
+00:23:13.640 --> 00:23:16.230 align:start position:0%
+to be that particular random number.
+So,<00:23:14.080><c> this</c><00:23:14.320><c> is</c><00:23:14.480><c> going</c><00:23:14.720><c> to</c><00:23:14.840><c> be</c><00:23:15.560><c> the</c><00:23:15.680><c> button</c><00:23:16.040><c> that</c>
+
+00:23:16.230 --> 00:23:16.240 align:start position:0%
+So, this is going to be the button that
+ 
+
+00:23:16.240 --> 00:23:18.270 align:start position:0%
+So, this is going to be the button that
+change<00:23:16.520><c> the</c><00:23:16.600><c> background</c><00:23:17.120><c> color.</c>
+
+00:23:18.270 --> 00:23:18.280 align:start position:0%
+change the background color.
+ 
+
+00:23:18.280 --> 00:23:23.230 align:start position:0%
+change the background color.
+Right?<00:23:18.800><c> So,</c><00:23:19.400><c> let's</c><00:23:19.560><c> check</c><00:23:19.680><c> it</c><00:23:19.800><c> out.</c>
+
+00:23:23.230 --> 00:23:23.240 align:start position:0%
+ 
+ 
+
+00:23:23.240 --> 00:23:26.110 align:start position:0%
+ 
+There<00:23:23.360><c> you</c><00:23:23.440><c> go.</c>
+
+00:23:26.110 --> 00:23:26.120 align:start position:0%
+ 
+ 
+
+00:23:26.120 --> 00:23:27.790 align:start position:0%
+ 
+Okay,<00:23:26.280><c> to</c><00:23:26.440><c> see</c><00:23:26.600><c> if</c><00:23:26.720><c> that</c><00:23:26.880><c> works.</c><00:23:27.400><c> I</c><00:23:27.480><c> mean,</c><00:23:27.640><c> it</c>
+
+00:23:27.790 --> 00:23:27.800 align:start position:0%
+Okay, to see if that works. I mean, it
+ 
+
+00:23:27.800 --> 00:23:30.030 align:start position:0%
+Okay, to see if that works. I mean, it
+should<00:23:28.040><c> work,</c><00:23:28.400><c> but</c><00:23:28.560><c> then</c><00:23:28.800><c> to</c><00:23:28.960><c> see</c><00:23:29.280><c> if</c><00:23:29.480><c> you</c><00:23:29.600><c> can</c>
+
+00:23:30.030 --> 00:23:30.040 align:start position:0%
+should work, but then to see if you can
+ 
+
+00:23:30.040 --> 00:23:32.510 align:start position:0%
+should work, but then to see if you can
+understand<00:23:30.880><c> what</c><00:23:31.000><c> the</c><00:23:31.120><c> code</c><00:23:31.440><c> does,</c>
+
+00:23:32.510 --> 00:23:32.520 align:start position:0%
+understand what the code does,
+ 
+
+00:23:32.520 --> 00:23:34.830 align:start position:0%
+understand what the code does,
+you<00:23:32.560><c> know?</c><00:23:33.280><c> And</c><00:23:33.400><c> that's</c><00:23:33.600><c> is</c><00:23:33.720><c> the</c><00:23:33.800><c> part</c><00:23:34.160><c> where,</c>
+
+00:23:34.830 --> 00:23:34.840 align:start position:0%
+you know? And that's is the part where,
+ 
+
+00:23:34.840 --> 00:23:35.670 align:start position:0%
+you know? And that's is the part where,
+um,
+
+00:23:35.670 --> 00:23:35.680 align:start position:0%
+um,
+ 
+
+00:23:35.680 --> 00:23:37.510 align:start position:0%
+um,
+uh,<00:23:36.240><c> I</c><00:23:36.320><c> guess</c><00:23:36.520><c> I</c><00:23:36.600><c> don't</c><00:23:36.880><c> we</c><00:23:36.960><c> don't</c><00:23:37.120><c> have</c><00:23:37.280><c> time</c>
+
+00:23:37.510 --> 00:23:37.520 align:start position:0%
+uh, I guess I don't we don't have time
+ 
+
+00:23:37.520 --> 00:23:38.870 align:start position:0%
+uh, I guess I don't we don't have time
+to<00:23:37.640><c> go</c><00:23:37.840><c> through</c><00:23:38.040><c> this</c>
+
+00:23:38.870 --> 00:23:38.880 align:start position:0%
+to go through this
+ 
+
+00:23:38.880 --> 00:23:42.470 align:start position:0%
+to go through this
+uh,<00:23:39.000><c> in</c><00:23:39.120><c> detail,</c><00:23:40.120><c> but</c><00:23:40.680><c> AI</c><00:23:41.480><c> is</c><00:23:41.600><c> pretty</c><00:23:41.840><c> good</c><00:23:42.240><c> at</c>
+
+00:23:42.470 --> 00:23:42.480 align:start position:0%
+uh, in detail, but AI is pretty good at
+ 
+
+00:23:42.480 --> 00:23:44.070 align:start position:0%
+uh, in detail, but AI is pretty good at
+explaining<00:23:43.080><c> things.</c>
+
+00:23:44.070 --> 00:23:44.080 align:start position:0%
+explaining things.
+ 
+
+00:23:44.080 --> 00:23:46.390 align:start position:0%
+explaining things.
+It's<00:23:44.120><c> pretty</c><00:23:44.280><c> good</c><00:23:44.600><c> at</c><00:23:44.920><c> generating</c><00:23:46.240><c> uh,</c>
+
+00:23:46.390 --> 00:23:46.400 align:start position:0%
+It's pretty good at generating uh,
+ 
+
+00:23:46.400 --> 00:23:48.110 align:start position:0%
+It's pretty good at generating uh,
+particular<00:23:46.800><c> things</c><00:23:47.040><c> that</c><00:23:47.160><c> you</c><00:23:47.240><c> want,</c><00:23:48.080><c> you</c>
+
+00:23:48.110 --> 00:23:48.120 align:start position:0%
+particular things that you want, you
+ 
+
+00:23:48.120 --> 00:23:49.830 align:start position:0%
+particular things that you want, you
+know?<00:23:48.560><c> So,</c><00:23:48.720><c> you</c><00:23:48.840><c> should</c><00:23:49.000><c> use</c><00:23:49.240><c> AI</c><00:23:49.520><c> to</c><00:23:49.680><c> your</c>
+
+00:23:49.830 --> 00:23:49.840 align:start position:0%
+know? So, you should use AI to your
+ 
+
+00:23:49.840 --> 00:23:52.110 align:start position:0%
+know? So, you should use AI to your
+advantage<00:23:50.480><c> here.</c><00:23:50.720><c> You</c><00:23:50.840><c> have</c><00:23:51.160><c> so</c><00:23:51.560><c> much</c><00:23:51.840><c> more</c>
+
+00:23:52.110 --> 00:23:52.120 align:start position:0%
+advantage here. You have so much more
+ 
+
+00:23:52.120 --> 00:23:53.990 align:start position:0%
+advantage here. You have so much more
+ways<00:23:52.400><c> to</c><00:23:52.520><c> learn</c><00:23:52.800><c> than</c><00:23:53.280><c> what</c><00:23:53.440><c> I</c><00:23:53.600><c> what</c><00:23:53.760><c> I</c><00:23:53.840><c> have</c>
+
+00:23:53.990 --> 00:23:54.000 align:start position:0%
+ways to learn than what I what I have
+ 
+
+00:23:54.000 --> 00:23:56.550 align:start position:0%
+ways to learn than what I what I have
+before.<00:23:55.000><c> But</c><00:23:55.120><c> also</c><00:23:55.480><c> it's</c><00:23:55.600><c> quite</c><00:23:55.800><c> dangerous</c><00:23:56.360><c> if</c>
+
+00:23:56.550 --> 00:23:56.560 align:start position:0%
+before. But also it's quite dangerous if
+ 
+
+00:23:56.560 --> 00:23:58.630 align:start position:0%
+before. But also it's quite dangerous if
+you<00:23:56.720><c> just</c><00:23:57.080><c> let</c><00:23:57.280><c> the</c><00:23:57.480><c> AI</c><00:23:57.760><c> generate</c><00:23:58.240><c> codes</c><00:23:58.480><c> for</c>
+
+00:23:58.630 --> 00:23:58.640 align:start position:0%
+you just let the AI generate codes for
+ 
+
+00:23:58.640 --> 00:24:00.390 align:start position:0%
+you just let the AI generate codes for
+you<00:23:59.000><c> and</c><00:23:59.120><c> then</c><00:23:59.280><c> you</c><00:23:59.360><c> just</c>
+
+00:24:00.390 --> 00:24:00.400 align:start position:0%
+you and then you just
+ 
+
+00:24:00.400 --> 00:24:03.070 align:start position:0%
+you and then you just
+don't<00:24:00.680><c> read</c><00:24:00.840><c> anything,</c><00:24:01.440><c> okay?</c><00:24:02.120><c> So,</c><00:24:02.240><c> try</c><00:24:02.920><c> to</c>
+
+00:24:03.070 --> 00:24:03.080 align:start position:0%
+don't read anything, okay? So, try to
+ 
+
+00:24:03.080 --> 00:24:05.110 align:start position:0%
+don't read anything, okay? So, try to
+learn<00:24:03.520><c> in</c><00:24:03.680><c> a</c><00:24:03.720><c> smart</c><00:24:04.120><c> way.</c>
+
+00:24:05.110 --> 00:24:05.120 align:start position:0%
+learn in a smart way.
+ 
+
+00:24:05.120 --> 00:24:07.510 align:start position:0%
+learn in a smart way.
+Okay?<00:24:05.520><c> Don't</c><00:24:05.800><c> use</c><00:24:06.040><c> AI</c><00:24:06.760><c> to</c><00:24:06.920><c> outsource</c><00:24:07.400><c> your</c>
+
+00:24:07.510 --> 00:24:07.520 align:start position:0%
+Okay? Don't use AI to outsource your
+ 
+
+00:24:07.520 --> 00:24:09.670 align:start position:0%
+Okay? Don't use AI to outsource your
+thinking.<00:24:08.040><c> And</c><00:24:08.160><c> this</c><00:24:08.320><c> is</c><00:24:08.440><c> what</c><00:24:08.560><c> I</c><00:24:08.600><c> mean,</c><00:24:09.000><c> okay?</c>
+
+00:24:09.670 --> 00:24:09.680 align:start position:0%
+thinking. And this is what I mean, okay?
+ 
+
+00:24:09.680 --> 00:24:11.310 align:start position:0%
+thinking. And this is what I mean, okay?
+So,<00:24:09.840><c> in</c><00:24:09.960><c> your</c><00:24:10.120><c> homework</c><00:24:10.600><c> you</c><00:24:10.720><c> might</c><00:24:10.920><c> see</c><00:24:11.120><c> that</c>
+
+00:24:11.310 --> 00:24:11.320 align:start position:0%
+So, in your homework you might see that
+ 
+
+00:24:11.320 --> 00:24:12.870 align:start position:0%
+So, in your homework you might see that
+I<00:24:11.400><c> already</c><00:24:11.640><c> have</c><00:24:11.840><c> another</c><00:24:12.120><c> homework,</c><00:24:12.680><c> which</c>
+
+00:24:12.870 --> 00:24:12.880 align:start position:0%
+I already have another homework, which
+ 
+
+00:24:12.880 --> 00:24:15.510 align:start position:0%
+I already have another homework, which
+is<00:24:13.040><c> to</c><00:24:13.280><c> use</c><00:24:13.520><c> the</c><00:24:13.640><c> JavaScript</c><00:24:14.720><c> to</c><00:24:14.880><c> power</c>
+
+00:24:15.510 --> 00:24:15.520 align:start position:0%
+is to use the JavaScript to power
+ 
+
+00:24:15.520 --> 00:24:18.150 align:start position:0%
+is to use the JavaScript to power
+interactivity<00:24:16.440><c> on</c><00:24:16.600><c> your</c><00:24:16.800><c> personal</c><00:24:17.240><c> website.</c>
+
+00:24:18.150 --> 00:24:18.160 align:start position:0%
+interactivity on your personal website.
+ 
+
+00:24:18.160 --> 00:24:20.630 align:start position:0%
+interactivity on your personal website.
+So,<00:24:18.720><c> please</c><00:24:18.920><c> use</c><00:24:19.120><c> that,</c><00:24:19.560><c> okay?</c><00:24:19.880><c> And</c><00:24:20.160><c> I</c><00:24:20.280><c> expect</c>
+
+00:24:20.630 --> 00:24:20.640 align:start position:0%
+So, please use that, okay? And I expect
+ 
+
+00:24:20.640 --> 00:24:23.190 align:start position:0%
+So, please use that, okay? And I expect
+that<00:24:20.800><c> you</c><00:24:20.960><c> will</c><00:24:21.440><c> explain</c><00:24:22.000><c> to</c><00:24:22.160><c> me</c><00:24:22.920><c> what</c><00:24:23.120><c> the</c>
+
+00:24:23.190 --> 00:24:23.200 align:start position:0%
+that you will explain to me what the
+ 
+
+00:24:23.200 --> 00:24:25.510 align:start position:0%
+that you will explain to me what the
+code<00:24:23.480><c> does,</c><00:24:24.160><c> okay?</c><00:24:24.320><c> At</c><00:24:24.440><c> least</c><00:24:24.720><c> you</c><00:24:24.840><c> will</c><00:24:25.320><c> have</c>
+
+00:24:25.510 --> 00:24:25.520 align:start position:0%
+code does, okay? At least you will have
+ 
+
+00:24:25.520 --> 00:24:27.990 align:start position:0%
+code does, okay? At least you will have
+a<00:24:25.560><c> chance</c><00:24:25.920><c> to,</c><00:24:26.880><c> you</c><00:24:26.920><c> know,</c><00:24:27.280><c> understand</c><00:24:27.880><c> what</c>
+
+00:24:27.990 --> 00:24:28.000 align:start position:0%
+a chance to, you know, understand what
+ 
+
+00:24:28.000 --> 00:24:30.830 align:start position:0%
+a chance to, you know, understand what
+the<00:24:28.080><c> code</c><00:24:28.360><c> does.</c><00:24:28.600><c> But</c><00:24:29.240><c> normally</c><00:24:30.080><c> it</c><00:24:30.240><c> will</c><00:24:30.360><c> be</c><00:24:30.760><c> a</c>
+
+00:24:30.830 --> 00:24:30.840 align:start position:0%
+the code does. But normally it will be a
+ 
+
+00:24:30.840 --> 00:24:32.510 align:start position:0%
+the code does. But normally it will be a
+lot<00:24:31.040><c> of</c><00:24:31.120><c> things.</c><00:24:31.440><c> So,</c>
+
+00:24:32.510 --> 00:24:32.520 align:start position:0%
+lot of things. So,
+ 
+
+00:24:32.520 --> 00:24:35.310 align:start position:0%
+lot of things. So,
+uh,<00:24:32.600><c> you</c><00:24:32.800><c> should</c><00:24:33.080><c> ask</c><00:24:33.480><c> AI</c><00:24:34.160><c> to</c><00:24:34.360><c> explain</c><00:24:34.960><c> code</c>
+
+00:24:35.310 --> 00:24:35.320 align:start position:0%
+uh, you should ask AI to explain code
+ 
+
+00:24:35.320 --> 00:24:37.510 align:start position:0%
+uh, you should ask AI to explain code
+line<00:24:35.600><c> by</c><00:24:35.760><c> line</c><00:24:36.040><c> for</c><00:24:36.200><c> you,</c><00:24:36.320><c> too.</c><00:24:36.880><c> It</c><00:24:37.120><c> do</c><00:24:37.280><c> that</c>
+
+00:24:37.510 --> 00:24:37.520 align:start position:0%
+line by line for you, too. It do that
+ 
+
+00:24:37.520 --> 00:24:40.230 align:start position:0%
+line by line for you, too. It do that
+very,<00:24:37.840><c> very</c><00:24:38.120><c> well,</c><00:24:38.520><c> all</c><00:24:38.600><c> right?</c><00:24:38.880><c> So,</c>
+
+00:24:40.230 --> 00:24:40.240 align:start position:0%
+very, very well, all right? So,
+ 
+
+00:24:40.240 --> 00:24:43.190 align:start position:0%
+very, very well, all right? So,
+make<00:24:40.440><c> it</c><00:24:41.080><c> uh,</c><00:24:41.240><c> of</c><00:24:41.920><c> uh,</c><00:24:41.960><c> use</c><00:24:42.160><c> it</c><00:24:42.440><c> wisely,</c><00:24:43.120><c> I</c>
+
+00:24:43.190 --> 00:24:43.200 align:start position:0%
+make it uh, of uh, use it wisely, I
+ 
+
+00:24:43.200 --> 00:24:45.030 align:start position:0%
+make it uh, of uh, use it wisely, I
+would<00:24:43.400><c> say.</c>
+
+00:24:45.030 --> 00:24:45.040 align:start position:0%
+would say.
+ 
+
+00:24:45.040 --> 00:24:47.270 align:start position:0%
+would say.
+Okay,<00:24:45.360><c> and</c><00:24:45.920><c> uh,</c><00:24:46.000><c> maybe</c><00:24:46.640><c> I'll</c><00:24:46.800><c> just</c><00:24:46.960><c> stop</c><00:24:47.160><c> for</c>
+
+00:24:47.270 --> 00:24:47.280 align:start position:0%
+Okay, and uh, maybe I'll just stop for
+ 
+
+00:24:47.280 --> 00:24:49.630 align:start position:0%
+Okay, and uh, maybe I'll just stop for
+now.<00:24:47.560><c> I'll</c><00:24:47.760><c> see</c><00:24:47.960><c> you</c><00:24:48.160><c> guys</c><00:24:48.520><c> next</c><00:24:48.760><c> week.</c><00:24:49.360><c> Thank</c>
+
+00:24:49.630 --> 00:24:49.640 align:start position:0%
+now. I'll see you guys next week. Thank
+ 
+
+00:24:49.640 --> 00:24:52.000 align:start position:0%
+now. I'll see you guys next week. Thank
+you.
+

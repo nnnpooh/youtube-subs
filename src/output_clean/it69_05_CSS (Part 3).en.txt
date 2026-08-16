@@ -1,0 +1,949 @@
+Okay, let's continue, shall we?
+Okay, so the last topic that I want to
+cover, okay? So, there are tons of
+things in here, but you need to know a
+little bit about the layout cuz when
+you're designing your website, you
+should know how things are arranged on
+the page. And there are kind of like the
+rules that you need to follow or
+actually understand how it works, okay?
+So, the first thing So, there are many
+ways of placing things on the page.
+There are blocks, inline blocks, flex,
+grid, and float, okay? So, the first
+thing is actually the block. So, the
+block is something that you already use
+even though you don't specify anything,
+you are already using the block layout,
+okay? So, the block layout, it just
+things are happening from top to bottom
+in sequence.
+Think about it as like writing the
+document, like Word document. Things are
+on top when you press space,
+a new line, it goes to the bottom, and
+things just kind of, you know, arrange
+from top to bottom. That's called the
+the blocked the blocked layout, okay?
+But you don't have to do that, okay? And
+and actually, let me just show you this,
+okay? If you go to your webpage right
+now, right? The fact that if you write
+things
+in sequence like this, you have H1,
+you have H1,
+and then it appears on top. And the next
+thing you have the paragraph, it appear
+at the bottom of your H1. That's called
+the blocked layout. So, things happening
+from top to bottom. It looks normal,
+right? But that's actually what is what
+you're doing, okay? But you don't have
+to always do this. You can always change
+things to be
+inline, okay? If it's inline, it means
+it goes from left to right instead of
+top to bottom. Okay? Uh
+you might not need in-line right now,
+but let me show you the different. Okay?
+All right. So, I have here show you that
+I have
+uh elements that are appearing
+sequentially in the HTML, right? And
+then when it's uh
+when it's
+uh like the normal layout is for things
+to actually go from top to bottom. Okay?
+But, notice one thing. Notice the width
+of it, right? So, when I
+when I specify something like this, H1,
+this guy right here, the block element,
+right? Notice that the content only
+takes, you know, maybe less than half of
+the page, but the blue color tells you
+that the size of your H1 actually expand
+all the way
+to the end of the other side. So, the
+the color is a size of your element. So,
+in the block layout, actually the size
+of your elements always going to take
+the whole width.
+You know, like here, the paragraph,
+right? Even though it my content only go
+a little bit, you know, that it, but
+then the size of that paragraph is
+actually go extend all the way to the
+right. And this is why it's placing one
+on top of one another because the width
+take all the width on the on particular
+line, like this. Okay?
+But, I don't have to always do this. I
+can I can I can make it so that it
+become in-line. And all I need to do is
+actually change one thing.
+I'm going to change uh
+this one.
+Okay. So, again, uh notice this is
+something you haven't seen before. So,
+this is I'm targeting the div, right?
+And then if I were to write uh {hash}
+tag div one, so that means the div with
+the particular class.
+So, I want the div with the class called
+div one.
+And then the h1 afterward is the child.
+So, anything that has h1 inside the div
+with the class called div one. So, I
+want to target that that blue thing over
+there, okay?
+And all I need to do is to say display
+inline.
+And you can see this happening right
+now.
+See that?
+And notice that when you say things that
+are inline, it makes it so that first
+the the width of your element no longer
+take the whole width of the page.
+And then it's going to place thing
+uh horizontally.
+And with some wrapping, meaning that if
+it's exceeding the size of your your
+page, it will wrap into the next page.
+Okay, that's called inline behavior.
+Okay? And and you can imagine that if
+you need things to kind of, you know, uh
+next to one another uh
+uh horizontally, then inline would be
+something that you might consider you
+doing. Okay, although you don't need it
+right now because this one
+it looks bad, right? You need things to
+be on top of one another. So, I'm going
+to change it back into block like that.
+That's all you need to do. One line like
+that and goes back into that.
+Again, the fact that I can do this is
+due to how I selected here, right? I
+have to select the right elements in
+here. So, I'm selecting everything
+that has the blue color basically, okay?
+Again, I'm doing the same thing and uh
+on here, right? I just do inline.
+That's all. Okay, so that's the
+different. I don't use inline that
+often.
+Okay? From what from my from my
+experience. So, I'm just going to not
+going to go into this too much. But,
+there are like subtle difference and
+then there are some drawbacks of using
+inline. Uh
+uh just to make the matter short, I
+don't use it that much. Okay?
+Okay. But, what I really really So, and
+and again, if you want to go in-depth,
+there are kind of issue with how you
+would uh do the margin and the padding
+for the inline. And also, there is
+something called the inline block that
+kind of fixes that issue. Okay? That's
+very very small point, but sometime can
+be problematic if you really really need
+to use this inline and then the margin
+kind of clash into one another. So, I'm
+not going to go into that that much
+because
+actually, this is actually my favorite
+things. Okay? So, I was telling you,
+right? Block go from top to bottom.
+But, if I want things to go from left to
+right, I don't use inline. I use flex.
+So, this is my favorite layout technique
+for getting things to be uh horizontal
+horizontally aligned. Okay? So, check
+this one out. Okay?
+So, the flex is actually very flexible.
+Okay? Uh pun on that word. Uh
+So, the flex is just telling the item to
+align on particular reason. So, you can
+also have the flex layout to go from top
+to bottom, too. And it's actually quite
+flexible in terms of adjusting the
+layout. But, what I use the most is to
+use flex to get things to run
+horizontally. Okay?
+Okay, let me show you how how how kind
+of the how the whole thing works. Okay?
+And I'll I'll go back into our example
+because it's easier. Okay?
+Okay. So, uh just want to let you know
+the uh the structure, all right? So,
+right now I have three things in here.
+The first thing is the div with one.
+Okay? So, that's this guy right here.
+Okay?
+That's actually
+this one. This div
+at this guy right here. Okay?
+And there's a second one
+here.
+Here.
+Okay? And there's a third one
+in here. Okay, it's kind of long.
+Okay, in here.
+Okay, there are three things in here.
+Okay? Three divs in here. Div is just a
+container, okay?
+But then notice that there are three
+divs. This three divs are placed inside
+a parent of which is another div. Okay?
+So, I'm using another color, maybe blue.
+So, notice that there's a parent
+this one.
+Okay?
+And the parent uh I just uh
+show you with the the border. So, this
+is the parent
+with a dotted line.
+Okay, so you have to imagine there is
+the the div the blue div, okay? With the
+dotted line as the border.
+And then there's uh three div inside
+with different size, okay?
+That's the structure, okay?
+The uh the problem is this is the block
+layout. So, it's going to go from top to
+bottom. But I want things to go from
+left to right. Right? I can do inline,
+but that's uh not flexible enough. I
+want to use flexbox, okay? So, flex
+layout is determined from the parent,
+not on the item itself.
+So, I have to tell the parent that
+anything inside is going to have the
+flex layout. So, when I'm telling this
+thing to go to change, right? I have to
+tell the parent. So, I have to tell this
+block right here.
+This guy.
+This is the parent. Okay? I want
+anything inside this blue box to have
+the flex layout. So, I have to tell it
+from here.
+Okay? And notice that I used a class
+called the flex wrapper.
+Okay, so this is the name. It's called
+the wrapper. So So this particular div
+its job is to wrap everything inside and
+I can control how the things inside are
+arranged using the flex layout.
+Okay?
+Okay, so if I go to my CSS
+and I'm I'm I'm looking for the flex
+wrapper. Okay, so you can see that if I
+were to change anythings in here, this
+is called the ID. Not actually the uh
+Yeah, the the class or the class, not
+the ID. I made mistake uh the other one.
+So dot flex wrapper is targeting the div
+with the class called flex wrapper. So
+this one goes to the parents, okay?
+And right now, if I don't do anything,
+uh even if I just do display block,
+this is the reason why anything inside
+go from top to bottom.
+Right? Because it's block layout. So
+what happen if I just do flex?
+Right away, it go from left to right,
+okay? And this is my favorite way to
+place thing horizontally. Just change
+the appearance
+from block. Block is already the default
+if you don't do any specification, it's
+going to be block layout. But I can
+change the display into the flex layout
+and anything inside that box, the
+parents, going into do uh
+flex layout, okay?
+And in this way, this is not the only
+thing I can do. I can change thing back
+in Not changing back, I can change the
+direction into top to bottom using the
+flex layout, too. Because I can say the
+flex direction can change into column.
+And go back here.
+So the flex layout is super useful
+because it kind of encompassing the
+block layout and also
+uh the the inline layout already. So, I
+can change from column to row like that.
+And it changed from horizontal to the
+vertical to the horizontal alignment.
+Okay?
+And that's not the only thing that I can
+do because I can say that
+I want to have the content that, you
+know, starting from the end.
+Call flex end.
+See? That cool?
+I can get the content to go to the
+center like this.
+Like that. I can make the content having
+the space in between.
+And this is also super nice because this
+thing is actually responsive, meaning
+that if I change the size of this,
+it kind of change thing uh
+in a symmetrical way. Okay?
+I can also do the flex the justify
+content with the space around.
+With that, so it has some space and left
+and right, right? Or space evenly.
+Okay?
+And even that, I can also have something
+called the gap. Okay? So, right now, the
+elements are, you know, close to one
+another. There's no breathing room. I
+can increase the space between it using
+the gap.
+This is my favorite way. Like, think
+about think about the easiest thing
+you're going to do in your website. The
+most common thing you're going to do
+this guy right here.
+The menu.
+No, sorry. The navigation bar.
+Using flex box is the best way to do,
+right? Flex get things to line up
+horizontally. And you can control how
+things are this way or the other way.
+Justify content start or end or in the
+middle. And you can control the gap
+between the button. And everything's in
+here is responsive to the size of the
+windows.
+Perfect. So, the flex is my go-to layout
+for anything horizontal like that. Okay?
+And you can also go into much more
+detail into flex layout. There are tons
+of tons of things, but this is suffice
+for for for you for now. Okay?
+All right. So, with that in mind, I want
+to change this
+in our website.
+Okay? See this one right here?
+This one goes from top to bottom, right?
+I don't want that. I want to go from
+left to right.
+Can you guys do it?
+I want this to go from left to right.
+And maybe you can have like space
+between the elements, right? If you
+change into flex flex layout, it's going
+to be right after one another. It's hard
+to read. So, you want to space thing
+around
+a little bit. Okay? So, try that.
+First, you got to go into the HTML and
+see what element is this.
+And then you have to change the parents.
+You don't change the elements itself.
+You change whatever enclosing it with
+the display flex.
+And then that's all you need to do. And
+then you adjust further for the
+refine
+adjustment.
+Mhm. I have no idea. Let me let me pause
+this one.
+Okay, let me give you some more hint.
+Okay?
+All right. So, if you need to find
+something on your website, okay, right
+now
+if it's too long, you should start
+searching. For example, I can search for
+pizza.
+Okay. By the way,
+you can use your search dialogue by
+using control F in Windows. In Mac would
+be like, I don't know, command F, right?
+And if I search for pizza, right? Oh,
+now I know where it is, right? It's down
+here, okay?
+So, notice that
+the the item is here,
+right? We don't want to target this one.
+This one is the child. We want to target
+the parent. And notice that I had the
+class called food, right? So, the best
+way to target that parent is to target
+the class selector with food, all right?
+Okay? So, if I want to do that, the
+class selector is dot food.
+Okay?
+And if you want to test something, just
+do background color red.
+There you go.
+Food, right? This is This is the parent.
+Right? Uh again, the image is kind of
+big, so I'm going to change the image to
+be much much lower, much much smaller,
+okay? So, I can see. Okay. So, right
+now, I know where my parents are, right?
+The the parents of the box are. So, all
+you need to do is to change the style
+from uh display, right? The display The
+default display is called block. If you
+do this, nothing happen, okay? But, if
+you want a flex box, just flex. That's
+all.
+Pretty cool.
+And and you know, if you're good at CSS,
+to change something like for the entire
+site, it's just a matter of just
+changing one line. Like, if you really
+really design well, you can make your
+website change things drastically by
+just change little little things. It's
+really really cool, okay?
+All right. But, this one looks very hard
+to read, right? So, we need some gap
+between
+uh uh the the words, right? So, that's
+why gap will help you, okay? And again,
+I can do uh pixel, but you know, now we
+have the relative unit. Why don't we
+just use that? Maybe we can do like 0.5
+em.
+There you go.
+And again, when I design my website, you
+know, sometimes the whole thing is the
+flexbox. Like even the
+the uh the title, the paragraphs, and
+everything is a flexbox inside one
+another. You can nested flexbox what
+inside one another. It's very very
+possible. People do that all the time,
+okay?
+All right. Uh let let's make things
+nicer. Usually, nowadays, you need, you
+know, like a surrounding color with like
+a little rounded corner, like a pill
+box, like you usually call it like a a
+badge, okay? That will be a badge. Let's
+Let's make this into a badge, shall we?
+And for this, I need to target
+whatever's inside, okay? So, right now,
+see this? I already have the class
+called item.
+So, we can target the item class to
+target the uh the each individual items
+inside our flexbox, right? So, I can do
+{dot} item.
+Okay?
+And now we can we can we can do the same
+thing because
+now I have the primary color, right? I
+want to change the background color
+into the primary color.
+Right? So, I want the color to be
+consistent with the rest of the things,
+right?
+Uh but I want the color to be white
+so that it stands out, right?
+But now, it looks
+really uh it doesn't look as nice
+because
+I want the spacing inside, and that's
+where the padding comes in. So, I'm
+going to say padding.
+Okay, and usually the two number works
+the best. Top and bottom, left and
+right. Okay, so I can do one EM for the
+top and bottom, two EM for left and
+right.
+That's too much. Okay, so I'm going to
+reduce it 0.5, 0.7.
+Okay, that's a bit too much, too. So,
+0.3.
+Yeah, that looks good. 0.6.
+Yeah, that sounds okay.
+But then, it's
+it's too it's too sharp, right? So, I
+want to do
+border radius.
+My favorite one,
+zero just one EM.
+There you go.
+Right? It's just something that you've
+seen all the time, right? Like a little
+pill, a little batch, like sprinkle
+around your web. That's how you do it
+with CSS.
+&gt;&gt; [clears throat]
+&gt;&gt; And again, with this construction, it's
+super nice because I can change my color
+back into purple, right? And all all of
+a sudden,
+my everything changed color. Okay.
+I think I want to do one more thing just
+to make this even better. My image also
+should not be sharp corner like this.
+So, all I need to do is just image and
+then border radius
+and then just 0.11M.
+That's all. Okay.
+Something like that. Maybe too much.
+There you go.
+&gt;&gt; [clears throat]
+&gt;&gt; Yeah, very good.
+Okay.
+So, flex is my almost like a go-to
+solution.
+But, if flex is not
+uh flexible enough, you have even more
+layout option to be even more
+fine-grain.
+And that is called grid.
+Okay?
+Okay, I'm not going to go much into much
+detail on it, but I want you to be aware
+of the kind of the ultimate layout uh
+option. So, grid actually comes later uh
+after flex. So, people complain that
+flex doesn't allow them to do like
+little little fine adjustment. So, uh
+the CSS team come up with the grid
+layout. And this one
+it's like you can go into much much more
+detail with it. Let me show you the
+power of the grid layout.
+Okay.
+So, again, you can you are going to have
+the parent like the flex, right?
+The things that you are seeing, there
+are eight divs in here. Okay? They are
+the child. Okay? But then, there is the
+parent one
+enclosing the child. So, the parent one
+again will have the the dash border,
+which uh I don't uh it's kind of hard to
+see here, but you can think about there
+is a parent and then the child. Okay?
+And again, same with the flex layout,
+you have to change the layout from the
+parent, not the child. So, what I can do
+is I can target the class called grid
+wrapper. You know, the name is very very
+conventional. Okay? Uh people use
+wrapper all the time. Okay?
+So, as you can see that here,
+I can change uh
+from
+the grid wrapper, right? Instead of
+display block, which is the block uh
+layout, I'm going to change into the
+grid layout.
+That's all I need.
+Okay? So, right now, it doesn't change
+anything because the grid layout needs
+more option. Okay? So, you have to tell
+them, you know, how do you want to align
+your elements? Okay?
+Let's see this.
+The first option is this one.
+Grid template columns. Okay?
+And what this is doing is that it's
+going to tell you that I want three
+columns.
+Okay?
+And FR stands for fraction.
+Meaning that the three column is going
+to take one out of three
+width.
+So, 1/3.
+Okay?
+If you want, you can try one more thing
+like this. If I say 1 FR,
+then it will become four columns.
+You see how powerful this is? Like you
+all you need to do is just tell them,
+you know, I want this. Four I want four
+columns. Each one take up 1/4 of the
+width of your window, of your parents.
+And then, if you have more than one more
+than four item, it's going to start a
+new line automatically. So, that's kind
+of like the grid layout. Okay?
+And this is kind of like the easy
+option. There are like tons of options
+that you can do. Okay? For example, I
+can do this one.
+So, this one will do uh So, minmax
+meaning that taking uh
+uh the minimum of this
+and the the other column take the the
+the third out of the fourth fraction,
+something like that. So, you can do
+maybe if you if you have if you need the
+table basically, this is like a table,
+right? If you need a table that has like
+different width on different column,
+uh you can kind of do that. Yeah?
+And if you have lots of things in here,
+I can have uh repeat. Okay, so repeat is
+nice because I don't have to keep
+writing 1fr 1fr all the time. I can
+repeat eight
+and it will just cram everything into
+one line like that. Okay, I can change
+six
+and then it will be six column like
+that. Okay, so I use this one sometimes,
+okay?
+I can also uh specify things that have
+uh some particular width and then the
+rest has the auto, meaning it filled up
+the remaining space. Okay?
+And the cool thing about this is that
+I'm specifying the columns, right? But
+now I'm doing rows.
+I'm doing rows. I can do rows, too.
+Okay? So, let me just change this one up
+and then I will just do row.
+Yeah? So, this one tells me that I want
+the row to have 100 pixel.
+Right?
+But then I can make the rows to be
+different.
+Okay, so this one Okay, I think I need
+to turn on the columns, too, just to
+make sure.
+Right? So, this one you are going to
+specify the combination between column
+and row together. So, you can do like
+column like this, row like that with
+different spacing and things like and
+size and things like that. Okay?
+It can get really really crazy, okay?
+And to tell you that See, I can even
+make the first row larger than the rest
+of the row.
+Like if you have to do this with flex,
+it's kind of hard to do. But with the
+grid,
+it's it's almost uh it's comically easy.
+But again, you have to know the syntax.
+So, it's a it's take some learning
+curve, but once you master the grid
+layout uh I was told that uh you become
+Jedi in layout. Okay?
+Jedi level. For me, I tend to use flex.
+Uh I don't use grid that much uh
+because I guess I haven't had time to
+learn the grid too well. So, I don't you
+I use it sometimes, okay? And again, I
+want the gaps gap is pretty useful
+because sometimes you need things to
+have space, right? And like that. Okay?
+And again, if you use the flexbox to
+have the grid the gap between the
+horizontal spacing and the vertical
+spacing, you kind of have to do that uh
+separately. But for grid, it's kind of
+cool. Like just one command gives you a
+lot of uh you can kind of control things
+more easily, I guess.
+Okay? Things like that, okay? So, that's
+called the grid layout, okay?
+Uh again, you can uh you can consult,
+you know, the internet or AI for uh for
+this if you need to go in more details,
+you know, but uh my recommendation is to
+do the flex first. Flex is easier and
+something that quite powerful for most
+cases, okay? So, and then grid is more
+like a really advanced thing. I think
+that would be a a good direction to
+follow.
+Uh I'm going to skip float. And okay,
+I'm I'm just going to tell you what
+float is, okay? But I don't do floats
+anymore. Float is like an old way of
+doing. Like have you ever seen something
+like this where you want to place thing
+float to the left or float to the right
+and everything kind of wrap around it
+like this? If I were to make things
+smaller, you'll see.
+See that? That's called the float. Like
+almost like a
+an article in a magazine, right? Things
+are this thing are floating and this
+thing wrapping around. So, that's a
+float layout, okay? It might come handy
+sometimes, but I never use it that much.
+Okay? And uh if you want to change
+things, I can do float right.
+Uh this is block right. Where's the
+float thing? Yeah, this one. I can do uh
+right, I guess like that you right.
+Yeah. Oh, doesn't work. Okay, I don't
+remember. Actually, I never use float
+that much. I forget about this example
+already, but you can make it float top
+and bottom and things like that. Okay?
+Uh and and next thing is going to be uh
+Uh okay, so that's kind of a lot, but
+I'll just skip it, but uh I'll just show
+you that uh sometimes you might want to
+do something like this. Might you might
+need to do it, and then you can come
+back later. Okay?
+Notice this thing right here.
+Okay?
+So, normally, if you write things in the
+in the block layout, things are going
+from top to bottom, right? And then if
+you do like flex, it's going to go from
+left to right or even top to bottom. But
+sometimes you want things to be inside
+one another in a certain way, like a
+this trash icon right here. It needs to
+be inside this pink thing, but on the
+corner. And that thing kind of comes up
+all the time when you have like a little
+uh hamburger menu at the corner. And
+that's where the absolute uh kind of
+position comes in. Okay? Let Let me Let
+me show you how how how how how it
+works, but you can look at it in detail
+later. Okay? So, what I can do is that I
+have to say that this thing is going to
+have the absolute position, right? And
+then I can make it so that it's coming
+on top, like maybe 10 pixel and 10
+pixel.
+Like that.
+You can kind of see that now it's moving
+here, right? If I were to do uh it
+coming top left,
+I can change my trash can so that it
+move here. You see how cool that is?
+Like kind of like the position thing. Uh
+uh if you need to do things inside one
+another like this, then the absolute
+position is something that you might
+want to take a look at, okay? And you
+know, a lot of a lot of things might
+happen at the bottom right, right?
+Bottom right.
+Like this.
+Like that, okay? That's called the
+absolute position, okay?
+Good.
+And other things that I want to show you
+is
+fixed. So, fixed is something that might
+happen in the mobile
+mobile view or maybe if you target the
+mobile devices, something like this
+might come in handy.
+You see that guy over here?
+It never move.
+They fixed all the time. If you If you
+think about the the web page that's view
+on the mobile devices, you might want
+something to always going to be at the
+bottom like a bottom navigation. And you
+can also place thing at the bottom like
+that using
+the the position called the sticky
+I think it's called sticky, right?
+Where is it?
+Fixed, sorry. Fixed, not sticky, okay?
+And again, all you need to do is change
+the position to fixed and now you can
+say, I want the bottom and right, right?
+If I change to maybe bottom left, then
+you can see how how it changes.
+Go to the left, you know that? You can
+have something for the top right, maybe
+something you need, I don't know. If you
+would need like a
+like a menu to be always be here no
+matter where the user is using, that's
+called the position fixed position.
+Okay? So, something that I use
+from time to time which is the absolute
+position, put things inside one another
+and also use the fixed position, place
+thing on the screen that are
+that are more uh are fixed over there.
+Okay.
+All right.
+Uh
+and
+the other thing that I want to show you
+is
+nowadays uh most of the website is
+designed in such a way that it can be
+viewed in
+uh multiple screen size, right? You have
+seen that all the time.
+Wait, what?
+Hello.
+Okay.
+Okay, so take take a look at this
+particular design right here. So, this
+one you can see that if the if the
+windows is large, you can see there are
+four columns in here, right? But then if
+the column is smaller, there are three
+boxes, right? If it's column is smaller,
+there are two boxes.
+If it's very small, it's one boxes. So,
+this this type of design is called
+responsive responsive design, meaning
+that it reacts to your screen size,
+okay? And the way to achieve some of
+this it's actually uh through the
+directive called the media queries,
+okay? So,
+I'm just going to show you how it looks
+like, okay? Uh where is it?
+It's actually this one don't even use
+the media query. It just use the flex
+box, okay?
+I thought I used media query. I don't
+remember. Actually, no. I just used
+flex. Okay. Okay, so sorry. Uh just take
+it back a little bit. So, something that
+I that I like about flex, okay, is that
+we can achieve a responsive design right
+away. So, in this particular design, it
+just kind of adjusting thing
+dynamically, okay? So, that's I think
+that's that's my point here, okay? So, I
+I use the media query just yet. but I'm
+just saying that by using that display
+flex, you know, you can kind of see that
+it already auto adjust your uh your
+stuff to be uh somewhat responsive.
+Okay, so uh you should uh you should
+experiment with when you are working on
+your assignment. Okay?
+But I thought I have Okay, so this one
+is actually the one that I was talking
+about, the media query one. Okay.
+Okay. Uh but then this one is go even
+further, meaning that instead of relying
+on the flexbox uh the uh way of
+adjusting things, I tell uh the CSS uh
+directly what I want. Okay?
+So, in here I'm saying that
+if the screen is 600 pixel large, I want
+to display like this.
+Okay? But then if the screen is this
+large, I want to display like this. So,
+notice that if it's 600, I want to have
+three columns. Okay, so if it's large, I
+want three columns, right? If it's super
+large, so 900 pixel, I want six column.
+So, if I go larger,
+okay, I cannot go even larger. Okay, six
+column, right?
+If I go Do I have any larger? So, I
+don't have any larger, but something
+like this. Okay? So, this is what uh you
+can also achieve if you want something
+called the media query. So, query the
+screen width and then adjust your layout
+accordingly. Okay, so this is something
+quite advanced, but if you use AI to
+help you code, you might come across
+something like this. And I would
+recommend that you kind of ask it even
+more or try to look into what does this
+mean. Okay, you might come across this
+one quite a lot because nowadays when
+you do like AI stuff, it will generate
+code that is responsive, and you might
+see like a at media um
+uh directive coming up from time to
+time. Okay.
+At media query. Okay. So, the last thing
+that I that I want to show you is, you
+know, after you master all of this, you
+know, this is something that you can do,
+uh, very very very, uh,
+to to somewhat into some degree, okay?
+So, let me show you this one. I have
+this code right here.
+Okay? Let me just copy this one.
+And I'm going to place it in my HTML.
+Okay.
+And if I were to open this one in here,
+you will see that this is my
+ugly website, right? It doesn't have
+anything very cool in here, right? But
+what if I were to copy the CSS? And
+actually, remember that this one, it
+takes me some time to do it, you know,
+this one, uh, I I teach this class
+before AI. So, this one I write it
+myself. I didn't use AI at all, but I
+just copy, uh, CSS in here. And again,
+if you, you know, you should be able to
+understand some of it now, right? After
+what we talked about uh, all of this,
+right?
+I can place the CSS in here. Okay.
+And now it is and right away, I can have
+my pretty cool website that has all of
+this hover effect, right? In here. This
+thing gets larger.
+And all of this, I use the flexbox.
+Like, this is flex.
+Okay, I think this one is also another
+flex right here.
+Uh, on top, the navigation become the
+flexbox. I use flex all the time, right?
+And something like that. And then I also
+try to make sure that I have the class
+that has the right, uh, formatting so
+that I can change how it looks and
+things like that, okay?
+So, that's kind of like, uh, you know,
+if you can do or even understand,
+you know, this file to some degree,
+I think you're okay, okay? You don't
+need to know CSS like in depth, right?
+But you should be able to see, "Okay,
+what does this mean?"
+Right? This one saying that I'm going to
+target this class right here called
+button group. And I'm going to set the
+margin to this. Right? And this one now
+you know, right? The two number meaning
+it's top and bottom and left and right
+margin of that button and things like
+that. Okay? So, uh from now on, if you
+come across CSS, you can don't be
+scared. You can understand maybe more
+than half of it now with that
+with what you just learned today. Okay?
+But, the rest you know, feel free to
+explore explore because I want to show
+you JavaScript and all kind of things in
+here. So, we not we're not going to
+spend too much time with CSS in this
+class. So,
+I like to end it for now. Okay? But,
+feel free to explore uh throughout the
+course and throughout your I don't know
+uh
+programming careers, if you will.

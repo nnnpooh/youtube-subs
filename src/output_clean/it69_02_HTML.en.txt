@@ -1,0 +1,647 @@
+Okay. So the next topic is HTML. Again,
+this is the uh the front-end technology
+and again you have done this before uh
+two years ago. Uh but we'll uh let's
+let's recap on it.
+Okay. So HTML is a backbone I would say
+like the core technology for uh for
+anything that the user see on the on the
+on the web browser basically. Okay. and
+it stands for the hypertext markup
+language. Okay. So, it's just a text,
+right, that the the browser can
+interpret as something that has some
+special meaning like paragraph, then
+image, uh you know, a box, a color, and
+things like that, right? And then again,
+it's a standard language for the web
+browser. Okay? So, we're going to do
+stuff a lot with the web application,
+right? So, uh you have to learn this.
+Okay? And then you know the during the
+first part of this it's going to look
+really really old I guess look really
+really uh plain basically and we're
+going to style it up make it spice it up
+with the cascade style sheet CSS with uh
+you know you can use it to make it
+really really beautiful okay and then uh
+HTML uh basically you just write uh uh
+some tag it's called tag okay and the
+tag is a special uh I guess special uh
+syntax to tell the browser you know
+what's the contents going to be and how
+are they going to appear in which
+behavior uh you know what behavior this
+is going to be and again we have the
+anatomy of the tag is that we have the
+opening so usually some letter within
+the uh this sign right and then the
+closing one which is looks very similar
+but you have the forward slash okay so
+that signifies the fact that inside you
+know it will have a special meaning a
+special behavior for this is going to be
+called the P tag. Okay, from the letter
+P. Uh and then anything in between is
+going to be formatted as the paragraph.
+Okay, there are uh many many tags you
+can use uh and as we will uh explore
+more. Okay, and also uh uh in addition
+to just the the letter that tells you
+what type of text it is, you can also
+write uh more information on it. This is
+called attributes. Okay. And then here I
+have a paragraph tag. So notice that the
+opening tag is pretty long, right?
+Inside I have a special uh notation that
+says that there is a special information
+called class. Okay. And this class has
+the value of edited notes. Okay. And we
+typically use this for styling as you
+will see in the next topic. Okay.
+Something like this. Okay. I just just
+want to make sure that the tag can be
+quite long. uh you know uh depending on
+the number of attributes you can add
+many many attributes to it more than one
+again that's the ending toward the end
+the end the closing tag towards the end
+okay
+and there's also the tag that doesn't
+require the opening and the close okay
+they only require the attributes uh
+example of this is called the image tag
+okay so img it's a tag that produce or
+display the image okay this tag does not
+open and close. Actually, it's open and
+closed by itself. Okay, as you can see
+that there is the forward slash, but
+then it just situating at the end of the
+tag itself. Okay, so this one is called
+the self-closing meaning that it just
+open and close by itself. Uh but the
+only thing that it needs is where is the
+image? Okay, as you will use it uh very
+soon we can put some URL of the image
+and it will show it on your website.
+Okay, something like that. Okay, and
+then when you do uh HTML documents uh
+there is the template that everybody
+follow for example something like this
+you know uh usually just tells the
+browser what to do. Okay. And uh the
+thing that you just need to know is
+there is the I guess the the root tag
+called HTML open and close. So that's
+the entire documents. Okay. But then
+inside there are two main tags that's
+always there. Okay. The first one is the
+head. The head and the closing. Okay.
+And the body and the closing of the
+body. Okay. So these two will always be
+in pretty much every HTML page. Okay.
+The head tag is uh the one that does not
+show on the the the web browser itself
+but it contains some uh metadata like
+what is the title of the page uh any
+character set and if you need to load
+any scripts any file before it loads the
+content things like that. And also the
+body is where you'll start to put some
+content that shows actually on the page.
+Okay, that's all you really need to
+know. Okay.
+All right. Uh anything else? I think I'm
+going just skip it. Okay. It's not that
+important. But let's just try to make,
+you know, a simple HTML website right
+now. Okay. And this is going to be
+similar to what you did two years ago.
+Uh although, you know, we can go into
+more details if uh if needed be. Okay.
+So what I want you to do is create a
+folder on your desktop. Okay? And just
+name it anything like HTML.
+Perfectly fine. Okay?
+And we are going to uh center the
+workspace
+at uh in uh center the VS code.
+Uh we we're going to center the the
+workspace at this folder. Meaning that
+you're going to drag this folder in
+here. I think you've done that a lot,
+right? Last semester. So make sure that
+the folder is the name of the folder
+that you created. Okay.
+And again uh you can create a new file.
+Uh and this one uh in particular it
+should be called index.html.
+Okay. Uh usually in your in any web
+application the entry point uh is
+index.html.
+So it's uh it's not a bad idea to do
+that. Okay.
+Okay. And normally if you want to start
+writing some HTML, you need to copy the
+template, right? Something like this
+uh like this, right? And then you start
+working on it. But uh this uh process is
+done many many times and then this such
+that this editor is just automated for
+you. All you need to do is just to type
+exclamation and hit tab and then it will
+give you the templates right away. Okay?
+Because people do this all the time. So
+just use the short hand. So exclamation
+and then tap to bring up the uh the
+templates. Okay.
+Okay. One more time. Normally your file
+is blank, right? We're going to start
+some templates on HTML page. Uh, we're
+going to type exclamation number one and
+then tap.
+I remember we did this two years ago. I
+remember.
+Okay. And keep in mind that whenever you
+see this dots over here, meaning you
+have to save your your code. You haven't
+saved your code. Nothing's going to
+change. So let's save it. Again, let's
+not use I mean the long way would be to
+save using the manual, but for the coder
+for the developer, it's pretty much I
+guess uh
+I don't I wouldn't say mandatory, but
+it's highly recommended you just use the
+keyboard shortcut Ctrl S. Okay, so make
+that your uh habit. You will uh write
+the code faster. Okay, so no need to do
+that. Please just practice right now
+like Ctrl S. Okay.
+And what happened if you know if you
+have your formatter uh option uh enabled
+like format unsave enable it should
+format your code automatically. So check
+this one out. This is very really
+useful. Right. If I were to kind of mess
+up the format, right? I just kind of hit
+tap and space everywhere like this. If I
+hit save, it will format it into the the
+proper way. Okay, for you if this does
+not happen, it means that it might not
+know which formatter it should use.
+Okay, so just tell it one time. So for
+example, you can right click anywhere
+and then you can say format document.
+Okay. So, if you click here, okay, if
+you haven't tell them what formatter you
+should use, it will ask you and you can
+choose prettier, the one that you just
+installed. Okay. And then next time it
+will use this prettier formatter every
+time you saved. Okay? So, before we go
+anywhere, I want you to get this
+behavior first. If you messed up the
+format of your code and you save it
+should go back to the uh to the proper
+one automatically. Okay, I want that to
+uh uh to work for everyone before we go
+because uh as the developer this kind of
+you know uh automatic things help us a
+lot save time basically. Okay.
+Okay. Again, if you mess if you mess up
+the format, you save it should come back
+automatically. Okay. I want this
+behavior to work on everyone's computer
+first before we go.
+Okay. H let me let me help you. Okay.
+This one is a Python. Okay. We're not
+doing Python anymore.
+So, we can just close everything.
+Okay.
+new folder. Okay, I'll just do that.
+You know what? Let me uh turn off
+recording.
+Okay. All right. So uh the first thing
+we're going to test is we are going to
+uh type some gibberish things in here
+for for example uh give us give me some
+space between the body tag and just type
+random stuff in there and save it.
+Okay, saved it too. Right. Okay. And
+then we're going to see this live on the
+web browser. So we're going to right
+click at the file and we're going to
+choose open live server. Again [snorts]
+this option will not be there if you
+have not installed the extension called
+the live server. Okay. So at home
+probably need to install the live server
+extension. Okay. [snorts]
+Okay. So just right click and if you
+don't see it uh uh get me. Okay.
+Probably something to do with the
+extension. Okay. And now you should be
+able to see uh your pretty much just the
+gibberish thing that you just typed,
+right?
+Okay. One more time. Uh and and just to
+just to let you know for those who got
+it to work. Okay. Uh right now there is
+something starting. You see this one?
+It's actually telling you that uh there
+is a server serving this particular file
+at the port uh five uh 5500. Okay, you
+you you'll learn about the port stuff
+and then things just running stuff
+later, but just to let you know that you
+know when you when you want to serve
+something on the internet there has to
+be a server but right now we use the
+local server. So it's something running
+on your computer and then the I guess
+the entry point for that is at the port
+uh 5500. Okay. So if you click here it
+will turn off the server. Okay. Let me
+just show you that. So if I just click
+here then it's just disposing the
+server. Now nothing's online. Okay. And
+now I can just do it again. Open with
+the live server. And now it works again.
+So uh take a note that actually you see
+this one. This is uh this is the port
+number. Okay. So when when I was
+mentioning that something is running uh
+on your local computer with the port
+5500 and then you were to type something
+with the 5500s in here. That's no
+coincidence. That's [snorts] where uh
+that's kind of like the entry point for
+that particular server. Okay. and and
+you you learn about this more and you
+actually not learn but you will uh you
+have to under you you will get to uh to
+use or I guess uh be be concerned about
+this a little bit more once you start to
+develop the real applications. Okay. All
+right. So what I want you to uh what
+behavior that I want you to have before
+we go is if I were to put it side by
+side like this you know I can even uh
+make it bigger. Okay. If I were to
+change anything in here and I hit save,
+I want this the change to be reflected
+automatically.
+Again, you know, this kind of things
+save time. Okay, we want to save time.
+So, we don't want to uh make change here
+and then I don't know go there to
+refresh things. It's really really slow.
+Okay, so we want things to change uh
+instantly. And you will see this kind of
+behavior uh uh I guess uh a lot in in
+the developments like things need to
+change right away or else it will be too
+time consuming to iterate. Okay. All
+right.
+Okay. Uh if you don't have this behavior
+let me know. I want to make sure you
+guys have this behavior first.
+Okay.
+And for those who have I know for those
+who know you know a little bit for about
+HTML you know feel free to uh to type
+something you know no nothing wrong with
+it you know I'm sure maybe you guys know
+something about HTML already
+can you show me can you save and see if
+you have something like that
+&gt;&gt; yes
+&gt;&gt; okay okay all right um and you know for
+me what I recommend is you know you just
+put things side by side like this. So
+you know even when you are developing
+you see things right away without having
+to switch the tab or I mean another way
+people use control um I guess alternate
+tab you know you you know about this
+shortcut right you do alternate tap you
+can switch between two uh two things
+right away you know the like all of
+these little things actually save a lot
+of time right so like some people do
+this when I type something here save I
+tap and then oh this is wrong go tack.
+Save. Alternate tap. Alternate tap one
+more time. Some people do that too.
+Okay. But for me, if I can, I like to
+put things side by side like this. Okay.
+Because uh I don't need to alternate
+tap, but you know, use the use keyboard
+shortcut um too if you uh you want to be
+faster. Okay. All right. So
+hopefully everyone uh on this page with
+me, let's go. Okay. Okay. The first
+thing we're going to do is actually not
+in the body tag at all. We're going to
+do title. Okay. So the title is actually
+the the name that appears on the tab.
+Okay. This is kind of small. So feel
+free to change it anything you want like
+my very cool website like something like
+that.
+And if you change the title and you're
+going to change this one in here, you
+know, something like that.
+Okay, next stuff. Uh, you know, header
+would be okay. Actually, um, oh, header
+would be the the first one I like. Okay,
+so H1 would be the header. So, uh,
+welcome something like that. Okay,
+and again, I don't type the whole thing.
+Okay. So, notice that actually the
+editor helped us a lot. I just do H1 and
+then tap, right? So, no need to type,
+you know, the the the brackets. No need
+to type anything. Just H1
+H1 tap and then just welcome. Yeah. So,
+that's the fastest way to go. I guess
+there there's even more a faster way
+like I've seen people have like a little
+shortcut. That's crazy thing, but this
+will be good enough. Okay. Uh, and then
+the paragraph tag would be P. So if I
+want to do the paragraph tag, I do I
+just do P and then tap. See, I don't
+need to do the brackets. It's kind of
+long, right? So you know
+my website.
+Okay. Something like that. Okay. There
+is H1 and H2, right?
+Okay,
+it's H2. Okay, and there is
+all sorry uh ul sorry ul is the
+unordered list with the list called
+alli. So pizza
+and then uh rice something like that.
+Okay. So notice that um it you know
+notice how the structure of that follow
+what I whatever I typed in here and uh
+for example the list you know you have
+to put the list under the unordered list
+tag. So there are some nested uh tags
+going on in here. Okay. So so try that.
+quite poignant.
+So I'm actually following what I taught
+you two years ago actually though.
+[laughter]
+Okay. And in addition, if you guys want
+to uh have some number, there's
+something called the O ordered list.
+Okay, so if you use O, then it will be a
+numbered list. Okay, and notice this
+this particular behavior. If I were to
+change my tag, okay, so so take a look
+at this part, right? If I were to change
+it, see that it's actually change two
+things at once.
+It's actually this behavior come from
+your uh extension called the auto rename
+tag. Okay, normally you won't have this
+behavior and this is very useful when
+you developing HTML stuff because when
+you change a tag you want to change the
+closing tag that is sometime way below.
+So this kind of this is very useful.
+Okay. So I can change from ul to o very
+easily. Okay. So, so take a take a note
+on this behavior. If it doesn't uh
+happen to you, then you might need to
+install the extension called the auto
+rename tab. Okay.
+Okay. So, let's check out something
+else. Okay. Uh H3 my pet. Yeah.
+And here it will be a good uh time to
+start uh to test the image tag. Okay. So
+I want to put some image here as my pet.
+Okay. In order to do that we're going to
+grab some image URL from the internet.
+Okay. Okay. So, again, we're going to
+we're we're going to the same website as
+before, pixel.com.
+Okay. And we can search for some cute
+pet in here. Qet.
+And just pick one that you want. Okay.
+I'll pick this guy.
+Okay. And here's the thing. Uh, normally
+you might grab, you might want to grab
+some, you might be tempting to grab
+this, right? There are some URL on here,
+but this is actually not the right uh
+URL. This is not the image URL. So, what
+you want is actually something that ends
+with the extension, the image extension
+like JPG, PNG, right? So to do that from
+this website you can do right click and
+then you can copy image link. So this
+one in particular
+and you will notice the difference.
+Okay, if I were to copy this link. Okay,
+if I were to open it in another tab,
+okay, it doesn't get copy. Hold on. Uh
+copy and then paste in here. Okay, so
+notice this thing in here. See what you
+want. You want the URL to contain the
+actual image. Okay? And typically it's
+ending with extension like that like
+JPG, PNG and WEBP if uh if I remember
+correctly. Okay? So you want something
+like this to work. Okay. So make sure
+that's uh that's that's your case.
+Okay. So if if you get the image, then
+we can go back to our uh programs and
+then we're going to do the image tag. So
+img
+again, I don't have to type anything
+with the brackets. I just type img and
+then tab. Okay. And then it's [snorts]
+going to tell me, okay, I need the
+source. Again, this is the attribute
+that I was talking about. Okay? I just
+paste them in here. Okay? So notice when
+I paste them in here, uh, I paste the
+whole image URL, right? And then take a
+note that's actually ending with JPG,
+right? So that's what you want. Okay? As
+you saved it, then you can see uh your
+website. It's really, really huge. Okay?
+Like that that guy.
+Okay. So something like this.
+Okay. So, a lot of you got it to work.
+Okay. And the fact that you need the
+image itself is the reason why when you
+search image on Google like cupet right
+and you see images like this this one
+does not work. You know why? Because if
+I were to copy the link like if I want
+to say I want to copy the link right uh
+copy link address and I if I were to
+paste it in you notice that in the end
+there is no image it's just a web page
+right if you go to Google Google image
+for example you copy the link from all
+the image it's actually takes you to the
+website it doesn't it doesn't leads you
+to the image itself that's why the link
+doesn't it. Okay, just a little uh
+explanation why. Okay, so this one
+doesn't work. All right.
+All right. So, we're going to solve one
+problem because uh this one way too big,
+right? So, we're going to have some put
+on additional attributes. Okay. So here
+uh you can if you already had the the
+the image tag formatted you can uh give
+it another line and just type width
+equal and then just put in some you know
+a predetermined fit width right uh 300
+pixel
+and now you should have a a much more
+contained uh image. Okay.
+And if you want to try to constrain the
+height al that's another one you can do.
+Okay. If you want to do height, I don't
+know 400 pixel. But then if you do width
+and height together, uh the aspect ratio
+is going to get uh get weird. So you
+might need you might want to do just one
+uh just either width or height.
+Okay. Um and then couple couple more
+things that uh just kind of prelude to
+what we'll do later on is you know a lot
+of things that we do on the website is
+forms right input forms. Okay. So let's
+uh let's try something like maybe
+uh
+so this is my website right? So, let's
+say you have a form that people can
+message you, right? So, we're going to
+do like like uh H4, I don't know, uh
+message me.
+So, now we have this message me at the
+bottom, right? And then we'll just do
+one one form. It's called input form.
+Okay. I don't know what that that is.
+Okay. So,
+almost like it's got
+keep an eye on it. Okay. So, you just uh
+by just doing the input uh tag like this
+you can see that there are uh the text
+box you can now type on it. Okay. And
+also you you can have some button. Okay.
+Okay.
+and then just uh submit there.
+And now this is kind of like the the
+typical form you would see, right?
+And again, you know, a lot of uh web
+application has a lot to do with input
+something, right? Uh we're going to be
+using this a lot. Although, you know, to
+make this one actually work, you need
+more things. For example, you need
+JavaScript to make this one actually
+accept the input and do something with
+the input. And also you need the backend
+application to actually store your input
+somewhere and maybe process the input.
+Okay. So there's a lot of thing that
+goes uh after somebody press submit in
+the real application and you will be
+doing all of that. Okay.
+Okay. Let me just go around one more
+time to see what you guys up to.
+Okay, seems good.
+&gt;&gt; Okay, you your computer this computer
+is not working right.
+&gt;&gt; Yeah.
+&gt;&gt; Did it has it worked at all?
+&gt;&gt; No.
+&gt;&gt; No, it hasn't worked at all. Okay.
+&gt;&gt; Okay. So, if I were to do it, it will it
+will crash on me. Is that right?
+&gt;&gt; It will freeze on me.
+&gt;&gt; Okay, maybe I'll try.
+[clears throat]
+&gt;&gt; Okay, seems good.
+Seems like it's still working.
+Okay, like that.
+Okay. Um, so I think we're going to stop
+right here for the HTML cuz you know in
+in the actual uh application you're not
+going to be writing HTML directly per
+se. you you you do something similar to
+this but not obviously not on this
+particular platform like this okay you
+you'll know what I mean later but um so
+I'm not going to go too much in here I
+will maybe explain more once we get to
+the actual application building okay but
+uh I just want you to uh deploy your
+stuff right now I think it will be fun
+at least to see your stuff online which
+you already did two years ago but let's
+do it one more time okay So for now
+we're going to use the the cloud
+provider to host your website, right?
+But uh by the end of this course we're
+going to do do stuff on our own. It will
+be more much more uh much more fun, much
+more rewarding I would say. Okay. So uh
+for that we're going to go to Netify.
+Okay. I'm sure you guys have accounts in
+there two years ago. So let's do it.
+Let's do it. Okay. this one and then
+let's uh let's lock in and remember you
+all did this.
+So
+this
+a lot of stuff in here.
+Okay. So, what you want to do is add new
+projects. Okay.
+So, let me add the project.
+Okay. And what the only thing you need
+to do is to upload your files. Okay.
+Okay. So to upload your files all you
+need to do is that particular folder.
+Okay. All you need is that folder like
+remember that I asked you to create a
+folder. Okay. Just drag that folder in
+here. Oh, actually in here.
+Oh
+no, not the AI agent. Yeah, the one
+below. not not the AI agent. So, the AI
+is new to me. What I need is not AI. And
+right away, I should be able to see the
+the link to the publicly available
+website.
+That's all you need to do.
+Okay. Let me show you one more time in
+case anybody missed it. So, um I guess
+if you logged it in, uh try to find the
+button that say add new project. Okay.
+And you should be able to see that uh
+you know a place where you can upload
+the file. So all all you need to do is
+to drag the folders in here. That's all
+you need. Okay. And the only requirement
+is that in here there has to be a file
+called index.html.
+Exactly.
+If you re if you this file is not named
+index.html
+it doesn't work. Okay. So if it doesn't
+work I check your file name too.
+Exactly.
+&gt;&gt; Okay. Can I uh go around and see what
+you guys up

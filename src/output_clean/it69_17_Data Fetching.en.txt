@@ -1,0 +1,1112 @@
+Hi everyone. So this is another topic
+that I think it would be good for me to
+record it right now so that we can move
+along more quickly because I don't want
+to kind of cram everything towards the
+end before the midterm, okay? So this
+topic is going to be about the data
+fetching. Okay, so let's look into what
+it is, okay?
+So the data fetching is going to be very
+useful moving forward because our
+application is going to need the data
+from somewhere.
+I guess for now you can fetch it from
+you know the the services on on the
+cloud but then later on you will be
+fetching from your own server, too. So
+it will be the same mechanism. Okay?
+So so for the other toy example that
+we're going to do in this topic, let's
+say that this is
+JSONPlaceholder.com.
+This one is very useful for mocking up
+the data fetching. It's a very popular
+amongst the developers. Okay, so let's
+see what it is, okay?
+As you can see that this one
+I mean I guess on your web browser it
+might not look like this because I have
+the the extension that format this
+is called a JSON data, okay? But anyway,
+it looks like you know the data as you
+can the data that you have seen before
+like a to-do data, right? It start with
+the the brackets like this so it's a
+list, right? It's a very long list,
+okay? And inside there are a bunch of
+items that that uh that are objects with
+a bunch of fields, right? User ID, ID
+and things like that. So you know this
+is a typical data that you probably is
+going to have to fetch if you are app is
+going to be, you know, about you know,
+storing data of some sort, okay? So this
+is the the link that you can can can
+just click and look at the data, right?
+But we want to be able to fetch this
+data
+programmatically, okay? And in order to
+do that in the JavaScript land, in
+browser, or in even in the Node.js, you
+you'll learn about the Node.js very
+soon.
+You can use something called fetch.
+Okay?
+So, what is fetch? Okay? So, fetch
+the thing about fetch is the is called
+the fetch API because there are a bunch
+of things that need to be built in order
+for this to work. But, in terms of the
+user, you can think about fetch as just
+a function that you can use from web
+browser and and Node.js in JavaScript.
+That's all. Okay?
+But, I I'll just tell you the official
+definition of it. So, the fetch or fetch
+API is an interface because it's
+actually quite a lot of things that go
+behind the scene. So, it's an interface
+that when you call this particular
+function, it's going to do a lot of
+things and
+essentially it's going to make the HTTP
+requests to the web browser
+to the server from the web browsers. So,
+basically fetching data. Okay? And then
+it's it's something that's available in
+the global scope. So, you don't need to
+install anything if you use the web
+browser or even Node.js nowadays. You
+can have access to this fetch function
+that you know, once you call it, it's
+going to go and make HTTP requests.
+Okay? And then so, today we're going to
+go and go ahead and use fetch to get the
+data from this particular URL.
+So, or you can say it's API. Okay?
+All right, so let's do it.
+So,
+in order to do that, I think I would be
+best for me to mock the the website for
+you. Okay, so I'm going to create a new
+folder. I just say data fetching.
+And then I'm going to create
+open VS code. And this one is going to
+be
+just like the very beginning of the
+class that HTML stuff, okay?
+And in here, I'm going to create
+index.html.
+Okay?
+And then I'm going to open with live
+server. Okay, so like
+during the first few weeks of the class.
+Okay? And we got the
+I got it right here. Okay, so let me put
+it here. Okay, actually I don't even
+need VS code, so maybe I'm just going to
+close it. Okay.
+So I just just for a very very quick
+things that I can do is I'm going to
+just mock very quick HTML and just say,
+you know, just do H1.
+They are fetching just so that you know
+that I'm on this particular HTML page,
+okay?
+Okay, can I just refresh it? Yeah, good.
+Okay.
+All right. So fetch is the API from the
+JavaScript world. So you don't call
+fetch from HTML, okay? You're going to
+call it from the JavaScript. And you can
+do that from the script tag
+definitely, right? But for now I'm going
+to show you even from the console
+because console
+also run JavaScripts, okay?
+All right. So I'm going to call it
+fetch, okay?
+And let me just grab the URL from here
+because this one's long. Okay, so just
+remind you I just want to remind you
+that if I were to paste this in to my
+web browser, I should get some data,
+right? So same thing. I'm going to fetch
+and then there you go. Okay?
+All right, so this is the results, okay?
+So as you can see that if I paste it in
+here, I get data, right? But if I paste
+it in here, I don't see my data, right?
+I see something called
+promise, okay?
+So then you could you might be asking,
+so what is the promise, right? Where
+where's my data, right? Okay, so so so
+one thing you need to know to understand
+is that fetch does not return you the
+data that you want. It's going to return
+a promise. Okay, but what is the
+promise? Okay, so that leads to another
+big topic. Okay, and again,
+the best way I'm just this page is kind
+of reminds you that if you're running
+this console from
+a website that's not you know, like our
+own web page, then there might be
+something that prevents you from from
+working. Okay.
+So the best way is to run it from your
+own setup like this.
+All right, so what is a promise? Okay,
+so a promise is an object. Okay, so
+definitely this thing is an object. It's
+not It's not your data yet.
+Okay,
+it's an object that represents an
+intermediate state of an operation. So
+this operation is the HTTP request. So I
+go I need something from from this
+particular site, right? I need the data,
+right? And then this one is called the
+represent immediate state, okay? So the
+promise will tell you a result
+a result of some kind. So we want the
+data of some kind that will be returned
+at some point in the future. Okay? So
+this one is
+So the promise is there because you know
+that when you fetch the data, you have
+to your request has to go across the the
+wired, right? The network. And who know
+how who know how long it's going to
+take, right? It might take 1 minute, it
+might take 1 second. So it's not It's
+not known in advance when your data is
+going to arrive. So that's why you don't
+get your data right away. So you get a
+promise because it's almost like a
+placeholder for things that will arrive
+in the future. And that will make it so
+that we can program it accordingly. We
+don't have to wait for it. But when it
+when something comes, we can react to
+it. And that's that's kind of that's
+kind of a way for you to handle when you
+need to go fetch a lot of things and
+things are coming in a different time.
+And how do you manage all of that? The
+promise is a mechanism to manage all of
+that, okay? So, uh yeah, and then again,
+it makes things harder, uh
+unfortunately. But it it's it's there
+for a reason. And the reason is that we
+don't know when things going to arrive.
+And we need a mechanism to wait for
+things to arrive and do something,
+right? And then you have the
+responsibility to do something when
+things are arriving, right? Write the
+code that we execute when something uh
+arrive uh when something arrive. But you
+know, promise is not about it's not only
+about HTTP request. We don't uh the
+promise is a bunch of things that will
+happen in the future. So, uh
+normally we just uh so so the the things
+that the promise will give you is
+whether what you want is successful or
+not. Okay, so successful result. So, one
+thing that you want is success. So, in
+our case would be the data arrive. Then
+we can uh we can write the code
+uh to react to it. Or we can write the
+the code that uh react to when things
+are not arriving. So, it's possible
+that, you know, when you fetch
+something, you know, your data doesn't
+arrive because
+the server's down and or you misspelled
+your URL and things like that. So,
+uh so it doesn't necessarily going to be
+successful every time, okay?
+All right. So, let let's see how how we
+would react to uh the promise, okay?
+So, when So, again, if you just type
+fetch like this, we don't get the data.
+So, how do we get the data? Okay, so we
+have to do something like this.
+It's going to be fetch, okay?
+And then, uh you're going to have to dot
+and then then, okay? So, that's kind of
+a
+uh a a way for you to react to what's
+going on, okay? So, so this part is
+going to tell you that, "Okay,
+something's going to come in the future.
+And when things coming, what do you do
+with it? That's going to be things that
+you write in the then function. So,
+that's how uh how how it's uh written
+like this, okay? So, I want to make some
+space in here. So, inside the then, you
+are going to input uh a function, okay?
+And typically, people use the arrow
+function because we don't need to give
+it a name, okay? So, so normally, you
+would just write it like this.
+Like this. So, this is the arrow
+function, okay?
+And inside the arrow function, you are
+allowed to have an argument like this.
+So, res it would be a common name. So,
+res is the whatever are coming, whatever
+you're waiting for, okay? So, in this
+case, it would be your your data.
+Okay? So, let's for the first thing that
+we can do is we can do console
+.log, okay? And then res.
+Okay, so this this is uh I mean, when I
+write like this, it means that I'm going
+to you know, I'm going to fetch the data
+from this URL, right? And then when it
+arrived, which I don't know when, but
+whenever it arrives, I'm going to
+console.log whatever things are coming
+back to me.
+That that's what uh that's what the
+meaning of this. Okay, so let's uh let's
+just
+look at this, okay?
+Again, uh you don't have to worry about
+this because again, whatever uh like
+whatever you get from promise, it's
+going to be promised, right? But the
+console.log part, okay? It's going to be
+this one, okay? So, this one, uh
+what it's called it's called the HTTP
+response. Okay, it's a
+Uh, it's it's it's the it's how the API
+works. When you make a HTTP request,
+uh, you make a request and then in the
+end, you're going to get the response.
+Okay, so that's why it's called
+response. Okay.
+And you can kind of see that if I look
+into it, um, you know, you can see that
+there are a bunch of things. Uh, if you,
+uh, you know, deep dive deep into how
+HTTP request and response work, you're
+going to see that there are no status
+200 meaning that it's it is successful.
+There's something that's called body.
+So, body is actually the, uh, the field
+that contains the, uh, the data that we
+want. Okay?
+But the thing is that the data that we
+want right now is actually not in the
+format that we can read. Okay?
+Because, uh,
+whenever we do this, okay? It's actually
+a bunch of things are happening. Like
+when whenever I do this and I get the
+data like this,
+actually the data does not come, uh, in
+the in in the in one package right away.
+It comes in pieces.
+That's how the data work, uh, on the
+network. When you, you know, when you
+use internet, the data come in piece by
+piece. Okay? And the the technical term
+for that is called the readable stream.
+It's called a stream of data.
+Okay, so you don't get the whole data
+right away. You get the stream of data.
+Okay, so in order for you to kind of
+read the whole thing, uh, do you have to
+kind of wait for the whole thing to come
+and then you format or parse,
+uh, the data and then so that it becomes
+something that you can read. Okay, so
+that's another thing that you need to
+do. Okay?
+So, what you need to do is you're not
+done yet because what once I do this,
+okay?
+In here, okay?
+I need to do something with the
+response. Okay, so the response, okay?
+Uh, there is the, uh, the helper
+function. Okay, you kind of have to know
+this. I There's no other way. Just look
+it up, okay? So,
+the res will contain the readable
+stream, which is the piece of data that
+keep coming, all right? But if you want
+the whole thing, uh you have to say
+res.json.
+Okay, so that's the the way for you to
+kind of wait for everything to come and
+then parse it and become like the the
+actual thing that you can use.
+Okay? So, that's that's something that
+you can do. Okay, so let me let me show
+you this. If you were to do this, right?
+And let me see if you can do this. I'm
+I'm I'm not sure, but let me let me try.
+So, I'm going to say this one a new line
+console.log.
+Uh let's see. I'm going to just do cons.
+Okay, cons. No.
+JSON
+equal, okay?
+Okay, uh
+res.json and console.log
+JSON. I think I'm going to get another
+promise. I think, okay?
+Yeah, I get another promise, okay? So,
+the thing is that as I was telling you,
+right? Whenever I do this part, right?
+This part is waiting for everything to
+arrive. So, it's the same thing. It's a
+promise again, because we don't know
+when things are coming. Like when when
+everything's going to come
+uh to to the completion, right? So, we
+have to wait. And that mechanism of of
+you waiting is actually another promise,
+okay? So, in here I have to wait for
+another promise. So, what I can do here
+is to actually I'm going to return.
+Okay, so let's say I'm going to return
+this
+JSON, okay?
+All right? So, if I were to return this
+JSON as another promise, then I have to
+wait for another operation to finish.
+So, what uh typically done in here is
+called the promise chaining. So, I'm
+going to do dot then one more time. So,
+the first the first then the first here
+the first then in here is to wait for
+the response. Okay? But then in here I'm
+going to wait for all the pieces to to
+arrive and I have to parse it. I'm not I
+don't I don't know how long it's going
+to it's going to take. So, I'm returning
+another promise in here.
+And then I'm going to have wait for this
+to finish. Okay? And then so in here I'm
+going to have another function.
+Like this.
+Okay?
+And in here I'm allowed to have another
+ref. Okay? I I can use the same thing or
+even better I can use another thing
+because I know that this is the to-do
+from this website. Okay?
+So,
+if I have to do then I can do
+console.log
+to do. And let's see what what's let's
+see what I got in here. Okay.
+There you go.
+See this?
+This is exactly
+what you're seeing over here.
+Okay?
+So, you kind of have your uh, you kind
+of have to wrap uh, your head around
+this concept. Okay? So, let let me let
+me tell you again. Okay? So,
+what I'm doing in here is first I'm
+going to have make an HTTP request.
+Okay? Uh,
+I don't know when the response is going
+to arrive. Okay?
+So, whenever the response is arrive, I'm
+going to have to make sure that the the
+the stream the uh,
+I guess what's it called the the
+readable stream part comes and I have to
+parse it. I don't know how long that's
+going to take. So, I have to wait for
+the JSON like this part
+is done.
+So, then I have to chain another then
+function. And I know that after this
+operation is done like res.json, I'm
+going to get the actual data so that I
+can do something with it. And this part
+is when I console.log.
+Okay?
+All right. So, I'm going to write you uh
+at this point it's a bit um I guess it's
+a bit uh long. So, let me let me write
+for you one more one more time in in a
+more precise manner, okay?
+So, let me just copy this one.
+Okay, I know it's it's kind of confusing
+like when I when I learned this at the
+first time. Yeah, it's it's really
+weird, okay?
+All right. So, fetch it is, right?
+Fetch this thing, okay?
+And then I have to wait for the
+response, okay?
+In here I have another
+uh action that I want, right? I know
+that what what I'm going to get here is
+going to be a response. I make a
+request, I need the response, right? But
+the response does not contain everything
+I want. I need to wait for everything to
+come and then I need to parse it. Well,
+I don't know how long that's going to
+wait, but I want to return what what
+when it's done. So, res.json.
+Okay? To the next waiting uh operation.
+So, I'm then I'm going to wait for
+another
+operation, which is the parsing of the
+JSON, right? And this thing I can do
+something with because I know that once
+I parse it, return it,
+I get the to-dos. And I can do something
+with it. I can even return it, too,
+okay?
+to do. Uh
+uh I I I can console.log uh
+to do,
+right?
+Okay?
+Or I can also return it to to do
+something else once to do arrive. Like I
+can also then and do something more once
+the to-do is ready. Okay, so it's all
+about operation uh you know, like
+promise chaining like this.
+Okay, but I'm I'm I'm going to stop now.
+Okay? I got everything I want, right?
+So then, what can I do with this? Okay.
+Oh, okay. Actually, there's another um
+uh there there's another even more
+concise way of doing. Okay, so let me
+show you this one real quick, okay?
+So uh when you write the arrow function,
+uh if you only have one line, like
+return, then this part uh can be uh make
+it more concise by doing this.
+That's it.
+Okay.
+Uh and then this part, I guess I can I
+don't have I I this part is the same
+because I have two lines, but if I only
+need to return the to-do,
+or I can even do this. Okay, I don't I
+don't need to
+I just want to return uh
+I don't care about what it's returning,
+but I can just console log it. So, if
+you have one line uh in your function,
+then you can make it shorter like this.
+Okay, I have uh I have written something
+in here. Okay, so you can see the
+shorter syntax, and there are the uh
+kind of like the longer syntax, okay?
+So, when you're starting writing
+JavaScript, I think using the long
+syntax is not a bad idea because it's uh
+it makes thing more understandable in
+terms of the beginner. But once you're
+uh writing for a while, then, you know,
+this part you you you start to adopt
+this type of uh convention. It's got
+this uh
+it's concise. Oh, I prob- probably
+missed something in here, which is I
+don't need the yeah.
+I don't need this.
+Like that, okay?
+Okay, so uh just for the just for a
+kick, like how how do we do this, right?
+So,
+if I want to show something on my
+website, you know, what I need to do is
+actually to uh
+uh modify the DOM elements, right? I can
+even do this from the console, okay? So,
+what I need to do is I can say if I get
+to-do, right? Instead of just console
+log, I can just make sure that I have uh
+I construct the uh the
+I guess I I can create a DOM element,
+right? So, I'm a targeting the body
+and then I do the document.create
+elements, the div element, and then I
+just place a title in here. So,
+basically, if I copy this in, right? and
+place this in here. Let me show you
+this.
+There you go. See? I have a to-do
+showing on my page, okay? And I just
+want you to know that actually this this
+this whole thing like this
+is the same thing as what I'm doing
+here. Like I just that is every is is
+hidden behind behind uh
+the browser engine.
+But essentially, this is essentially
+what you're doing, okay? Like you are
+waiting for the promise, and then you
+constructing the DOM element and things
+like that, okay?
+So, uh you can do like this, or even
+better, you can uh make it into a
+JavaScript file, okay? So, script,
+right? .js.
+And then you can copy this this part uh
+right here.
+Okay? And all you need to do is to
+do this script, right? And then source
+equal script.
+You just uh finished your homework, so
+I'm sure you remember this one and
+defer.
+Okay? And uh I'm sure now if I refresh
+my page, hopefully it will work. Okay, I
+just
+I need to I just
+Why did I close this one? 550.
+Yeah, here you go. Okay? And and you
+notice that there's a little bit of a
+lag when I start here, right? And that's
+because the the data fetching actually
+takes time, okay? So, you need to uh I
+mean, if uh like I can even uh
+simulate the part where things are slow.
+Like actually, Chrome has a very nice
+way to uh simulate that. So, I go to
+network, okay? And throttling is when
+you want to make uh test your your
+website in the
+say 3G.
+Okay, and see this.
+It's going to take some time, right?
+This one is when you have to fetch a lot
+of things in a slow internet. It's going
+to take a long time. And then you can
+even profile how long this is, okay?
+Something like that. So, no throttling
+would be the the fastest. Then if you
+have to fetch a lot of things, then you
+know, this is a a pretty good way to uh
+to try see how long your website takes
+to load to show something, okay?
+And people make a lot of big deal about
+making sure that things are appearing as
+fast as possible. It's called the
+content full time to content full page
+or something like that. There are like a
+metrics about it. It's pretty crazy
+uh
+how how far people will go to make sure
+that uh your website is as fast as
+possible, okay?
+All right, so that's how you do it, all
+right? Um another thing I want to make
+sure uh it's it's kind of complicated,
+but let me show you this one. And I can
+show you this in uh in Quokka because
+Quokka is running on Node.js and Node.js
+also has uh
+has fetch API.
+So, I'm going to say test.js.
+Okay? And then I'm going to um let's see
+Quokka.
+Okay, you know what? I'll just do TS so
+because
+why not TypeScript, okay? It's JS or TS
+doesn't really matter, but
+when I use Quokka, let's do um
+start on current files.
+Okay. Uh okay, let's see. So, let's say
+I have let to do.
+Okay?
+And then I'm going to say fetch, right?
+Again, I'm going to do this thing one
+more time.
+Oh, okay. Actually,
+let me do this. I'm going to fetch
+first, right? And Quokka actually has a
+nice
+indicator of what what's what is
+actually running, too. It's It's kind of
+cool. So, let me show you this then,
+okay?
+And then in here I'm going to do that.
+Okay, so I'm going to do res, right? And
+then return res.json as before, okay?
+And actually, I can even console.log for
+you to see, okay? I can do console
+.log res, okay? And then we're just
+going to, you know, same thing like when
+I using in uh
+&gt;&gt; [snorts]
+&gt;&gt; in the web browser, okay?
+Uh but I don't need that. I'm just going
+to delete it, okay?
+Okay, and then because we have to wait
+for this to to be done, right? I'm going
+to do another then.
+And then in here it's going to be
+another
+function.
+And now I'm getting to do, right? And
+then I'm just going to console.log to
+do.
+Just going to show you that actually it
+works, right? I got the data in here.
+Same thing, okay?
+I I couldn't do this before last year
+because last year Node.js does not have
+fetch API, but now it has so very
+convenient. I can show you in here.
+Okay, um so
+what if I want to do this? Okay, I say
+let's do let
+to do.
+Okay?
+And
+let me want to do uh let's all to to to
+make sure that I don't get too
+confusing, I'm going to change it to be
+data.
+Okay?
+Okay, same thing. I'm just changing
+data, okay? So, if I define to do like
+this, okay? Maybe it's very tempting for
+me to, let's say, if uh know, if I got
+my data, I want to set to do, right, as
+the data.
+Right? It's uh makes a lot of sense,
+right? And you know what? First thing,
+if I were to console
+.log to do.
+Yeah, of course, right? I my to do
+should be equal to data, which is, you
+know, the actual data.
+Nothing confusing in here, I hope, okay?
+But let me show you this. If I were to
+console.log
+to do in here.
+Okay? You get undefined.
+Okay? Isn't that weird?
+Okay?
+That's very weird, right? It's very
+weird. But one thing that you have to
+know is that actually
+JavaScript does not stop at this point.
+So, there is something that uh like
+behind the scene the uh there's a the
+the formal definite uh term is called
+synchronous and asynchronous
+programming. Okay? So, you kind of have
+to know this a little bit, okay? So,
+when you were working in Python, for
+example, in Python is synchronous
+programming, meaning that if you have
+three lines like this, okay? So, this is
+one line by the way. This is one line,
+right? So, you have three lines. If this
+is in Python,
+it's going to execute this one,
+this one,
+and this one in order.
+Uh and also it's going to have to wait.
+So, this one uh you it has to finish
+this part before it calculate this part.
+And you have to wait for this part, and
+then it calculate this part. So,
+essentially the synchronous programming
+meaning that you kind of have to wait
+step by step, which is
+you know, it's it's a it's good because
+it's easy to reason about. But
+JavaScript is kind of weird. It's not
+synchronous. It's actually asynchronous
+programming, meaning that it does not
+wait. Okay, so
+first it do this. Okay, it it initialize
+to do and this part is undefined because
+we haven't assigned anything to it.
+But then this part
+fetch, right? And as I was telling you
+it's returning promise, meaning that
+JavaScript does not wait for this to
+finish.
+It's going to go ahead and
+execute this part right away. So it it
+does
+execute the line in order, but it does
+not wait for each of the line to finish
+per se. Okay, I'm I'm I'm crossing over
+a lot of concept here, but essentially
+it does not wait. So because this fetch,
+as I was telling you, it's actually has
+to go across the network to get data.
+It's actually take quite a long time
+compared to just this line. Like this
+line is going to be calculated like
+almost right away because it just
+it just console log. It's very fast.
+Okay?
+So this this part right here where you
+assign the data to to do
+actually happen later.
+Okay? So let me show you this. I'm going
+to show I'm going to console log to do,
+but that's kind of long, right? I'm
+going to show you that if I do to do of
+just one
+zero.
+You're going to see that first you get
+undefined, which is here. So this part
+actually finish first. Like here finish
+first.
+But then once you get the data, you
+know, from the then do the JSON parsing
+and things like that. Yeah, this part
+get executed and you're going to see it
+in here.
+So it's not in order per se because of
+that promise. And I was telling you,
+right? That's that's because, you know,
+sometimes your data takes some time to
+arrive and you don't want to be waiting
+for your data to arrive
+to calculate other things because that's
+going to make your UI kind of laggy or
+freezing like the fact that if
+you know you have to wait for your data
+then your your whole website kind of
+freeze. So we don't want to do that. So
+that's why it is designed this way where
+anything with the promise
+just just skip basically and wait for
+for it in the background basically.
+Okay. So that's one thing to keep in
+mind that there will be more
+complication
+if you start to use this type of
+mechanism. And a lot of thing has to do
+with the scope that even though this one
+is you know happening it seems like it's
+happening first because it's on the on
+the top right? This one doesn't
+necessarily get executed first. Actually
+this guy
+get executed first and then this guy
+later. Unfortunately it's more
+complicated. Okay?
+But uh hopefully a lot of things that
+we're doing we don't have to deal with
+this. We just have to know be aware when
+things are breaking and maybe you can
+look into this on a later occasion.
+Okay?
+Okay. I have written
+the definition or the explanation in
+here. So why is it uh
+why is it undefined? Okay, you can kind
+of read it. Okay. Same thing that I just
+described.
+Okay. So the last topic in here is how
+do we do this in Vue.js? Actually it's
+not that different. Okay? The good thing
+is you already have all the tools you
+need to do fetching. Okay. So again I'm
+going to bring it
+to my desktop one more time.
+And PNPM create with at latest. Okay.
+I'm just going to name it data DF or
+something.
+different
+Okay. TypeScript. Okay. And just do
+that.
+All right. I'm going to stop my server
+and then go to TF folder
+and just bring up my VS code.
+Okay, I don't need this one. So, I'm
+going to close this one. Okay, I I can
+even close my terminal.
+Let's just close this one, too. Okay.
+Okay.
+Let me just uh
+PNPM run dev one more time. Run dev.
+Okay.
+And
+Okay, here. I don't need here. This one
+Okay, I can put it in here.
+Like there.
+Okay, as always, I'm going to clear
+things up.
+So, go to source app.view and I'm just
+going to delete whatever in my script
+and my template
+uh
+tags. Okay.
+And again, I'm going to clear all of my
+CSS so that I get a blank screen.
+Okay, so let's do it.
+Okay.
+So, again, I want to test something in
+here. So, first, I don't want to start
+data fetching yet because I want to show
+you uh
+I I I usually I want to uh use my mock
+data first. Okay.
+So, I'm going to do this.
+Okay, const to do in here. Okay, and
+later later on, I'm go I'm going to uh
+replace this with something else. Okay,
+with with the real data from the
+internet. Okay.
+All right. Uh again, I don't want to
+just using the the the normal uh
+variable like this. I want to use the uh
+uh the ref the reactive things. That's
+why I'm going to import
+import ref from view.
+Okay.
+And then, I should call this one uh
+data, I think. I I don't want to call it
+to do yet. Sorry.
+Uh
+take the liberty to change it here.
+Okay. And then, I'm going to say const
+to do
+equal ref, and then to do.
+Okay, so this way, uh sorry, not to do,
+data. Sorry.
+Okay, so to do is actually uh the
+reactive part, which uh I guess we're
+not we're not changing it today, but
+just kind of you you're probably going
+to do something like this uh in the near
+future, okay?
+Okay, so let me see if I can uh
+display this thing, okay? So first, do
+H1, to do.
+Okay, can I uh
+can I refresh? Ah, works, okay.
+Okay, now I I now I know.
+Sometime I need to refresh, okay? So UL
+and then LI, right?
+But we don't want to type things
+manually, we want to use the four loop.
+So we four okay?
+Equal, and this one's going to be to do
+in to do, okay?
+Notice that I can also do this, too.
+Before I was doing like to do uh index,
+something like that, right? That's also
+fine, but if you don't care about that,
+you just want to do one thing, just
+that.
+Okay?
+And then, because I know that my to do
+will have some ID, so put it into the
+key for performance reason, key equal to
+do {dot} ID.
+Like that.
+Okay? And in here, I can simply just uh
+use the to do
+{dot} title.
+And there you go, I got my titles in
+here, okay? If you want to be more
+fancy, you feel free to uh
+add in something else, like completed or
+not, things like that. Okay?
+So right now I'm using the mock data,
+but I want to change that. I want to
+change it to the data that come from
+JSON placeholder, okay? So, let's do
+that. I'm going to comment this thing
+out, okay?
+And let's see.
+I want uh so usually what I what I what
+I do is that I I want I want a function
+that when I call it will fetch the
+to-do. Okay, so it's it's better to wrap
+things in a function. Okay?
+So,
+function
+uh fetch to-do.
+Like that. Okay, and and now and I'll
+tell you why later, but it's better to
+write things in function, especially the
+one that data. Okay?
+All right, so in here I'm going to do uh
+first I I want to uh make sure I have
+the URL. So, I'm just going to copy it
+from my example
+cuz it's kind of long, right? Okay. So,
+I have URL, which is essentially the
+same thing, right? So, I'm going to
+fetch, okay?
+And then URL.
+Okay, so essentially the same thing, but
+this one shorter. Okay?
+And then, right?
+Okay.
+In the then, there will be same thing,
+right?
+Like this.
+Okay?
+And this is going to be res, which is
+the uh HTTP response, okay? So, before I
+do anything, let just uh console log
+response. You know, again, always try
+console log things, okay?
+So, right now, uh am I going to see
+anythings in here? Hmm.
+Uh I get uh I get Oh, okay.
+Right now, my data is undefined, so I
+have to lock this one, too. Okay?
+Right now,
+nothing's going to happen, okay? And the
+and and it doesn't uh nothing's going to
+happen because
+I haven't run this function yet, right?
+This This one is just decoration, but I
+need to
+call it fetch to-do.
+Like this.
+And there you go.
+You see this one?
+Looks familiar, right? The readable
+stream, things like that. Okay, so we
+know that it's calling this one once,
+okay? That's very good.
+Okay, so in here I'm going to return
+res.json,
+same thing as we have done before.
+Okay.
+And in here I need to wait for the JSON
+passing parsing to be done.
+Okay.
+So this one is going to be to do, okay?
+And then again, let's just console.log
+to do.
+Let's see what we got. Yay! Right? Same
+thing.
+So we got to do, okay?
+So once we got to do, we don't want to
+just console.log it here. We want to
+Here you go.
+Right?
+And we want to set it, okay? To do Oh,
+no. to do. value value equal data.
+Right? No, sorry. Data here. Okay.
+That's it. I think. Okay. And now if I
+put data as in here, it doesn't work
+anymore. So I need to put something like
+blank like this.
+Okay, like this.
+Okay, so
+let's let's make sure that things work.
+So I'm going to console.log
+to do. value.
+Okay, and see what happened here.
+Okay, see? I still got my data. So I'm
+good to go. Actually, it's works already
+because I already got it in here, okay?
+So that's it. Okay, it works, okay.
+Yeah, so as you can see that I'm going
+to delete this one. It's not that
+different from what I would do if I were
+to use like vanilla JavaScript, right? I
+still need to call this fetch functions
+in here and things like that. Although
+it's make more sense for me to actually
+call it as a function. You You don't
+want to put like fetch in the I guess
+you technically you can, but I for me I
+like to make sure it's in a function
+first, okay? That That That's what I do,
+okay?
+So the last thing that we're going to do
+is actually there's some warning, not
+error. So the warning is actually coming
+from the TypeScript. So, it's not
+JavaScript, but it's just saying that
+right now your code doesn't have the
+type definition, okay? So, what I can do
+is I'm going to give it a type
+definition. And this one that you can
+have to take my word for it. So, the way
+that I can do is I'm going to say that
+And this is just TypeScript. This is not
+JavaScript at all, okay? So, you can say
+interface to do.
+I want to say what to do shape is going
+to be like.
+To do is going to have user ID
+as a number.
+Okay? It's going to have ID as a number.
+It's going to have title as a string.
+It's going to have complete
+ted
+as the Boolean, okay? So, this one
+purely TypeScript, okay?
+And what I can do is I can say that
+actually, you know what? My ref like
+this guy right here,
+it actually is going to be an array of
+to do. So, I'm going to say to do
+and then that.
+Okay? This part I never told you before,
+but this this one it just purely
+TypeScript, okay? You can
+You can look that up, okay? So, I'm
+going to say that actually, I want to
+put this one to the top, okay? So, it
+makes more sense like that.
+So, I'm saying that, you know what? My
+my empty array
+is not just an empty array. It's
+actually an array that will have the to
+do object. And that object will have
+this type of shape.
+Okay?
+And now you can see that all of my
+errors gone. And what's cool about it is
+that I can even do this, too. To do dot
+And you see that this these is some the
+things that I have specified in my
+interface.
+So, I do have some IntelliSense,
+basically, okay? So, I can do to do dot
+title.
+There you go. I can even do to do dot I
+don't know, completed.
+Yeah, something like that. So, pretty
+cool, right? So, title and you can I can
+even do like
+like this.
+And then to do.completed
+like this. Okay, very cool.
+Okay, so as you can see that data
+fetching
+involved the new mechanism like the
+promise. Okay, so feel free to to to to
+look for more information on the
+internet. There are many many resources
+that can help you.
+And you will have to do this
+as as we progress through the course. Of
+course, we're going to have to fetch
+data for the real for the real
+application. Okay, so
+have fun and good luck. Okay, bye-bye.

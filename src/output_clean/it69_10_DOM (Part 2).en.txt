@@ -1,0 +1,610 @@
+Okay, uh let's continue.
+Uh for the last part of today, okay, so
+hang it out hang hang hang with me hang
+on with me for a bit, okay? I know this
+is uh getting late and it's just kind of
+tiring.
+So, I'm going to go through uh hopefully
+one example so that you can start to see
+the usefulness of writing JavaScript to
+get some interactivity in your in your
+website, right? And in order to do that,
+you need to know a little bit more
+things, events. Okay, so a lot of a lot
+of new concepts today.
+Events is probably uh the the core uh
+primitive to make any interactivity
+happening on the web page, okay?
+So, what is events?
+Okay? So, events are action, okay? So,
+and you know,
+this is kind of like the official uh
+definition, but I think of events as the
+data that get creating when something
+happen on the web on the web page, okay?
+But the uh it was called actions. I
+think about it as data, okay? So, uh
+either way, when you interact on the web
+uh
+without you knowing it, right? There's a
+lot of data being generated in the
+background. Like when you move your
+mouse on the website, when you click
+something, when you use the scroll view,
+when you type on the keyboard, when the
+mouse go on the particular elements,
+there are many many things many data
+that being generated according to the
+action that you do, right? And your code
+or the JavaScript can actually uh listen
+to that particular data and then react
+to them. And that's what makes the
+interactivity happening. Okay? So, that
+is the core primitive for interactivity.
+You have to know about the events, okay?
+So, for example, if you click a button
+on the web page,
+uh the web browser knows that you're
+clicking, right? So, it generates that
+click data. And then your code, you can
+write the code in such a way that it can
+react to that particular click event,
+like when you click something and then
+navigate to another page. That's a
+typical example. Or you can display some
+information.
+Okay? And people usually uh associate
+events with mouse because we use mouse a
+lot with the web browser, right? But
+that's not the only thing. It's actually
+far from it. There's so many things that
+browser detects from you while you're
+using it. Uh certainly the mouse and the
+keyboard would be one of them. But
+actually, like even if you resize the
+window,
+the the browser knows what is the
+current size of the windows, okay?
+If the web page finished loading, that's
+another event that you can react to. If
+the form is submitted, and if you
+interact with the video, the browser
+actually knows, right? If an error has
+occurred, okay? So, a lot of things that
+you can you can uh take a look at, okay?
+And to appreciate the information that's
+being generated while using web browser,
+you can look at the event reference.
+Okay?
+And it's a lot, I would say, okay? So,
+these are the type of events that occur
+when you interact with the web page,
+okay? And you know, I just want the
+click, right? So, if I want to click, I
+have to look at the mouse events.
+So, let me let me go to mouse, okay? So,
+this is the events that like happen with
+the mouse cursor, right? And I'm going
+to say this one.
+Okay?
+And even with just a mouse, like there's
+so many events that it can uh it can do,
+right? But what we want actually the the
+the very basic thing that people
+recognize is the click event.
+Okay? So, actually, when you click on
+any of the elements on the website,
+even though it doesn't respond it
+doesn't seem like it's response to you,
+actually the browser know that you click
+here, right? Even if you click on some
+of the background,
+it actually know like what is the
+element that you're clicking on, okay?
+So, let's see what the click event looks
+like, okay?
+It's actually
+just a data. It's a It's a data that
+contain a lot of properties, okay? So,
+it's an object again with that contain a
+lot of keys and values that you can use
+to do something interactive to your web
+application.
+Okay?
+And again, you don't you probably won't
+use this reference on your first time
+JavaScript
+learning, but once you start to get uh
+you know, like more specific into
+certain type of behavior, you might come
+to this and check out some of the
+functionality that you can use, okay?
+So, in order for us to
+to use events, we have to construct
+something called the event handler.
+Okay?
+It's a very fancy name for a function.
+It's a function, basically, okay? But,
+it's a function that expect a little bit
+uh something as a function that fired
+when the events occur, and the function
+has some access to the data that being
+generated according to that particular
+action,
+okay? But, it is a fancy way of
+write a function that respond to that
+particular events, okay? Uh some people
+call it events handler, or some people
+call it event listeners. Okay, both name
+are valid. Okay, events handler events
+listener.
+Okay?
+And today
+let's do one of them. Okay? And next
+time we'll do more. Okay?
+All right, so help me with this. Okay,
+so you can use your your existing
+uh HTML page. Okay? If you still have
+it. Okay?
+I have this one over here. I'm going to
+add a button
+at the at the end.
+Okay, so add button for me.
+And if I were to check my website, I
+should have some button. If I didn't
+close this already, so let me uh turn it
+on again.
+Okay, I have a button right here.
+Okay?
+Okay, and we are going to attach the
+JavaScript to it now. So, we're going to
+follow uh something we did last time.
+Okay? So, first we're going to create a
+new file called script .js.
+Okay, and usually the first thing that I
+do, I want uh check if the script is
+actually run. So, I'm going to write
+uh a JavaScript uh syntax uh uh uh call
+alert.
+Okay?
+Oh, not this one.
+Alert.
+Okay?
+And then hi.
+Okay? Like last time. Again,
+alert is a special function that only
+valid inside the web browser. If you try
+to write alert in Quokka, it doesn't
+work, too. This is uh specific to the
+blouse the browser only, okay?
+Okay, so I'm expecting that uh you know,
+this script should run whenever my page
+starts. So, I need to have some link
+into the HTML, okay? So, I'm going to go
+into my header tab.
+Okay?
+And I'm going to write script.
+Okay?
+Source equal
+script.js
+defer.
+Okay, so that's uh that's the syntax
+that we did last time, okay? Although
+last time you might just been copy and
+paste, right? But today maybe it's uh
+you know, you can uh you can type to see
+if uh if that's uh help you uh kind of
+connect it more, okay?
+Again, I don't type the whole thing. I
+just do script
+and then you notice that it already kind
+of suggests something, right? I can do
+tab like this
+and then it's kind of auto complete for
+me.
+So, I do source equal script.js.
+Okay, and then defer.
+Okay?
+You kind of need this defer thing in
+here. Uh I'll explain later why you need
+this keyword, okay? But just uh trust me
+on this. You need defer.
+Okay, also let me check my website real
+quick, okay? So, right now if I were to
+uh refresh my page, then it should uh
+have some dialog box coming up. So, that
+means that my JavaScript is working,
+okay?
+Okay.
+So, let's write some events handler,
+shall we? Okay?
+So, the first thing that I'm going to
+show you is like
+Uh you know, I want people to uh I want
+my So, I want my web page to respond to
+the click event, right? So, when I click
+something, I want something to happen,
+right? How do I do it? So, first thing
+is I need to select the button first.
+Okay, so I want to have a button. Like,
+how do I target my button?
+And this is going to come back to the
+DOM navigation before the break, okay?
+So, first I'm going to say const
+Let me just take this one out. Const
+btn, button. Okay, I can always creating
+a new variable in this file, okay? Equal
+document because again, this one is
+going to be run on the web browser. You
+can have access to document . query
+selector.
+Okay, and this is particularly useful
+because I want to select button.
+Okay.
+And let's just check it out to see if
+this one works or not. You can always
+console
+.log button.
+Okay? This is something I usually do.
+Okay, so when you select something,
+let's just check it out to see what it
+is, right?
+And we don't run this file in Quokka
+because in Quokka it's not web browser.
+So, if you run it, it's going to say
+error. It doesn't really know what
+document is, okay? So, you have to run
+this one
+in the web browser, meaning that you
+just open your web page like this,
+right? And then you look into your
+console, and you're going to see that
+this one is the console.log
+uh uh line that I do. So, it's going to
+automatically
+console.log my button for me.
+So, that means that uh my code is
+working, okay?
+So, maybe it's time for me to do a split
+screen like this, okay? Makes more
+sense. So, see if I if I were to
+refresh like every time it's going to
+run the first line and the second line
+and then give me this every time. So, so
+that's the uh
+that's the workflow that you're going to
+do when you develop like a JavaScript on
+the web page like this. Okay, you have
+to do it through the web web browser,
+not Quokka anymore.
+Because of the the DOM API.
+Yeah.
+Okay.
+And the next stop is I'm going to write
+a function. It's called the events
+handler. Okay? So, that's the part that
+I want. Okay.
+Okay.
+So, first I'm going to write function.
+Okay.
+This function is called random.
+Uh sorry, it's called click function
+call click handler.
+Okay.
+Again, this is the syntax that you uh
+would write function on the JavaScript.
+Okay? Just name,
+parenthesis, and then the body go
+between uh the curly braces.
+Okay.
+So, even before I type anything else, I
+want to check
+if this is working or not. So, my
+function is going to be super simple.
+It's going to say alert
+"You clicked a button."
+Okay.
+So, I'm not I'm not following the uh
+the the example in my slide just yet,
+but I'm just going to show you something
+simpler. Okay?
+So, I'm just saying that okay,
+I'm going to create a function that
+alerts
+a button
+uh a dialog box. Okay?
+So, keep in mind that if I if I have
+just this codes in here,
+you're not going to see the dialog box
+at all, because the function needs to be
+called first. Right? So, right now I'm
+not calling function. I'm just saying
+that there's a there's a functions in
+here, right? So, if I were to go back to
+my web page
+and I just hit refresh a lot of time,
+nothing's going to happen
+because the function never runs, right?
+So, my goal is that I want this function
+to run whenever I click this button,
+right? And that's the job for something
+called the events listener or handler,
+okay?
+So, I'm going to say that button,
+okay?
+It's going to have the event listener,
+okay?
+button.addEventListener,
+okay?
+In here, it's a function, basically. In
+here, you give it two options. First,
+what kind of events it is.
+And that events has to come from the
+events type that I just show you and I
+just close it, but anyway, I just do
+click first just do click, okay?
+It's a click events, okay?
+And then the next one is you give it the
+name of the function. It's called the
+click handler.
+Okay?
+This one right here. So, this function,
+once you put it in here,
+that function become events handler.
+And that's why I name my function click
+handler.
+Although you can name your function
+anything you want, but for me, it makes
+more sense if this function is meant to
+goes into the event listener, then yes,
+I would name my function click handler
+because it's going to handle my click.
+Mhm.
+Okay? And once you have this, please
+save this. If you don't save this,
+nothing's going to happen. Okay, save
+this. And now go back to your website
+and click it. And you should see the
+dialog box popping up.
+Let me show you.
+I click it.
+And right away, it comes up.
+Okay?
+And that would be the thing that
+much closer to what you would do in the
+web application, right? When you click
+something happened.
+And that's the the algorithm or the the
+way to do it.
+Okay?
+So, it takes some time to wrap your head
+around this kind of construction. But
+it's super powerful because
+it powers the web application that we
+use nowadays using this type of
+construction though.
+Okay?
+So, a good exercise for this is to start
+changing.
+Okay, it would be the best you if you
+you can change and something else
+happening. For example,
+what if I create another function?
+Right? I can have another functions in
+here.
+And I can say double.
+Double click handler.
+Okay?
+And as you can imagine that you know,
+you can double click too, right? It's
+something that the browser can detect,
+right? So, I'm going to say
+okay.
+Let's do
+add event listener.
+Add one more thing.
+But this one is going to be DBL click.
+Double click, okay?
+And what's going to be what's going to
+happen when you double click? We going
+to attach
+the double click handler.
+Because it's the
+double click handler of that event,
+okay?
+So, right now if I do this, my button's
+going to do two things. If you click on
+it, it's going to fire it up
+the first function.
+But if you double click on the button,
+it's going to fire up the second
+function.
+Try that.
+Okay, don't forget to save, too. Okay,
+saved it.
+Okay, let me let me show you if it works
+or not. Okay, if it doesn't work then
+I'll have to debug it. Okay, but click
+first click and say you click a button,
+okay? But if I
+double click, then wait, I just said the
+same thing, right? So, let me just go
+change it. You you double
+Okay, double click a button. So, it's
+the same text, that's why it doesn't
+make any difference. See? Wait, you
+click you
+Oh, okay. So, the click come first, so
+that's why, okay.
+Uh never mind because if it's this way
+then
+uh let me change it.
+Yeah, so
+Okay, so this one is not a good event
+listener because it's going to interfere
+with one another because once you start
+clicking on it, then it's activate that
+click right away. So, it never activate
+the double click. So, let me do another
+one, small fun.
+This one is going to be
+uh mouse
+enter.
+Think.
+Let me let me check if that's one's
+okay.
+Mouse enter. Yeah, mouse enter, okay.
+Uh and then maybe I should change to be
+like uh maybe now I just double click
+handler first, okay.
+Okay.
+So, right now if I move my mouse in it,
+then it fire up right away, okay?
+Without clicking, basically.
+Okay.
+Like that.
+Okay, but now it's kind of weird because
+now I can never click it. So, I think I
+have to do something else. Okay, never
+mind. But, you get you get the idea
+where um I can define more and more
+functionality in it,
+right? And then I can add in some uh
+function to make the behavior
+uh
+what I want. Okay. Maybe another thing I
+can I can add is, you know, instead of
+having the button, right? So, but the
+button click makes sense. But, maybe
+I'll do uh
+hover hover handler.
+Okay.
+And then uh
+you hover on me. Okay.
+But, then this one I'm going to say it's
+going to be on each one. Okay, so
+document.query
+selector.
+And then H1.
+Right? Because we have H1 in our uh
+website, in our page, right?
+And then I'm going to say H1.
+dot addEventListener, mouseenter, and
+then the hover handler.
+Okay.
+Okay, so I'm going to
+say it again.
+So,
+so now uh maybe it's a little bit more
+uh I guess I I can do it like this, but
+for now
+I have two things. I target my H1, and
+then I add the event listener or handler
+with the functionality of if you hover
+on it, then it's going to say you
+hovered on me. Okay.
+So, let's check this one out. Okay.
+There you go. If I hover on my H1, then
+it's going to say something. If I click
+on the button, it's going to say
+something. Okay.
+So, see if you can wrap your head around
+this type of construction, and see if
+you can change things, and, you know,
+maybe
+uh change some behavior if you want.
+Okay.
+And this would be a good time to ask AI,
+right? AI will help you, like, what are
+the events that I can do? What are the
+fun things that I can do? AI will tell
+you a lot of things to do.
+And you know, you should go crazy on it.
+Like ask a lot for AI, okay? And you can
+even ask AI to help you generate some
+behavior. Like maybe you can learn from
+it. That would be a good uh learning
+companion. I don't have time to tell you
+everything. That would be boring
+too, okay?
+You can have You can come up with
+something creative on this type of
+behavior.
+And you know what? Before we go, let's
+do uh my example
+on my page.
+Okay?
+The example that I have is on page
+number um
+number 18, okay? So, you can copy uh
+number 18 into your code and see what it
+what it what it does.
+Okay?
+And see if you can understand what it
+does too before you do it, okay?
+So,
+I'm going to
+do this.
+I don't want to delete my stuff, right?
+I'm going to
+this one, okay?
+So, let me let me go through this code
+for a bit and see if you can uh kind of
+guess what it's doing, right? So, first
+I'm selecting my button, right?
+And I'm adding
+something to the click event. It's
+called a click handler.
+Okay? And now you can see what it's
+that, right?
+This is the the body of the click
+handler
+right here.
+Okay? So, first it's going to get some
+random color, okay?
+And then it's going to change the style
+of the background color of the body tag
+to be that particular random number.
+So, this is going to be the button that
+change the background color.
+Right? So, let's check it out.
+There you go.
+Okay, to see if that works. I mean, it
+should work, but then to see if you can
+understand what the code does,
+you know? And that's is the part where,
+um,
+uh, I guess I don't we don't have time
+to go through this
+uh, in detail, but AI is pretty good at
+explaining things.
+It's pretty good at generating uh,
+particular things that you want, you
+know? So, you should use AI to your
+advantage here. You have so much more
+ways to learn than what I what I have
+before. But also it's quite dangerous if
+you just let the AI generate codes for
+you and then you just
+don't read anything, okay? So, try to
+learn in a smart way.
+Okay? Don't use AI to outsource your
+thinking. And this is what I mean, okay?
+So, in your homework you might see that
+I already have another homework, which
+is to use the JavaScript to power
+interactivity on your personal website.
+So, please use that, okay? And I expect
+that you will explain to me what the
+code does, okay? At least you will have
+a chance to, you know, understand what
+the code does. But normally it will be a
+lot of things. So,
+uh, you should ask AI to explain code
+line by line for you, too. It do that
+very, very well, all right? So,
+make it uh, of uh, use it wisely, I
+would say.
+Okay, and uh, maybe I'll just stop for
+now. I'll see you guys next week. Thank
+you.

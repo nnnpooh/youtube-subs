@@ -1,0 +1,556 @@
+Okay, so next stop we are going to dive
+a little bit more into the coding
+because actually, you know, as an
+engineer, maybe the design is not the
+main point, right? We want the
+functionality. So actually, the coding
+part or the programming part is actually
+that's going to make it so that you can
+solve problem. Okay? I guess in my in my
+career, I don't have to focus too much
+on the design. All I need to do is just
+make it work so that people can use it,
+okay?
+And for that, you need JavaScript, okay?
+So JavaScript is uh is a programming
+language like Python, okay? And it
+allows you to do a bunch of things on
+the web page, okay? And the reason that
+we have to learn JavaScript is that the
+browser cannot understand Python,
+unfortunately. Browser can understand
+JavaScript, so we have to write
+JavaScript, okay?
+Uh what you what can you do? Uh content
+updates, animation, things that you do
+on the website is actually powered by
+JavaScript all the times, okay?
+Okay? Again, I want to recap on the
+technology that you have used so far.
+You have used HTML.
+It's just the structure of your content,
+right? CSS make thing looks nicer, but
+then if you use JavaScript, then you can
+make your website dynamic and actually
+useful,
+okay?
+All right, so let's understand what the
+pieces are. So first, HTML, it's just to
+say that I have the content and element
+on my website, which is a
+a text like this,
+yeah?
+Next stop, I want to make the text more
+beautiful, so I'm going to style it. So
+I choose the P tag with that, you know,
+very very uh well, complex looking CSS,
+okay?
+But then, if I want the text to be
+somewhat dynamic or to have some
+behavior into it, I got to put in some
+code, right? And this is a JavaScript,
+okay? So, without looking at it, you
+know, you can see what it does in this
+link over here. So, why don't you try
+it?
+Okay?
+And all you need to do is to click on
+it.
+Okay?
+Going to ask you for something, right?
+Just type your name.
+Okay?
+Now, it will change your name, okay? So,
+let's try that, right?
+Wow, okay?
+Mind-blowing, right? Never Never seen
+that before on the website, right? Okay?
+Again,
+what did just happen? Okay? What did
+just happen, right? What does this do,
+right? Again,
+this thing is powered by JavaScript. It
+allows you to do the following. First,
+it has to ask you for the input, like
+that dialog box that comes up. And then,
+whatever you type into that, it has to
+store it somewhere, okay?
+The next thing is it has to actually
+store join the text because the the text
+says player one,
+the name, right? So, it can't just use
+your input directly. It has to join the
+text player one with your name on it.
+And then, it has to uh run the code is
+such that it's updating the content on
+the page, okay? And this one, we've
+talked about it, it's called events,
+okay? Event is like a thing that respond
+to something, okay?
+If you were to go back to here,
+you know, can you
+find where
+first,
+where where is the thing that ask user
+for the input? Can you guess where it
+is?
+Right?
+And can you guess where it's joining the
+text? Okay?
+And can you guess where it's actually
+updating the website?
+Okay?
+I will I will tell but you'll learn
+about this more. But I just want to tell
+you that you can kind of guess, right?
+First, there's something called prompt
+enter a new name, right? Because you
+just saw the box that ask enter a new
+name. So, that is the line
+that control the box. Okay?
+And I just told you that it's going to
+join the text player one with the
+whatever you just typed. It's actually
+right below it, right?
+Here.
+Player one plus name.
+And you can you can imagine that the
+name is whatever you just type, right?
+Whatever user just typed. Just
+appending to one another. It's
+concatenate the name. Okay? And where
+did it update it? Okay? This is This is
+more difficult, but I will just tell you
+that this guy right here. Okay? So,
+this result goes into this guy. Okay?
+And that guy control the text on the
+screen.
+Okay? Okay, you you'll learn more about
+this, but I'm just telling you what
+happened. Okay?
+And you know, actually
+it doesn't do this all the time. It has
+to know when to pop up the prompt
+whenever you click at it. So, where is
+that?
+It's here.
+Okay?
+It's going to say that whenever you
+click on that particular thing, okay?
+It's going to trigger that whole
+sequence of asking for user input, uh
+concatenating the name, and also
+updating the content. Okay, so
+everything that you just did kind of
+encapsulate into this particular script
+in here. Okay? And if you
+start to understand it, you know,
+whatever AI is throwing at you, it will
+start to make sense. You know, a lot of
+things nowadays, like when I ask Claude
+code, right? Claude is pretty good at
+coding, but then I can ask him, "Help me
+generate the HTML uh diagram on this,
+right?"
+You'll start to understand what it's
+doing inside, and you can make change to
+it. You don't have to ask AI all the
+time to change. You can change it
+yourself.
+So, that's kind of the benefit, okay?
+Okay.
+All right, so
+So, what we are Our journey is actually
+I have to teach you what JavaScript is,
+and you know, learn the basic language,
+right? But then that's not enough. Okay?
+Once you know JavaScript, then you have
+to know
+the application programming interface,
+called API. Okay? Because knowing the
+JavaScript is like just knowing Python
+without knowing Panda. Right? If you
+want to do data science, you have to
+know Panda. Panda is like additional
+things on top of Python to be to be able
+to do data analysis.
+Same thing.
+JavaScript is just a language. If you
+want to use JavaScript to control the
+web browser or content on the web
+browser, you have to know the API of
+that browser. Okay, so it's called the
+pro application programming language.
+So, it's kind of like the extra thing on
+top of the language itself. Okay, so you
+got to know more. Okay?
+So, what do you need to know? Okay?
+What I'm going to teach you mainly is
+going to be the browser API.
+Cuz you need to know that in order to
+understand why things are happening on
+your website. Okay?
+And if you want to go even more, uh you
+know, even more functionality, you can
+also learn a little bit more about the
+third-party API,
+like connecting to Google Maps, Facebook
+API, and things like that. Okay, so make
+your website even more rich in
+functionality.
+Okay?
+Actually, if you go into the browser API
+itself, there are many things that you
+can do. So, main things that we're going
+to do is called DOM, DOM. Okay? Document
+object model. So, that is the main thing
+that allows you to control whatever
+showing on the website with the scripts.
+Okay? And but then there This is not the
+only thing that you can do with the
+browser because browser nowadays is
+super smart. Right? You can do location,
+you can do animation, you can do audio
+and video. Use this all the time. But
+all of this required your knowledge on
+how to interact with the special
+functionality provided by the browser.
+Okay?
+Okay, and if you even need to do any
+other things, you can also connect to
+third-party API, like LINE, Facebook,
+and things like that. Okay? And we got
+to
+we got to crawl before we run. Okay? So,
+first we're going to have to
+learn to inject JavaScript into your
+your page. Okay?
+All right, so let's go.
+So, first thing is let's create a new
+folder. Okay, start new.
+Okay, I'm going to call it JS or
+something like that. Okay?
+And just
+drag the drag it into your VS Code one
+more time.
+Okay?
+And
+you can just So, I think we need to
+start with the boilerplate. So, uh uh,
+can you do index.html?
+All right.
+And then do exclamation and tab.
+Okay?
+So, right now, I I don't have the whole
+file for you. So, you going to have to
+start with the the the boilerplate
+yourself. So,
+exclamation and tab. Okay?
+Okay? But, what I want you to do is
+actually copy this one here first. So, I
+need something on the page. So, let's do
+button.
+Okay? So, I need something, not not the
+blank page. So, can you copy this part,
+button?
+Okay? And we're going to place it
+between the body tag.
+Okay?
+So, uh, in addition to creating
+the uh, the boilerplate, right? You need
+to place something inside the the
+content. So, button it is.
+You can type or copy.
+Up to you.
+So, next up, oh, again, you can verify
+that you did it correctly by just open
+with the live server.
+And hopefully, you see button.
+Unsurprisingly, right? You should see
+button.
+Okay?
+Give me a Give me a button, please.
+All right, we're going to make it work,
+right? So, the first thing is, you see
+the header?
+I want to place
+things in the header tag, okay? It can
+be anywhere
+as long as it's in the header tag.
+That tag is called script.
+Okay? Notice the location. This one is
+in the header, okay?
+&gt;&gt; [clears throat]
+&gt;&gt; Okay, next stop. We're not going to
+understand things much at this point. We
+will just copy and paste to see how it
+goes. Okay, so go to page 14, copy
+and paste.
+And saved, okay? And hopefully your
+formatter is working, right? Cuz right
+now
+if you don't use formatter, it's going
+to be all over the place in terms of the
+uh
+the format, right? It's going to It's
+not going to look nice, right?
+Okay? So, notice that everything that I
+have in JavaScript is inside the script
+tag.
+That that's the rule here.
+Okay?
+And let's test if it works or not, shall
+we?
+You got to have something like this.
+Okay? And if you refresh, it should be
+gone. You can click it again.
+Okay. Now it works for you guys. Okay,
+we're
+right.
+&gt;&gt; [clears throat]
+&gt;&gt; Okay?
+Please let me know if you still
+have problems, okay?
+Okay?
+I trust that you are you good, okay?
+Again,
+this is the layout that I don't want you
+to do because the code can be very very
+long. And if you place this in here,
+really hard to maintain. So, typically
+we place them outside
+externally, okay?
+So, we're not going to do this. We can
+just delete it.
+That's gone.
+Okay? No more No more scripts in here,
+okay?
+But, instead we're going to
+create a new file called script.js.
+Okay? It's a JavaScript file, so name it
+with the .js extension.
+And instead of copying that code, right?
+The code that we just copy into the
+script tag, now you should just paste it
+into your JavaScript file.
+This is a much much more better way
+to uh
+make sure that you can maintain the
+code. So, it's in a separate file.
+Okay?
+But,
+it does not work, right? If you click it
+until the universe ends, it doesn't work
+at all, okay?
+And the reason is that
+the HTML file doesn't really know where
+if it has script file anywhere, right?
+It needs to be linked, right?
+Uh the way to do is to create the script
+tag in the header, okay?
+Script, right?
+Notice that this is empty,
+right? I'm just creating an empty tag,
+right? There's nothing inside, right?
+But, in here I'm going to
+adding the attribute.
+The attribute is called source equal the
+name of the file script.js.
+Okay? And then defer. Okay, I'll tell
+you more about it, but the thing that
+you need to do is to create the empty
+tag. Okay? Put it in the attributes that
+refer to that file.
+And that's all you need to do.
+Let me Let me test if it work
+&gt;&gt; with
+&gt;&gt; Okay, work. Okay.
+That's it.
+Again, you might have guessed that this
+name has to be the same.
+If it's not the same, doesn't work, too.
+And even after this
+if you go into and look into any
+website, you're going to see
+this script tag because all the website
+nowadays use JavaScript of some sort.
+It's going to This is how we append or
+injecting the dynamic behavior onto the
+website with the script tag. Okay, you
+can
+You can You should You know, from now
+on, you should inspect
+the website. Okay?
+How How How would you inspect the
+website?
+Okay, I never tell you how to do it,
+right?
+How you do it.
+Just
+apple.com
+Anyway, it's fine. Okay. Loading up the
+uh
+this thing, right?
+And this is This is the website, right?
+Go into head.
+Wow, that's a lot of
+file, right?
+That should be a script tag somewhere.
+Here.
+This is the JavaScript on the Apple
+website that com- kind of control things
+in it. Okay, that that There might be
+more, right? Th- It This is not the only
+place that you can inject the
+JavaScript, but this is one of them. So,
+in the header. So, like this guy right
+here.
+Okay? If you even want to know what this
+file is, you can just click it because
+actually all of this is download onto
+your client already.
+So, I can click here.
+I can't click here.
+Wait, I cannot click here.
+Okay? Maybe not. I thought I can click
+here, but if not, it's actually in the
+source in here. So, uh I'll I'll go
+through that later uh when when we have
+time, but not here. But, not today. But,
+there there ways to inspect the source
+the the the code actually that comes in.
+Okay.
+All right. Hopefully, it works for you
+guys.
+All right? Yes.
+Yeah, let's go.
+Okay. That one done. Okay.
+Okay, so before we go any further, uh I
+just want you to
+uh
+know that the JavaScript is actually
+uh
+it's actually run on uh you can run
+JavaScript on the web browser, okay? Uh
+just just try this with me, okay? If you
+open a new page, just blank template uh
+just blank tab, right?
+Why don't we open the developer tools
+one more time?
+Uh here
+and here.
+Okay?
+But now, normally, if you want to look
+at the HTML and CSS, you go to elements,
+right? But now, we're going to go to
+console.
+Okay, so let's let's check out what
+console means.
+Okay, so developer tools and console.
+Okay?
+So, actually, this console
+is like a Jupyter notebook. Remember
+when we used the when we when when we
+we used Python? You used Jupiter
+Notebook. It's some It's a interactive
+environment where you can type Python
+and you can just run it. It works,
+right? This is the same thing. This is
+the interactive environment for
+JavaScript on the web page itself, on
+the website, on the web browser. So, why
+don't we type JavaScript like I don't
+know, 1 + 1?
+That's also a valid JavaScript syntax.
+And
+you get two.
+Right? It's a programming language, so
+you can just type 1 + 1. Okay? But
+that's not exciting, right? Let's do
+something more
+more
+akin to more JavaScript. So, you can do
+console.log.
+And
+it's the mandatory thing that you have
+to do hello world, right? Somewhere,
+right? So, you Let's do hello world.
+There you go.
+And enter. You get hello world.
+Okay, so
+let's do the uh
+the the the mandatory hello world things
+in here. Okay?
+And console.log it's like print in
+Python. You're going to use use that all
+the time. So, let's get familiar with
+this, shall we?
+And this is the reason why JavaScript is
+one of the most used language in the
+world because it shipped with browser.
+And you know, the browser is actually
+one of the most used application in the
+world. It's actually it's everywhere,
+right? So, JavaScript is actually
+everywhere.
+You can run it, okay?
+So, this is one way if you want to learn
+the language, you can just kind of try
+it in here. But this is not the I mean
+this is okay, but there are better way
+to try out JavaScripts, okay? And that
+one is called the it's an extension in
+VS Code called Quokka. So, I'm going to
+use this one
+uh throughout the uh throughout the
+beginning of your JavaScript journey.
+So, why don't we install this one for
+now and we'll use it next time.
+So, this one is very good at um kind of
+trying things out. It's very fast, very
+responsive, and then it's live in your
+local computer, so it's kind of nice.
+So, recommend this one for learning
+JavaScript in this in this course.
+The last thing I'm going to do right
+here.
+Okay?
+So, notice that there are there are
+multiple Quokka,
+right? Choose the one that has
+4 million downloads, okay? You guys
+don't get uh bogged down by the other
+one. You guys don't get uh tricked by
+the other one.
+Use the one that has 4 million
+downloads, okay?
+Good. Okay. So, the for the last thing
+for this particular topic, we are going
+to uh play some guessing games.
+Okay?
+Right here.
+Okay.
+So, I have a very super fun guessing
+game for you on JavaScript. So, why
+don't we
+uh
+why don't we play it? Okay? And being
+and and when when when play meaning that
+you have to
+put it on your JavaScript and HTML file,
+so
+why don't we do this? So, I have HTML
+for you. You can copy this file.
+Remember, I we only need the HTML part,
+right? We don't need the JavaScript. So,
+one file at a time, so this one go to
+HTML
+like that.
+The other one go to script.js.
+And see what happened. This is a super
+cool games.
+Okay? The other one go to script.js.
+And now you can play it because
+on your
+website. Okay, let's try it.
+Go.

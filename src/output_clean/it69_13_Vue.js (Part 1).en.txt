@@ -1,0 +1,944 @@
+All right. So, the next stop that we're
+going to do is we're going to move on to
+uh what's called the JavaScript
+framework. It's called Vue.js. Okay. So,
+today I don't think we're going to
+finish it, but let's uh let's at least
+get set uh set your environments up uh
+so that you can do uh more things next
+time. Okay. So, today we are going to
+have some introduction to the JavaScript
+framework. Okay. So what is the
+framework?
+Okay, a framework is called a library.
+Okay, and actually that doesn't make
+sense again. Okay, so the library it's
+the code that people write for you
+already. You just load that library. So
+you can reuse some of the logic that you
+know already written for you. Okay, but
+what is this logic about? This library
+is actually the opinion.
+Okay. Opinion of how the software get
+built. Okay. So right now if you were to
+write a software using whatever you just
+learned which is JavaScript, nobody
+tells you to do uh to write your
+software in any way. You just write it
+on your own. Okay. But if you start to
+using the framework that's the library
+that people will uh dictate how the
+software like what is the the best way
+to do it. Okay. you have to follow the
+meth methodology of how things get
+built. Okay. So again if you are using
+frameworks that means that you have less
+freedom of how you can code basically.
+Okay. Uh you might think that less
+freedom is bad right? You want more
+freedom. Right? Now you have a lot of
+freedom using whatever you just learned.
+But if you use framework you have less
+freedom. But actually less freedom is
+good because less freedom means that
+your code start to have predictability
+and homogeneity. Okay? Meaning that if
+you write if you follow the instruction
+or the way that the library tells you,
+then you can expect the same thing
+always. Okay? And the other thing is
+that if you were to read people's other
+people's code that use the same library,
+you can understand another people's code
+quite easily. And that's a good thing
+when you start to have more and more
+people working on the same project or
+even if you have, you know, if you're a
+solo developer, but you have more and
+more complex uh software like having a
+homogeneity and some pattern, it's
+actually a good thing. Okay. So that's
+why people actually don't write software
+using just the pure JavaScript like what
+we just did you know like a moment ago
+like we are using something like
+framework. Okay. So that's uh that's the
+idea and I think I want you to get your
+hand dirty in this class. Most of the
+time that you are you know working on
+your project you are going to be using
+the framework okay not the pure
+JavaScript. Okay. All right. And also
+another thing that the framework is
+offering you is actually something
+called the decorative programming. Okay.
+And this is kind like kind of like a
+philosophy of how you would control
+things on the computer. Okay. So first
+you know if you want to interact with
+the computer you can tell the computer
+to do something uh and that is called
+the imperative way. Okay. But you can
+also tell the computer what you want and
+the computer will just do whatever it
+takes to to achieve what you want and
+that is called the decorative. Okay. So
+both way actually have their merits.
+There are some tasks that is easier to
+do it imperative way. Okay. It's better
+to just tell computer how to do things
+like but then there are other context
+where if you just describe what you want
+and the computer just achieve that for
+you it's actually much easier. Okay. And
+writing the software the decorative way
+turns out to be uh a better way uh in
+most of the cases and that's why the
+framework that you're using is actually
+going to offer you a decorative way of
+doing things. Okay. All right. So let me
+show you how it how it works. Okay, if I
+want to have a list like this on my web
+browser. Okay, you can do two way. You
+can do the imperative way or decorative
+way. Okay, so first let's do the hard
+way first. This is called the imperative
+programming. Okay, essentially the
+JavaScript that you just learned. Okay,
+so what are we doing here? I'm telling
+the computer what to do step by step.
+First you go and create element for me
+called ul. Okay, think about you know if
+you want the list on your on your web
+browser you got to have the ul element,
+right? So I'm going to write the code.
+Okay, so go create the element. Second
+thing uh you can loop through uh you
+know a specified number of item and then
+create another li for me right this will
+be ul and then li inside the ul right
+and then I'm going to write a text on it
+called list with a number okay and then
+I'm going going to append uh everything
+into the body tag okay so essentially
+kind of building things line by line and
+then append the whole thing back into
+the body tag have okay so that's how you
+tell computer to build things for you
+okay using JavaScript for example and
+you will get this definitely okay if you
+do that okay but then actually there is
+there even an easier way right for
+because the first thing that you learn
+is actually HTML in order to catch
+something appearing onto your screen all
+you have to do is just do this
+so you can see that the two pages
+actually achieve the same thing But the
+other one is actually easier. So that is
+something that we want. Right? So right
+now with the tools that you have uh HTML
+is something that you already have
+decoratively. You want something you
+just describe it like P tag, H tag,
+right? H1 tag. If you want a form, just
+do input form, right? It's going to you
+just want something and you just write
+it on the page. Okay?
+But then if you go to the JavaScript way
+you have to tell the computer exactly
+what you want like the steps like that
+you need to take right so that's
+imperative way okay but then you know
+HTML is good and easy but then it only
+work for static sites right if you want
+things to be dynamic you have to go back
+to JavaScript which kind of force you to
+do things imperatively okay so that is
+something that the framework can help
+you because framework kind of kind of
+built the JavaScript way. Uh but then it
+allows you to kind of tell the browser
+what you want in JavaScript. Okay, so
+it's kind of it's kind of I know it this
+is kind of philosophical but it's kind
+of like the the idea of why we want to
+use the framework too. Okay, so in the
+end uh in order to achieve the same
+thing for example writing a software or
+you know an apps or something like that
+you have options. Okay, you can go for
+the route that we just learned. It's
+called the vanilla JavaScript. So
+vanilla is like an ice cream that is
+very plain. So if you just want to write
+something plain, then you go for the
+vanilla JavaScript or you can go for the
+framework. Okay? And both of them
+actually have their merits too. Okay?
+There's no single way of doing
+everything. So you can also use
+JavaScript if you just want something
+quick and you are the only one who do
+this. For example, in your homework,
+you're going to find out that, you know,
+to just have something that, you know,
+interactive, it's quite easy to make
+things change using, you know, a little
+bit of JavaScript and and that way the
+vanilla JavaScript uh method works very
+well. Okay? But after a while, if you
+start to make your application more
+complex, you're going to find out that
+using vanilla JavaScript, it's too it's
+it's going to be too overwhelming. like
+you're gonna have code that is very
+long, very hard to understand and and
+and that's when I think the framework
+will help. Okay. And that's is how you
+know most of the developers nowadays are
+using when they when they go to like
+company and they build like a
+complicated application, they're always
+going to be using frameworks. Okay? And
+I want you to have some feel of how it
+works too. Okay? So if I were to uh tell
+you what is the most popular framework
+today, I think I'm going to base on two
+surveys. Okay. So the first is called
+the state of JavaScript. Uh again this
+thing is conduct every year to uh this
+year the the result hasn't come out yet.
+So I'm going to base on the last year
+result. Okay. So let me show you this
+one.
+All right. So uh so right so when when
+I'm talking about framework there are
+many type of framework. What we are
+talking about right now is called the
+front-end framework because it's
+building something that the user seeing.
+So it's called front end. Okay. If I
+were to scroll down, you're going to see
+that there are charts uh that ranks the
+popularity. Okay. So let's see number
+one. Number one is called React. Okay.
+This guy right here. Okay. I don't know
+if you have heard of it. If you have
+heard of it, very good. If not, it's
+okay. Okay. The second place is what?
+VueJS. Okay. And that name should ring a
+bell, right? Because I just told you
+that we're going to learn Vue.js in this
+course. Okay. So, we are learning uh the
+second most popular JavaScript framework
+according to the last year survey. Okay.
+So, the question is why aren't we
+learning React, right? Because React
+seemed to be the number one by far. Like
+I guess it's uh it's quite uh far away
+from even the second place, right? So
+actually this course last year and the
+year before I have taught react okay and
+I found that student are very confused
+because react is quite difficult to to
+teach and to learn. So this year I'm
+trying something new which is I'm going
+to teach you VueJS which is easier okay
+according to many many opinion Vue.js JS
+is easier to understand, easier to learn
+and you know the second place is not a
+bad thing at all right because um you
+know many many many
+application like the commercial
+productionbased application using
+Vue.js2 so it's not like if you don't
+learn React you're going to be left out
+or anything. Vue is very very uh I guess
+in the in trend too. Number two is not
+bad at all. So, but hopefully it will be
+much easier uh to learn than React.
+Okay. But if you guys are interested in
+React, you can look for last year
+lecture. I'm teaching re I was teaching
+React last year. Okay. And actually many
+many years before too.
+&gt;&gt; Okay. We can also check out another
+survey called the Stack Overflow survey.
+So this one is from the Stack Overflow
+website where people go to ask
+programming questions. Okay. uh this one
+is uh not specific to the front-end
+framework. This one is called the web
+framework. So it includes the framework
+that is used on the back end on the
+server also. So the name there are more
+choices here. Okay. So the first one is
+NodeJS. So the NodeJS is like a
+JavaScript runtime. So we don't count as
+the front-end framework, right? The
+first front-end framework that come on
+this list again you're going to see
+React. Okay. So React is actually uh the
+most popular by far. Okay. So if you are
+going to work in software development
+for real for money, you have to learn
+React. No questions. But for you to
+learn the technology but not necessarily
+have to work on it like not to get paid
+on it, I think Vue is a it's a good
+choice. Okay. And then so where is
+Vue.js? It's actually uh down here
+actually that that's not too far off. So
+React here uh Angular is another one
+that uh the the big corporate is using.
+So Angular and Vue.js is very close as
+you can see from the other survey too.
+So the number two and number three kind
+of fight for the spots, right? But then
+the first one's always going to be uh
+quite far apart because React is way way
+more popular than uh the other ones.
+Okay.
+All right. So view it is. Okay. So, so
+trust me, uh I react is kind of
+complicated to uh to understand. Okay.
+So, uh in terms of using the Vue.js temp
+uh uh to to write your application,
+first of first thing is that uh you're
+going to be writing just the JavaScript
+mostly. Okay, you are you are not going
+to be writing things in index.html
+anymore. Okay, you will see that when
+you uh turn into the JavaScript
+framework, it's going to incorporate the
+CSS and HTML and JavaScript together. So
+even if you just write JavaScript,
+you're going to be writing something
+that are very very close to HTML like
+this, right? Which you already know what
+this going to do, right? This is going
+to be the header and let's say something
+like this. Okay, so uh a lot of things
+will be familiar. That's a good thing.
+So you're gonna see okay I'm gonna write
+something that uh close to HTML but
+inside it's actually not HTML it's
+actually a lot of things going on inside
+to turn this into the HTML tag okay
+so it's called the template syntax like
+this okay
+and the next thing is that uh normally
+when we write uh HTML and JavaScript
+it's always going to be separated okay
+so for example I go back to the last
+example You can see that this is HTML.
+This is where the content is, right? And
+then this is where the logic is. Okay?
+It's always going to be on a separate
+file. I mean, technically, you don't
+have to make it into a separate file,
+but uh for organization and you know, if
+your code gets more complex, it's better
+to just separate two files, right? But
+this is not the way that Vue.js or any
+JavaScript framework will tell you to
+do. the the the JavaScript framework or
+Vue in particular will tells you that I
+want to combine things together. So
+you're going to be writing something
+like this instead in the same file.
+Okay, it's called a single file
+component, right? You're going to be
+writing something like HTML in here.
+Okay, uh don't worry about the syntax
+right now. Okay, but I just want to show
+you the the structure. Okay, so you're
+going to write a button, right? And then
+whatever you want the button to do, you
+can kind of describe it in here. Okay,
+you can see that there is something
+called the script. So the script is
+where the behavior or the JavaScript
+will go. But then the whole things
+actually get encapsulated into one
+single file. So that's kind of the idea.
+So you instead of separating things into
+two file, you try to combine things
+together. But you do have a lot of files
+that contain a different type of HTML
+tag if you want to uh think about it
+like that. And then it kind of composed
+into a more complicated UI later. Okay,
+I'm throwing a lot of terms for you
+right now. So don't worry if you don't
+understand it yet. You you will get it
+once we start you know typing things in.
+But uh the the the philosophy is you try
+to break things into a smaller component
+but then you in each of the component
+there is uh the content and then the
+behavior that lives together so that we
+can kind of like think about this as one
+unit that that's that's the idea
+okay and again if I were to compare this
+with the vanilla JavaScript this is how
+the JavaScript framework would do And
+this is how the HTML things would do.
+Okay, you might not see some improvement
+but for me like I think you know this
+part right here it's very very hard to
+understand. Right? If you look at this
+quite hard to understand but if you look
+at this I think you kind of you should I
+think you might agree with me that this
+one even if you don't know anything
+about Vue.js JS you kind of you you
+might be able to guess what this is
+doing right at click it's like a click
+event and then what are we doing just
+count plus+ which is incrementing the
+counter right so you can you can kind of
+guess what it is so that's kind of like
+the the essence of the decorative
+programming like we describe what we
+want right but then the computer just do
+something for us magically that's uh
+that's the way okay
+all right Um another thing that I I I
+should mention but not necessary for you
+to understand right now is the
+performance stuff too because uh Vue.js
+or any other of the JavaScript framework
+is actually quite heavy in terms of the
+uh calculation right uh the the the the
+benefit that you get from have uh
+writing less code with the decorative
+programming come with a huge cost of of
+computational uh expense. So each of the
+framework needs to have some type of
+optimization in order for the framework
+to kind of compete with the pure
+JavaScript. Like if you write the the
+vanilla JavaScript, it's super fast.
+It's the best in terms of the
+performance. But then once you start to
+go into like a framework, it's actually
+getting slower basically. So uh each
+framework needs to have some type of
+optimization. And Vue in particular is
+working with something called the
+virtual DOM. Okay. Uh the virtual DOM is
+the DOM. So right now if you write
+JavaScript you only have one DOM to
+think about which is the DOM that live
+on the web browser. But for VueJS and
+many many of the JavaScript framework
+there are two type of DOMs which is the
+real one and the virtual one. And the
+the virtual one is actually something
+that we are working uh I guess the the
+the framework is is using as a inter
+intermediate places to make some
+calculation and make some updates. Okay,
+I think this is this is as far as I'm
+going to mention something like this but
+I just want you to kind of be aware of
+kind of like a terms that that that
+people talked about in the in the in the
+space. Okay. uh but just to give you
+kind of like the overall idea is that uh
+in Vue.js there are the original DOM
+which is the Java on the web browser but
+then there's also something called the
+virtual DOM in the memory and then when
+we are actually working with the
+framework it's going to be working a lot
+with the virtual DOM first and then the
+virtual DOM we're actually going to
+update the original DOM later. So that's
+kind of like the optimization thing that
+uh the framework is doing. Okay. Okay.
+So, you don't have to understand this
+right now. Okay. It's okay. It's okay.
+Not not not not required. Okay. And also
+if you want to go a little bit deeper
+into how the how this thing is doing in
+terms of optimization, it's called the
+rendering process because all of this is
+important for the speed of your
+application. And a lot of it turns out
+that if you don't optimize any of this
+your application will get slower and
+slower when once it gets you know bigger
+and bigger. So this is kind of things
+that um the the framework is doing
+behind the scene to make things fast.
+Okay. So I'm not going to go into detail
+again because it's kind of boring but I
+might come back later. Uh I might I
+might but if you are interested you can
+kind of see that people make a big deal
+about uh performance because they want
+the application to be as fast as
+possible. So it's a big thing like it's
+a big decision to make when you you when
+you choose a JavaScript framework if
+it's fast or not too and this kind of
+thing uh goes into that uh decision.
+Okay. All right. So uh I think it makes
+more sense to just get started. I think
+at least I want you to have it running
+on your laptop or computer by today by
+the end of today. So in order to uh
+develop things with Vue.js uh we cannot
+just use uh VS code like this anymore.
+Okay like we cannot just type HTML like
+this and JavaScript and it just work. It
+doesn't work like this anymore. It needs
+the engine that actually understand
+JavaScript on the OS itself on Windows
+on Mac on Linux and that is called the
+JavaScript runtime. It's called the
+NodeJS.
+Okay, this thing. So we need NodeJS on
+your computer on the computer you're
+working with in order for Vue to be able
+to run. Okay. And also we need a package
+manager uh in order to install the
+library itself. Okay. So there are many
+thing many many uh pieces that you need
+before you even get this running and
+today I want to set that things up.
+Okay. So again uh you need the
+JavaScript runtime to be able to run
+things on your computer. Okay. Because
+develop using framework is not just
+index on HTML anymore. Okay. And also
+the package manager. Okay. All right. So
+let's go. So in this guide I assume that
+for Windows guy you already have Shokco.
+Okay meaning that so first I want to do
+this for Windows guy uh and then the Mac
+will come later. Okay. So for the
+Windows guy, if I were to open a
+terminal, okay, and if I type shoo,
+something should happen like this. Okay,
+if you don't have something like this,
+then it doesn't work. First, I just want
+to let you know that. Okay, on the
+computer laptop doesn't work in this lab
+doesn't work because in this computer,
+the note is already installed. So you
+can skip the whole process. But you have
+to do this on your laptop at home. Okay.
+So for those who using lab computer, you
+you're okay. You just sit back, right?
+But for those who have their own their
+own laptop, let's set this one up
+together, shall we? Okay. So first, I
+want to make sure you guys have Shoco.
+Okay? If not, you have to follow my
+guide uh I think two weeks ago or
+something to get Shoko running. If you
+do, you're good to go because it's very
+easy. Okay? You can just do this. Sho
+install nvm
+like this. There you go
+again. Shoco is the Oh, actually uh you
+cannot just do that. Sorry. Back. Okay.
+I I should I should uh I should include
+this in my guide. Uh you have to open
+the terminal with administrative right
+first. It's like when you install
+something, you got to be admin. So sorry
+uh my bad. I should include this in my
+guide. So I'm I want to be admin. Okay.
+press.
+All right. And then I can now do choo
+install nvm. Okay. If you're not admin,
+it's going to yell at you. So just quit.
+And then open your terminal as admin.
+There you go. Done.
+Because I already installed it. So it's
+done. Okay. This is for Windows guy.
+Okay. Not the Mac guy. Okay. Let let me
+tell the Mac guy first before I help you
+guys. Okay. So this is a Windows, right?
+So for Mac guy you can see that it's the
+same thing because if you already have
+Brew okay then you're good to go. So
+Brew and Choco is the same thing. It's a
+package manager for the operating
+system. So for Mac guy just do this.
+Okay again if you don't have real
+install then you got to go back and
+install it which I will do that for you
+too because I saw that there's some uh
+Mac laptop uh here too. Okay.
+All right. For the Mac laptop, can you
+first uh verify this with me if you can
+have Brew or not? Right. And to do that,
+we can go to uh actually I can just help
+you because that's only to right. Is
+there any Mac laptop in here? I know you
+have Mac, right? Is there any Macs in
+here? No. Okay. I can just go help you.
+I don't have to tell you in here. Okay.
+So, once you have Choco and Brew
+installed, uh hopefully everyone did
+this. Okay. Uh again for Windows guy you
+need to be admin in order to run this
+thing without getting yelled at. Okay
+but if you're all done then you can go
+to this page and you can verify this
+with me. Okay before you do anything
+just do nvm-v
+okay do you see something like this? Uh
+it's okay if you get different number
+for Mac it should be different but for
+windows maybe it should be this kind of
+number. Okay again not on the lab
+computer. Okay. If you don't see
+something like this on Macs or Windows,
+you get yelled at. Can you let me know
+now because we cannot go.
+Okay. Good. If you're good, then we can
+continue. Okay. For Windows guy, we
+don't need to be admin anymore. Okay. We
+can close it and open again as the
+normal user. For Mac, doesn't really
+matter because you uh but it works
+without being admin. Okay. So, right
+now, I'm just a regular user. I'm not
+the admin anymore. Okay. I still be able
+to type nvm-v.
+It should work. Okay. So, nvm is not the
+NodeJS yet. NVM is called the Node
+version manager. It allows you to
+install different type of Node uh
+version onto your machine. Okay? That's
+a mouthful words. Okay? But you can do
+this with me now. NVM install 24. So,
+everyone you can do this with me. Okay?
+And this is what going to happen. nvm
+install 24.
+Okay, it's gonna download the NodeJS
+version for you. Okay, so so think about
+this stage as the uh you go to the
+website and download the executable, but
+now it's just going to do this for you
+on the command line, which uh I mean
+takes some a little work, but after this
+going to be super easy. Okay, so right
+now I'm use I'm downloading version
+24.18.0.
+Okay. But in order to use it, I need to
+have another command called use 24.
+Okay. So, I'm going to say nvm use 24.
+That's it. That's all I can do. That
+that's all I need.
+Again, uh everything that I just told
+you is in uh it's already in the
+lecture. Okay. So, I'm just using this
+one. Okay. And after you did this, you
+can check with me if you already have
+NodeJS installed. So, Node uh-we. So,
+that would be a command to check. Okay.
+So, right now I am I have Node version
+24.18.
+I think everyone should have this
+version except for the the lab computer.
+It's using 22 which is older. Okay.
+Okay.
+And the next time that I tell you to
+update the node version, all you need to
+do is just to type one command. It just
+download everything, install everything
+for you. So next time when you want to
+update. It's super easy. It just take
+more time to set up. Okay. So if you
+have note install, then we can also
+check one more thing. It's called npm.
+This one is called the node package
+manager.
+Okay. So mine is 11.16.0.
+So just kind of check with me for sanity
+check if it's uh if it's like this
+version. Okay.
+All right. I assuming you guys are okay.
+Okay. Again for the lab computer you
+already have node and npm installed but
+it's just a older version. That's all.
+All right. If you're done then we can
+keep going. So uh so right now npm is
+called the package manager for the
+JavaScript LAN. So if you want to
+install any library from JavaScript, you
+just do npm. That's kind of like the
+command, right? But npm is slow. So for
+me, I hate npm. So there are new toys
+for me. It's called PNPM. Okay, I know
+it's a lot of things in here, but trust
+me, use PNPM is better. So I want to
+have you guys install one more thing
+which is called PNPM and the command is
+called npm install-d
+pnpm. Okay. So do this with me. Copy
+this one. Copy this one and then paste
+onto your terminal one more time like
+that.
+Okay. A lot of names in here. Just copy
+and paste. Trust me.
+It will work.
+Okay, if you guys done, just verify one
+more time with me. P NPM-V.
+Okay, and ultimately what I want you to
+have is like you you should have this.
+Okay, that's the ultimate thing I want
+you to have. So, PNPM installed on your
+computer.
+Okay.
+Problems.
+Okay.
+NPM. Oh, you got the
+Oh, you're good to go. Actually, you're
+done.
+Okay. Once you're done, can you try this
+with me before we go? Okay. We are going
+to go to this page and then we're going
+to just type one command with me here.
+Right here. Just one command. Okay. But
+keep in mind that this command start
+with PNPM. So that's why I want you to
+install PNPM. Right? This command is
+going to create a folder on the the
+location of your terminal. Okay. So, so,
+so think about the location of the
+folder. So, let's say let's see. So,
+let's say I want the folder to come up
+on my desktop. I need to navigate to the
+desktop first before I run this command.
+So, that's the bottom line or else
+you're gonna not you might not be able
+to find where it is. Okay. So, uh to be
+sure to be sure, let's do this with me.
+Uh for the Windows guy, if you if you
+close everything and you open another
+terminal
+right now, your terminal should be in
+your home folder. Okay, your home folder
+is not where the desktop is. Usually,
+you have to CD into your desktop. Okay,
+I think that's always going to be the
+the the step that you have to do because
+it's it might be best for you to have a
+folder appear on the desktop because you
+can kind of see where it is. And you can
+do that with the left computer, too. You
+open the new terminal. You can you
+should always CD onto your desktop. You
+know, later on, if you know what you're
+doing, you can go wherever you want.
+That's fine. But for today, go to
+desktop because you're going to see the
+new folder on your desktop. I think for
+Mac, it will be the same. So for Mac, if
+you open the terminal, you should CD
+into the desktop, too. Okay.
+Uh with the capital D, by the way. Okay.
+So I think for all of us, just go to
+desktop, right? You have desktop, right?
+You have desktop. Can you see into your
+desktop?
+&gt;&gt; Oh, you already did. Okay. But uh I I
+don't I don't I want to check first
+because I don't want you to uh kind of
+lose where uh the you have to know where
+where you are first. Can you can you
+just close close it? Actually, you can
+just do this. Oh, control C right here.
+Actually,
+I just do control C. Yep. Okay. So,
+where are you right now?
+&gt;&gt; You are in your home folder. So, that's
+not where I want I want you to do
+desktop first.
+like that. Yeah, see you have desktop
+and if you run this command the folder
+will be on your desktop which is easier
+to find.
+&gt;&gt; Okay, from Mac to go to desktop first.
+Okay. Another way to check where you
+are. The command is called pwd.
+Okay. I think that's that's works for
+both Macs and Windows. If you guys type
+pwd,
+make sure that you get desktops in here.
+I think that will be another way to do
+works for both Macs and PC. Not sure
+about the lab here. It depends on the
+power share version. But anyway, desktop
+it is right. So once you make sure that
+you on the desktop then you can run this
+command with me. This one
+okay PNPM create at latest. Okay. You
+are going to be running this command all
+the time from now on. So you get used to
+it. Okay. But right now I just want to
+uh but just want the first try before we
+go today. So PNPM create wheat at
+latest. Okay. And it's going to bring
+your option. Okay. So what what is your
+project name? Just type anything that's
+fine. Like I don't know view doesn't
+matter. Type it in here. That's going to
+be the name of your folder on the
+desktop if you are at the right
+location. Okay. Enter one more time. And
+now you can choose uh what framework you
+are going to use. Okay, we're going to
+go for Vue.js.
+Okay, this guy over here. Okay, if you
+want to go for React like last year, you
+can choose React accordingly. Okay, so
+enter one more time. Okay, and the
+variance. Okay, just just choose
+TypeScript. Okay, because we I kind of
+convinced you that TypeScript is better
+than just the pure JavaScript. So,
+TypeScript it is. Okay, and then you
+want to install and start now. Yeah,
+let's do that.
+Okay.
+So I think the only thing that you need
+to choose uh be careful is view because
+then if you choose another thing then
+it's just completely different
+frameworks. Okay.
+And if it's ask for something like this
+just okay just allow it. Okay. Because
+it's on your computer you know what it
+is right? You can allow it.
+Okay. And you should be greeted with
+something like this. Okay. If you if you
+see something like this,
+congratulations. You have just run the
+first front-end framework. I don't know
+for you. Okay. And if you want to see
+what it is, you can follow this link.
+Okay. For example, I can copy. You want
+to copy the uh actually easier
+controlclick to open the page. That's
+all. Okay. Actually, if you want, you
+can also type the links in here. It's
+called localhost 5173.
+It's actually the web. It's the web
+server that serve this website from your
+local computer. That's why it's called
+local host. It's the local server. Okay.
+Again, uh a typical way to follow the
+link is to controlclick. I'm not sure
+about Mac. Uh just have to see what it
+is.
+Okay. Package name.
+&gt;&gt; What's this called? Package name. Okay.
+You could view TypeScript. Yes. Okay.
+&gt;&gt; Okay. But I want to see how you follow
+the click link. Okay. I want to see how
+it Okay. Can you do control click?
+Uh maybe option click. Nope. Command
+click. Nope. [snorts]
+Okay. Okay. You have to do this like for
+for Windows you just do click and it
+works right away. Okay. Okay. Okay. So
+for map you do controlclick and then
+open the link. Okay. So that's uh one
+more step. Okay. So if you're here and
+you you know can click right here then
+you're good to go. Meaning that you can
+start your first uh framework JavaScript
+framework. Okay. Ready? Okay. All right.
+So let me let me explain what are we
+seeing like what what is this running
+from? Okay. So first you should be
+seeing uh this thing over here.
+your folder that should be a new folder
+called view on your desktop. Okay, you
+if you I mean the name depends on your
+project name. Okay, if you have
+something else you should see your
+further here folder here. This is where
+the source code is. Okay, the code
+everything is in here. So if you want uh
+let's do this with me. You can also uh
+turn off the server. So right now the
+fact that you can run like you can
+refresh this like this meaning that the
+server is actually running that mean
+that's why you can see the website right
+if you were to turn off the server and
+the way that you turn this one off it to
+dot control C for Mac it would be
+command C okay control meaning I
+pressing control in my keyboard holding
+control and press the C so notice that
+if I do control C or command E in
+command C in Mac, I get the prompt back,
+right? And right now actually the server
+is off. Meaning that if I were to go
+back to my website, even though I still
+see it, if I refresh it, it will be gone
+like this. This is the this is the exact
+behavior when you go to the to the to
+the URL that doesn't exist for example,
+right? This one doesn't exist anymore.
+If you want to this thing to come back,
+meaning that your server start running
+and serving your web page again, then
+you got to run the command. The command
+is called pnpm
+run def. Oh, sorry, sorry, sorry, sorry.
+Let let let's just let's just keep it
+like this for now. Okay, so I want you
+guys to turn off the the server. Okay,
+so make sure that it doesn't run for
+now.
+like this off, right? Okay. So, the next
+step is we're going to run it back
+again. But in order to run it back
+again, so notice that right now we're in
+desktop, right? We're not in the folder.
+So, we need to go into the folder. So,
+I'm going to CD one more time. CD view.
+Okay. So, notice that right now I'm in
+the folder on the desktop. Like I'm not
+on the desktop per se, right? And this
+is where I can run another command. is
+called pnpm rundev.
+And this is a command that will fire up
+the server one more time. You see it's
+the same thing. Okay. And right now if I
+go back to my uh web page and start uh
+refresh again, I get my website back.
+Okay. I want you to understand this
+behavior first because this is kind of
+like the the first step to the actual
+development environments. Okay. So again
+if I can run this that mean the server
+in my local computer is running
+somewhere. It's running from this
+particular terminal. I want to turn it
+off. I do control C. I'm done. Okay. If
+I want to start it again I do p npm
+rundev.
+It comes back. Now I can run my website.
+Okay. That's uh that's the that's the
+workflow.
+Okay.
+All right. I think today will be done
+for now. Then next time we'll kind of
+dive deep further into this framework.
+Okay. Thanks for coming. See you next
+week. And don't forget the homework
+midnight today. So,

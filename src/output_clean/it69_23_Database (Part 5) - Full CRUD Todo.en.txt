@@ -1,0 +1,615 @@
+Hi everyone. So in this video it's going
+to be the last part of our full to-do
+app. So it's a full CRUD to-do. Okay, so
+CRUD stand for create, read, update, and
+delete, right? So right now
+as of as of last the last video, we we
+can read, so we already have the R,
+okay? We can create a new to-do, so we
+have the C, and we can delete, which is
+D. So we still need the other part,
+which is update, okay? So that's going
+to be
+the topic for for this video.
+Okay, so the starting point is from last
+time, okay? That's probably the best
+way. So I'm going to make sure that we
+have
+we're on the same page, so I'm going to
+copy the code from I guess my code that,
+you know, by the end of last time.
+I go to my project, you know, and I'm
+just going to copy-paste the whole
+thing. Okay, one more time. And if you
+start from the beginning,
+[clears throat] you going to you have to
+replace your app.vue. Make sure you can
+connect to the database and things like
+that, okay? All right, so let's let's
+fire up our our server and see if we can
+see it.
+Well, actually I haven't stopped it yet
+from last time, so PNPM run dev.
+Okay, and
+let's see if it's working.
+Okay.
+Okay, it's working. Okay, this is
+straight from uh
+from the last topic.
+Okay, so the update, right?
+Again, I usually like to start with the
+the visual template, so templates it is.
+Okay, and for that, let's do another
+span in here. Okay.
+Okay, and here we are going to have a
+pen. So again, I can just copy a pen
+from here, okay? I'm I'm looking at my
+code, right? So I need to image code
+pen, not not code pen, but the pen
+shape.
+Okay, so
+this one
+uh I want to click here and then be able
+to edit the to-do. Okay?
+Uh let's let's uh make sure that it has
+some indicator. So, actually, I already
+have the class called trash, which make
+things uh makes the pointer into I make
+the cursor into a pointer.
+So, let's do that, too. Trash.
+Okay?
+Although, I mean, the name is not
+apply here. This is not trash, but yeah,
+let's what whatever. Okay, so So, now I
+have a
+a pointer over the pen, but it's not
+doing anything yet because we also, you
+know, need some uh some logic in the the
+event handler. Okay?
+All right. So, uh let let's just go
+things uh one by one. Okay, so let's
+let's just do another function that's
+called uh
+I guess to in uh align with my code, I I
+called it handle edit to-do.
+Okay.
+Right now. Okay, again, I'd like to
+console.log.
+Okay?
+Just to make sure that I can that it
+works. Okay, so first, I will do dot
+click, okay? I do at click equal
+handle
+uh edit to-do. So, now we start to have
+more things.
+Okay.
+All right. So, let's click edit.
+Right? Okay, so it works, right? We can
+have this
+uh statement here and here. Same thing.
+Okay, so it works.
+So, next stop is it's almost like a
+delete thing because, you know, if you
+want to edit anything, you kind of need
+to know which one you are editing.
+Right? So, it's the same kind of concept
+to you need kind of you need to pass
+some things in here. Okay?
+And you know, you can pass the to-do ID.
+But, you know what? Since we already
+have the whole object, why don't we just
+pass the whole thing? So, we're going to
+do You know, whenever we handle this we
+want to edit the to-do, just just give
+me the whole to-do object to work with,
+okay?
+And so, I'm going to go back here and
+then I'm going to say that, you know, I
+want to to-do as an input to my as an
+information inject into my handler.
+So, and then I'm going to tell
+TypeScript that this is actually the
+to-do object that we that we have
+imported. Okay, so just to kind of
+remind you, this to-do with the capital
+T is coming from here. This is the type
+to-do that we get from the database. The
+database importing from the type.ts. So,
+the whole thing come from our command
+that we call from the Superbase CLI to
+get the database structure. And we can
+derive the type of the object, the to-do
+object that we have to work with without
+having to specify it manually. So,
+that's kind of a nice thing to have
+when you working with the complex data.
+Right now, it's not that complex, but
+you know, it's scalable.
+Okay. So, instead of console up the the
+text, right? Let's console up to-do.
+And you're going to see that right now
+we have it Let's Let's just add more
+to-do. To-do two.
+And then to-do three. Okay.
+Okay, so right now if I were to console
+up click at the pen
+you can see that I have to-do one,
+right? If I do the second pen, then I
+have to-do two. And and so on and so
+forth. Okay, so that's pretty nice,
+right? I have a way to inject into our
+handler which to-do are we editing.
+Okay.
+And in order to edit, you know, usually
+what you want to do is you want to
+display whatever the title in here into
+your input box, right? So that the user
+can change. Okay, that's that's how we
+are editing, right? And you know what?
+We already have the mechanism to do
+that, to inject that particular value
+into our input box, okay? And that it
+just to change the to-do text that we
+have right over here. Okay, because this
+to-do text is actually bind with the V
+model right here. Okay, so all we need
+to do is just to change the to-do
+text.value
+equal to to-do.title.
+Okay, so let let that sink in. The to-do
+text is whatever controlling here.
+To-do title to-do.title is actually our
+currently selected to-do.
+Okay, so that's how it works. So let's
+see, if I put to click here,
+you can see that my title is injecting
+into our input, okay?
+And also here and here.
+Now I can kind of make changes in here,
+right? It's pretty cool.
+Okay. So that's good. So now if you do
+this, then the user can just go ahead
+and just add. So maybe I can do like
+to-do four. Something, right? And again,
+if user type to-do four, that to-do text
+is actually going to change, too, okay?
+To show you that, I can just write
+something in here.
+To-do text.that text in here.
+Okay, see? I already If it's all in
+sync, okay? Like that, okay?
+Okay, just delete this.
+Okay.
+Um okay, so
+what we want to do is actually if you if
+user were to
+change something in here, right? I want
+to be able to
+actually submit uh, the button, right?
+And then I want it to, uh, do something
+with the, uh,
+uh, with the update, right? So, the
+update part is actually, uh, right here.
+If you go back to our slides, right?
+I think do we have updates in here?
+Actually, we don't have the updates in
+our stuff in here. But, anyway, we'll
+just do we'll just do it from from the
+code. Okay? There it's not that that
+difficult, okay?
+All right. So, that that's going to be
+the update part. So, let let me just,
+you know what? Just, uh, just type it in
+here first. So, uh, add to do.
+Okay?
+So, there is a little bit of the
+complications in here because right now,
+our button is adding stuff. So, if if I
+were to do this, and then I add to do
+change it four, right? I click add, it's
+actually going to create the new to do.
+So, we want this button to be smarter.
+So, this button should not only just
+add, but it can also edit, okay? So,
+we're we're going to make that, uh, that
+that mechanism work by introducing
+another variable called the edit.
+Okay, so.
+Uh, so here. So, const, right? Const,
+uh, edit equal ref,
+and then just do start with false.
+Okay, so why why is this useful, okay?
+So, first I want to do this. If the edit
+is false, then that means that we are in
+the add mode. But, if it's the edit is
+true, then we are in the edit mode,
+okay? So, so right now, let me do this.
+So, if I were to click the the, uh, the
+the pen, right? It's going to, um, it's
+going to activate this handle edit to
+do. And you know what? I'm going to say
+edit.value equal to true.
+Okay, so I'm going to change the value
+of the edit, uh, state variable, okay?
+And for that, you know, what what would
+be useful for this is that I can also
+change the button label too, just to
+make just just to make sure that the
+user know where which mode they're in,
+okay? So, I'm going to go to my button,
+okay? And this is the part that I can
+change. I can make it so that it's a uh
+it become conditional rendering, okay?
+So, I can do this.
+Okay. So, it's uh edit, right? So, so
+this one is going to be called the
+ternary um the ternary expression where
+I'm going to test for the edit value,
+okay?
+If it's true, then I'm going to say
+update.
+But if it's fault, then it's going to
+say add, okay? And this one is actually
+the uh the JavaScript syntax though. Uh
+if you looked it up called ternary
+expression, okay? Ternary expression.
+Okay, you you can read that up, okay?
+But this is a concise way of writing the
+condition in one line. That basically
+test for the edit and update, okay?
+Like that. See, I it says update now.
+So, then this is nice because then we
+can uh go ahead and click update, and
+then we know that we're also in the
+update mode,
+right?
+Okay?
+But then, we also want to exit this
+update mode too. So, let's do let's do
+another one called cancel, okay? So,
+button.
+Okay, and cancel.
+We have another cancel button, okay?
+So, let's let let's start from the
+beginning, okay?
+Right now,
+uh the cancel button is
+uh is there, no matter if you want it or
+not. So, I want to make sure that if the
+edit mode is fault, we don't show this
+cancel button, okay? So, let's do V-if.
+So, that's another directive for
+conditional uh rendering, and we can
+just do edit. Okay, and if the edit is
+fault, then this is not going to show.
+Now, you can see that the cancel
+button's gone, right? If I enter the
+edit mode, then we can see cancel. Is
+that cool?
+And then, what we can do even further is
+that, you know what? If we click cancel,
+then we go back into the app mode. So,
+I'm going to have another function
+called handle
+cancel. I think that's what I call it in
+my code. Can- Oh, cancel edit. For some
+reason, I don't have
+handle cancel
+edit.
+Okay.
+I I I break I just broke my uh my
+convention, okay?
+Sorry, guys. Okay, so I can do
+edit.value equal to false.
+Okay, and now you can see that I can
+toggle between the two mode now. So, uh
+let me just add this one in. So, at
+click
+equal uh cancel edit.
+Okay. So, with this uh mechanism uh with
+this code,
+okay? I can also toggle between the add
+and the edit mode.
+Okay.
+Right? Pretty cool, right? Although, one
+thing that I want to do right away is
+that whenever I click cancel, I want the
+uh the text to be clear, right? And that
+I can do pretty easily. I can do uh
+to-do text.value
+equal to empty string.
+Okay, so right now, we should be able to
+toggle the edit mode, the cancel, right?
+So, pretty cool.
+Right? I can do uh number two.
+Like that. Three.
+Okay.
+Okay, so now come the main part where uh
+So, we have the other things done, but
+the main part where the actual edit is
+going to be, okay?
+And for here, I'm going to change the
+name of the function a little bit
+because the function is called handle
+add to-do, right? But, this is not just
+the add to-do. So, let's just say
+submit. So, I'm going to change from
+handle add to handle
+submit to do.
+Okay?
+And now I have to go back here and
+change the name here, too. So, just a
+just a name so that it makes sense
+because this button can
+add and update. So, we're going to
+change to submit.
+Okay. So, in here we have to uh write
+the code to be a little bit more
+&gt;&gt; [snorts]
+&gt;&gt; uh a little bit smarter. So, for
+example,
+we have to know we we already know which
+mode we are in and that's going to
+dictate the logic, okay?
+So, the first thing is if uh if it's not
+edit, so it's going to be the add mode,
+then we're going to do this because this
+one from the last code, right? So, I'm
+going to say if not edit.value, meaning
+that if the add edit value is false,
+right?
+We are going to perform the addition.
+Not addition, we're going to insert the
+value into the database, okay?
+But, if
+the edit.value is true,
+then we're going to um we're going to uh
+uh edit the row in our database, okay?
+Ooh, that's a lot of things to do, okay?
+All right. So, uh again, this one you
+have to look it up uh but I'm just going
+to tell you right away that we when we
+want to edit anything, you can do
+Supabase again
+from
+okay? And then to do, right? To do
+table. And now we're going to update.
+Okay?
+And when you want to update, you have to
+tell uh what you want to up like what
+what is the new data first? So, you I
+want to update title
+to be the the new title. So, to do
+text.value.
+And keep in mind that this to do
+text.value
+is whatever user is typing or changing
+or anything. So, this is a new value
+already, okay?
+And then you're saying, so where what is
+this to Where is this going to go?" So,
+you're going to say uh equal
+it's going to go to the row that has ID
+equal to the cur- uh uh uh to-do.
+Okay. Wait. Oh, actually, I forgot one
+more thing, very very important. Okay,
+so let let let me just back up for now.
+Sorry. Yeah, I'll just
+comment this out for now. Okay, we're
+missing one thing.
+That thing is we need to know
+uh which one which to-do are we using
+right now. Okay, and again uh you can
+you you can you can do the same thing
+with this
+too, but then it doesn't work for the
+addition because during the add we uh
+we don't have that the to-do. Like we
+like during the addition, we don't need
+the to know which to-do we are working
+with, right? But then for the added
+update, then we need it. So, it doesn't
+make sense to put like for some
+something right here.
+Because we don't have access to the
+to-do uh in here. Like the to-do is in
+here. It's not in here. Okay? So, we
+need another mechanism to know like what
+are we selecting right now? And then
+that's why we need another state
+variable. And I usually call it the
+current thing current thing. So, const
+current to-do
+equal ref and then this one is going to
+be um now.
+Okay?
+Okay, but this is a good part to tell
+TypeScript, you know, what are we
+working with this right now. So, this is
+going to be the to-do
+or now.
+Okay, so that TypeScript know right away
+that this current to-do can be empty or
+it can be the the to-do object that we
+uh that we want to assign. Okay?
+Okay, and whenever the uh the user uh
+click at the uh
+at the at the pen, right? I want to
+assign whatever this to-do right here
+into that state. Okay, so that we can
+reuse it inside our update function.
+Okay, so that's a bit complicated,
+right? But uh so I'm going to come into
+my uh
+handle edit to-do in here because here
+is when the user is actually um
+uh selecting the pen, right? And this is
+where it's good one to set the current
+to-do. Okay, so the current to-do {dot}
+value equal
+to-do right here. Because remember that
+we already passed that particular to-do
+into the listener uh the handler, right?
+So we can just set our state variable
+into that particular to-do. Okay?
+And by doing that, we have access to
+whatever our to-do that we're working
+with that we want to update. And this is
+where this part needs it. Okay, so we're
+saying that we want to update the title
+to be whatever the user is typing, but
+then we need to tell
+uh uh the Superbase what is the actual
+ID that we want to update, and that's uh
+going to come from
+equal, right? ID equal current to-do
+{dot}
+value {dot}
+ID. Okay, that's a little bit mouthful,
+right?
+But that's what it is, okay? So current
+to-do {dot} value will give us the
+object, but then inside that object,
+there is also an ID that we want to tell
+Superbase, you know, update this
+particular row. And that's why it's a
+little bit longer. Yeah, and that's uh
+usually the update part is always the uh
+the most complicated, all right? So
+uh wrap your head around this one a
+little bit. And if it doesn't make
+sense, uh let me know, okay?
+All right, we're almost done, but we
+just need to um I think we just need to
+take care of uh the TypeScript error a
+little bit because right now, because
+our uh because our current to-do can be
+now, so we have to make an another uh
+test so that we we can be sure that this
+one is not now, okay? So So first, I'm
+going to say and and then current to-do
+dot value, okay? This is a way to check
+whether if the current to-do dot value
+is nothing, then we don't even uh going
+to uh trigger this update at all. So
+this is kind of like a more uh stringent
+test for the if loop so that uh
+TypeScript is very comfortable with
+this, so it doesn't tell me an error
+anymore. So that So usually, this one
+won't happen, right? Because you kind of
+have to click at the pen, and when you
+click at the pen, then your current
+to-do is already not now, but TypeScript
+have no way to know that, so we can kind
+of have to write it uh a little bit
+verbose, but you know, it's uh it's safe
+uh it's a safe code anyway.
+Okay, we almost done. So then,
+one more time, and just do same thing.
+We're going to do res,
+and then we can do console,
+console dot log,
+and then res again.
+And if it's successful, then we can be
+pretty sure that, you know, our database
+going to be updated. So again, I'm going
+to go click here,
+and then to-do one, and then I'm going
+to say updated.
+Okay? And I'm going to click update.
+Then see, I have success in here, right?
+So let's go back into our database and
+see if it works or not.
+Refresh one more time.
+And
+there you go, right? It's updated.
+That's pretty cool, right? That works,
+okay?
+So, once it's worked, then you know the
+deal, right? So, you know, if you want
+to see the updated things in here, then
+you have to
+uh
+then you have to uh refresh the page,
+right? But then, it doesn't really make
+any sense to up to have user to do that.
+So, let's uh let's fix that, okay? So,
+first we're going to do fetch to-do
+one more time.
+Okay?
+Let's do that. Okay, so right now the
+order is different and this is something
+that I haven't fixed it my code. You can
+fix it later, okay? So, let's let's do
+to-do two.
+Click here
+and then update
+updated.
+Okay, and then click update.
+There you go, right? The to-do two is
+updated, right?
+Uh couple things that need to that we
+need to do is right now, if we already
+click update, then we need to change our
+mode back into the non-edit mode, right?
+And for that, we can do that pretty
+easily because the edit.value
+equal false.
+Okay?
+So, right now if I edit this, right?
+updated
+I can click update, and then now it goes
+back into the addition mode, like the no
+cancel button, okay? And the last thing
+that we need to do for make this one uh
+usable is that I want to clear this
+text, too. Doesn't make sense to leave
+this updated text here.
+So, let's just do
+uh to-do text.value equal empty string.
+And I think that's it. That's to the
+extent of what we need to do.
+Okay, so let's do the last one.
+To-do four, right? And then to updated
+and then if I do updates, then there you
+go. Everything's good to go, and I have
+to add that to-do five.
+Okay? And I can edit it. To-do five
+updated
+and then update.
+There you go, and then I can delete it.
+And now, this is the full crud to-do,
+right? Because we already have uh
+uh the D, the U. And usually, the U part
+is uh the most complicated, and it kind
+of teach you a lot of things, okay? So,
+um And again, you know, this exercise is
+not trivial, right? If you If you stay
+with me until here, you good job for
+you. And you know, this is kind of like
+the things that, you know, the
+developer, uh especially the front end
+have to do all the time. Uh like take
+care of little things like this and that
+and that's to make sure that it's uh you
+know, usable uh by the general users,
+okay? Uh but just to tell you that, you
+know, I think in the real production
+system, we typically don't have to write
+something like this all the time because
+there's al- already a library that's uh
+kind of like abstracting aways and make
+things uh quicker for us. But, you know,
+to be able to do to understand the
+library, you have to kind of know how to
+do things manually like this first so
+that I hope it's uh it's more uh you
+know, uh uh you have learned a little
+bit more about how to write like a front
+end uh today. And again, you know, if
+you're here, then congratulations. This
+is actually like a full app, so I would
+say, okay? So, uh
+that's uh going to be it for this video.
+Thank you, and see you later.

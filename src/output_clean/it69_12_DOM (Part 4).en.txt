@@ -1,0 +1,508 @@
+Okay, let's continue on the the last
+part of this uh this chapter. Okay, so
+this so the last part is we are going to
+interact with the form because actually
+most of the web it's a form for input
+data. So let's uh let's check it out.
+Okay, so we are going to clear
+everything in here. Okay, so you can do
+this with me or you can just create a
+new folder if you want to keep your
+stuff. It's up to you. Okay, for me I
+don't care about this at all. I'm just
+going to clear everything and then just
+start new. Okay, you can do that too.
+Again, this one, just start new. Delete
+everything. You can do that or create a
+new folder, create a new file. It's up
+to you. Okay. Uh, and right away I want
+to link uh this to my JavaScript. So,
+I'm going to say script. Okay. And
+notice I show this to most of you. Now,
+you don't need to type everything. You
+just let the, you know, the IntelliSense
+uh autocompletes for you like this. I
+just type sc and it kind of know what I
+want, right? I want script with the
+source and then just type script.js.
+Although you kind of need the defer part
+which I uh explained to you at the
+beginning. If you don't have the for it
+it might not work with the uh the the
+query selector might not work. Okay. So
+you need this.
+Okay. And what I need uh in my body,
+this is going to be form. Okay, I'm
+following page number 28 if you guys are
+interested. Okay, you you can uh copy
+and paste if you want, but I'm going to
+type it in because it's uh slower that
+way. Okay, so I'm going to go to DOM one
+more time. And I'm uh I'm typing page 28
+for you. This one right here. Okay, so
+uh so I'm going to start with H1. Okay.
+And enter your name. So we're going to
+make a form
+that do something to the user. And next
+we're going to have diff. Okay. Inside
+the div we're going to have the input.
+Okay. So let me go go through this
+example more slowly. Okay. So first all
+you need for the form is just the input
+tag. That's all you need. Okay. So if I
+were to only have this one and I run it,
+you should have a form on your website,
+right? And you can even type on it.
+Okay, so that's how easy it is to make a
+uh an input text on your on your web
+page. Okay, so let me show you one more
+time this one. Okay, actually you only
+did this part. That's all you need.
+Okay, and you know what? You can make
+this one uh a different uh form input.
+For example, if I say number
+Like if the type is a number, you can
+imagine that this one it will not let me
+type the characters anymore. I have to
+type number only. And it even have this
+thing right here. So the browser is kind
+of smart enough to detect what type of
+input and then uh make sure you have uh
+the correct type automatically. Okay.
+And also you can have something like
+password if you want. I think you've
+seen this before. Whatever you type,
+it's going to be like that. Okay, so
+that's how easy it is to create a form,
+right? But uh but right now, the form
+doesn't do anything. So, we want to use
+a JavaScript to do that. Okay. All
+right. So, but before we do that, I'm
+going to change it back to text.
+Okay. I'm going to change it back to
+text. And then I'm going to do this. I'm
+going to uh actually say ID first. ID
+equal uh id f name. Okay. And the reason
+I do this is that I want to have a way
+to select this particular input. I don't
+want to just select all the input in my
+in my web page. I want this particular
+input that uh that I would that that I
+ask user to input the first name. So
+that's why I have the ID. So ID is just
+for selecting identifi identification in
+my JavaScript code. Okay.
+All right. Okay. So let's do this. I'm
+going to go back to my JavaScript right
+now. And right now I'm kind of following
+uh page number
+29 loosely. Okay. I'm following this
+loosely. I want to show you uh different
+things uh before I copy and paste the
+whole thing. Okay. So first if I want to
+uh so select the form right I can do
+this con okay f name. So this is going
+to be my input form. Okay. I will do
+document dot query uh get element by id.
+Okay. And as you can imagine that so
+normally uh for uh for the last example
+we use the query selector. That's fine
+right? But I can also use get element by
+ID. So that's another way. If I already
+have the ID that I specify back in my
+HTML, I can just use get element by ID
+because I want that exact thing that
+people type the first name on. Okay, I
+don't want any other form. I just want
+the first name form. Okay, so the ID is
+going to be called ID-fame.
+Okay. And again this one it can be you
+can you can change this but if you
+change the ID make sure that you come
+back here and change this ID too or else
+you are not you are going to not be able
+to select it. Okay. So first of all if I
+just console.lo you know this is this
+this is your friend. So not when you
+start developing things it makes sense
+to kind of inspect things line by line.
+Okay. So I go back to my web page and I
+look at my console and you can see that
+right away I have access to my input.
+Okay, input. See that's my input. Okay,
+so that's the the first validation.
+Okay, so the next thing that I want to
+do is if I type some things in here,
+actually I want to show whatever the
+user just typed onto uh onto the H1. So
+just to make sure that there is some um
+I guess some act uh interactivity going
+on. So if I type my name then my name
+should appear maybe here. Okay. And the
+way that I can do it is I need to select
+this thing too because this thing can
+change based on whatever I'm typings in
+here. Okay. So my strategy is to also
+select H1. Okay. Document dot. So right
+now I have a lot of choice uh to select
+it. If I I can do query selector and I'm
+going to select H1. Okay. And again the
+query selector is going to return the
+first thing that it finds. We already we
+only have one H1 tag in our document. So
+this one should be should be okay. But
+if you have many many H1 then be uh uh
+be aware that this one will give you
+just the first one. Okay.
+Again, I can do something like this too.
+I can do console.lo
+H1. Okay. And just to make sure that I
+can actually select it. Okay. H1. Very
+good. Okay.
+Okay. So, what what else can I do? I can
+do this. H1.ext
+content equal whatever. Okay.
+blah blah blah blah. What does this one
+do? Let me go check whatever. See, so if
+I want to change my header, all I need
+to do is to write H1.ext content equal
+to whatever and I can change it. Okay,
+so now the strategy is like this, right?
+If I were to type some things in here, I
+need to take whatever the user is typing
+and then change [snorts] the H1.ext
+content to be whatever the user is
+typing. Okay. So now we have some
+mechanism to do that which is H1.ext
+content. Okay. Okay. So the next missing
+piece is like how do we get access to
+the user typing stuff. Okay. And that is
+where the events come from. Eventlister.
+Okay, I'm not going to follow this page
+exactly. Okay, I'm gonna type it my own
+because I think that makes more sense
+slower. Okay, so so first I want to
+construct the events list uh the events
+handler. Okay, so I'm going just say
+handler.
+Okay,
+like that.
+And this one let me just uh you know
+because this events handler have access
+to the events object. Okay, I can always
+do this console.lo
+object. Okay, so this is something that
+I want to try first because you know
+what I want to attach this to the the
+form, right? And I want to see what kind
+of information do I get when the user is
+typing the form. That's my point. Okay.
+And the next stop is that particular if
+name which is the form for writing name.
+Right. I'm going to add event listener.
+Okay. So that's how you would listen to
+the user typing. Okay. And the uh I
+guess the uh the events you have to kind
+of look it up. It's called input. Okay.
+So whenever the user input something
+it's going to fire that particular
+handler
+and check this out right now it should
+be more fun. See this
+see that whenever I start typing then I
+start to get stuff going on in my
+console. So that means that I can start
+capturing what the user is typing.
+That's the point of the event handler,
+event listener. And also I'm showing the
+events object, right? Meaning that I can
+I I actually I should be able to know
+what the user is actually typing to.
+Okay. But here's the thing, like if I
+were to type my name like Nick Run,
+right? and I inspect uh the very last
+event like what is like I want to
+capture this text over here how do I do
+it right so let's inspect that events
+object right now okay do you see n run
+in here
+not yet right it's actually kind of
+hidden like I want to find where is nan
+in here okay it's actually in target dot
+dot.
+It's so long, but it's actually even
+more actually. Dot
+dot
+value
+right here. Okay.
+Okay. So it's it's it's quite hidden but
+actually whenever you work with the form
+and you want to have whatever the user
+is typing it's in that event object
+target
+value. So event.target
+dot value. Okay. So if I know something
+like this I can console log a little bit
+more uh detail or a more specific things
+that I want. So I can say E dot target
+dot value.
+Check this one out. So instead of just
+console lock the E, right? That's the
+whole object. But we know that the
+things that we want is the things that
+user type, right? It's going to be
+E.target value. And now should be more
+fun. Now check this one out.
+See this? And if I were to delete, it
+comes back. That's so much fun, right?
+So see if you can get this behavior on
+your on your machine, right? And that's
+that's kind of like the another missing
+piece that we need to show this
+particular things onto uh uh the target,
+right? So maybe I'll let you do it
+first. I'll let you attempt first. So
+given that we already had access to
+whatever the user's input, right? Can
+you uh can you change the header to be
+whatever the user is typing?
+It's just one more line. One more line
+and then you can you can display
+whatever the user is typing on your
+header.
+So, so first you got to have to get this
+waterfall thing first. Okay, you you got
+to get this get this one working first.
+Okay, and then you can attempt to
+display this on the header.
+Okay, let me let me help you. Okay, so
+the answer. Okay, so all I need to do is
+that I need to take this value and put
+it in H1.ext
+content equal e.target
+dot value.
+That's all I need. Okay, one line. Okay,
+and let me see if that works first,
+shall we?
+T Okay, got it. Okay, now it kind of
+reflects what I'm I'm So this one is
+okay, but I think we can do even better
+by I'm just saying, okay, I want your
+name uh enter your name plus. How about
+that?
+Okay, so right now it's going to always
+say enter your name and then I'm going
+to add the name onto it. Okay. So, how
+about that? Is that cool?
+Yeah. Okay. You can uh you can you can
+try implement this into your code. Okay.
+If you type with me, if you already copy
+my code, that's that's the answer
+already. So, you don't need to do
+anything. But this is kind of like the
+the bare minimum of the code that make
+that things works. Okay.
+Okay, very fun. So, let me show you the
+full code. Actually, I've just I'm just
+going to adding adding things that I
+that I add in my code. Okay, so normally
+when you have an input, you don't you
+always going to need a label, right?
+You're going to say this is going to be
+for the first name. So, the input and
+the labels always together. So that's
+why if you look into my full code, I
+also have another tag called label
+that's always going to be with that
+particular input form. Okay? And this
+label you can say uh maybe this one is
+like first name or something, right? And
+let's see what's going to try to do. You
+can see I have first names in here which
+makes sense, right? But now actually
+these two things right now it's kind of
+you know it's not linked to one another.
+It's almost like a two separate things
+but with the label and the input you can
+link them to one another by using this
+type of things in here. So I can say
+four four okay and that's going to be
+equal to ID
+fame. Okay. So what I just did here is
+that you can have the four attributes
+right and this thing is going to be the
+same. This and this going to be the
+same. Okay.
+So that that's how the label is
+typically done in HTML. And you can
+notice something different now. Okay. If
+I were to go back to here and I just
+click at the first name, you can see
+that when I click here, this thing gets
+focused automatically. Okay, that's kind
+of the behavior that the browser can do
+if you link the label with the input.
+Okay. And not just the browser on the
+mobile phone, it's going to be the same.
+So for user uh usability or experience,
+I think using the label and attach them
+to the input is always the better idea
+because sometime you hit the label and
+then it automatically bring up the
+keyboard automatically onto your mobile
+phone. Something like that. Okay.
+So that that's that's the reason I do
+this. Okay. Another thing that I do is
+actually name equal if name. Okay. And
+that is going to affect uh the field of
+the form. Okay. So this one is a bit
+more advanced. So I'm going to I'm going
+to defer explaining this later. But
+actually when you have a form a form
+consisting of a lot of inputs, right?
+You usually want to have a name
+attributes here so that you know which
+field of the form correspond to which of
+the input. So that is the reason for the
+name attributes. We are not using the
+whole form yet. So I'm I'm going to
+defer this one later. But I'm just
+telling you that this is like the normal
+things that people usually write. So uh
+the type, the ID and the name. So that's
+like a typical uh input attributes in
+HTML.
+Okay.
+Uh and then for the script we can also
+add a little bit more things. For
+example, let me just copy the whole
+thing for you because now it's kind of
+long. Okay. Oh, actually we don't I
+don't need to do that. It's kind of
+short. Okay. So the first thing that I
+do is actually I have some uh if
+statement because sometimes when user
+doesn't uh type anything this e.target
+value become empty. So I want to have a
+condition where if it's empty I do
+something but if it's not empty I can do
+another thing right. So I can say that
+if right and text okay and this is
+something I haven't told you when I was
+uh uh when we were learning JavaScript
+it's like sometimes if you just want to
+test for thing that is empty or not in
+JavaScript you can just do this if text
+meaning that if it's empty uh do
+something if it's not empty do something
+just put text in here okay so in this in
+this type of uh construction can I can
+do if text and then else okay and
+actually I get it backward actually if
+text here it will be not empty okay not
+empty but here it would be empty okay so
+I can have two conditions where if user
+start typing just do something here and
+if it's empty or user just delete
+everything then just do something here
+okay and what I just did is I can just
+say okay Um, I can just put it something
+here,
+right? I don't need this anymore.
+Okay. And if it's empty, I can do um
+actually I can just even do this one,
+the name only, right? But then if the if
+it's empty, I can say enter your name.
+Okay. Text content. Okay. Enter your
+name. Okay.
+Okay. So that that's the way that I do.
+So if the user start typing the the
+whole thing is going to change to the
+name but then if it's empty just going
+to revert back to do enter your name.
+Okay. So that's uh that's a condition
+that I have. Okay. So like that. Oh
+doesn't work. Why?
+Something wrong in here.
+Oh, text is not defined. Text is not
+defined
+in the handler.
+Where is my text in here?
+That's kind of weird.
+Oh, sorry. Tech.
+Sorry. Okay. So maybe I need the text in
+here. Okay. So all right. So cons equal
+text equal e.target value. I forgot.
+Okay. Sorry. Forgot here. So I need to
+define what the text is. And then I
+check for the text. If it's not empty, I
+do this. If it's empty, I do this. Okay.
+So that's why, right? Should work,
+right? I say like run, right? If I
+delete them, it's like this.
+That's kind of thing. Okay.
+Okay. So, this one very useful when we
+build the application. I think most of
+the uh you're going to have to build a
+form for it to be useful. Okay. Okay.
+And last thing, uh kind of kind of a fun
+stuff you can do with me, which is super
+secret. Okay. So, let's try that with
+me. So, I'm going to copy this one
+and then I'm going to put it in. Again,
+I don't care about this. So, I'm just
+going to uh delete everything in my
+body. Okay. But if you want to keep it
+then you can create another HTML if you
+want. Okay. Okay. So I have my super
+secret like this. Okay. And then if I
+type the right password then it will
+show me my secret. Right. And now you
+can kind of customize your script
+accordingly to show your secret. Okay.
+So the cry the script is like this. So
+uh if you look through it it's kind of
+the same thing like last uh last example
+right? I'm getting the text from my um
+from my form, right? And then I'm
+testing whatever the user is typing. If
+it's equal to something, then I can have
+some condition. Okay? So, let me just
+show you
+do that. Okay? And the only the only
+thing that you need to change is this
+one right here. Okay. So, this one is
+going to be your secret password. Okay.
+So, right now it's one, two, three,
+four. Right? Let me show you this. If I
+type one, two, three, four, then you
+know my password, right? But if I type
+the wrong password, it sets the wrong
+password. Something like that, you know?
+So, kind of like a a more fun example
+of, you know, reading the user input.
+Okay?
+So, see if you can uh make it work and
+also, you know, take a peek into what
+this code is doing. Okay? Try to
+understand it. I think that's the the
+the things that I want you to do like
+even if you go back to your uh homework
+that's the same thing okay try to
+understand what the code is doing okay
+uh and a little things that I think
+might be uh unfamiliar to you at this
+point is that actually you don't even
+need the function itself if you're using
+the arrow function so right now I'm
+actually using the arrow function where
+I'm getting the events object and then
+this is going to be the whole thing
+right notice that the whole thing is
+enclosed in this particular brackets in
+here. Okay, so uh this is kind of like
+the arrow function that the whole thing
+is a function. I just put the function
+inside my uh add event listener. Okay,
+so that's another way of kind of
+shorthand writing too.

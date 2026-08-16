@@ -1,0 +1,949 @@
+Hi everyone. So, welcome back to another
+sessions of the the class it for IE.
+Okay. So, I hope you are enjoying the
+break and uh this is going to be a
+shorter um lesson uh lesson. Okay. So,
+we're going to continue on the topic
+that we left off last time. So, Vue.js
+basic. So, I'm just going to finish this
+one up for you guys. Okay. So last time
+we ending ended up right here where we
+make a counter apps and then uh we had
+something called the ref which is called
+the uh reactive state. So anything that
+you want to change and then has view.js
+framework rerender that change onto the
+web browser the the page uh you need to
+kind of use this uh uh construction uh
+so that uh view is aware of what needs
+to be updated. Okay. So then we're going
+to continue something like that. But
+today we're going to go with the form.
+So today uh so first we're going to
+start with this. Okay. Uh so I'm going
+to start uh everything from scratch uh
+one more time. So uh terminal and I like
+to go to my desktop. Okay. For for me
+and then I'm going to do P npm uh v uh
+create vit app latest.
+Okay. And I'm just going to name this
+project. Okay. and then view right
+typescript and then just run it.
+Okay, so done. Uh but again, I don't I
+don't want to be running things in here
+because I need VS code so that I can see
+the code. So I'm going to hit Ctrl + C
+to get my prompt back. So turn off the
+server and then I'm going to go into the
+uh the folder. So wheat cdw project.
+Okay. And then I'm going to type code
+dot which is going to bring the VS code
+uh into app and then center my workspace
+at this particular folder. Okay. So for
+those who has Mac so as we I I found out
+last last week that uh you cannot have
+code command on your on your terminal.
+You have to set it up. Uh so without
+that you can just open folder like this.
+Okay. So uh no need to type the command.
+So for Windows uh you should be able to
+do that. Okay. So uh I need to I need to
+run my uh my code my um server again. So
+I'm going to uh turn on my terminal. So
+new terminal
+and then I'm going to do p npm rundev.
+Okay. And then just make sure that
+everything's running. So I'm going to
+control-click one more time. And yeah.
+So this uh very familiar looking page
+come up. Okay. So I'm going to put it
+right here. So side by side. Okay. I
+don't need this one. Uh and then okay.
+So first thing is I'm going to clear
+everything so that it's uh looks like
+blank basically. So I'm going to go to
+app doview and then I'm just going to
+clear this and clear this. Okay. So uh
+so most most of the thing that we are
+doing we're going to change we're going
+to be changing script and then the
+template. Okay. Uh, and then I'm just
+also going to clear this style CSS
+because I want to see everything without
+the styling too. Just kind of like basic
+things. No styling that that this one is
+optional. Okay. All right. So, let's uh
+let's work with the form then. Okay. So,
+I like to start with uh something that
+that I can see. So, usually I start with
+the template. Okay. So, uh input form
+very uh common, right? So, I'm going to
+say input.
+Okay.
+And that's it. Okay. I got something
+that I can type. Very cool. Okay. And
+then I'm going to show you this one. So
+I have another P tag. Okay. And I'm
+going to say hello. And then this one is
+going to be the name. Okay. Uh so the
+idea is that I want to be able to type
+something in here. And then whatever I
+types in here, it's going to reflect on
+this name automatically. So this one
+also reactive uh state that you need to
+take into account. Okay. All right. So,
+and and to do that, we also need
+JavaScript. So, that's why we're going
+into the script tag right here. Okay.
+And remember that anything that we need
+uh so so first I'm going to do the thing
+without the reactive state. So, let's
+say I do name cons. Okay. Name equal
+just the blank things, right? And again
+if you need to change this variable then
+you need to uh to attach the handler
+into uh into the the events. Okay. So
+right now if I type something in here
+that's going to be events right you need
+to capture that event using the events
+handler. Okay. So in order to do that
+I'm going to have another function.
+Okay. And then handle input. Okay. Okay.
+I cannot type. All right. And then
+that's a function. Okay. And to start
+things off, I'm just going to say
+console.log and then here, hi. Okay. And
+then I want this function to fire
+whenever I type something in the box.
+Okay. And in order to do that, I need to
+attach something to this, right? So
+listen to the events, right? And for the
+vanilla JavaScript, you have to do the
+add event listener. Okay? you have you
+have done that in your homework, right?
+But in Vue.js, it's actually even easier
+than that. Okay, so I'm going to just
+say I'm I you all you need to do is to
+do at okay and input. Okay, so that
+would be listening to the input events.
+Okay, so same thing as add event
+listener and then the input events. Same
+thing, but this one uh very concise.
+Okay. And all you need to do is just
+typing in your events handler, which is
+the function that you just create handle
+input. And that's it. Okay. And now I
+can test because if I type something in
+here, I should be able to see something
+in my console. I'm going to go to my
+console and let's see. Type see
+something happening. Okay. So that means
+that now I can uh start doing something
+uh with the action. Okay. Uh the other
+thing that I'm missing is actually I
+don't know what I'm typing because I
+want to see I want to put this into the
+name in here, right? So I don't have a
+way to capture the things that I'm
+typing. So what I'm missing is called
+the events object. Okay, which I mean I
+already have it. I just did not use it
+yet. Okay, so in order to use that I'm
+going to put E is in here. Okay, so E is
+the event object. Okay. And all I need
+to do is to let first let's let me
+console lock that E. Okay. Just kind of
+uh refresh your memory. So now if I type
+something I get some informations in
+here. Okay. And the thing that I need
+it's actually this events object dot
+target. So target is whatever uh that
+elements that I'm interacting with.
+Okay. And then there's also going to be
+a field called very very long called
+values. Okay, so value. So let's see
+this one D and this D right here. So
+this is what I need. Events.target
+dot value. Okay, so E essentially. So
+let me just show you this. If I do
+E.target dot value. Okay, then I can see
+that whatever I'm typing is going to
+appear on the console, right? So now
+that's a good sign. Okay. So now I I
+know that I can get access to whatever
+I'm typing. Uh I just need to update the
+value, right? So I have names in here.
+Okay. So uh first I want to show you
+this. So let's say this one is name,
+right? And then I'm going to say this
+one instead of hard coding that name,
+I'm going to use the uh the double
+mustache. So interpolation with the
+names in here. Okay. So uh just to just
+to show you if I were to change some
+things name two. Okay, you can see that
+now uh whatever whatever is showing in
+here is actually the value of this name
+variable. So no longer hard coding it
+onto your template. Okay. So if I were
+to naively change this one, you can kind
+of guess what's going to happen, right?
+Nothing's going to happen. But let me
+show you. So first I cannot use this as
+a constant anymore because uh if I
+change it it's going to give me error.
+So I'm going to use let. Okay. So let
+meaning that I can change this name.
+Okay. So I'm going to say name equal and
+then e.target dot value. Okay. And I'm
+not going to console lock this anymore.
+Okay. So let's see what happened if I
+type in here. Actually nothing happened.
+Okay. uh for for for those who kind of
+understand this concept you probably
+know why right but let me let me show
+you why this happened right so first if
+I console lock name right you should be
+able to see that if I type some things
+in here actually this name does change
+okay so the variable name actually
+change according to what I'm typing okay
+but then the reason that nothing changed
+in here is because this page needs to be
+rerendered. Okay, the rerender process
+is expensive computationally. So, VueJS
+framework doesn't want to do it
+unnecessarily. So, we have to have to
+tell Vue that if if name changes value,
+you need to uh update or rerender the
+page. Okay. and that uh and that's
+behavior uh can be achieved by using the
+ref direct uh the ref function. Okay, so
+that's why this uh just using the the
+the pure variable like this does not
+work. Okay. So I'm going to import okay
+ref from view. Okay. So that is the the
+construction that we need view. Okay. I
+cannot type. Okay. And now I don't I
+cannot write something like this
+anymore. I have to write uh something
+like con name equal ref and then I'm
+going to start with the blank value.
+Okay. So this name is no longer just the
+a primitive variable.
+a primitive value. It's not a string
+anymore. It's actually like a object
+basically. Okay. So in order to use this
+one, I cannot just type name equal this
+anymore. I have to type name dot value.
+Okay. So that is the uh uh it's is the
+is the thing that you need to
+understand. So name is no longer just
+string. It's complex value. It's a it's
+an object with the field like value.
+Okay. So, so right now I think it should
+work. Let me see. Ta. Right. It's very
+cool. Okay. So, now it's working. And
+then you can see right now that if I uh
+I still console lock the the name,
+right? And it's no longer just a string.
+It's like a pretty pretty complex
+variable now. Okay.
+So far so good. Okay. Uh as you can see
+that there I have some uh so some
+warning uh from here and then if I hover
+my mouse on it you can see that it says
+parameter E implicitly has any type. So
+this one is actually not the JavaScript
+error. It's this uh TypeScript error. So
+the TypeScript is warning us that if you
+write something like this then uh it
+it's not sure what is the type of this
+uh object. Okay. So if you want to shut
+it off uh just for now then you can do
+just any okay just saying that I don't
+care okay I know what it is uh do you
+don't need to check it for me okay
+that's one way to do okay okay so uh
+take some uh looking up so I I looking
+up uh uh during the pause okay so uh the
+to tell you the long story short so it's
+quite long to try to make it kind of
+like uh completely in one line so in
+Typescript you kind of have to tell it
+like what kind what kind of object it
+is, what is it pointing at. So this is
+like a long way but I guess an avoidable
+way to tell Typescript that what E is
+right but then so I think for now you
+can just do any okay so this one I'll
+just leave it here in case somebody
+interested but um I'm just going to say
+that okay for now for the starting so
+the for the beginner just do any so any
+will tell Typescript that I you know
+don't check it for me I I know what I'm
+doing okay so like that okay so just
+kind of avoiding uh the Okay.
+All right. So, it's working so far. So,
+that's great. But then there are some
+things that I want to do. So, I want to
+have another button and I'm going to
+reset it. Okay. So, button.
+Okay. And say uh reset. Okay. And when I
+hit reset, I want this to change into
+just a blank string. So, basically clear
+everything. Okay. So, let's do that.
+Okay. Uh so, we already we already
+learned this one. So whenever you want
+to capture uh the click events right
+you're going to have the at click okay
+so you're going to have at click okay
+and then you're going to have the event
+handler right so you have to you have to
+build it so I going to I'm going to have
+another function called handle click
+okay
+and then just like that okay so in here
+again just always you know if you are if
+you're new to this always test with
+console lock it's your friend so console
+low dot lock and then hi right and then
+if I click reset uh not yet I I have to
+attach this in here so handle click
+right so if I hit reset wow okay so it's
+working right so always test something
+simple like this first before you you
+know uh stop typing a lot of things okay
+all right so I will click work so the
+only thing that I need to do is to reset
+the name uh objects right so name dot
+not value. Remember, I I cannot just do
+name equal a blank string, right? It
+doesn't work like that because name is
+not uh a string anymore. It's an object.
+Okay. All right. So, uh let's let's
+check this one, right? Uh maybe I should
+not console lock name, right? Okay. Uh
+what I what I want to show you is I want
+to I want to show you console.blo
+name dot value. So, I want to check what
+name do value is after I I clicked it.
+Okay. All right. So let's see. Click.
+Okay. Type something right and then
+reset. Okay. See it's actually uh it's
+actually working right. If I were to
+console lock name value it's an empty
+string right? But the thing is that it's
+actually does it's actually clear here.
+So this one this this part is actually
+work correctly. Right. But you can see
+that this part actually is not right.
+Even though you know why why why are we
+not doing this right and the the reason
+that this part is not clear is that this
+form essentially doesn't really it's not
+connected to the name variable in any
+way right your name variable or the the
+value of your name objects actually
+inside the uh event listener right it's
+not on here so the form doesn't know
+that it should clear uh the type the the
+text on on on the form right so it
+doesn't So we need somewhere some some
+uh mechanism to connect this to the
+name. So and that mechanism uh is called
+through the directive called the the
+value. Okay. So uh the syntax going to
+be weird but you you'll get used to it.
+So this uh is is going to be semicol uh
+the colon value. Okay. So that mechanism
+will will link uh the name object uh
+with the with the form basically. So I'm
+going to equal name like that. Okay. And
+now it should be working. So whenever
+name this name value changes uh the the
+the typing in the input is going to
+change. All right. And then also
+whatever display here is going to
+change. Go. So let's see that and then
+reset. Wow. It works correctly. Okay.
+and and this mechanism where you uh
+where you can type things in here and
+whenever you type uh the name get uh
+changed right when whenever you type
+this thing get triggered but whenever
+you change it somewhere else actually
+this thing it's going to going to change
+it here so it's it's called the two-way
+binding because you can change it
+through typing which is one way right
+you type and then you the name change or
+you change the name somewhere else and
+then the the text on the form changes.
+So it's another directions of changing.
+So two-way binding that's uh that's
+called uh that's the name. Okay. So this
+directive uh I I guess another name is
+like is called the value binding with
+the with the name variables. Okay. So uh
+you don't need to understand this in
+detail but just kind of uh get used to
+the the term I guess and uh you you see
+this all the time whenever you work with
+the form because we always going to want
+to clear the form and and this binding
+uh per se is very very useful. Okay. And
+then one just one last thing uh in case
+you haven't seen this this one just pure
+HTML usually you can do placeh holder
+this is the attribute that you can use
+even from your HTML project and then
+whenever you want to you know just tell
+the user like enter your name you can
+always use this okay you've seen this
+all the time right but uh you can also
+use this one too okay so all right so
+that's that's a full
+Okay. So the new things that we have
+learned from this exercise is that uh
+the directive again the new things that
+view give you uh the tool the mechanism
+that view give you in in addition to
+just the normal uh HTML or JavaScript is
+the add input. So that's going to be the
+listener to the input events on the form
+which is very very common and also the
+binding uh also very common when you
+want to clear the form or you want to
+set the form into a particular value
+very very very useful and common. Okay.
+Okay. So uh I guess uh you know because
+people do this all the time. So first we
+are going to change the the value of the
+name right and then so so uh it's it
+turns out that uh there are many many
+occasions where whatever you want to
+type whatever you types in here you want
+to put this into the name right like
+this uh sorry this one this one whatever
+you type you want to set the value of
+the variable to be equal to what you
+type okay and it's it's very very common
+that you want to uh to control whatever
+appearing on here with the name. So this
+two things going to happen all the time
+like actually it's three thing where you
+have to construct your events listener
+uh sorry events handler and also you
+bind with the input and then you bind
+with the value like this three thing is
+always going to come up all the time.
+So, Vue actually offer a very short uh a
+very short uh concise way of doing this.
+Uh it's very very very very short and uh
+to do that all I need to do is just to
+unc comment this one. I don't need this
+anymore. Okay. Uh I don't even need
+this. I'm I'm just going to leave this
+one here. Uh just so that you know what
+it is. So, comment it here. Uh again,
+type input, right? And then that's it.
+Okay. All I need to do is say v model
+equal name.
+Okay. So uh after tinkling with it some
+some while some some for some times the
+uh it's there's nothing wrong with this.
+This is actually correct but I just need
+to refresh it once. Okay. So I guess
+there's something kind of messing up
+when I kind of comment my code and then
+uh it it needs to be refreshed with the
+with the refresh button. I guess that's
+uh that's a new things that I learned
+today. So I sometimes I just need to hit
+the refresh button. Okay. Uh very good
+lesson, right? So it's actually working
+right here. See it work, right? And I
+can reset it. All right. So as you can
+see that it's very very it makes the uh
+this uh you know like tedious way of
+doing all of this and then just replace
+it with this vodel. Okay. So that's uh
+something that's uh keep in mind and
+then I think people use it a lot. Okay.
+So that's the the part that I'm showing
+you here. So vodel is a directive that
+creates a two-way binding. Okay. But
+then if you need like a special logic uh
+you need to kind of you know validate
+your stuff then I think this vodel might
+not might not work. But for just a
+simple you know replacing the v uh you
+know setting the variable controlling
+that variable and then control how it's
+shown on your form. Yeah vodel is pretty
+uh useful.
+Okay. So, next up is going to be
+conditional rendering. So, this one very
+useful because uh your dynamic
+application needs something that re uh
+that shows and hide and something pop up
+something disappear all the time. Okay.
+So, conditional rendering super useful.
+Again, I'm going to delete everything
+and let's see.
+Okay. Okay. So this one uh first I want
+a button. Okay. So we are going to have
+a button that toggle something to hide
+and and and and show. Okay. So taco it
+is. Okay.
+All right. So first if I like I guess my
+goal is like if I put a p text in here
+and say hello world, right? And I see
+and also have another P tag called
+goodbye
+world. Okay, very cliche.
+Okay, I guess I want these two things to
+be uh taco uh I guess to to to uh showed
+up uh according to how I I I click taco.
+Basically, if I click toggle, then I
+kind of kind of switch between these two
+texts right here. So, right now it's
+showing both, right? I don't want that
+either. Okay, so in order to do that, we
+can use the directive. Uh I guess we we
+need something that kind of the v we
+need to keep to keep track of the
+variable. Okay. So we need a variable to
+do that first. So for here I will also
+import the ref uh from view one more
+time. Okay. And then uh I'm going to say
+taco is something that I will keep
+track. Okay. This going to be a boolean.
+Okay. So whenever so let's say if it's
+true then I'm going to show this text
+and if it's false then I'm going to show
+this text right here. Okay. And uh so
+first thing we need to that we need to
+do is actually we need to uh make sure
+that this one is showing based on this
+uh taco value basically. And the thing
+that we can do almost like a if
+statement uh but we need something that
+kind of uh encompass those two things.
+So we need uh another uh another
+elements and usually I use diff because
+it's a it's a blank element to as as a
+container basically. So I'm going to put
+this into the container called a div
+right it doesn't change anything uh in
+the appearance and I'm going to put
+another one in another dip. Okay so
+these two are going to change uh I guess
+based on uh the value. Okay. So here I'm
+going to use v if. So that is a new
+directive. Okay. [clears throat] And
+then I'm going to say taco.
+Okay. And then the other one I'm going
+to say v else equal taco. Actually I
+don't even do that. Just v else. And
+right away you can see that it's uh
+disappear. Okay. So I guess uh this
+directives in here is going to make it
+such that you can uh control the
+visibility of of this [clears throat]
+two. So conditional rendering uh that's
+a formal way of saying that. Okay. So if
+I were to change this to false, you can
+guess what's going to happen, right?
+Goodbye world. See? So uh so if it's so
+I guess if uh this this thing is false,
+then the whole thing is not going to be
+shown. I guess that that's what it is.
+Okay. So by writing something like this
+you can toggle okay these two sentences
+uh these two words uh using uh the uh
+the the things that we have learned so
+far. So a button click okay. So I want
+to change this thing using a button. So
+what can I do? I need to listen to the
+click events and I also need the events
+handler. So let me just construct the
+event handler for you. clicked right and
+then [clears throat]
+whenever I click something uh click a
+button taco dot value will be equal to
+uh so uh so normally you can either say
+it's if it's false it has to be true if
+it's true it has to be false but there
+actually a better way of doing that
+which is to just say not taco dot value
+so I misspelled this one okay so this uh
+this way of writing it's just saying
+that if you uh this statement is going
+to flip the sign of the v the boolean
+variable that that's what it is okay so
+that's a short hand without or else I
+would need another if loop which is kind
+of long okay so shorter way of doing
+okay okay so the last thing that I need
+to do here is to do add click okay and
+then equal the events handler so handle
+click okay and that's it I think that
+will work Okay, now it's working.
+[clears throat] Okay, very cool.
+Okay, so what you have learned so far is
+again this new directive called we if
+okay is conditionally render the
+template based on the value of the
+expression. Okay, so that taco if it's
+true it will show that particular block.
+If it's false, nope. Okay. Uh you can
+have v else that kind of you know it's
+the opposite of we if and if you have uh
+a more complex logic then you can do v
+else if so that will be something like
+the if else if else block in the pro in
+any of the programmings. Okay. So that
+will be a more complex logic. Okay.
+Okay. So uh uh lastly, I would like to
+show you how to build a simple to-do
+apps because it's going to encompass a
+lot of things that we have talked about
+so far. Okay, so let let's do that.
+Okay, I'm going to walk through uh the
+to-do app. So if anybody's interested in
+the full code, you can uh access from
+here. So basically I'm just going to
+walk through the code and basically just
+type and explain it for you. Okay, so
+clear everything first like this. Okay.
+And again the um uh the setup is let's
+see if I have the to-do uh list. Okay.
+So this will be very useful. So I'm
+going to import okay ref
+from view. Okay.
+And then uh I'm going to start with the
+data. Okay. So this one uh let me just
+copy from my from my code because I
+don't want to be typing things in here.
+So uh this is my initial data. Okay. So
+notice that this one is a list but it's
+a list of object. Okay. So it's a it's a
+more common a more complex but very
+common structure when you deal with the
+you know like real life data is mostly
+like this. Okay. All right. So let's let
+me just make sure that this data is
+reactive. Okay. So I'm going to say con
+to equal ref of data. So right now my
+to-do is going to be reactive. Uh
+actually I should make it plural because
+that will be more uh idiomatic. Okay.
+All right. So uh I get the data now. So
+I want to show this data in here. Okay.
+So what I can do is I can have ul okay
+and la. Okay. I don't want to be hard
+coding the the value of to-do manually.
+I want to do the for loop. Okay. So that
+will be the V4.
+Okay.
+And this one I guess you have to get
+used to the syntax. It's going to be the
+item
+like I, you know, I have to confess like
+I'm pretty new to Vue.js too. So I have
+to have to look at my uh cheat sheet
+too. So I'm I'm not I I don't uh reme
+remember this by heart yet. Okay. Uh so
+I'm learning with you. Okay. In to do
+with s. Okay. And I have to for not
+forget the key thing because the key
+will make it uh uh performant. Okay. And
+keep in mind that the key uh I can also
+use index but actually even better I
+should use something that's more
+permanent like the id like using this
+one is actually better right. So uh what
+I can do is I can borrow the item. So
+the item is an object with the id
+properties right. So I can say I want
+the item do id to be my key. Actually
+that will be better than the index. Uh
+if I understand correctly from the other
+framework uh using index as a key uh it
+can shift uh the list too. It does it
+might not be uh permanent. Okay. Uh so
+uh once I did this I have access to the
+item and the index. So I can write it
+like this. So first I'm going to start
+with the index + one.
+Uh actually item id sorry I don't need
+index item do ID okay I got something
+here and then I'm going to have the
+actual title right item dot title okay
+so the reason that I can do this is that
+the my elements okay it's the entire
+object it's not the value like it's not
+a string it's not a number so when I
+need to access the property I need to
+use a dot notation this is the pure
+JavaScript okay nothing with Vue.js,
+just JavaScript.
+Okay, so I got this one. Very good. So
+next, what I can do is I want to be able
+to uh add something into my list. Okay,
+let's do that.
+So I'm going to have uh input. So oh,
+maybe just for uh nicity, I should have
+uh H1
+and then to-do. Okay, just to make sure
+I have something some title, right?
+Okay, so I need input. Okay. Actually,
+it's it's good to have type equal text.
+Okay. I forgot that in my example, but
+let's let's do that here. Okay. All
+right. And you know, I I want to type
+some things in here. And I want to keep
+that uh variable too because I I need
+that whatever I'm typing right here
+later. Okay. So, I'm going to have
+another variable called to-do text.
+Okay. So, con to-do text equal ref and
+then just blank string in here. Okay.
+And I want to link this to-do text with
+whatever I'm typings in here. And we
+model it's the best way to do because
+it's concise. I don't need to create a
+lot of event uh handler for that. So,
+let's do v model. Okay. Equal todo text.
+Okay. And let's just uh let's just uh uh
+see what what what this one is doing.
+Okay. So let's say input
+equal. Okay. Uh I'm just going to create
+this one just for for just to show you.
+Okay. So function
+uh test. Okay. And then E and then
+console.lo
+E.target dot value.
+Okay. And hopefully if I type something
+in here, I can see uh what? Oh, actually
+actually I don't Let's just see it. But
+but I think that's kind of small point.
+I don't think that's important. But
+let's see if I type it here. Yeah, it
+works. Okay. So just kind of make sure
+that things are connecting. But um what
+I need to do actually I don't even this
+one. I need to do uh a console lock uh
+to do text do value. I think that's more
+that's better. I don't even need this e.
+So, so whenever I type, you know, I want
+to see what kind of what what my value
+is just for checking, I guess. Okay. And
+it's actually working. Okay. You don't
+need to do this, but you know, for me,
+if I'm like start building something, I
+like to see step by step uh you know if
+things are working little by little.
+Okay. So, I don't need this one and I
+don't need this one. Okay. Sorry. Sorry
+to confuse you. I don't need that. Okay.
+But it's working. Okay. So, very good. I
+have uh some things in here that I can
+capture. I already captured it. So I
+need another button so that I can add my
+to-do. So button and then add. Okay. And
+if I type something in here, add it in
+here. My to-do should have more stuff
+than here. My list. Okay. So in here I
+also need uh something to do when I
+click, right? So function. Okay. Handle
+click. Okay. We have written this many
+many times now. Okay. And let's see what
+we can do in here. Okay. So, first thing
+is I want to add something into my
+to-do. Okay. So, uh so this one I
+haven't told you yet, but in order to
+add something to the list, there is uh
+uh the it's called the uh array function
+array method called push. Okay. So, let
+me show you this. So, I'm going to say
+con new to-do equal another object.
+Okay. ID I'm going to say just 100 just
+for now. We'll deal with that later. But
+then I'm going to do title to-do text
+dot value. Okay, so notice what I'm
+doing here. Whatever I'm typing, okay,
+it's going to be linked to my to-do
+text, right? So my to-do text always
+going to keep the latest value that I'm
+typing. So whenever I click a button,
+this thing will fire it. And then I'm
+going to create a new to-do with another
+title that has the the most recent text
+that I capture. And then I want to
+append this object into my list so that
+I have more things in my to-do list.
+Right? And uh and the array method that
+I can do that is to-dos do value. So
+that is the array, right? I'm going to
+say dot push. So push something new. So
+the new to-do. Okay. So this is a bit
+new. Uh I I never told you this uh uh
+when when we were learning about
+JavaScript but you know just you you'll
+see this uh uh a lot uh from now on.
+Okay. Very very common way to do. Okay.
+And the last thing that I need to make
+sure it works for it to work is that
+button need the event listener. So uh
+handle click like that.
+Okay. So attach the listener uh the the
+handler to that event. Okay. So let's
+see if I type something at Yay. It's
+come up, right? And then that that Okay,
+so it's actually working. Okay, so it's
+a good sign. So something's working.
+It's a good sign. Okay, but there are a
+few things that we need to take care of.
+Okay, the first thing is I don't want
+this 100, right? I want this to be
+incremental. So I I I guess I need more
+logics. Okay. So notice that my ID is h
+start from one two, right? So the next
+one should be three, four, five and so
+on. So I need to calculate the the
+length of my list first and then I add
+one to the length. Okay. So I need to
+calculate like length equal okay todos
+dot value dot length. Okay. So that also
+is the array uh properties you can query
+how how many items are in your
+particular array. So length like that.
+Okay. And then my ID is actually going
+to be length + one.
+It's actually uh actually I don't need
+um
+actually I need uh hold on let me let me
+see.
+Okay. Okay. So uh sorry I I I miss uh I
+I remember something now. Okay. I I kind
+of remember a wrong thing. So uh so what
+I can do is actually what I want I I not
+only want to do the length, right? I
+want to actually access this value here
+two right here. So in case it's not if
+if for some reason my ID start from 10
+right if I do this then it's not going
+to work this particular logic doesn't
+work because the last the the third one
+will be three which is it has to be 12
+right so what I can do uh what's what's
+better actually to access the last the
+ID of the last item and then increment
+from that okay so it's going to be just
+one more line so con right last ID equal
+so I want to access. So to-do value is
+the array but I want to access the last
+item. So length
+okay equal uh minus one. So that will be
+the last ID. Right? So this is not the
+last ID yet. This one is the last
+object. Okay. But I want to dot ID one
+more time so that I can access this
+particular one. Okay. So to do like this
+part is the whole object. Okay. And you
+dot the ID so that you get number two
+basically. And I want to add one to that
+last ID. So that will be like this plus
+one. Okay. So now it should work. So
+whenever I type something new then it's
+going to add three to it. Right. And and
+even so if my I guess for some reason my
+ID start from 11, right? The next one is
+going to be 12. So which make more
+sense. Okay. So that that's why I get a
+bit tripped up because I I don't
+remember this part when I write when I
+wrote this. Okay. But yeah, that that
+that's why. Okay. So I'm going to start
+with one and two one more time.
+Okay. All right. So uh there are things
+that actually not um might might not be
+uh kind of use good user experience
+because I I can always do this, right?
+We we don't want user to be able to do
+this. All right. So we need to kind of
+uh first is uh we need to clear uh the
+text right because we don't want people
+to just write the same thing all the uh
+you know just double click right so what
+I can do is once I push it right I can
+always uh make the text goes away right
+so what I can do is I can say to do text
+do value equal empty string right so
+that that that's why it's kind of
+convenient to have another like a
+separate variable to keep track of what
+the user type so that we can control uh
+the form too. This is the two-way
+binding that I was just talked about,
+right? So, let's see if I type this, I
+can click add. See? Very cool. Right?
+So, now I can do another one. Another
+one. Okay. So, it's uh it's actually
+almost working. Okay. But the thing that
+hasn't worked yet is actually this part.
+See this? I can always click add no
+matter what the content is, right? it
+doesn't make any sense because uh if you
+don't have anything in here then you
+should should not be able to add
+something to the list right so uh to fix
+that one very easy way is actually to
+control it from here okay so whenever I
+clicked it I should check if okay if to
+do text do value equal so triple equal
+meaning that equal in value and type
+okay so very safe so if it's empty then
+I'm just going going to return my
+function. So, basically, I want to skip
+everything's in here if my to-do text,
+which is the the text box, is empty.
+Okay. And again, I haven't told you this
+one, but uh the longer way would be to
+do this. You know, when you write the if
+loop, you have to do this, which is
+totally fine. But if you only have one
+line in the block, then you are allowed
+to just write like this. So, it's kind
+of like a shorter hand of writing the
+fl. Why is it like this? Okay. Uh
+writing the if loop. Okay. So this one
+should work. Okay. Like that. Okay. So
+let's try one more time. Okay. If I
+click add, doesn't work, right? Uh
+nothing gets added. But I can do that
+that
+and that. Okay. Very easy. Okay. And I
+want you to kind of uh appreciate how
+short this is. If you have to write this
+in pure JavaScript, it's going to get,
+you know, quite long and just for a
+simple app like this, uh, it's not that
+hard. But then once your app gets too
+complex than pure JavaScript, it's going
+to be hard to maintain. And that's kind
+of the point of why we're using the
+framework. Okay. All right. So, we will
+visit this to-do F one more time once we
+start to go for the database uh
+connection and data fetching and on the
+next time. Okay. So for now uh you I
+hope you have some uh more knowledge
+about Vue.js and you know can start uh
+making some some interactive app with
+the framework now. All right, have fun.
+Okay, see you.

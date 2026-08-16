@@ -1,0 +1,917 @@
+Okay, so the next stop for us is
+actually, you know, given that you know
+a little bit of JavaScript, then we can
+move on to talk about the actually how
+would you use JavaScript
+to
+manipulate the things that is shown on
+your web browser. Okay, so that is
+something that uh you will get a feeling
+of how you would actually use JavaScript
+to create like a dynamic content or uh
+you know, like interactivity on the web
+on the web browser, okay? In order to do
+that, you need to know something about
+DOM, okay?
+Let's check it out.
+Okay, so DOM uh stand for document
+object model, okay? Doesn't really ring
+any bell to
+to to the newcomers at all. I think the
+name doesn't mean anything to me at all,
+either, okay? So, what it is? Okay, so
+even before you know what it is, I want
+you to understand the fact that we work
+with DOM, DOM, okay? Only when we are in
+the web browser, okay? That's the only
+place that DOM exists.
+In other places, DOM does not exist. You
+don't need this at all. There's nothing
+as this. So, this one I'm only talking
+about the web browser.
+Okay, so that's the first thing you need
+to know, okay? So, what is it? It's the
+interface for web document, okay? So,
+something to do with the browser. The
+browser gives you DOM, so you can work
+with it using JavaScript, okay? So, it's
+the the page it's a represent the page
+that can change the document, the style.
+Yeah, I don't think that means anything
+much, okay? It represent things as a
+node and objects so that you can
+interact with it. Again, I'll just skip
+this uh uh description because I think
+this page will make a lot more sense,
+okay?
+So, when you construct your HTML, okay,
+and the browser read your HTML, it's
+going to display your HTML onto the
+page. And it's uh it wants uh the way
+that it's constructed that page from
+your HTML, it is using DOM
+structure. Okay? And this is how the DOM
+structure is.
+Okay? I want you to see the similarity,
+okay? So,
+when you have the document, you are you
+are going to start with the HTML.
+Right? So, HTML, it's like the parent
+the the the parent's tab. Right? So, as
+you can see that the outer one comes
+here.
+Okay? So, again, it start with a the the
+document uh it's called the node first,
+right? And then the node has the first
+outer tag, which is the parent tag
+called HTML. I'll think about it as the
+node. Okay? Like a tree, okay?
+And inside the HTML, what is it? There
+are two things in here. First,
+this is head.
+You see the head?
+And then the body.
+Okay? So, think about the level, right?
+The second level in this document is
+head and body.
+And what do you see from the DOM's tree
+structure?
+You're going to see that there is head
+and body.
+Okay? So, that's the DOM structure on
+the web browser. Okay?
+And what's else? The third layer, what
+is it? Okay, the third layer in the
+head, there's a title. Whoop, sorry.
+There's a title.
+Okay?
+So, the title is inside or is the child
+of the head tag, right? So, that's why
+it is right here.
+It's the It's the It's the child.
+So, the title tag is the child of the
+head tag.
+Because it's inside. You see the color?
+Okay?
+And again, in the body, what do you have
+here? We have lots of things, right? We
+have H1.
+Right? It's here. It's the It's the
+children. It's one of the children of
+the body tag. Okay? What else? We have
+div.
+Okay?
+Div here.
+Which is this guy over here.
+Okay?
+We have another div in here.
+Sorry, one right here. Although it's
+going to get a lot more crazy after
+this, right? And you can even see that
+inside the div, there's a P tag. And you
+can see the P tag in here as a child of
+the div, right? So, this is how the the
+nodes or the the kind of the tag in your
+HTML get constructed into something that
+you can use on the web browser. Like
+something like that. So, the one on the
+right is called the DOM structure.
+Okay?
+And the reason that we have to know this
+is because
+once you know this,
+then
+it allows for JavaScript to target any
+of these nodes.
+And then you can change the property.
+The The easiest thing that you can do is
+just to hide it, right? Something that
+disappear, appear, and disappear.
+You go into For example, if you want to
+hide a header, you goes into the header
+using JavaScript, and then you just say,
+"Hide this document this node." Then
+it's going to disappear from your web
+page from your uh from your page, for
+example.
+Okay?
+Okay, and uh just just a little bit of
+the vocabulary when we talk about DOM
+structure, we have something called
+document. Okay, so document is
+the web page, the whole page. Okay?
+And inside them, there's going to be
+trees of elements. Okay, so think about
+the tree of all these name on the right,
+right? The name of the tag, basically.
+Okay? We call them the node. Okay, so
+the the different type of tag, you know,
+tags can have different type, right? But
+we call them as a node on the trees.
+Okay?
+And inside, there can be different
+things that represent the node. Can be
+elements. So elements in the HTML,
+you can have the text node, which is the
+text in the element. You can have the
+attribute nodes, which is the attributes
+of the element. Okay?
+And also, if you have a lot of nodes, a
+bunch of nodes in a
+in a in a array or list, then you can
+say that's a node list. Okay, which is
+an array of elements.
+Okay?
+Uh you don't need to know this in depth,
+but just enough for the name to come to
+recognize the name when it comes up.
+That's all. Okay?
+All right. So, to to to to show you how
+this one work, okay?
+The best way is to try it yourself.
+Okay?
+So, do this with me.
+So, we're going to go back to here.
+Although, we don't even need this
+anymore. So, let's just uh
+maybe just create new folder. I think
+that will be the best. Okay. So, first I
+want to turn off this Quokka first.
+Okay, so I'm going to go here.
+And then, I'm going to
+stop. Okay, so turn it off. Okay.
+And I'm going to create a new folder
+called DOM.
+Okay?
+Yeah.
+&gt;&gt; [clears throat]
+&gt;&gt; And in here I want the index the good
+old index.html.
+It should still remember.
+I want so we're going to try some actual
+website right and then we're going to
+see how you can go through the DOMs
+structure.
+You think JavaScript okay.
+Again we need something
+the the boiler plate so we going to do
+exclamation and tab. Okay to get the the
+overall structures of it.
+Remember that you should be able to do
+exclamation tab to get the uh
+the boiler plate for the HTML.
+And next stop I want you to have this
+one so that we can go through the same
+example. Okay so inside your HTML in the
+body tag uh can you copy this particular
+content into your body tag of your HTML
+please.
+&gt;&gt; [clears throat]
+&gt;&gt; Okay so I'm going to copy this part.
+And put it here inside the body tag.
+Again this part is the one that I copy
+from my slide okay.
+Okay and if you did this already then
+why don't we
+open this in live server.
+So we're going to do open with live
+server.
+I don't know why you have to click that
+much. There's nothing to click, right?
+Okay. Yeah.
+Very super simple website, right?
+Yeah, so let me know if you you cannot
+get this to run. Okay? I just need
+simple website from my picture. That's
+all, right?
+Okay. And in order to use JavaScript, we
+are going to use the
+develop developer tools. So, that's our
+our good friend. So, I'm going to turn
+on the more tools and developer tools.
+This guy right here.
+So,
+if you ever need to use a shortcut, it's
+control shift I, okay?
+If you remember that, it's going to be
+super quick. So, control shift I.
+Control shift I.
+Okay?
+And I want you to go to console right
+here. This guy.
+Okay, so that's lots of things in here,
+right? Uh
+website, okay? Get it with live server.
+And uh open the
+developer tools and go to console.
+Okay? So, this again uh this console is
+uh it's a good place for you to try out
+things in JavaScript.
+So, again, anything that we just learned
+should work in here, too. Okay? So, if I
+were to do uh
+not clear, but if I do console.log,
+right?
+Hello?
+It should work.
+Right? It works. Okay, so So, typically,
+you can uh you can just type any
+JavaScript in here. It's also another
+good place to try, you know, some quick
+JavaScripts, too. I did that from time
+to time. You know? Here, we need to
+clear it. Just press this button right
+here. This one clear everything. Make
+sure it's
+kind of neat and clean. Okay?
+So,
+this JavaScript environment
+and the the environment that you just
+used is totally different. Okay?
+Or maybe it's a it's a good uh maybe I
+should not close my uh previous folder.
+But, let me show you this one. If I
+if I uh do another Windows, okay?
+And I go back to the TypeScript, okay?
+All right. So, remember this one is my
+kind of like a Quokka environment,
+right? If I were to run this, again, I'm
+going to run uh
+Quokka.
+Again.
+And I were to type something like this,
+document,
+you can see that right away it's going
+to say that I don't know. I don't know
+what document is. Okay?
+Like, this one is from Quokka. Okay? If
+you just type document, it doesn't
+really know what document is. Okay?
+But, check this one out. If I'm in the
+web browser
+and I type document,
+it actually means something.
+Okay? What is it?
+This is one. The whole thing is called
+document. Yeah, you can even use your
+mouse in here.
+Okay? So, this is the first thing that
+you have to remember or keep in mind
+that when you are working with DOM,
+it only works in the web browser, right?
+Like right here, I'm running my
+JavaScript in the web browser
+environment. I can type document and
+something appears in here. It doesn't
+give me error, right? When I type
+document in the Quokka environment,
+which is not web browser at all,
+see, it doesn't really understand what
+document is. So, DOM just for web
+browser only.
+Okay, that's the first thing to keep in
+mind, okay?
+And now you can I can close this.
+Okay?
+And I mean,
+uh the way that it this display here, I
+like I like it a lot because it shows
+you what it is, too, okay? And if you
+want to see what it is, you can kind of
+see that it is actually your whole page,
+right? Okay, it does have lots of things
+that you can
+And and keep in mind that this is just
+uh visualization from the web browser.
+The the real things inside here, it's
+just JavaScript object. It's a bunch of
+uh it's a bunch of uh keys and value and
+a lot of things in there. But it just
+help like the the browser has a nice way
+of visualize what this object or the
+node is on the DOM.
+Okay?
+If I were to type uh maybe I can do
+console
+uh dot
+dir.
+Can I show you this one?
+Okay. So, this one will be more um I
+guess more revealing, okay? So, normally
+I I told you that uh you which you want
+to see something, you can do
+console.log, right? There's another way
+you can do uh which you console.dir,
+okay?
+If you do console.dir inside the web
+browser uh environment like this,
+it will it will show you like a more
+detailed version of what the nodes in
+your DOM is. For example, if I just do
+like, for example, uh let me let me let
+me show you different. Like, if I do
+console
+.log, okay? And let's do document.
+It will show you, you know, maybe like
+almost like a code, right? Almost like a
+HTML code. But this is more like a
+visualization layer on top, right? This
+this is actually not the real JavaScript
+object that you're seeing here. If you
+want to see something a little bit more
+uh detail or like more lower level, I do
+console
+.dir.
+And this give me a more like a something
+that's more akin to like the real data
+type in JavaScript. So, document.
+Okay?
+And again, I can if I were to uh expand
+it, you can see that it's a bunch of
+keys and value. It's an object. It's a
+big object. In here, there's a key,
+right? And value. Okay? But then it's
+also a nested object, meaning that
+inside it's another object and another
+object and another object, which is a
+lot of things inside. But this is
+essentially the uh the information
+that the browser's kind of store
+uh in I in in reference to your whatever
+it's showing in here.
+Okay, you can see that there is the URLs
+in here and there are things in here
+that you can you technically can change
+in order to make things different, too.
+Okay?
+Okay, so first thing is the document,
+right?
+Okay? But, you know, what can we do from
+this? Okay, so I can say document, okay?
+It does have one property is called
+child
+nodes.
+Okay? So, as you can imagine that this
+one will give you the child node of the
+document. So, if you were to go back
+here, what would it be? Okay?
+I think it has to be this one because
+the child the the direct child of the
+document is HTML according to the
+documentary, right? The the DOM tree.
+Okay, so let's check it out. If I were
+to do
+uh console
+or console
+.log, okay?
+document.childNodes
+Okay?
+I have two things in here, actually.
+Okay? The first thing is the doctype
+HTML, okay? And this one is more like a
+uh extra information, okay?
+But what is we what we need is actually
+this guy over here. You can see that
+right now
+it's the HTML part, right? It's the HTML
+tag part of the DOM tree,
+which is the whole thing, including the
+header, too.
+Okay?
+And again, I'm using JavaScript, right?
+So, I can also declare a variable.
+Okay? Nothing
+uh it's just JavaScript. So, I can
+always do this. const
+HTML
+I'm going to declare a variable called
+HTML, okay?
+It's going to be equal to document.child
+node, okay? But I want to
+uh drill down into the first node.
+So, right now this one is uh a list,
+basically. It's a it's a node list, but
+it's kind of like an array, okay? So, I
+want to have the second
+second item in the list, which is the
+HTML, right? So, I got a I got to use
+the
+uh the square bracket notation, okay?
+Like this.
+And then I want the second item.
+So, basically I I just misspell.
+This is fine. So, basically, this part
+is going to be this guy over here. So, I
+want this one. I want to drill down
+into this one.
+Okay?
+So, and then I'm I'm storing this
+reference in another variable called
+HTML. Okay? I can do that because I'm
+writing JavaScript right now, so I can
+declare any variables I want.
+Okay?
+So, if I were to do that Oh, by the way,
+I'm following my lecture notes on the uh
+DOM. Okay? If you
+Whoop, I made some mistakes in here.
+document.childNodes
+with S. Sorry, I forgot S.
+That guy's here. Okay?
+So, right now I have the variable called
+HTML. So, let's check it out what it is,
+right? I can always check out my
+variable by just simply just
+console.log. So, console
+.log HTML.
+There you go.
+So, what What is HTML? Okay?
+It's the the whole thing, basically.
+But it consists of the head and a body,
+right? Consistent with what we talked
+about uh in the DOM tree. So, inside
+your HTML, there should be two more
+child two more two two more children
+nodes, which is head and the body,
+according to our HTML structure, too.
+Okay?
+So, think about this. Right now, if I
+were to type HTML,
+I'm in I'm in here.
+I'm in here. Okay? I want to drill down
+even further just to show you how we
+navigate things, okay?
+Okay, so let's check this one out. If I
+do um
+console
+.log
+HTML.childNodes.
+Okay?
+I have
+three things inside. okay? It's a It's a
+little bit more than what uh this
+picture uh but you get the idea, right?
+In here, there is something called the
+header. So, the head the head tag,
+basically.
+And there's a text inside, but then
+there is something called the body,
+right? So, the body is like the the
+things that on the uh
+on the page, basically.
+The body tag.
+Acting as a node representation
+in the DOM tree.
+Right? Okay. So, as a JavaScript, right?
+Uh
+I as as I'm in the JavaScript
+environment, I want to
+uh
+create another variable that drills down
+into this body. Okay, so I'm going to
+create another variable called body.
+Okay?
+So, I can say const, okay?
+body. Actually, I can do head uh head
+equal
+HTML.child
+nodes.
+And now I'm going to get the zero, so
+the first element according to
+to this one right here. So, this one
+goes to
+this one.
+Okay?
+There you go. And then the body equal
+HTML.child
+nodes
+two, okay? And the reason that it's two
+is that Wait, where is it? Okay. It's
+that because this one is two. That's
+all.
+I'm just picking it up. I'm just
+inspecting it and it just happened to be
+at the at the third uh at the third
+location. So, index of two.
+Okay? And then if I were to hit enter
+again,
+then I can I can access to the body tag
+represent as a node in the DOM tree,
+okay? So, if I do another console, let's
+let's uh let's do console.log
+of head.
+Okay, that's a header tag, basically. If
+I do console.log
+of body,
+that's the body. That's the body, okay?
+And now you get the idea, right? I'm
+going to drill down even further because
+I want to go actually into some of the
+uh content inside the body and see if I
+can can do something with it, okay? So,
+I'm going to start with the body, okay?
+So, console
+.log
+body
+.childNodes.
+Okay? And right now you can see that
+inside the body, there's a bunch of
+things in here, and it's going to look
+familiar because you just saw it on the
+page, right? There's a H1, there's like
+a div in here,
+like a div number two, and things like
+that. But then, you know, there are much
+more things than it's represented in the
+diagram in in my lecture,
+but the the main thing is that there are
+a bunch of nodes that live inside the
+body,
+right? And then it represent the content
+that's on the page, okay?
+Okay? And I'm going to do one more drill
+down. So, I'm going to I'm going to
+target this guy over here.
+I want this guy.
+Okay? I I want to create another
+variable to target that guy. So, it's a
+div
+one, basically, okay?
+Up. So, I'm going to do
+const of div one, okay? Equal
+body. child nodes.
+And for this one, I will have to do
+three.
+And why three? Because this is the third
+item.
+Okay?
+That there's a three in front. That's
+all. I just look at it.
+Okay?
+And now if I do console.log
+of div one,
+right? It's essentially just this guy
+over here. So, So, right now what I just
+did is that I can I just create more and
+more variable to target like different
+things inside my DOM tree. So, right now
+the I guess the most
+the most uh
+I guess level that I go through it's a
+div one right here, right?
+And I can even go further than that,
+okay? But I think I'm going to stop now,
+okay? So, div one, what do I have?
+console.log
+div one
+.childNodes.
+Okay, I'm going to check out what's
+inside.
+There are three things in here. That's
+like a text,
+okay? And then the P tag. Okay, the P
+tag.
+So,
+let's change something in here, okay?
+Especially, let's change the uh
+the text in here, basically, okay?
+So, what I can do is I can do this.
+div Uh okay, let me just show you again.
+Okay.
+once
+Uh
+div one, right? .childNodes
+notes,
+okay?
+And I'm going to pick the one that is
+the first thing, uh so, zero, okay?
+So, again, I'm targeting this exact
+thing, right? Right here. It's called a
+text, right?
+So, I want to change something in here.
+So, I can have I need to
+uh
+write it like this. So, I'm going to dot
+text content, okay? So, and I can notice
+that there are some intellisense in here
+that helps you
+make sure you spell it correctly. So so
+text content, right?
+equal and then change.
+Okay, so check this one out, right? I'm
+saying that I'm going to target
+this exact thing, right? And I want the
+text content to be changed.
+If I were to hit enter,
+then you can see that right now it's
+changed.
+Okay, changed.
+Okay, and this is probably the first
+time, right? That you have written
+something like this where you actually
+tell the
+the node to change the behavior. Right?
+So try that one out. So meaning that
+actually you can even pick any node and
+just say text content and see if it's
+actually changed on your on your page.
+Right?
+Like for example, I can do even I don't
+know if it's going to if you're going to
+see it or not, but I can do H1.
+Did I have H1? I don't have H1, but I
+can do body
+.text content
+equal
+blah blah blah blah blah.
+Yeah, I can change it like this.
+And now it's kind of ruined it because
+it kind of replaced everything, right?
+But
+and but again, if I were to do something
+like this and I refresh it,
+everything's back. Okay, because
+everything is temporary. It's not like
+it's going to stay forever. So if you
+make a mistake, just refresh. But once
+you refresh, all the variables it's
+going to be gone, right? So I have to
+copy this one and then rerun it again.
+So I have to rerun this.
+Okay.
+And I'm going to I'm going to rerun this
+one so that I can get my variable back.
+Okay, so this one, too.
+I think this one.
+Okay.
+And once I run all of this, I can show
+you uh one more time, okay? So, I'm
+going to say div1, all right, dot
+child nodes
+of zero, okay?
+dot text content equal
+change.
+Okay? Change, right?
+I can do one more thing, which is pretty
+cool. I can do div1 dot style
+dot background
+equal red.
+And it's red.
+Okay?
+So, from here, you can kind of imagine
+that, you know, if you know JavaScript
+and you know
+how the DOM works,
+you actually can do anything from the
+code, basically. You just write code and
+then it will execute the code, but then
+you can use the code to change the
+behavior of your node or stuff that
+appears on your web browser.
+Okay, so that's the essence of, you
+know, like when you write your web
+application, like what you're doing is
+that you are modifying some content in
+some way.
+That's what That's what you do all
+along. I mean, if you are doing this or
+even like in any web application
+on the front end, you are changing the
+DOM using JavaScript.
+That's how it's been done for
+the entire technology, okay?
+Okay, so if you want to
+uh so, overall, okay, if you want to
+test the whole thing, you can uh copy
+this page
+and uh put it in here.
+Like if you refresh, right, you can just
+copy this one
+and then you can copy another one,
+the second page, and you should see the
+change, basically. Like if I do paste it
+here,
+okay?
+So, I change thing from the code rather
+than doing it in the other way. Like I
+don't need to change it in my actual
+codes in here, right? I can change it
+later when it's run. So, that's the
+essence of using the DOM.
+Yeah?
+All right. So, uh
+but I want to tell you that actually
+nobody
+who has uh you know
+uh the right mind will write something
+like this. This is way too verbose to do
+anything useful in the uh the DOM
+navigation. Nobody write this this thing
+like this any uh at all, okay? So, what
+people usually write is something like
+this where if you know that you are
+going to do something with the the node,
+why don't you just select the node
+directly? You don't need to navigate
+through the top, right? So, there is a a
+useful function called get element by
+ID. So, that's the one that I can show
+you right now, okay? So, for example, if
+I want to do the same thing, right?
+But I don't want to go through all of
+this step. This is too long. I'm just
+refreshing it one more time, okay? And I
+just write Okay, const div one equal
+document
+.get element
+by
+get element by ID. Okay?
+And in here, all you need to do is to
+give it the ID.
+So, the ID come from whatever you
+specify in here. So, I just It just
+happened that I already defined this div
+the one that I want to have the ID of
+div one. So, that's kind of like a
+useful uh attributes when you want to
+start selecting it later, okay? So, I
+can say that I want to select the node
+that has the ID of div one.
+And right away, I can say div one, and
+then it will just show me the right one,
+right? And all All to do is just
+repeating the same thing like I want to
+do div one dot text content equal
+yay.
+I can change it right away. Okay, so
+that's a much more
+efficient way to select things and
+change thing in the DOM. Okay.
+Okay, so my in my example I have I show
+you that I can do the same thing with
+div number two because of course I
+already have ID of div two in the div
+below here.
+So I can just copy this one.
+I I'm I'm just going to type it in for
+you.
+So I can say that const
+const, okay, div two equal document,
+okay.
+dot get element by ID of div two, okay.
+And then I can do like div two dot style
+dot background equal blue.
+And now it's blue.
+Okay, so that would be something that
+more closer to what people actually
+write in JavaScript for for DOM
+manipulation.
+Okay.
+Another way that you will come across it
+like even today I believe is the other
+function called query selector. So this
+one is even more powerful, okay, because
+if you do select by ID then it means
+that you got to give it an ID in your
+HTML, right? But then sometimes you
+don't have that luxury. You want to
+select things according to the selector.
+So I have some options in here. So this
+query selector do have give you a lot of
+option.
+So again I can do const div one
+equal to document
+dot
+get query select doc wait document I
+misspell document.
+dot query selector
+Okay.
+And in here you can write the selector
+similar to how you would do CSS.
+For example, if I I the element that has
+ID of div one. I would do the hashtag
+div one.
+This is the same as the CSS selector.
+Same thing, okay?
+And I have access to my div one
+.style.background
+background, right?
+equal red.
+Done. Okay, so this this one
+is a little bit more uh it's much more
+powerful because I can also do something
+like this. const
+uh div, okay? Two. Or I can say maybe I
+I can say that uh
+if I do div
+uh div C, okay? document.querySelector,
+okay?
+But now I want to change to
+uh
+.div one.
+Okay? I can also do this, too, okay? And
+what this is saying is like I'm going to
+select uh the elements or nodes that
+have the class. Okay, so notice that the
+dot in the CSS selector notation is
+called class, okay? So, I'm going to
+select uh the elements that have the
+class div one.
+And see what I have in here.
+Okay? div C.
+It's actually undefined, okay? Because
+when I uh create my HTML, I don't have
+any class.
+I don't have any elements that has the
+class div one. All I have is actually
+the ID div one, okay?
+If you go back to my HTML, I don't have
+any class in here. There's no class.
+So, that means that if I were to select
+uh with the the class selector with a
+dot, doesn't work uh it just give me
+nothing, okay?
+Uh another thing I can do is I can say
+that I want the uh
+document, okay? I'm just write something
+like this. document, okay?
+.querySelector
+uh selector but then I just say div div
+Okay?
+And this one will give me uh the element
+the div element. Okay, just select the
+first one. Just give me one. Okay, so I
+it's going to select the first one that
+has a div. Because it's just the the the
+type of HTML tag. Okay? So, using query
+selector is quite powerful because I can
+choose between the ID, the class, and
+the element type within the same uh I
+guess same API.
+Okay?
+And then there's another thing called
+document
+dot query selector all.
+Okay?
+Uh selector all.
+And then I just say div.
+Okay, this one will give me all the
+things that match the uh the selector
+type. So, in my uh in my HTML, there's
+only two div elements. There's a div one
+and div two. So, that's why it's giving
+me two of this. Okay, so this one will
+give me an array of uh
+of elements. Okay?
+All right. Uh I know that this is a lot.
+Okay? I just I just tell you because you
+will be seeing this uh
+in a in a next pretty much. Okay? So,
+keep in mind that I will be using
+something like this uh a lot more than
+just uh navigating through DOM from the
+body. That's
+too much work. Okay, so
+uh keep this in mind when we go through
+the next example. Okay?
+Okay. Uh let's take 5-minute break.

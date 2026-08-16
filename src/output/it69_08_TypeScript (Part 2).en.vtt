@@ -1,0 +1,2920 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:01.120 --> 00:00:03.264 align:start position:0%
+ 
+Okay.<00:00:01.520><c> Uh</c><00:00:01.760><c> let's</c><00:00:02.080><c> continue,</c><00:00:02.560><c> shall</c><00:00:02.800><c> we?</c>
+
+00:00:03.264 --> 00:00:03.274 align:start position:0%
+Okay. Uh let's continue, shall we?
+ 
+
+00:00:03.274 --> 00:00:04.070 align:start position:0%
+Okay. Uh let's continue, shall we?
+[clears throat]
+
+00:00:04.070 --> 00:00:04.080 align:start position:0%
+[clears throat]
+ 
+
+00:00:04.080 --> 00:00:06.470 align:start position:0%
+[clears throat]
+Okay.<00:00:04.400><c> So,</c><00:00:04.799><c> uh</c><00:00:04.960><c> we</c><00:00:05.200><c> just</c><00:00:05.359><c> finished</c><00:00:05.759><c> function.</c>
+
+00:00:06.470 --> 00:00:06.480 align:start position:0%
+Okay. So, uh we just finished function.
+ 
+
+00:00:06.480 --> 00:00:09.509 align:start position:0%
+Okay. So, uh we just finished function.
+Uh<00:00:06.799><c> the</c><00:00:07.040><c> next</c><00:00:07.279><c> stop</c><00:00:07.600><c> is</c><00:00:08.000><c> another</c>
+
+00:00:09.509 --> 00:00:09.519 align:start position:0%
+Uh the next stop is another
+ 
+
+00:00:09.519 --> 00:00:13.110 align:start position:0%
+Uh the next stop is another
+pretty<00:00:10.080><c> uh</c><00:00:10.240><c> useful</c><00:00:11.200><c> uh</c><00:00:12.160><c> control</c><00:00:12.559><c> structure</c>
+
+00:00:13.110 --> 00:00:13.120 align:start position:0%
+pretty uh useful uh control structure
+ 
+
+00:00:13.120 --> 00:00:15.990 align:start position:0%
+pretty uh useful uh control structure
+called<00:00:13.440><c> the</c><00:00:13.759><c> con</c><00:00:14.080><c> conditions.</c><00:00:14.960><c> Okay,</c><00:00:15.440><c> it's</c><00:00:15.759><c> if</c>
+
+00:00:15.990 --> 00:00:16.000 align:start position:0%
+called the con conditions. Okay, it's if
+ 
+
+00:00:16.000 --> 00:00:18.550 align:start position:0%
+called the con conditions. Okay, it's if
+and<00:00:16.240><c> else</c><00:00:16.800><c> and</c><00:00:17.039><c> else</c><00:00:17.440><c> if</c><00:00:17.760><c> and</c><00:00:18.080><c> that</c><00:00:18.320><c> kind</c><00:00:18.480><c> of</c>
+
+00:00:18.550 --> 00:00:18.560 align:start position:0%
+and else and else if and that kind of
+ 
+
+00:00:18.560 --> 00:00:21.990 align:start position:0%
+and else and else if and that kind of
+thing.<00:00:18.880><c> Okay,</c><00:00:19.760><c> again</c><00:00:20.400><c> uh</c><00:00:20.560><c> similar</c><00:00:20.880><c> to</c><00:00:21.119><c> Python.</c>
+
+00:00:21.990 --> 00:00:22.000 align:start position:0%
+thing. Okay, again uh similar to Python.
+ 
+
+00:00:22.000 --> 00:00:23.750 align:start position:0%
+thing. Okay, again uh similar to Python.
+If<00:00:22.160><c> you</c><00:00:22.240><c> want</c><00:00:22.400><c> to</c><00:00:22.480><c> write</c><00:00:22.720><c> Python,</c><00:00:23.279><c> then</c><00:00:23.519><c> it</c>
+
+00:00:23.750 --> 00:00:23.760 align:start position:0%
+If you want to write Python, then it
+ 
+
+00:00:23.760 --> 00:00:26.470 align:start position:0%
+If you want to write Python, then it
+would<00:00:23.920><c> do</c><00:00:24.080><c> like</c><00:00:24.320><c> if</c><00:00:25.039><c> you</c><00:00:25.199><c> know</c><00:00:26.080><c> something</c>
+
+00:00:26.470 --> 00:00:26.480 align:start position:0%
+would do like if you know something
+ 
+
+00:00:26.480 --> 00:00:30.550 align:start position:0%
+would do like if you know something
+something,<00:00:27.119><c> right?</c><00:00:27.920><c> And</c><00:00:28.080><c> then</c><00:00:28.880><c> we</c><00:00:29.039><c> just</c><00:00:29.359><c> be</c><00:00:30.400><c> uh</c>
+
+00:00:30.550 --> 00:00:30.560 align:start position:0%
+something, right? And then we just be uh
+ 
+
+00:00:30.560 --> 00:00:34.870 align:start position:0%
+something, right? And then we just be uh
+I<00:00:30.800><c> don't</c><00:00:30.880><c> know</c><00:00:31.119><c> if</c><00:00:31.519><c> a</c><00:00:32.160><c> equal</c><00:00:32.880><c> to</c><00:00:34.160><c> and</c><00:00:34.399><c> then</c><00:00:34.640><c> you</c>
+
+00:00:34.870 --> 00:00:34.880 align:start position:0%
+I don't know if a equal to and then you
+ 
+
+00:00:34.880 --> 00:00:39.670 align:start position:0%
+I don't know if a equal to and then you
+can<00:00:34.960><c> do</c><00:00:35.120><c> print</c><00:00:35.440><c> a</c><00:00:36.079><c> right</c><00:00:36.800><c> and</c><00:00:37.040><c> then</c><00:00:37.360><c> else</c><00:00:37.680><c> if</c><00:00:38.719><c> b</c>
+
+00:00:39.670 --> 00:00:39.680 align:start position:0%
+can do print a right and then else if b
+ 
+
+00:00:39.680 --> 00:00:43.590 align:start position:0%
+can do print a right and then else if b
+uh<00:00:39.920><c> a</c><00:00:41.200><c> larger</c><00:00:41.680><c> than</c><00:00:42.079><c> two</c><00:00:42.480><c> whatever</c><00:00:43.040><c> and</c><00:00:43.280><c> then</c>
+
+00:00:43.590 --> 00:00:43.600 align:start position:0%
+uh a larger than two whatever and then
+ 
+
+00:00:43.600 --> 00:00:47.110 align:start position:0%
+uh a larger than two whatever and then
+just<00:00:44.000><c> print</c><00:00:44.719><c> another</c><00:00:45.200><c> thing</c><00:00:46.399><c> right</c><00:00:46.640><c> and</c><00:00:46.879><c> then</c>
+
+00:00:47.110 --> 00:00:47.120 align:start position:0%
+just print another thing right and then
+ 
+
+00:00:47.120 --> 00:00:49.350 align:start position:0%
+just print another thing right and then
+there<00:00:47.280><c> will</c><00:00:47.360><c> be</c><00:00:47.440><c> the</c><00:00:47.680><c> else</c>
+
+00:00:49.350 --> 00:00:49.360 align:start position:0%
+there will be the else
+ 
+
+00:00:49.360 --> 00:00:51.190 align:start position:0%
+there will be the else
+a
+
+00:00:51.190 --> 00:00:51.200 align:start position:0%
+a
+ 
+
+00:00:51.200 --> 00:00:54.470 align:start position:0%
+a
+and<00:00:51.440><c> then</c><00:00:51.680><c> just</c><00:00:52.160><c> do</c><00:00:52.399><c> whatever</c><00:00:52.960><c> okay</c><00:00:53.840><c> so</c><00:00:54.239><c> in</c>
+
+00:00:54.470 --> 00:00:54.480 align:start position:0%
+and then just do whatever okay so in
+ 
+
+00:00:54.480 --> 00:00:57.189 align:start position:0%
+and then just do whatever okay so in
+python<00:00:54.960><c> you</c><00:00:55.199><c> will</c><00:00:55.440><c> have</c><00:00:55.920><c> uh</c><00:00:56.239><c> a</c><00:00:56.480><c> construction</c>
+
+00:00:57.189 --> 00:00:57.199 align:start position:0%
+python you will have uh a construction
+ 
+
+00:00:57.199 --> 00:01:00.470 align:start position:0%
+python you will have uh a construction
+where<00:00:58.000><c> it's</c><00:00:58.239><c> like</c><00:00:58.559><c> if</c><00:00:59.039><c> else</c><00:00:59.440><c> else</c><00:00:59.760><c> if</c><00:01:00.000><c> and</c><00:01:00.160><c> else</c>
+
+00:01:00.470 --> 00:01:00.480 align:start position:0%
+where it's like if else else if and else
+ 
+
+00:01:00.480 --> 00:01:03.670 align:start position:0%
+where it's like if else else if and else
+and<00:01:00.719><c> then</c><00:01:00.960><c> every</c><00:01:01.359><c> the</c><00:01:01.760><c> body</c><00:01:02.719><c> uh</c><00:01:02.879><c> goes</c><00:01:03.120><c> into</c><00:01:03.440><c> the</c>
+
+00:01:03.670 --> 00:01:03.680 align:start position:0%
+and then every the body uh goes into the
+ 
+
+00:01:03.680 --> 00:01:06.789 align:start position:0%
+and then every the body uh goes into the
+the<00:01:04.159><c> indentation</c><00:01:05.280><c> blocks,</c><00:01:05.760><c> right?</c><00:01:06.320><c> Uh</c><00:01:06.560><c> in</c>
+
+00:01:06.789 --> 00:01:06.799 align:start position:0%
+the indentation blocks, right? Uh in
+ 
+
+00:01:06.799 --> 00:01:08.550 align:start position:0%
+the indentation blocks, right? Uh in
+JavaScript<00:01:07.600><c> it's</c><00:01:07.840><c> kind</c><00:01:08.000><c> of</c><00:01:08.080><c> like</c><00:01:08.240><c> that</c>
+
+00:01:08.550 --> 00:01:08.560 align:start position:0%
+JavaScript it's kind of like that
+ 
+
+00:01:08.560 --> 00:01:11.350 align:start position:0%
+JavaScript it's kind of like that
+although<00:01:08.960><c> we</c><00:01:09.280><c> change</c><00:01:09.680><c> from</c><00:01:09.920><c> indentation</c><00:01:10.720><c> into</c>
+
+00:01:11.350 --> 00:01:11.360 align:start position:0%
+although we change from indentation into
+ 
+
+00:01:11.360 --> 00:01:14.789 align:start position:0%
+although we change from indentation into
+curly<00:01:11.760><c> braces.</c><00:01:12.400><c> That's</c><00:01:12.720><c> all.</c><00:01:13.119><c> Okay.</c><00:01:14.080><c> Okay.</c>
+
+00:01:14.789 --> 00:01:14.799 align:start position:0%
+curly braces. That's all. Okay. Okay.
+ 
+
+00:01:14.799 --> 00:01:17.429 align:start position:0%
+curly braces. That's all. Okay. Okay.
+So,<00:01:15.360><c> uh</c><00:01:15.920><c> just</c><00:01:16.159><c> to</c><00:01:16.400><c> give</c><00:01:16.560><c> you</c><00:01:16.799><c> some</c><00:01:17.040><c> example,</c>
+
+00:01:17.429 --> 00:01:17.439 align:start position:0%
+So, uh just to give you some example,
+ 
+
+00:01:17.439 --> 00:01:23.030 align:start position:0%
+So, uh just to give you some example,
+I'm<00:01:17.600><c> going</c><00:01:17.600><c> to</c><00:01:17.680><c> do</c><00:01:17.840><c> less</c><00:01:18.320><c> no</c><00:01:18.640><c> choice</c><00:01:19.600><c> equal</c><00:01:20.479><c> a</c>
+
+00:01:23.030 --> 00:01:23.040 align:start position:0%
+I'm going to do less no choice equal a
+ 
+
+00:01:23.040 --> 00:01:25.510 align:start position:0%
+I'm going to do less no choice equal a
+and<00:01:23.280><c> then</c><00:01:23.520><c> I'm</c><00:01:23.759><c> going</c><00:01:23.840><c> to</c><00:01:24.000><c> test</c><00:01:24.400><c> what</c><00:01:24.720><c> the</c><00:01:25.280><c> what</c>
+
+00:01:25.510 --> 00:01:25.520 align:start position:0%
+and then I'm going to test what the what
+ 
+
+00:01:25.520 --> 00:01:30.390 align:start position:0%
+and then I'm going to test what the what
+the<00:01:25.759><c> choice</c><00:01:26.080><c> is.</c><00:01:26.560><c> Okay.</c><00:01:26.880><c> So</c><00:01:27.119><c> if</c><00:01:28.400><c> choice</c><00:01:29.680><c> equal</c>
+
+00:01:30.390 --> 00:01:30.400 align:start position:0%
+the choice is. Okay. So if choice equal
+ 
+
+00:01:30.400 --> 00:01:34.310 align:start position:0%
+the choice is. Okay. So if choice equal
+equal<00:01:31.840><c> okay</c><00:01:32.479><c> a</c>
+
+00:01:34.310 --> 00:01:34.320 align:start position:0%
+equal okay a
+ 
+
+00:01:34.320 --> 00:01:37.670 align:start position:0%
+equal okay a
+and<00:01:34.640><c> then</c><00:01:35.759><c> uh</c><00:01:36.000><c> instead</c><00:01:36.320><c> of</c><00:01:36.560><c> using</c><00:01:36.960><c> the</c><00:01:37.200><c> colon</c>
+
+00:01:37.670 --> 00:01:37.680 align:start position:0%
+and then uh instead of using the colon
+ 
+
+00:01:37.680 --> 00:01:39.990 align:start position:0%
+and then uh instead of using the colon
+and<00:01:37.920><c> the</c><00:01:38.159><c> indentation</c><00:01:38.960><c> I'm</c><00:01:39.200><c> going</c><00:01:39.280><c> to</c><00:01:39.439><c> use</c><00:01:39.680><c> the</c>
+
+00:01:39.990 --> 00:01:40.000 align:start position:0%
+and the indentation I'm going to use the
+ 
+
+00:01:40.000 --> 00:01:43.109 align:start position:0%
+and the indentation I'm going to use the
+curry<00:01:40.720><c> the</c><00:01:40.880><c> curly</c><00:01:41.360><c> braces</c><00:01:41.920><c> again</c><00:01:42.560><c> similar</c><00:01:42.880><c> to</c>
+
+00:01:43.109 --> 00:01:43.119 align:start position:0%
+curry the curly braces again similar to
+ 
+
+00:01:43.119 --> 00:01:44.789 align:start position:0%
+curry the curly braces again similar to
+function
+
+00:01:44.789 --> 00:01:44.799 align:start position:0%
+function
+ 
+
+00:01:44.799 --> 00:01:47.670 align:start position:0%
+function
+in<00:01:45.040><c> here</c><00:01:45.360><c> you</c><00:01:45.680><c> can</c><00:01:46.159><c> you</c><00:01:46.399><c> know</c><00:01:46.880><c> uh</c><00:01:47.040><c> inject</c><00:01:47.439><c> your</c>
+
+00:01:47.670 --> 00:01:47.680 align:start position:0%
+in here you can you know uh inject your
+ 
+
+00:01:47.680 --> 00:01:50.389 align:start position:0%
+in here you can you know uh inject your
+logic<00:01:48.240><c> whenever</c><00:01:48.720><c> this</c><00:01:49.119><c> condition</c><00:01:49.439><c> is</c><00:01:49.680><c> true.</c>
+
+00:01:50.389 --> 00:01:50.399 align:start position:0%
+logic whenever this condition is true.
+ 
+
+00:01:50.399 --> 00:01:53.350 align:start position:0%
+logic whenever this condition is true.
+Okay<00:01:50.960><c> so</c><00:01:51.360><c> console.lo</c>
+
+00:01:53.350 --> 00:01:53.360 align:start position:0%
+Okay so console.lo
+ 
+
+00:01:53.360 --> 00:01:57.670 align:start position:0%
+Okay so console.lo
+lock.<00:01:54.479><c> Okay.</c><00:01:55.280><c> And</c><00:01:55.439><c> then</c><00:01:55.600><c> just</c><00:01:55.840><c> say</c><00:01:56.159><c> you</c><00:01:56.799><c> shows</c>
+
+00:01:57.670 --> 00:01:57.680 align:start position:0%
+lock. Okay. And then just say you shows
+ 
+
+00:01:57.680 --> 00:02:09.029 align:start position:0%
+lock. Okay. And then just say you shows
+a<00:01:58.479><c> something</c><00:01:58.799><c> like</c><00:01:58.960><c> that.</c>
+
+00:02:09.029 --> 00:02:09.039 align:start position:0%
+ 
+ 
+
+00:02:09.039 --> 00:02:11.110 align:start position:0%
+ 
+Okay.<00:02:09.360><c> So</c><00:02:09.599><c> I</c><00:02:09.840><c> don't</c><00:02:10.000><c> see</c><00:02:10.160><c> any</c><00:02:10.399><c> different</c><00:02:10.800><c> much</c>
+
+00:02:11.110 --> 00:02:11.120 align:start position:0%
+Okay. So I don't see any different much
+ 
+
+00:02:11.120 --> 00:02:14.869 align:start position:0%
+Okay. So I don't see any different much
+different.<00:02:11.680><c> Okay.</c><00:02:12.720><c> Although</c><00:02:13.680><c> if</c><00:02:13.920><c> you</c><00:02:14.319><c> are</c><00:02:14.640><c> if</c>
+
+00:02:14.869 --> 00:02:14.879 align:start position:0%
+different. Okay. Although if you are if
+ 
+
+00:02:14.879 --> 00:02:17.510 align:start position:0%
+different. Okay. Although if you are if
+you<00:02:15.040><c> have</c><00:02:15.200><c> keen</c><00:02:15.599><c> eyes,</c><00:02:16.239><c> okay,</c><00:02:16.959><c> you</c><00:02:17.200><c> will</c><00:02:17.360><c> see</c>
+
+00:02:17.510 --> 00:02:17.520 align:start position:0%
+you have keen eyes, okay, you will see
+ 
+
+00:02:17.520 --> 00:02:21.510 align:start position:0%
+you have keen eyes, okay, you will see
+that<00:02:18.160><c> this</c><00:02:18.400><c> is</c><00:02:18.640><c> not</c><00:02:18.879><c> the</c><00:02:19.200><c> same</c><00:02:19.920><c> as</c><00:02:20.400><c> my</c><00:02:21.040><c> lecture.</c>
+
+00:02:21.510 --> 00:02:21.520 align:start position:0%
+that this is not the same as my lecture.
+ 
+
+00:02:21.520 --> 00:02:23.990 align:start position:0%
+that this is not the same as my lecture.
+If<00:02:21.760><c> you</c><00:02:21.840><c> ever</c><00:02:22.080><c> look</c><00:02:22.160><c> into</c><00:02:22.400><c> my</c><00:02:22.640><c> lecture,</c><00:02:23.599><c> in</c><00:02:23.840><c> my</c>
+
+00:02:23.990 --> 00:02:24.000 align:start position:0%
+If you ever look into my lecture, in my
+ 
+
+00:02:24.000 --> 00:02:27.750 align:start position:0%
+If you ever look into my lecture, in my
+lecture,<00:02:24.800><c> I</c><00:02:25.040><c> not</c><00:02:25.280><c> only</c><00:02:25.599><c> have</c><00:02:25.920><c> the</c><00:02:26.480><c> equal</c>
+
+00:02:27.750 --> 00:02:27.760 align:start position:0%
+lecture, I not only have the equal
+ 
+
+00:02:27.760 --> 00:02:30.790 align:start position:0%
+lecture, I not only have the equal
+double<00:02:28.160><c> equal</c><00:02:28.560><c> sign,</c><00:02:29.440><c> I</c><00:02:29.760><c> actually</c><00:02:30.160><c> have</c>
+
+00:02:30.790 --> 00:02:30.800 align:start position:0%
+double equal sign, I actually have
+ 
+
+00:02:30.800 --> 00:02:34.309 align:start position:0%
+double equal sign, I actually have
+triple<00:02:31.599><c> equal</c><00:02:32.000><c> sign.</c><00:02:32.959><c> Okay?</c><00:02:33.360><c> So</c><00:02:33.599><c> notice</c><00:02:34.000><c> this</c>
+
+00:02:34.309 --> 00:02:34.319 align:start position:0%
+triple equal sign. Okay? So notice this
+ 
+
+00:02:34.319 --> 00:02:36.790 align:start position:0%
+triple equal sign. Okay? So notice this
+different<00:02:35.120><c> in</c><00:02:35.440><c> JavaScript.</c><00:02:36.400><c> When</c><00:02:36.560><c> you</c><00:02:36.720><c> want</c>
+
+00:02:36.790 --> 00:02:36.800 align:start position:0%
+different in JavaScript. When you want
+ 
+
+00:02:36.800 --> 00:02:39.350 align:start position:0%
+different in JavaScript. When you want
+to<00:02:36.959><c> test</c><00:02:37.280><c> for</c><00:02:37.599><c> equality,</c><00:02:38.400><c> there</c><00:02:38.720><c> are</c><00:02:39.040><c> two</c>
+
+00:02:39.350 --> 00:02:39.360 align:start position:0%
+to test for equality, there are two
+ 
+
+00:02:39.360 --> 00:02:41.750 align:start position:0%
+to test for equality, there are two
+ways.<00:02:40.239><c> There</c><00:02:40.400><c> are</c><00:02:40.560><c> ways</c><00:02:40.800><c> that</c><00:02:41.040><c> you</c><00:02:41.200><c> can</c><00:02:41.360><c> do</c>
+
+00:02:41.750 --> 00:02:41.760 align:start position:0%
+ways. There are ways that you can do
+ 
+
+00:02:41.760 --> 00:02:44.550 align:start position:0%
+ways. There are ways that you can do
+equal<00:02:42.160><c> sign.</c><00:02:42.640><c> This</c><00:02:42.879><c> is</c><00:02:43.120><c> similar</c><00:02:43.440><c> to</c><00:02:44.319><c> other</c>
+
+00:02:44.550 --> 00:02:44.560 align:start position:0%
+equal sign. This is similar to other
+ 
+
+00:02:44.560 --> 00:02:46.309 align:start position:0%
+equal sign. This is similar to other
+languages<00:02:45.040><c> like</c><00:02:45.280><c> Python</c><00:02:45.760><c> or</c><00:02:45.920><c> whatever.</c>
+
+00:02:46.309 --> 00:02:46.319 align:start position:0%
+languages like Python or whatever.
+ 
+
+00:02:46.319 --> 00:02:49.509 align:start position:0%
+languages like Python or whatever.
+Usually<00:02:46.720><c> use</c><00:02:46.959><c> double</c><00:02:47.360><c> equal.</c><00:02:48.560><c> That's</c><00:02:49.120><c> that's</c>
+
+00:02:49.509 --> 00:02:49.519 align:start position:0%
+Usually use double equal. That's that's
+ 
+
+00:02:49.519 --> 00:02:51.350 align:start position:0%
+Usually use double equal. That's that's
+fine<00:02:49.760><c> for</c><00:02:50.080><c> most</c><00:02:50.239><c> of</c><00:02:50.319><c> the</c><00:02:50.480><c> p</c><00:02:50.800><c> uh</c><00:02:50.879><c> the</c><00:02:51.120><c> most</c><00:02:51.280><c> of</c>
+
+00:02:51.350 --> 00:02:51.360 align:start position:0%
+fine for most of the p uh the most of
+ 
+
+00:02:51.360 --> 00:02:53.910 align:start position:0%
+fine for most of the p uh the most of
+the<00:02:51.599><c> cases.</c><00:02:52.239><c> But</c><00:02:52.400><c> if</c><00:02:52.640><c> you</c><00:02:52.800><c> want</c><00:02:52.879><c> to</c><00:02:53.120><c> be</c><00:02:53.440><c> extra</c>
+
+00:02:53.910 --> 00:02:53.920 align:start position:0%
+the cases. But if you want to be extra
+ 
+
+00:02:53.920 --> 00:02:57.030 align:start position:0%
+the cases. But if you want to be extra
+careful,<00:02:54.640><c> you</c><00:02:54.879><c> can</c><00:02:54.959><c> do</c><00:02:55.120><c> triple</c><00:02:55.599><c> equal</c><00:02:56.800><c> and</c>
+
+00:02:57.030 --> 00:02:57.040 align:start position:0%
+careful, you can do triple equal and
+ 
+
+00:02:57.040 --> 00:03:01.270 align:start position:0%
+careful, you can do triple equal and
+that<00:02:57.360><c> one</c><00:02:57.840><c> actually</c><00:02:58.319><c> test</c><00:02:58.640><c> for</c><00:02:59.200><c> type</c><00:03:00.319><c> uh</c><00:03:00.560><c> type</c>
+
+00:03:01.270 --> 00:03:01.280 align:start position:0%
+that one actually test for type uh type
+ 
+
+00:03:01.280 --> 00:03:05.509 align:start position:0%
+that one actually test for type uh type
+equality<00:03:02.159><c> also.</c><00:03:03.120><c> Okay,</c><00:03:03.920><c> again</c><00:03:04.560><c> JavaScript</c>
+
+00:03:05.509 --> 00:03:05.519 align:start position:0%
+equality also. Okay, again JavaScript
+ 
+
+00:03:05.519 --> 00:03:08.149 align:start position:0%
+equality also. Okay, again JavaScript
+actually<00:03:05.920><c> has</c><00:03:06.239><c> a</c><00:03:06.560><c> lot</c><00:03:06.720><c> of</c><00:03:07.280><c> weird</c><00:03:07.680><c> things</c><00:03:07.920><c> like</c>
+
+00:03:08.149 --> 00:03:08.159 align:start position:0%
+actually has a lot of weird things like
+ 
+
+00:03:08.159 --> 00:03:11.270 align:start position:0%
+actually has a lot of weird things like
+this.<00:03:08.640><c> Okay,</c><00:03:09.120><c> for</c><00:03:09.280><c> example,</c><00:03:10.560><c> let</c><00:03:10.800><c> me</c><00:03:10.959><c> show</c><00:03:11.120><c> you</c>
+
+00:03:11.270 --> 00:03:11.280 align:start position:0%
+this. Okay, for example, let me show you
+ 
+
+00:03:11.280 --> 00:03:13.270 align:start position:0%
+this. Okay, for example, let me show you
+kind<00:03:11.519><c> of</c><00:03:11.760><c> uh</c><00:03:11.920><c> let</c><00:03:12.080><c> me</c><00:03:12.159><c> digress</c><00:03:12.560><c> a</c><00:03:12.800><c> little</c><00:03:12.959><c> bit.</c>
+
+00:03:13.270 --> 00:03:13.280 align:start position:0%
+kind of uh let me digress a little bit.
+ 
+
+00:03:13.280 --> 00:03:14.790 align:start position:0%
+kind of uh let me digress a little bit.
+Okay,
+
+00:03:14.790 --> 00:03:14.800 align:start position:0%
+Okay,
+ 
+
+00:03:14.800 --> 00:03:16.949 align:start position:0%
+Okay,
+if<00:03:15.040><c> I</c><00:03:15.200><c> want</c><00:03:15.280><c> to</c><00:03:15.440><c> test</c><00:03:15.680><c> for</c><00:03:15.840><c> equality,</c><00:03:16.400><c> I</c><00:03:16.640><c> can</c><00:03:16.800><c> do</c>
+
+00:03:16.949 --> 00:03:16.959 align:start position:0%
+if I want to test for equality, I can do
+ 
+
+00:03:16.959 --> 00:03:18.630 align:start position:0%
+if I want to test for equality, I can do
+console
+
+00:03:18.630 --> 00:03:18.640 align:start position:0%
+console
+ 
+
+00:03:18.640 --> 00:03:20.710 align:start position:0%
+console
+lock,<00:03:19.040><c> right?</c><00:03:19.280><c> And</c><00:03:19.440><c> then</c><00:03:19.599><c> I</c><00:03:19.840><c> can</c><00:03:20.000><c> say</c><00:03:20.239><c> one</c>
+
+00:03:20.710 --> 00:03:20.720 align:start position:0%
+lock, right? And then I can say one
+ 
+
+00:03:20.720 --> 00:03:23.030 align:start position:0%
+lock, right? And then I can say one
+equal<00:03:21.200><c> one.</c><00:03:21.920><c> I</c><00:03:22.080><c> don't</c><00:03:22.080><c> know</c><00:03:22.159><c> if</c><00:03:22.319><c> you</c><00:03:22.640><c> ever</c><00:03:22.879><c> done</c>
+
+00:03:23.030 --> 00:03:23.040 align:start position:0%
+equal one. I don't know if you ever done
+ 
+
+00:03:23.040 --> 00:03:24.630 align:start position:0%
+equal one. I don't know if you ever done
+that<00:03:23.200><c> in</c><00:03:23.440><c> Python.</c><00:03:23.920><c> You</c><00:03:24.159><c> can</c><00:03:24.239><c> test</c><00:03:24.480><c> for</c>
+
+00:03:24.630 --> 00:03:24.640 align:start position:0%
+that in Python. You can test for
+ 
+
+00:03:24.640 --> 00:03:27.110 align:start position:0%
+that in Python. You can test for
+equality<00:03:25.120><c> like</c><00:03:25.360><c> this.</c><00:03:25.680><c> One</c><00:03:26.319><c> has</c><00:03:26.560><c> to</c><00:03:26.720><c> be</c><00:03:26.879><c> equal</c>
+
+00:03:27.110 --> 00:03:27.120 align:start position:0%
+equality like this. One has to be equal
+ 
+
+00:03:27.120 --> 00:03:29.270 align:start position:0%
+equality like this. One has to be equal
+to<00:03:27.200><c> one,</c><00:03:27.519><c> right?</c><00:03:28.239><c> But</c><00:03:28.480><c> check</c><00:03:28.640><c> this</c><00:03:28.800><c> one</c><00:03:28.959><c> out.</c>
+
+00:03:29.270 --> 00:03:29.280 align:start position:0%
+to one, right? But check this one out.
+ 
+
+00:03:29.280 --> 00:03:32.390 align:start position:0%
+to one, right? But check this one out.
+If<00:03:29.519><c> I</c><00:03:29.680><c> say</c><00:03:29.920><c> one</c><00:03:30.239><c> and</c><00:03:30.560><c> then</c><00:03:30.879><c> do</c><00:03:31.040><c> that.</c><00:03:32.000><c> Isn't</c>
+
+00:03:32.390 --> 00:03:32.400 align:start position:0%
+If I say one and then do that. Isn't
+ 
+
+00:03:32.400 --> 00:03:36.070 align:start position:0%
+If I say one and then do that. Isn't
+that<00:03:32.560><c> weird?</c><00:03:33.840><c> Like</c><00:03:34.239><c> one</c><00:03:34.799><c> equal</c><00:03:35.280><c> the</c><00:03:35.599><c> string</c><00:03:35.920><c> of</c>
+
+00:03:36.070 --> 00:03:36.080 align:start position:0%
+that weird? Like one equal the string of
+ 
+
+00:03:36.080 --> 00:03:38.390 align:start position:0%
+that weird? Like one equal the string of
+one.<00:03:36.560><c> Like</c><00:03:36.799><c> in</c><00:03:37.040><c> other</c><00:03:37.280><c> languages,</c><00:03:37.920><c> this</c><00:03:38.159><c> would</c>
+
+00:03:38.390 --> 00:03:38.400 align:start position:0%
+one. Like in other languages, this would
+ 
+
+00:03:38.400 --> 00:03:41.750 align:start position:0%
+one. Like in other languages, this would
+equal<00:03:38.720><c> to</c><00:03:38.959><c> false.</c><00:03:40.080><c> But</c><00:03:40.239><c> in</c><00:03:40.480><c> JavaScript,</c><00:03:41.519><c> this</c>
+
+00:03:41.750 --> 00:03:41.760 align:start position:0%
+equal to false. But in JavaScript, this
+ 
+
+00:03:41.760 --> 00:03:45.509 align:start position:0%
+equal to false. But in JavaScript, this
+is<00:03:41.920><c> true,</c><00:03:42.239><c> which</c><00:03:42.480><c> is</c><00:03:42.799><c> totally</c><00:03:43.920><c> strange.</c><00:03:45.200><c> And</c>
+
+00:03:45.509 --> 00:03:45.519 align:start position:0%
+is true, which is totally strange. And
+ 
+
+00:03:45.519 --> 00:03:47.589 align:start position:0%
+is true, which is totally strange. And
+that<00:03:45.840><c> has</c><00:03:46.080><c> to</c><00:03:46.239><c> do</c><00:03:46.400><c> with</c><00:03:46.560><c> the</c><00:03:46.879><c> history</c><00:03:47.280><c> of</c>
+
+00:03:47.589 --> 00:03:47.599 align:start position:0%
+that has to do with the history of
+ 
+
+00:03:47.599 --> 00:03:49.670 align:start position:0%
+that has to do with the history of
+JavaScript<00:03:48.400><c> how</c><00:03:48.560><c> it</c><00:03:48.720><c> is</c><00:03:48.959><c> developed</c><00:03:49.440><c> and</c>
+
+00:03:49.670 --> 00:03:49.680 align:start position:0%
+JavaScript how it is developed and
+ 
+
+00:03:49.680 --> 00:03:51.750 align:start position:0%
+JavaScript how it is developed and
+things<00:03:49.840><c> like</c><00:03:50.000><c> that.</c><00:03:50.239><c> So</c><00:03:50.879><c> when</c><00:03:51.120><c> you</c><00:03:51.280><c> do</c><00:03:51.440><c> double</c>
+
+00:03:51.750 --> 00:03:51.760 align:start position:0%
+things like that. So when you do double
+ 
+
+00:03:51.760 --> 00:03:55.110 align:start position:0%
+things like that. So when you do double
+equal<00:03:52.080><c> sign</c><00:03:53.120><c> that's</c><00:03:53.360><c> not</c><00:03:53.680><c> test</c><00:03:54.080><c> for</c><00:03:54.400><c> the</c><00:03:54.799><c> type</c>
+
+00:03:55.110 --> 00:03:55.120 align:start position:0%
+equal sign that's not test for the type
+ 
+
+00:03:55.120 --> 00:03:58.149 align:start position:0%
+equal sign that's not test for the type
+equality<00:03:56.400><c> it</c><00:03:56.879><c> it</c><00:03:57.120><c> makes</c><00:03:57.360><c> something</c><00:03:57.680><c> like</c><00:03:57.840><c> this</c>
+
+00:03:58.149 --> 00:03:58.159 align:start position:0%
+equality it it makes something like this
+ 
+
+00:03:58.159 --> 00:04:00.869 align:start position:0%
+equality it it makes something like this
+true<00:03:58.480><c> which</c><00:03:58.720><c> is</c><00:03:58.879><c> not</c><00:03:59.040><c> good.</c><00:03:59.840><c> Okay.</c><00:04:00.400><c> So</c><00:04:00.560><c> if</c><00:04:00.799><c> you</c>
+
+00:04:00.869 --> 00:04:00.879 align:start position:0%
+true which is not good. Okay. So if you
+ 
+
+00:04:00.879 --> 00:04:04.869 align:start position:0%
+true which is not good. Okay. So if you
+want<00:04:01.040><c> to</c><00:04:01.280><c> be</c><00:04:02.000><c> uh</c><00:04:02.400><c> I</c><00:04:02.720><c> guess</c><00:04:03.040><c> equivalent</c><00:04:04.159><c> to</c><00:04:04.560><c> like</c>
+
+00:04:04.869 --> 00:04:04.879 align:start position:0%
+want to be uh I guess equivalent to like
+ 
+
+00:04:04.879 --> 00:04:06.869 align:start position:0%
+want to be uh I guess equivalent to like
+how<00:04:05.120><c> the</c><00:04:05.360><c> other</c><00:04:05.680><c> language</c><00:04:06.159><c> were</c><00:04:06.319><c> testing</c><00:04:06.640><c> for</c>
+
+00:04:06.869 --> 00:04:06.879 align:start position:0%
+how the other language were testing for
+ 
+
+00:04:06.879 --> 00:04:09.589 align:start position:0%
+how the other language were testing for
+equality<00:04:08.000><c> you</c><00:04:08.239><c> have</c><00:04:08.319><c> to</c><00:04:08.480><c> do</c><00:04:08.799><c> triple</c><00:04:09.280><c> equal</c>
+
+00:04:09.589 --> 00:04:09.599 align:start position:0%
+equality you have to do triple equal
+ 
+
+00:04:09.599 --> 00:04:12.789 align:start position:0%
+equality you have to do triple equal
+sign<00:04:10.879><c> and</c><00:04:11.120><c> that's</c><00:04:11.439><c> going</c><00:04:11.519><c> to</c><00:04:11.599><c> give</c><00:04:11.760><c> you</c><00:04:12.000><c> false.</c>
+
+00:04:12.789 --> 00:04:12.799 align:start position:0%
+sign and that's going to give you false.
+ 
+
+00:04:12.799 --> 00:04:14.710 align:start position:0%
+sign and that's going to give you false.
+Okay.<00:04:13.519><c> So</c><00:04:13.760><c> that's</c><00:04:13.920><c> what</c><00:04:14.080><c> I</c><00:04:14.239><c> mean</c><00:04:14.400><c> in</c>
+
+00:04:14.710 --> 00:04:14.720 align:start position:0%
+Okay. So that's what I mean in
+ 
+
+00:04:14.720 --> 00:04:16.710 align:start position:0%
+Okay. So that's what I mean in
+JavaScript.<00:04:15.519><c> It's</c><00:04:15.760><c> a</c><00:04:16.000><c> weird</c><00:04:16.239><c> thing</c><00:04:16.400><c> like</c><00:04:16.560><c> this</c>
+
+00:04:16.710 --> 00:04:16.720 align:start position:0%
+JavaScript. It's a weird thing like this
+ 
+
+00:04:16.720 --> 00:04:18.710 align:start position:0%
+JavaScript. It's a weird thing like this
+that<00:04:17.040><c> kind</c><00:04:17.199><c> of</c><00:04:17.280><c> throw</c><00:04:17.519><c> people's</c><00:04:18.000><c> off.</c><00:04:18.479><c> And</c>
+
+00:04:18.710 --> 00:04:18.720 align:start position:0%
+that kind of throw people's off. And
+ 
+
+00:04:18.720 --> 00:04:21.909 align:start position:0%
+that kind of throw people's off. And
+this<00:04:18.880><c> is</c><00:04:19.040><c> one</c><00:04:19.280><c> of</c><00:04:19.359><c> them.</c><00:04:20.320><c> Yeah.</c><00:04:20.720><c> Equal,</c><00:04:21.519><c> double</c>
+
+00:04:21.909 --> 00:04:21.919 align:start position:0%
+this is one of them. Yeah. Equal, double
+ 
+
+00:04:21.919 --> 00:04:24.469 align:start position:0%
+this is one of them. Yeah. Equal, double
+equal,<00:04:22.400><c> and</c><00:04:22.639><c> triple</c><00:04:23.040><c> equals.</c><00:04:23.919><c> It's</c><00:04:24.160><c> not</c><00:04:24.240><c> the</c>
+
+00:04:24.469 --> 00:04:24.479 align:start position:0%
+equal, and triple equals. It's not the
+ 
+
+00:04:24.479 --> 00:04:26.950 align:start position:0%
+equal, and triple equals. It's not the
+same.<00:04:25.280><c> And</c><00:04:25.520><c> I</c><00:04:25.759><c> would</c><00:04:26.000><c> recommend</c><00:04:26.400><c> using</c><00:04:26.639><c> the</c>
+
+00:04:26.950 --> 00:04:26.960 align:start position:0%
+same. And I would recommend using the
+ 
+
+00:04:26.960 --> 00:04:29.830 align:start position:0%
+same. And I would recommend using the
+triple<00:04:27.360><c> equal</c><00:04:27.840><c> all</c><00:04:28.000><c> the</c><00:04:28.240><c> time.</c><00:04:28.800><c> Okay.</c><00:04:29.120><c> So</c><00:04:29.280><c> that</c>
+
+00:04:29.830 --> 00:04:29.840 align:start position:0%
+triple equal all the time. Okay. So that
+ 
+
+00:04:29.840 --> 00:04:32.390 align:start position:0%
+triple equal all the time. Okay. So that
+you<00:04:30.080><c> will</c><00:04:30.240><c> have</c><00:04:30.400><c> the</c><00:04:30.639><c> strict</c><00:04:31.360><c> um</c><00:04:32.000><c> uh</c><00:04:32.160><c> the</c>
+
+00:04:32.390 --> 00:04:32.400 align:start position:0%
+you will have the strict um uh the
+ 
+
+00:04:32.400 --> 00:04:35.510 align:start position:0%
+you will have the strict um uh the
+strict<00:04:32.720><c> validation.</c><00:04:33.600><c> Okay.</c>
+
+00:04:35.510 --> 00:04:35.520 align:start position:0%
+strict validation. Okay.
+ 
+
+00:04:35.520 --> 00:04:36.950 align:start position:0%
+strict validation. Okay.
+All<00:04:35.600><c> right.</c><00:04:35.919><c> So</c><00:04:36.080><c> I'm</c><00:04:36.240><c> going</c><00:04:36.320><c> to</c><00:04:36.400><c> go</c><00:04:36.560><c> back</c><00:04:36.720><c> here</c>
+
+00:04:36.950 --> 00:04:36.960 align:start position:0%
+All right. So I'm going to go back here
+ 
+
+00:04:36.960 --> 00:04:39.749 align:start position:0%
+All right. So I'm going to go back here
+and<00:04:37.120><c> I'm</c><00:04:37.360><c> going</c><00:04:37.440><c> to</c><00:04:37.520><c> say</c><00:04:37.919><c> if</c><00:04:38.160><c> choice</c><00:04:39.120><c> uh</c><00:04:39.360><c> triple</c>
+
+00:04:39.749 --> 00:04:39.759 align:start position:0%
+and I'm going to say if choice uh triple
+ 
+
+00:04:39.759 --> 00:04:42.469 align:start position:0%
+and I'm going to say if choice uh triple
+equal.<00:04:40.479><c> Okay.</c><00:04:40.720><c> I</c><00:04:40.960><c> have</c><00:04:41.120><c> to</c><00:04:41.680><c> define</c><00:04:42.080><c> what</c><00:04:42.240><c> the</c>
+
+00:04:42.469 --> 00:04:42.479 align:start position:0%
+equal. Okay. I have to define what the
+ 
+
+00:04:42.479 --> 00:04:45.749 align:start position:0%
+equal. Okay. I have to define what the
+choice<00:04:42.960><c> are.</c><00:04:43.680><c> The</c><00:04:43.919><c> choice</c><00:04:44.240><c> is</c><00:04:44.639><c> okay.</c><00:04:45.199><c> And</c><00:04:45.520><c> I</c>
+
+00:04:45.749 --> 00:04:45.759 align:start position:0%
+choice are. The choice is okay. And I
+ 
+
+00:04:45.759 --> 00:04:47.590 align:start position:0%
+choice are. The choice is okay. And I
+can<00:04:45.919><c> I</c><00:04:46.160><c> can</c><00:04:46.240><c> be</c><00:04:46.400><c> done</c><00:04:46.560><c> with</c><00:04:46.720><c> this.</c><00:04:47.120><c> But</c><00:04:47.199><c> if</c><00:04:47.440><c> I</c>
+
+00:04:47.590 --> 00:04:47.600 align:start position:0%
+can I can be done with this. But if I
+ 
+
+00:04:47.600 --> 00:04:50.550 align:start position:0%
+can I can be done with this. But if I
+want<00:04:47.759><c> to</c><00:04:47.919><c> check</c><00:04:48.479><c> for</c><00:04:48.800><c> more</c><00:04:49.360><c> uh</c><00:04:49.600><c> logics,</c><00:04:50.160><c> then</c><00:04:50.400><c> I</c>
+
+00:04:50.550 --> 00:04:50.560 align:start position:0%
+want to check for more uh logics, then I
+ 
+
+00:04:50.560 --> 00:04:55.030 align:start position:0%
+want to check for more uh logics, then I
+can<00:04:50.720><c> do</c><00:04:50.960><c> else</c><00:04:51.520><c> if.</c><00:04:52.400><c> Okay.</c><00:04:53.120><c> And</c><00:04:53.360><c> then</c><00:04:53.600><c> another</c>
+
+00:04:55.030 --> 00:04:55.040 align:start position:0%
+can do else if. Okay. And then another
+ 
+
+00:04:55.040 --> 00:04:58.070 align:start position:0%
+can do else if. Okay. And then another
+curly<00:04:55.520><c> braces.</c><00:04:56.160><c> Okay.</c><00:04:57.120><c> And</c><00:04:57.360><c> notice</c><00:04:57.759><c> that</c>
+
+00:04:58.070 --> 00:04:58.080 align:start position:0%
+curly braces. Okay. And notice that
+ 
+
+00:04:58.080 --> 00:05:00.790 align:start position:0%
+curly braces. Okay. And notice that
+actually<00:04:58.400><c> I</c><00:04:58.560><c> have</c><00:04:58.720><c> to</c><00:04:58.800><c> do</c><00:04:58.880><c> this</c><00:04:59.120><c> too.</c><00:04:59.440><c> Okay.</c><00:05:00.400><c> Uh</c>
+
+00:05:00.790 --> 00:05:00.800 align:start position:0%
+actually I have to do this too. Okay. Uh
+ 
+
+00:05:00.800 --> 00:05:03.110 align:start position:0%
+actually I have to do this too. Okay. Uh
+inside<00:05:01.280><c> I'm</c><00:05:01.520><c> going</c><00:05:01.600><c> to</c><00:05:01.680><c> test</c><00:05:02.000><c> for</c><00:05:02.320><c> choice.</c>
+
+00:05:03.110 --> 00:05:03.120 align:start position:0%
+inside I'm going to test for choice.
+ 
+
+00:05:03.120 --> 00:05:07.430 align:start position:0%
+inside I'm going to test for choice.
+Okay.<00:05:03.520><c> Triple</c><00:05:03.919><c> equal</c>
+
+00:05:07.430 --> 00:05:07.440 align:start position:0%
+ 
+ 
+
+00:05:07.440 --> 00:05:11.110 align:start position:0%
+ 
+triple<00:05:07.919><c> equal</c><00:05:08.320><c> B.</c><00:05:09.120><c> Okay.</c><00:05:10.000><c> And</c><00:05:10.240><c> in</c><00:05:10.400><c> here</c><00:05:10.639><c> I</c><00:05:10.960><c> can</c>
+
+00:05:11.110 --> 00:05:11.120 align:start position:0%
+triple equal B. Okay. And in here I can
+ 
+
+00:05:11.120 --> 00:05:15.189 align:start position:0%
+triple equal B. Okay. And in here I can
+say<00:05:11.360><c> print</c><00:05:12.080><c> console.lo</c>
+
+00:05:15.189 --> 00:05:15.199 align:start position:0%
+ 
+ 
+
+00:05:15.199 --> 00:05:19.270 align:start position:0%
+ 
+U<00:05:16.320><c> shows</c><00:05:16.720><c> B.</c>
+
+00:05:19.270 --> 00:05:19.280 align:start position:0%
+U shows B.
+ 
+
+00:05:19.280 --> 00:05:23.590 align:start position:0%
+U shows B.
+Okay.
+
+00:05:23.590 --> 00:05:23.600 align:start position:0%
+ 
+ 
+
+00:05:23.600 --> 00:05:25.749 align:start position:0%
+ 
+And<00:05:23.840><c> again,</c><00:05:24.320><c> you</c><00:05:24.479><c> know,</c><00:05:24.720><c> the</c><00:05:24.960><c> the</c><00:05:25.360><c> fact</c><00:05:25.520><c> that</c>
+
+00:05:25.749 --> 00:05:25.759 align:start position:0%
+And again, you know, the the fact that
+ 
+
+00:05:25.759 --> 00:05:27.430 align:start position:0%
+And again, you know, the the fact that
+it's<00:05:25.919><c> formatting</c><00:05:26.400><c> like</c><00:05:26.560><c> this,</c><00:05:26.960><c> it's</c><00:05:27.280><c> just</c>
+
+00:05:27.430 --> 00:05:27.440 align:start position:0%
+it's formatting like this, it's just
+ 
+
+00:05:27.440 --> 00:05:29.110 align:start position:0%
+it's formatting like this, it's just
+because<00:05:27.680><c> of</c><00:05:27.840><c> the</c><00:05:28.000><c> formatter,</c><00:05:28.639><c> you</c><00:05:28.800><c> know,</c><00:05:28.880><c> I</c>
+
+00:05:29.110 --> 00:05:29.120 align:start position:0%
+because of the formatter, you know, I
+ 
+
+00:05:29.120 --> 00:05:31.270 align:start position:0%
+because of the formatter, you know, I
+can<00:05:29.280><c> just</c><00:05:29.840><c> put</c><00:05:30.080><c> this</c><00:05:30.400><c> anywhere</c><00:05:31.039><c> doesn't</c>
+
+00:05:31.270 --> 00:05:31.280 align:start position:0%
+can just put this anywhere doesn't
+ 
+
+00:05:31.280 --> 00:05:33.350 align:start position:0%
+can just put this anywhere doesn't
+really<00:05:31.440><c> matter.</c><00:05:31.840><c> Like</c><00:05:32.160><c> JavaScript</c><00:05:32.960><c> doesn't</c>
+
+00:05:33.350 --> 00:05:33.360 align:start position:0%
+really matter. Like JavaScript doesn't
+ 
+
+00:05:33.360 --> 00:05:35.749 align:start position:0%
+really matter. Like JavaScript doesn't
+have<00:05:33.840><c> or</c><00:05:34.320><c> actually</c><00:05:34.800><c> other</c><00:05:35.120><c> type</c><00:05:35.440><c> other</c>
+
+00:05:35.749 --> 00:05:35.759 align:start position:0%
+have or actually other type other
+ 
+
+00:05:35.759 --> 00:05:38.230 align:start position:0%
+have or actually other type other
+languages<00:05:36.320><c> too</c><00:05:36.560><c> except</c><00:05:36.880><c> Python</c><00:05:37.840><c> doesn't</c>
+
+00:05:38.230 --> 00:05:38.240 align:start position:0%
+languages too except Python doesn't
+ 
+
+00:05:38.240 --> 00:05:40.070 align:start position:0%
+languages too except Python doesn't
+really<00:05:38.479><c> have</c><00:05:38.639><c> the</c><00:05:38.880><c> notion</c><00:05:39.199><c> of</c><00:05:39.440><c> like</c><00:05:39.680><c> the</c><00:05:39.840><c> new</c>
+
+00:05:40.070 --> 00:05:40.080 align:start position:0%
+really have the notion of like the new
+ 
+
+00:05:40.080 --> 00:05:43.350 align:start position:0%
+really have the notion of like the new
+line<00:05:40.880><c> or</c><00:05:41.120><c> the</c><00:05:41.360><c> indentation</c><00:05:42.240><c> like</c><00:05:42.800><c> this</c><00:05:43.120><c> is</c>
+
+00:05:43.350 --> 00:05:43.360 align:start position:0%
+line or the indentation like this is
+ 
+
+00:05:43.360 --> 00:05:46.150 align:start position:0%
+line or the indentation like this is
+actually<00:05:43.680><c> a</c><00:05:44.000><c> valid</c><00:05:44.720><c> JavaScript</c><00:05:45.440><c> syntax,</c><00:05:46.000><c> you</c>
+
+00:05:46.150 --> 00:05:46.160 align:start position:0%
+actually a valid JavaScript syntax, you
+ 
+
+00:05:46.160 --> 00:05:47.990 align:start position:0%
+actually a valid JavaScript syntax, you
+know,<00:05:46.320><c> unlike</c><00:05:46.639><c> Python</c><00:05:47.039><c> where</c><00:05:47.280><c> you</c><00:05:47.440><c> have</c><00:05:47.600><c> to</c><00:05:47.759><c> be</c>
+
+00:05:47.990 --> 00:05:48.000 align:start position:0%
+know, unlike Python where you have to be
+ 
+
+00:05:48.000 --> 00:05:50.790 align:start position:0%
+know, unlike Python where you have to be
+careful<00:05:48.560><c> about</c><00:05:49.280><c> indentation,</c><00:05:50.560><c> right?</c>
+
+00:05:50.790 --> 00:05:50.800 align:start position:0%
+careful about indentation, right?
+ 
+
+00:05:50.800 --> 00:05:52.710 align:start position:0%
+careful about indentation, right?
+JavaScript<00:05:51.280><c> doesn't</c><00:05:51.520><c> really</c><00:05:51.759><c> care.</c><00:05:52.479><c> You</c><00:05:52.639><c> can</c>
+
+00:05:52.710 --> 00:05:52.720 align:start position:0%
+JavaScript doesn't really care. You can
+ 
+
+00:05:52.720 --> 00:05:55.110 align:start position:0%
+JavaScript doesn't really care. You can
+do<00:05:52.880><c> this</c><00:05:53.120><c> this</c><00:05:53.360><c> one</c><00:05:53.600><c> perfectly</c><00:05:54.080><c> fine.</c><00:05:54.479><c> But</c><00:05:54.960><c> you</c>
+
+00:05:55.110 --> 00:05:55.120 align:start position:0%
+do this this one perfectly fine. But you
+ 
+
+00:05:55.120 --> 00:05:57.430 align:start position:0%
+do this this one perfectly fine. But you
+know<00:05:55.199><c> that's</c><00:05:55.520><c> why</c><00:05:55.680><c> I'm</c><00:05:55.919><c> suggesting</c><00:05:56.479><c> I</c><00:05:56.639><c> I</c><00:05:56.720><c> I</c>
+
+00:05:57.430 --> 00:05:57.440 align:start position:0%
+know that's why I'm suggesting I I I
+ 
+
+00:05:57.440 --> 00:05:59.430 align:start position:0%
+know that's why I'm suggesting I I I
+highly<00:05:57.919><c> recommend</c><00:05:58.320><c> using</c><00:05:58.560><c> the</c><00:05:58.720><c> formatter</c>
+
+00:05:59.430 --> 00:05:59.440 align:start position:0%
+highly recommend using the formatter
+ 
+
+00:05:59.440 --> 00:06:01.670 align:start position:0%
+highly recommend using the formatter
+because<00:05:59.759><c> once</c><00:06:00.000><c> you</c><00:06:00.240><c> format</c><00:06:00.560><c> it,</c><00:06:01.039><c> it</c><00:06:01.280><c> looks</c><00:06:01.440><c> the</c>
+
+00:06:01.670 --> 00:06:01.680 align:start position:0%
+because once you format it, it looks the
+ 
+
+00:06:01.680 --> 00:06:08.150 align:start position:0%
+because once you format it, it looks the
+same<00:06:02.080><c> as</c><00:06:02.479><c> everyone</c><00:06:02.880><c> else.</c><00:06:03.600><c> Okay.</c>
+
+00:06:08.150 --> 00:06:08.160 align:start position:0%
+ 
+ 
+
+00:06:08.160 --> 00:06:10.469 align:start position:0%
+ 
+Okay.<00:06:08.479><c> And</c><00:06:08.639><c> now</c><00:06:08.880><c> we</c><00:06:09.120><c> can</c><00:06:09.360><c> start</c><00:06:09.680><c> to</c><00:06:10.080><c> uh</c><00:06:10.240><c> to</c>
+
+00:06:10.469 --> 00:06:10.479 align:start position:0%
+Okay. And now we can start to uh to
+ 
+
+00:06:10.479 --> 00:06:12.390 align:start position:0%
+Okay. And now we can start to uh to
+change<00:06:10.800><c> our</c><00:06:11.120><c> logic,</c><00:06:11.520><c> right?</c><00:06:11.840><c> Because</c><00:06:12.000><c> if</c><00:06:12.240><c> I</c>
+
+00:06:12.390 --> 00:06:12.400 align:start position:0%
+change our logic, right? Because if I
+ 
+
+00:06:12.400 --> 00:06:15.350 align:start position:0%
+change our logic, right? Because if I
+were<00:06:12.560><c> to</c><00:06:12.720><c> change</c><00:06:13.520><c> from</c><00:06:13.680><c> A</c><00:06:13.840><c> to</c><00:06:14.000><c> B,</c><00:06:14.720><c> then</c><00:06:14.960><c> you</c><00:06:15.199><c> can</c>
+
+00:06:15.350 --> 00:06:15.360 align:start position:0%
+were to change from A to B, then you can
+ 
+
+00:06:15.360 --> 00:06:18.550 align:start position:0%
+were to change from A to B, then you can
+see<00:06:15.520><c> that</c><00:06:15.840><c> the</c><00:06:17.039><c> uh</c><00:06:17.360><c> the</c><00:06:17.680><c> line</c><00:06:18.000><c> that</c><00:06:18.240><c> get</c>
+
+00:06:18.550 --> 00:06:18.560 align:start position:0%
+see that the uh the line that get
+ 
+
+00:06:18.560 --> 00:06:21.110 align:start position:0%
+see that the uh the line that get
+executed<00:06:19.440><c> become</c><00:06:19.840><c> different,</c><00:06:20.560><c> right?</c><00:06:20.880><c> So</c>
+
+00:06:21.110 --> 00:06:21.120 align:start position:0%
+executed become different, right? So
+ 
+
+00:06:21.120 --> 00:06:24.150 align:start position:0%
+executed become different, right? So
+that's<00:06:21.600><c> uh</c><00:06:22.080><c> that's</c><00:06:22.319><c> what</c><00:06:22.479><c> it</c><00:06:22.639><c> is</c><00:06:23.120><c> you</c><00:06:23.280><c> know</c><00:06:23.440><c> and</c>
+
+00:06:24.150 --> 00:06:24.160 align:start position:0%
+that's uh that's what it is you know and
+ 
+
+00:06:24.160 --> 00:06:27.189 align:start position:0%
+that's uh that's what it is you know and
+super<00:06:24.639><c> and</c><00:06:24.960><c> I</c><00:06:25.199><c> really</c><00:06:25.440><c> like</c><00:06:25.600><c> the</c><00:06:25.840><c> qua</c><00:06:26.319><c> because</c>
+
+00:06:27.189 --> 00:06:27.199 align:start position:0%
+super and I really like the qua because
+ 
+
+00:06:27.199 --> 00:06:28.790 align:start position:0%
+super and I really like the qua because
+even<00:06:27.440><c> if</c><00:06:27.680><c> you</c><00:06:27.840><c> do</c><00:06:28.000><c> this</c><00:06:28.240><c> then</c><00:06:28.479><c> you're</c><00:06:28.560><c> going</c><00:06:28.720><c> to</c>
+
+00:06:28.790 --> 00:06:28.800 align:start position:0%
+even if you do this then you're going to
+ 
+
+00:06:28.800 --> 00:06:30.950 align:start position:0%
+even if you do this then you're going to
+see<00:06:29.039><c> that</c><00:06:29.360><c> it</c><00:06:29.600><c> even</c><00:06:29.919><c> tells</c><00:06:30.160><c> you</c><00:06:30.400><c> like</c><00:06:30.639><c> which</c>
+
+00:06:30.950 --> 00:06:30.960 align:start position:0%
+see that it even tells you like which
+ 
+
+00:06:30.960 --> 00:06:34.230 align:start position:0%
+see that it even tells you like which
+line<00:06:31.360><c> get</c><00:06:31.600><c> executed</c><00:06:32.400><c> which</c><00:06:32.560><c> line</c><00:06:33.120><c> get</c><00:06:33.600><c> skipped</c>
+
+00:06:34.230 --> 00:06:34.240 align:start position:0%
+line get executed which line get skipped
+ 
+
+00:06:34.240 --> 00:06:36.950 align:start position:0%
+line get executed which line get skipped
+which<00:06:34.479><c> is</c><00:06:34.880><c> uh</c><00:06:35.440><c> and</c><00:06:35.680><c> this</c><00:06:35.919><c> one</c><00:06:36.080><c> will</c><00:06:36.319><c> come</c><00:06:36.479><c> in</c>
+
+00:06:36.950 --> 00:06:36.960 align:start position:0%
+which is uh and this one will come in
+ 
+
+00:06:36.960 --> 00:06:39.830 align:start position:0%
+which is uh and this one will come in
+very<00:06:37.440><c> handy</c><00:06:38.240><c> when</c><00:06:38.479><c> you</c><00:06:38.639><c> do</c><00:06:38.960><c> asynchronous</c>
+
+00:06:39.830 --> 00:06:39.840 align:start position:0%
+very handy when you do asynchronous
+ 
+
+00:06:39.840 --> 00:06:43.029 align:start position:0%
+very handy when you do asynchronous
+operation<00:06:40.880><c> you'll</c><00:06:41.120><c> see</c><00:06:41.199><c> that</c><00:06:41.440><c> later</c><00:06:42.080><c> okayh</c>
+
+00:06:43.029 --> 00:06:43.039 align:start position:0%
+operation you'll see that later okayh
+ 
+
+00:06:43.039 --> 00:06:46.550 align:start position:0%
+operation you'll see that later okayh
+else<00:06:43.440><c> if</c><00:06:43.840><c> another</c><00:06:44.160><c> one</c><00:06:44.560><c> choice</c><00:06:45.600><c> triple</c><00:06:46.000><c> equal</c>
+
+00:06:46.550 --> 00:06:46.560 align:start position:0%
+else if another one choice triple equal
+ 
+
+00:06:46.560 --> 00:06:52.550 align:start position:0%
+else if another one choice triple equal
+c<00:06:47.520><c> okay</c><00:06:48.479><c> and</c><00:06:48.720><c> again</c><00:06:49.039><c> you</c><00:06:49.199><c> can</c><00:06:49.280><c> do</c><00:06:49.600><c> console</c>
+
+00:06:52.550 --> 00:06:52.560 align:start position:0%
+ 
+ 
+
+00:06:52.560 --> 00:06:55.189 align:start position:0%
+ 
+lock<00:06:53.600><c> U</c>
+
+00:06:55.189 --> 00:06:55.199 align:start position:0%
+lock U
+ 
+
+00:06:55.199 --> 00:06:58.070 align:start position:0%
+lock U
+shows<00:06:55.759><c> C.</c>
+
+00:06:58.070 --> 00:06:58.080 align:start position:0%
+shows C.
+ 
+
+00:06:58.080 --> 00:07:01.270 align:start position:0%
+shows C.
+Okay,<00:06:58.720><c> like</c><00:06:59.039><c> that.</c><00:07:00.240><c> And</c><00:07:00.400><c> then</c><00:07:00.639><c> maybe</c><00:07:00.880><c> I</c><00:07:01.039><c> just</c>
+
+00:07:01.270 --> 00:07:01.280 align:start position:0%
+Okay, like that. And then maybe I just
+ 
+
+00:07:01.280 --> 00:07:04.950 align:start position:0%
+Okay, like that. And then maybe I just
+do<00:07:01.360><c> the</c><00:07:01.599><c> catch</c><00:07:01.919><c> all</c><00:07:02.880><c> else</c><00:07:04.319><c> and</c><00:07:04.560><c> then</c>
+
+00:07:04.950 --> 00:07:04.960 align:start position:0%
+do the catch all else and then
+ 
+
+00:07:04.960 --> 00:07:07.670 align:start position:0%
+do the catch all else and then
+console.lo
+
+00:07:07.670 --> 00:07:07.680 align:start position:0%
+console.lo
+ 
+
+00:07:07.680 --> 00:07:14.230 align:start position:0%
+console.lo
+you<00:07:08.160><c> show</c><00:07:08.400><c> us</c><00:07:08.800><c> something</c><00:07:09.199><c> else.</c>
+
+00:07:14.230 --> 00:07:14.240 align:start position:0%
+ 
+ 
+
+00:07:14.240 --> 00:07:16.950 align:start position:0%
+ 
+Okay.<00:07:14.560><c> So</c><00:07:14.720><c> that</c><00:07:14.960><c> would</c><00:07:15.120><c> be</c><00:07:15.440><c> kind</c><00:07:15.680><c> of</c><00:07:15.759><c> like</c><00:07:16.000><c> the</c>
+
+00:07:16.950 --> 00:07:16.960 align:start position:0%
+Okay. So that would be kind of like the
+ 
+
+00:07:16.960 --> 00:07:19.029 align:start position:0%
+Okay. So that would be kind of like the
+the<00:07:17.360><c> condition</c><00:07:17.840><c> where</c><00:07:18.160><c> it's</c><00:07:18.400><c> catching</c><00:07:18.800><c> all</c>
+
+00:07:19.029 --> 00:07:19.039 align:start position:0%
+the condition where it's catching all
+ 
+
+00:07:19.039 --> 00:07:22.070 align:start position:0%
+the condition where it's catching all
+the<00:07:19.199><c> logics</c><00:07:19.680><c> even</c><00:07:19.919><c> the</c><00:07:20.400><c> uh</c><00:07:20.800><c> the</c><00:07:21.120><c> final</c><00:07:21.440><c> one</c><00:07:22.000><c> uh</c>
+
+00:07:22.070 --> 00:07:22.080 align:start position:0%
+the logics even the uh the final one uh
+ 
+
+00:07:22.080 --> 00:07:41.770 align:start position:0%
+the logics even the uh the final one uh
+it's<00:07:22.560><c> uh</c><00:07:22.720><c> catch</c><00:07:23.039><c> all</c><00:07:23.919><c> uh</c><00:07:24.479><c> conditions.</c>
+
+00:07:41.770 --> 00:07:41.780 align:start position:0%
+ 
+ 
+
+00:07:41.780 --> 00:07:45.350 align:start position:0%
+ 
+&gt;&gt; [clears throat]
+
+00:07:45.350 --> 00:07:45.360 align:start position:0%
+ 
+ 
+
+00:07:45.360 --> 00:07:47.029 align:start position:0%
+ 
+&gt;&gt; I<00:07:45.599><c> guess</c><00:07:45.759><c> the</c><00:07:46.000><c> thing</c><00:07:46.160><c> that</c><00:07:46.400><c> might</c><00:07:46.560><c> throw</c><00:07:46.880><c> you</c>
+
+00:07:47.029 --> 00:07:47.039 align:start position:0%
+&gt;&gt; I guess the thing that might throw you
+ 
+
+00:07:47.039 --> 00:07:49.830 align:start position:0%
+&gt;&gt; I guess the thing that might throw you
+off<00:07:47.360><c> or</c><00:07:48.080><c> uh</c><00:07:48.400><c> causing</c><00:07:48.800><c> the</c><00:07:48.960><c> syntax</c><00:07:49.440><c> error</c><00:07:49.599><c> when</c>
+
+00:07:49.830 --> 00:07:49.840 align:start position:0%
+off or uh causing the syntax error when
+ 
+
+00:07:49.840 --> 00:07:51.270 align:start position:0%
+off or uh causing the syntax error when
+you<00:07:49.919><c> use</c><00:07:50.080><c> this</c><00:07:50.319><c> if</c><00:07:50.479><c> you're</c><00:07:50.720><c> familiar</c><00:07:51.120><c> with</c>
+
+00:07:51.270 --> 00:07:51.280 align:start position:0%
+you use this if you're familiar with
+ 
+
+00:07:51.280 --> 00:07:53.830 align:start position:0%
+you use this if you're familiar with
+Python<00:07:51.599><c> is</c><00:07:51.919><c> else</c><00:07:52.240><c> if</c><00:07:52.880><c> notice</c><00:07:53.280><c> that</c><00:07:53.520><c> it's</c>
+
+00:07:53.830 --> 00:07:53.840 align:start position:0%
+Python is else if notice that it's
+ 
+
+00:07:53.840 --> 00:07:56.550 align:start position:0%
+Python is else if notice that it's
+actually<00:07:54.160><c> spelled</c><00:07:54.639><c> different.</c><00:07:55.599><c> So</c><00:07:55.840><c> in</c><00:07:56.080><c> Python</c>
+
+00:07:56.550 --> 00:07:56.560 align:start position:0%
+actually spelled different. So in Python
+ 
+
+00:07:56.560 --> 00:07:59.749 align:start position:0%
+actually spelled different. So in Python
+is<00:07:57.120><c> more</c><00:07:57.440><c> concise</c><00:07:58.160><c> in</c><00:07:58.400><c> JavaScript.</c><00:07:59.520><c> Actually</c>
+
+00:07:59.749 --> 00:07:59.759 align:start position:0%
+is more concise in JavaScript. Actually
+ 
+
+00:07:59.759 --> 00:08:07.970 align:start position:0%
+is more concise in JavaScript. Actually
+I<00:07:59.919><c> like</c><00:08:00.080><c> JavaScript</c><00:08:00.560><c> way</c><00:08:00.800><c> better.</c>
+
+00:08:07.970 --> 00:08:07.980 align:start position:0%
+ 
+ 
+
+00:08:07.980 --> 00:08:16.070 align:start position:0%
+ 
+&gt;&gt; [clears throat]
+
+00:08:16.070 --> 00:08:16.080 align:start position:0%
+ 
+ 
+
+00:08:16.080 --> 00:08:18.230 align:start position:0%
+ 
+&gt;&gt; Okay.<00:08:16.400><c> And</c><00:08:16.560><c> I</c><00:08:16.800><c> mean</c><00:08:16.879><c> if</c><00:08:17.039><c> you</c><00:08:17.199><c> can</c><00:08:17.360><c> kind</c><00:08:17.520><c> of</c><00:08:17.680><c> see</c>
+
+00:08:18.230 --> 00:08:18.240 align:start position:0%
+&gt;&gt; Okay. And I mean if you can kind of see
+ 
+
+00:08:18.240 --> 00:08:21.830 align:start position:0%
+&gt;&gt; Okay. And I mean if you can kind of see
+uh<00:08:18.479><c> you</c><00:08:18.639><c> know</c><00:08:18.800><c> like</c><00:08:19.199><c> C</c><00:08:20.240><c> D</c><00:08:21.199><c> you</c><00:08:21.440><c> kind</c><00:08:21.599><c> of</c><00:08:21.680><c> see</c>
+
+00:08:21.830 --> 00:08:21.840 align:start position:0%
+uh you know like C D you kind of see
+ 
+
+00:08:21.840 --> 00:08:24.469 align:start position:0%
+uh you know like C D you kind of see
+that<00:08:22.080><c> things</c><00:08:22.240><c> are</c><00:08:22.479><c> changing.</c><00:08:22.960><c> Okay.</c>
+
+00:08:24.469 --> 00:08:24.479 align:start position:0%
+that things are changing. Okay.
+ 
+
+00:08:24.479 --> 00:08:27.510 align:start position:0%
+that things are changing. Okay.
+Okay.<00:08:24.960><c> So</c><00:08:25.680><c> uh</c><00:08:25.840><c> as</c><00:08:26.080><c> you</c><00:08:26.319><c> can</c><00:08:26.479><c> see</c><00:08:26.800><c> that</c><00:08:27.199><c> my</c>
+
+00:08:27.510 --> 00:08:27.520 align:start position:0%
+Okay. So uh as you can see that my
+ 
+
+00:08:27.520 --> 00:08:29.670 align:start position:0%
+Okay. So uh as you can see that my
+lecture<00:08:28.000><c> contain</c><00:08:28.639><c> tons</c><00:08:28.960><c> and</c><00:08:29.120><c> tons</c><00:08:29.440><c> of</c>
+
+00:08:29.670 --> 00:08:29.680 align:start position:0%
+lecture contain tons and tons of
+ 
+
+00:08:29.680 --> 00:08:31.430 align:start position:0%
+lecture contain tons and tons of
+information.<00:08:30.319><c> Uh</c><00:08:30.639><c> don't</c><00:08:30.879><c> worry</c><00:08:31.120><c> about</c><00:08:31.199><c> it.</c>
+
+00:08:31.430 --> 00:08:31.440 align:start position:0%
+information. Uh don't worry about it.
+ 
+
+00:08:31.440 --> 00:08:32.870 align:start position:0%
+information. Uh don't worry about it.
+I'm<00:08:31.680><c> not</c><00:08:31.759><c> going</c><00:08:31.840><c> to</c><00:08:32.000><c> go</c><00:08:32.080><c> through</c><00:08:32.320><c> all</c><00:08:32.479><c> of</c><00:08:32.640><c> them</c>
+
+00:08:32.870 --> 00:08:32.880 align:start position:0%
+I'm not going to go through all of them
+ 
+
+00:08:32.880 --> 00:08:35.269 align:start position:0%
+I'm not going to go through all of them
+because<00:08:33.120><c> it</c><00:08:33.440><c> makes</c><00:08:33.599><c> more</c><00:08:33.839><c> sense</c><00:08:34.159><c> if</c><00:08:34.479><c> I</c><00:08:35.039><c> go</c>
+
+00:08:35.269 --> 00:08:35.279 align:start position:0%
+because it makes more sense if I go
+ 
+
+00:08:35.279 --> 00:08:37.509 align:start position:0%
+because it makes more sense if I go
+through<00:08:35.519><c> them</c><00:08:35.680><c> whenever</c><00:08:36.080><c> we</c><00:08:36.320><c> need</c><00:08:36.479><c> it</c><00:08:36.719><c> later.</c>
+
+00:08:37.509 --> 00:08:37.519 align:start position:0%
+through them whenever we need it later.
+ 
+
+00:08:37.519 --> 00:08:40.230 align:start position:0%
+through them whenever we need it later.
+So,<00:08:38.000><c> for</c><00:08:38.080><c> example,</c><00:08:38.800><c> like</c><00:08:39.039><c> I'm</c><00:08:39.279><c> at</c><00:08:39.599><c> page</c><00:08:40.000><c> number</c>
+
+00:08:40.230 --> 00:08:40.240 align:start position:0%
+So, for example, like I'm at page number
+ 
+
+00:08:40.240 --> 00:08:43.110 align:start position:0%
+So, for example, like I'm at page number
+seven,<00:08:40.640><c> right?</c><00:08:40.800><c> I'm</c><00:08:41.039><c> gonna</c><00:08:41.279><c> skip</c><00:08:41.760><c> to</c><00:08:42.640><c> page</c>
+
+00:08:43.110 --> 00:08:43.120 align:start position:0%
+seven, right? I'm gonna skip to page
+ 
+
+00:08:43.120 --> 00:08:44.949 align:start position:0%
+seven, right? I'm gonna skip to page
+number
+
+00:08:44.949 --> 00:08:44.959 align:start position:0%
+number
+ 
+
+00:08:44.959 --> 00:08:46.790 align:start position:0%
+number
+actually<00:08:45.360><c> that's</c><00:08:45.600><c> a</c><00:08:45.839><c> lot,</c><00:08:46.080><c> right?</c><00:08:46.399><c> It's</c><00:08:46.560><c> okay.</c>
+
+00:08:46.790 --> 00:08:46.800 align:start position:0%
+actually that's a lot, right? It's okay.
+ 
+
+00:08:46.800 --> 00:08:48.389 align:start position:0%
+actually that's a lot, right? It's okay.
+I'm<00:08:47.040><c> going</c><00:08:47.120><c> to</c><00:08:47.279><c> skip</c><00:08:47.440><c> to</c><00:08:47.680><c> 19.</c><00:08:48.080><c> So,</c><00:08:48.160><c> I'm</c><00:08:48.320><c> going</c>
+
+00:08:48.389 --> 00:08:48.399 align:start position:0%
+I'm going to skip to 19. So, I'm going
+ 
+
+00:08:48.399 --> 00:08:50.790 align:start position:0%
+I'm going to skip to 19. So, I'm going
+to<00:08:48.480><c> skip</c><00:08:48.720><c> like</c><00:08:48.959><c> 11</c><00:08:49.279><c> pages</c><00:08:50.080><c> because</c><00:08:50.399><c> all</c><00:08:50.560><c> the</c>
+
+00:08:50.790 --> 00:08:50.800 align:start position:0%
+to skip like 11 pages because all the
+ 
+
+00:08:50.800 --> 00:08:52.550 align:start position:0%
+to skip like 11 pages because all the
+things<00:08:50.959><c> that</c><00:08:51.120><c> I</c><00:08:51.279><c> had</c><00:08:51.440><c> in</c><00:08:51.680><c> here</c><00:08:52.080><c> will</c><00:08:52.320><c> come</c>
+
+00:08:52.550 --> 00:08:52.560 align:start position:0%
+things that I had in here will come
+ 
+
+00:08:52.560 --> 00:08:55.190 align:start position:0%
+things that I had in here will come
+later.<00:08:53.200><c> I</c><00:08:53.440><c> just</c><00:08:53.600><c> need</c><00:08:53.760><c> it</c><00:08:53.920><c> when</c><00:08:54.160><c> I</c><00:08:54.800><c> need</c><00:08:54.959><c> to</c>
+
+00:08:55.190 --> 00:08:55.200 align:start position:0%
+later. I just need it when I need to
+ 
+
+00:08:55.200 --> 00:08:57.269 align:start position:0%
+later. I just need it when I need to
+reference<00:08:55.519><c> it.</c><00:08:55.839><c> Okay.</c><00:08:56.320><c> So,</c><00:08:56.560><c> I'm</c><00:08:56.720><c> going</c><00:08:56.880><c> to</c>
+
+00:08:57.269 --> 00:08:57.279 align:start position:0%
+reference it. Okay. So, I'm going to
+ 
+
+00:08:57.279 --> 00:08:59.670 align:start position:0%
+reference it. Okay. So, I'm going to
+test<00:08:57.839><c> some</c><00:08:58.160><c> looping,</c><00:08:58.880><c> you</c><00:08:59.040><c> know,</c><00:08:59.200><c> in</c><00:08:59.440><c> in</c>
+
+00:08:59.670 --> 00:08:59.680 align:start position:0%
+test some looping, you know, in in
+ 
+
+00:08:59.680 --> 00:09:03.509 align:start position:0%
+test some looping, you know, in in
+Python.<00:09:00.800><c> in</c><00:09:00.959><c> JavaScript.</c><00:09:01.600><c> Okay.</c>
+
+00:09:03.509 --> 00:09:03.519 align:start position:0%
+Python. in JavaScript. Okay.
+ 
+
+00:09:03.519 --> 00:09:05.430 align:start position:0%
+Python. in JavaScript. Okay.
+Okay.<00:09:03.839><c> So,</c><00:09:04.000><c> in</c><00:09:04.240><c> order</c><00:09:04.320><c> to</c><00:09:04.480><c> loop</c><00:09:04.880><c> something,</c>
+
+00:09:05.430 --> 00:09:05.440 align:start position:0%
+Okay. So, in order to loop something,
+ 
+
+00:09:05.440 --> 00:09:09.190 align:start position:0%
+Okay. So, in order to loop something,
+let's<00:09:05.680><c> see</c><00:09:05.839><c> in</c><00:09:06.080><c> Python</c><00:09:06.959><c> usually</c><00:09:07.360><c> like</c><00:09:07.600><c> for</c><00:09:08.399><c> I</c>
+
+00:09:09.190 --> 00:09:09.200 align:start position:0%
+let's see in Python usually like for I
+ 
+
+00:09:09.200 --> 00:09:13.829 align:start position:0%
+let's see in Python usually like for I
+in<00:09:09.760><c> range</c><00:09:10.320><c> 10,</c><00:09:11.519><c> right?</c><00:09:11.920><c> If</c><00:09:12.080><c> in</c><00:09:12.320><c> Python</c><00:09:13.600><c> and</c>
+
+00:09:13.829 --> 00:09:13.839 align:start position:0%
+in range 10, right? If in Python and
+ 
+
+00:09:13.839 --> 00:09:16.949 align:start position:0%
+in range 10, right? If in Python and
+then<00:09:14.000><c> I</c><00:09:14.240><c> can</c><00:09:14.399><c> do</c><00:09:14.800><c> maybe</c><00:09:15.120><c> like</c><00:09:15.360><c> print</c><00:09:15.920><c> I.</c><00:09:16.720><c> So</c>
+
+00:09:16.949 --> 00:09:16.959 align:start position:0%
+then I can do maybe like print I. So
+ 
+
+00:09:16.959 --> 00:09:19.110 align:start position:0%
+then I can do maybe like print I. So
+that<00:09:17.120><c> would</c><00:09:17.360><c> be</c><00:09:17.600><c> the</c><00:09:17.920><c> easiest</c><00:09:18.320><c> way</c><00:09:18.480><c> to</c><00:09:18.800><c> print</c>
+
+00:09:19.110 --> 00:09:19.120 align:start position:0%
+that would be the easiest way to print
+ 
+
+00:09:19.120 --> 00:09:22.070 align:start position:0%
+that would be the easiest way to print
+some<00:09:19.360><c> a</c><00:09:19.680><c> number</c><00:09:20.000><c> from</c><00:09:20.880><c> actually</c><00:09:21.440><c> zero</c><00:09:21.760><c> to</c>
+
+00:09:22.070 --> 00:09:22.080 align:start position:0%
+some a number from actually zero to
+ 
+
+00:09:22.080 --> 00:09:25.750 align:start position:0%
+some a number from actually zero to
+nine.<00:09:23.040><c> Okay,</c><00:09:24.240><c> that</c><00:09:24.480><c> would</c><00:09:24.560><c> be</c><00:09:24.640><c> in</c><00:09:24.800><c> Python.</c><00:09:25.680><c> But</c>
+
+00:09:25.750 --> 00:09:25.760 align:start position:0%
+nine. Okay, that would be in Python. But
+ 
+
+00:09:25.760 --> 00:09:27.910 align:start position:0%
+nine. Okay, that would be in Python. But
+in<00:09:25.920><c> JavaScript,</c><00:09:27.200><c> it</c><00:09:27.440><c> would</c><00:09:27.519><c> be</c><00:09:27.680><c> something</c>
+
+00:09:27.910 --> 00:09:27.920 align:start position:0%
+in JavaScript, it would be something
+ 
+
+00:09:27.920 --> 00:09:31.030 align:start position:0%
+in JavaScript, it would be something
+like<00:09:28.160><c> this.</c>
+
+00:09:31.030 --> 00:09:31.040 align:start position:0%
+like this.
+ 
+
+00:09:31.040 --> 00:09:34.070 align:start position:0%
+like this.
+Wait,<00:09:31.360><c> where</c><00:09:31.600><c> is</c><00:09:31.760><c> it?</c><00:09:32.080><c> Uh,</c>
+
+00:09:34.070 --> 00:09:34.080 align:start position:0%
+Wait, where is it? Uh,
+ 
+
+00:09:34.080 --> 00:09:38.870 align:start position:0%
+Wait, where is it? Uh,
+okay.<00:09:34.399><c> Sorry,</c><00:09:34.640><c> I</c><00:09:35.120><c> uh</c><00:09:36.560><c> just</c><00:09:36.800><c> find</c><00:09:37.040><c> it.</c><00:09:38.080><c> Okay,</c>
+
+00:09:38.870 --> 00:09:38.880 align:start position:0%
+okay. Sorry, I uh just find it. Okay,
+ 
+
+00:09:38.880 --> 00:09:45.509 align:start position:0%
+okay. Sorry, I uh just find it. Okay,
+four.<00:09:39.760><c> Okay.</c><00:09:40.640><c> And</c><00:09:40.880><c> then</c><00:09:41.440><c> let</c><00:09:42.399><c> I</c><00:09:43.200><c> equal</c><00:09:43.920><c> zero.</c>
+
+00:09:45.509 --> 00:09:45.519 align:start position:0%
+four. Okay. And then let I equal zero.
+ 
+
+00:09:45.519 --> 00:09:51.590 align:start position:0%
+four. Okay. And then let I equal zero.
+I<00:09:46.160><c> less</c><00:09:46.480><c> than</c><00:09:46.720><c> 10</c><00:09:48.000><c> and</c><00:09:48.240><c> then</c><00:09:48.880><c> I</c><00:09:49.680><c> plus+.</c>
+
+00:09:51.590 --> 00:09:51.600 align:start position:0%
+I less than 10 and then I plus+.
+ 
+
+00:09:51.600 --> 00:09:55.269 align:start position:0%
+I less than 10 and then I plus+.
+Okay.<00:09:52.320><c> So</c><00:09:52.800><c> again,</c><00:09:53.200><c> this</c><00:09:53.440><c> one</c><00:09:54.080><c> super</c><00:09:54.480><c> verbose,</c>
+
+00:09:55.269 --> 00:09:55.279 align:start position:0%
+Okay. So again, this one super verbose,
+ 
+
+00:09:55.279 --> 00:09:57.990 align:start position:0%
+Okay. So again, this one super verbose,
+right?<00:09:56.320><c> I</c><00:09:56.560><c> will</c><00:09:56.720><c> tell</c><00:09:56.880><c> you</c><00:09:57.040><c> later</c><00:09:57.279><c> that</c><00:09:57.600><c> nobody</c>
+
+00:09:57.990 --> 00:09:58.000 align:start position:0%
+right? I will tell you later that nobody
+ 
+
+00:09:58.000 --> 00:10:00.470 align:start position:0%
+right? I will tell you later that nobody
+write<00:09:58.160><c> it</c><00:09:58.320><c> like</c><00:09:58.480><c> this.</c><00:09:58.800><c> But</c><00:09:59.040><c> this</c><00:09:59.200><c> one</c><00:09:59.440><c> is</c><00:09:59.680><c> the</c>
+
+00:10:00.470 --> 00:10:00.480 align:start position:0%
+write it like this. But this one is the
+ 
+
+00:10:00.480 --> 00:10:02.870 align:start position:0%
+write it like this. But this one is the
+the<00:10:00.880><c> first</c><00:10:01.120><c> entry</c><00:10:01.519><c> point</c><00:10:01.760><c> to</c><00:10:02.000><c> the</c><00:10:02.160><c> looping</c><00:10:02.560><c> in</c>
+
+00:10:02.870 --> 00:10:02.880 align:start position:0%
+the first entry point to the looping in
+ 
+
+00:10:02.880 --> 00:10:05.269 align:start position:0%
+the first entry point to the looping in
+in<00:10:03.120><c> JavaScript.</c><00:10:04.080><c> But</c><00:10:04.320><c> nobody</c><00:10:04.720><c> write</c><00:10:04.959><c> it</c><00:10:05.120><c> like</c>
+
+00:10:05.269 --> 00:10:05.279 align:start position:0%
+in JavaScript. But nobody write it like
+ 
+
+00:10:05.279 --> 00:10:08.550 align:start position:0%
+in JavaScript. But nobody write it like
+this.<00:10:06.080><c> Okay.</c><00:10:07.279><c> Uh</c><00:10:07.519><c> but</c><00:10:07.760><c> anyway,</c><00:10:08.160><c> it's</c><00:10:08.399><c> like</c>
+
+00:10:08.550 --> 00:10:08.560 align:start position:0%
+this. Okay. Uh but anyway, it's like
+ 
+
+00:10:08.560 --> 00:10:11.750 align:start position:0%
+this. Okay. Uh but anyway, it's like
+this.<00:10:08.880><c> And</c><00:10:09.040><c> then</c><00:10:10.000><c> uh</c><00:10:10.320><c> your</c><00:10:10.560><c> logic</c><00:10:11.120><c> will</c><00:10:11.440><c> leave</c>
+
+00:10:11.750 --> 00:10:11.760 align:start position:0%
+this. And then uh your logic will leave
+ 
+
+00:10:11.760 --> 00:10:14.550 align:start position:0%
+this. And then uh your logic will leave
+inside<00:10:12.399><c> will</c><00:10:12.720><c> leave</c><00:10:13.120><c> inside</c><00:10:13.519><c> the</c><00:10:13.760><c> curry</c><00:10:14.160><c> brace</c>
+
+00:10:14.550 --> 00:10:14.560 align:start position:0%
+inside will leave inside the curry brace
+ 
+
+00:10:14.560 --> 00:10:16.630 align:start position:0%
+inside will leave inside the curry brace
+again.<00:10:15.440><c> And</c><00:10:15.600><c> this</c><00:10:15.839><c> one</c><00:10:16.000><c> I'll</c><00:10:16.240><c> just</c><00:10:16.399><c> do</c>
+
+00:10:16.630 --> 00:10:16.640 align:start position:0%
+again. And this one I'll just do
+ 
+
+00:10:16.640 --> 00:10:18.470 align:start position:0%
+again. And this one I'll just do
+console.lo
+
+00:10:18.470 --> 00:10:18.480 align:start position:0%
+console.lo
+ 
+
+00:10:18.480 --> 00:10:20.230 align:start position:0%
+console.lo
+I.
+
+00:10:20.230 --> 00:10:20.240 align:start position:0%
+I.
+ 
+
+00:10:20.240 --> 00:10:22.310 align:start position:0%
+I.
+And<00:10:20.480><c> right</c><00:10:20.720><c> away</c><00:10:21.040><c> you</c><00:10:21.279><c> can</c><00:10:21.360><c> see</c><00:10:21.519><c> that</c><00:10:21.839><c> I</c><00:10:22.079><c> got</c>
+
+00:10:22.310 --> 00:10:22.320 align:start position:0%
+And right away you can see that I got
+ 
+
+00:10:22.320 --> 00:10:24.630 align:start position:0%
+And right away you can see that I got
+zero<00:10:22.720><c> to9.</c><00:10:23.200><c> Okay.</c><00:10:23.440><c> So</c><00:10:23.839><c> uh</c><00:10:24.000><c> take</c><00:10:24.240><c> take</c><00:10:24.480><c> your</c>
+
+00:10:24.630 --> 00:10:24.640 align:start position:0%
+zero to9. Okay. So uh take take your
+ 
+
+00:10:24.640 --> 00:10:26.550 align:start position:0%
+zero to9. Okay. So uh take take your
+time<00:10:24.880><c> to</c><00:10:25.120><c> type</c><00:10:25.360><c> this</c><00:10:25.600><c> out</c><00:10:25.839><c> because</c><00:10:26.079><c> it's</c><00:10:26.480><c> uh</c>
+
+00:10:26.550 --> 00:10:26.560 align:start position:0%
+time to type this out because it's uh
+ 
+
+00:10:26.560 --> 00:11:10.870 align:start position:0%
+time to type this out because it's uh
+it's<00:10:26.800><c> a</c><00:10:26.959><c> lot</c><00:10:27.040><c> of</c><00:10:27.360><c> syntax.</c>
+
+00:11:10.870 --> 00:11:10.880 align:start position:0%
+ 
+ 
+
+00:11:10.880 --> 00:11:13.269 align:start position:0%
+ 
+And<00:11:11.120><c> once</c><00:11:11.440><c> you</c><00:11:11.600><c> write</c><00:11:11.839><c> it</c><00:11:12.000><c> like</c><00:11:12.240><c> this</c><00:11:12.640><c> then</c><00:11:13.040><c> you</c>
+
+00:11:13.269 --> 00:11:13.279 align:start position:0%
+And once you write it like this then you
+ 
+
+00:11:13.279 --> 00:11:14.949 align:start position:0%
+And once you write it like this then you
+should<00:11:13.519><c> try</c><00:11:13.680><c> to</c><00:11:13.920><c> change</c><00:11:14.160><c> it</c><00:11:14.320><c> to</c><00:11:14.560><c> see</c><00:11:14.720><c> what</c>
+
+00:11:14.949 --> 00:11:14.959 align:start position:0%
+should try to change it to see what
+ 
+
+00:11:14.959 --> 00:11:17.509 align:start position:0%
+should try to change it to see what
+happened.<00:11:15.440><c> For</c><00:11:15.519><c> example,</c><00:11:16.079><c> if</c><00:11:16.320><c> I</c><00:11:16.560><c> say</c><00:11:16.800><c> I</c><00:11:17.120><c> equal</c>
+
+00:11:17.509 --> 00:11:17.519 align:start position:0%
+happened. For example, if I say I equal
+ 
+
+00:11:17.519 --> 00:11:21.990 align:start position:0%
+happened. For example, if I say I equal
+to<00:11:17.920><c> five</c><00:11:19.040><c> start</c><00:11:19.360><c> from</c><00:11:19.519><c> five,</c><00:11:19.920><c> right?</c><00:11:21.040><c> If</c><00:11:21.279><c> say</c><00:11:21.600><c> I</c>
+
+00:11:21.990 --> 00:11:22.000 align:start position:0%
+to five start from five, right? If say I
+ 
+
+00:11:22.000 --> 00:11:25.750 align:start position:0%
+to five start from five, right? If say I
+less<00:11:22.240><c> than</c><00:11:22.640><c> 20</c><00:11:23.200><c> then</c><00:11:23.360><c> it</c><00:11:23.600><c> loops</c><00:11:24.160><c> longer.</c><00:11:25.519><c> If</c>
+
+00:11:25.750 --> 00:11:25.760 align:start position:0%
+less than 20 then it loops longer. If
+ 
+
+00:11:25.760 --> 00:11:30.470 align:start position:0%
+less than 20 then it loops longer. If
+say<00:11:26.320><c> I</c><00:11:27.279><c> minus</c><00:11:27.680><c> minus</c><00:11:28.880><c> then</c><00:11:29.120><c> it</c><00:11:29.360><c> goes</c><00:11:29.600><c> down.</c><00:11:30.240><c> I</c>
+
+00:11:30.470 --> 00:11:30.480 align:start position:0%
+say I minus minus then it goes down. I
+ 
+
+00:11:30.480 --> 00:11:33.590 align:start position:0%
+say I minus minus then it goes down. I
+think<00:11:31.360><c> 20.</c>
+
+00:11:33.590 --> 00:11:33.600 align:start position:0%
+think 20.
+ 
+
+00:11:33.600 --> 00:11:35.350 align:start position:0%
+think 20.
+Okay.<00:11:34.000><c> This</c><00:11:34.240><c> is</c><00:11:34.399><c> changing</c><00:11:34.720><c> too</c><00:11:34.880><c> much.</c><00:11:35.120><c> Let</c><00:11:35.279><c> me</c>
+
+00:11:35.350 --> 00:11:35.360 align:start position:0%
+Okay. This is changing too much. Let me
+ 
+
+00:11:35.360 --> 00:11:39.110 align:start position:0%
+Okay. This is changing too much. Let me
+just<00:11:35.519><c> write</c><00:11:35.760><c> another</c><00:11:36.079><c> one.</c>
+
+00:11:39.110 --> 00:11:39.120 align:start position:0%
+ 
+ 
+
+00:11:39.120 --> 00:11:42.310 align:start position:0%
+ 
+Okay.<00:11:39.440><c> So</c><00:11:39.600><c> if</c><00:11:39.760><c> I</c><00:11:40.000><c> do</c><00:11:40.160><c> another</c><00:11:40.480><c> loop</c><00:11:41.519><c> where</c><00:11:41.839><c> I</c><00:11:42.079><c> do</c>
+
+00:11:42.310 --> 00:11:42.320 align:start position:0%
+Okay. So if I do another loop where I do
+ 
+
+00:11:42.320 --> 00:11:45.829 align:start position:0%
+Okay. So if I do another loop where I do
+I<00:11:42.800><c> start</c><00:11:43.120><c> from</c><00:11:43.519><c> 10</c><00:11:44.079><c> and</c><00:11:44.320><c> then</c><00:11:44.640><c> I</c><00:11:45.120><c> larger</c><00:11:45.600><c> than</c>
+
+00:11:45.829 --> 00:11:45.839 align:start position:0%
+I start from 10 and then I larger than
+ 
+
+00:11:45.839 --> 00:11:50.310 align:start position:0%
+I start from 10 and then I larger than
+zero<00:11:46.880><c> and</c><00:11:47.120><c> then</c><00:11:47.360><c> do</c><00:11:47.600><c> I</c><00:11:48.079><c> minus</c><00:11:48.480><c> minus.</c><00:11:49.920><c> Does</c><00:11:50.160><c> it</c>
+
+00:11:50.310 --> 00:11:50.320 align:start position:0%
+zero and then do I minus minus. Does it
+ 
+
+00:11:50.320 --> 00:11:53.269 align:start position:0%
+zero and then do I minus minus. Does it
+work?<00:11:50.880><c> Yeah,</c><00:11:51.200><c> it</c><00:11:51.440><c> works.</c><00:11:52.160><c> Okay.</c><00:11:52.480><c> So,</c><00:11:52.880><c> you</c><00:11:53.120><c> can</c>
+
+00:11:53.269 --> 00:11:53.279 align:start position:0%
+work? Yeah, it works. Okay. So, you can
+ 
+
+00:11:53.279 --> 00:11:56.069 align:start position:0%
+work? Yeah, it works. Okay. So, you can
+go<00:11:53.600><c> up</c><00:11:53.760><c> and</c><00:11:54.000><c> down</c><00:11:54.320><c> basically,</c><00:11:55.120><c> right?</c><00:11:55.760><c> Let</c><00:11:56.000><c> me</c>
+
+00:11:56.069 --> 00:11:56.079 align:start position:0%
+go up and down basically, right? Let me
+ 
+
+00:11:56.079 --> 00:11:59.590 align:start position:0%
+go up and down basically, right? Let me
+just<00:11:56.320><c> show</c><00:11:56.800><c> write</c><00:11:57.040><c> it</c><00:11:57.279><c> in</c><00:11:57.360><c> a</c><00:11:57.519><c> more</c><00:11:58.800><c> uh</c><00:11:59.200><c> standard</c>
+
+00:11:59.590 --> 00:11:59.600 align:start position:0%
+just show write it in a more uh standard
+ 
+
+00:11:59.600 --> 00:12:01.590 align:start position:0%
+just show write it in a more uh standard
+way<00:11:59.920><c> like</c><00:12:00.160><c> this.</c><00:12:00.480><c> So,</c><00:12:00.640><c> we</c><00:12:00.880><c> can</c><00:12:00.959><c> go</c><00:12:01.120><c> up</c><00:12:01.279><c> and</c><00:12:01.440><c> go</c>
+
+00:12:01.590 --> 00:12:01.600 align:start position:0%
+way like this. So, we can go up and go
+ 
+
+00:12:01.600 --> 00:12:11.910 align:start position:0%
+way like this. So, we can go up and go
+down.<00:12:02.160><c> So,</c><00:12:02.480><c> that</c>
+
+00:12:11.910 --> 00:12:11.920 align:start position:0%
+ 
+ 
+
+00:12:11.920 --> 00:12:15.030 align:start position:0%
+ 
+Okay,<00:12:12.480><c> we</c><00:12:12.720><c> should</c><00:12:12.880><c> start</c><00:12:13.040><c> with</c><00:12:13.279><c> nine.</c><00:12:14.240><c> Okay,</c>
+
+00:12:15.030 --> 00:12:15.040 align:start position:0%
+Okay, we should start with nine. Okay,
+ 
+
+00:12:15.040 --> 00:12:17.430 align:start position:0%
+Okay, we should start with nine. Okay,
+something<00:12:15.360><c> like</c><00:12:15.519><c> that.</c>
+
+00:12:17.430 --> 00:12:17.440 align:start position:0%
+something like that.
+ 
+
+00:12:17.440 --> 00:12:20.550 align:start position:0%
+something like that.
+Again,
+
+00:12:20.550 --> 00:12:20.560 align:start position:0%
+ 
+ 
+
+00:12:20.560 --> 00:12:22.949 align:start position:0%
+ 
+nobody<00:12:20.959><c> write</c><00:12:21.200><c> it</c><00:12:21.440><c> like</c><00:12:21.600><c> this.</c><00:12:22.240><c> I</c><00:12:22.480><c> I</c><00:12:22.800><c> don't</c>
+
+00:12:22.949 --> 00:12:22.959 align:start position:0%
+nobody write it like this. I I don't
+ 
+
+00:12:22.959 --> 00:12:25.910 align:start position:0%
+nobody write it like this. I I don't
+find<00:12:23.200><c> myself</c><00:12:23.600><c> write</c><00:12:23.839><c> this</c><00:12:24.160><c> type</c><00:12:24.320><c> of</c><00:12:24.480><c> things</c>
+
+00:12:25.910 --> 00:12:25.920 align:start position:0%
+find myself write this type of things
+ 
+
+00:12:25.920 --> 00:12:36.710 align:start position:0%
+find myself write this type of things
+almost<00:12:26.320><c> ever.</c><00:12:27.600><c> Okay.</c>
+
+00:12:36.710 --> 00:12:36.720 align:start position:0%
+ 
+ 
+
+00:12:36.720 --> 00:12:38.389 align:start position:0%
+ 
+Okay.<00:12:37.040><c> So,</c><00:12:37.200><c> the</c><00:12:37.440><c> reason</c><00:12:37.680><c> that</c><00:12:37.920><c> I</c><00:12:38.079><c> don't</c><00:12:38.240><c> like</c>
+
+00:12:38.389 --> 00:12:38.399 align:start position:0%
+Okay. So, the reason that I don't like
+ 
+
+00:12:38.399 --> 00:12:41.110 align:start position:0%
+Okay. So, the reason that I don't like
+it<00:12:38.639><c> like</c><00:12:38.880><c> this</c><00:12:39.279><c> because</c><00:12:39.839><c> I</c><00:12:40.079><c> never</c><00:12:40.399><c> find</c><00:12:40.639><c> myself</c>
+
+00:12:41.110 --> 00:12:41.120 align:start position:0%
+it like this because I never find myself
+ 
+
+00:12:41.120 --> 00:12:44.150 align:start position:0%
+it like this because I never find myself
+in<00:12:41.360><c> a</c><00:12:41.600><c> situation</c><00:12:42.160><c> where</c><00:12:42.480><c> I</c><00:12:42.720><c> need</c><00:12:42.800><c> to</c><00:12:43.120><c> loop</c><00:12:43.839><c> a</c>
+
+00:12:44.150 --> 00:12:44.160 align:start position:0%
+in a situation where I need to loop a
+ 
+
+00:12:44.160 --> 00:12:46.230 align:start position:0%
+in a situation where I need to loop a
+number<00:12:44.480><c> like</c><00:12:44.720><c> this.</c>
+
+00:12:46.230 --> 00:12:46.240 align:start position:0%
+number like this.
+ 
+
+00:12:46.240 --> 00:12:49.269 align:start position:0%
+number like this.
+uh<00:12:46.399><c> what</c><00:12:46.639><c> I</c><00:12:46.800><c> find</c><00:12:47.120><c> myself</c><00:12:47.839><c> more</c><00:12:48.560><c> off</c><00:12:48.959><c> is</c>
+
+00:12:49.269 --> 00:12:49.279 align:start position:0%
+uh what I find myself more off is
+ 
+
+00:12:49.279 --> 00:12:51.269 align:start position:0%
+uh what I find myself more off is
+actually<00:12:49.600><c> I</c><00:12:49.839><c> need</c><00:12:49.920><c> to</c><00:12:50.079><c> loop</c><00:12:50.480><c> something</c><00:12:50.800><c> in</c><00:12:51.040><c> an</c>
+
+00:12:51.269 --> 00:12:51.279 align:start position:0%
+actually I need to loop something in an
+ 
+
+00:12:51.279 --> 00:12:54.069 align:start position:0%
+actually I need to loop something in an
+array.<00:12:52.160><c> Okay.</c><00:12:52.480><c> So</c><00:12:53.279><c> let's</c><00:12:53.600><c> work</c><00:12:53.760><c> through</c>
+
+00:12:54.069 --> 00:12:54.079 align:start position:0%
+array. Okay. So let's work through
+ 
+
+00:12:54.079 --> 00:12:57.190 align:start position:0%
+array. Okay. So let's work through
+something<00:12:54.800><c> uh</c><00:12:54.959><c> more</c><00:12:55.680><c> I</c><00:12:55.920><c> guess</c><00:12:56.079><c> more</c><00:12:56.880><c> more</c>
+
+00:12:57.190 --> 00:12:57.200 align:start position:0%
+something uh more I guess more more
+ 
+
+00:12:57.200 --> 00:12:59.350 align:start position:0%
+something uh more I guess more more
+applicable<00:12:57.760><c> to</c><00:12:58.000><c> the</c><00:12:58.160><c> the</c><00:12:58.480><c> real</c><00:12:58.720><c> use</c><00:12:58.959><c> case.</c>
+
+00:12:59.350 --> 00:12:59.360 align:start position:0%
+applicable to the the real use case.
+ 
+
+00:12:59.360 --> 00:13:03.829 align:start position:0%
+applicable to the the real use case.
+Okay.<00:12:59.680><c> So</c><00:13:00.160><c> for</c><00:13:00.320><c> example</c><00:13:00.720><c> I</c><00:13:00.959><c> can</c><00:13:01.120><c> do</c><00:13:01.600><c> cats.</c><00:13:03.040><c> Well</c>
+
+00:13:03.829 --> 00:13:03.839 align:start position:0%
+Okay. So for example I can do cats. Well
+ 
+
+00:13:03.839 --> 00:13:05.750 align:start position:0%
+Okay. So for example I can do cats. Well
+so<00:13:04.079><c> this</c><00:13:04.240><c> one</c><00:13:04.560><c> will</c><00:13:04.720><c> have</c><00:13:04.959><c> several</c><00:13:05.279><c> types</c><00:13:05.519><c> of</c>
+
+00:13:05.750 --> 00:13:05.760 align:start position:0%
+so this one will have several types of
+ 
+
+00:13:05.760 --> 00:13:07.750 align:start position:0%
+so this one will have several types of
+cats.<00:13:06.480><c> Okay.</c><00:13:06.800><c> Which</c><00:13:07.040><c> I</c><00:13:07.200><c> don't</c><00:13:07.360><c> want</c><00:13:07.440><c> to</c><00:13:07.519><c> type</c>
+
+00:13:07.750 --> 00:13:07.760 align:start position:0%
+cats. Okay. Which I don't want to type
+ 
+
+00:13:07.760 --> 00:13:09.430 align:start position:0%
+cats. Okay. Which I don't want to type
+it<00:13:07.920><c> myself.</c><00:13:08.240><c> So</c><00:13:08.320><c> I'm</c><00:13:08.480><c> going</c><00:13:08.560><c> to</c><00:13:08.639><c> copy</c><00:13:08.959><c> from</c><00:13:09.200><c> my</c>
+
+00:13:09.430 --> 00:13:09.440 align:start position:0%
+it myself. So I'm going to copy from my
+ 
+
+00:13:09.440 --> 00:13:17.990 align:start position:0%
+it myself. So I'm going to copy from my
+example<00:13:10.160><c> page</c><00:13:10.560><c> number</c><00:13:11.519><c> 17.</c>
+
+00:13:17.990 --> 00:13:18.000 align:start position:0%
+ 
+ 
+
+00:13:18.000 --> 00:13:21.030 align:start position:0%
+ 
+Okay,<00:13:18.880><c> see</c><00:13:19.120><c> I</c><00:13:19.279><c> got</c><00:13:19.440><c> a</c><00:13:19.600><c> bunch</c><00:13:19.760><c> of</c><00:13:19.920><c> cats</c><00:13:20.240><c> in</c><00:13:20.480><c> here.</c>
+
+00:13:21.030 --> 00:13:21.040 align:start position:0%
+Okay, see I got a bunch of cats in here.
+ 
+
+00:13:21.040 --> 00:13:23.509 align:start position:0%
+Okay, see I got a bunch of cats in here.
+Okay,<00:13:21.760><c> and</c><00:13:22.000><c> what</c><00:13:22.320><c> makes</c><00:13:22.880><c> you</c><00:13:23.040><c> know</c><00:13:23.120><c> it's</c><00:13:23.360><c> more</c>
+
+00:13:23.509 --> 00:13:23.519 align:start position:0%
+Okay, and what makes you know it's more
+ 
+
+00:13:23.519 --> 00:13:27.110 align:start position:0%
+Okay, and what makes you know it's more
+applicable<00:13:24.480><c> is</c><00:13:24.720><c> that</c><00:13:25.040><c> I</c><00:13:25.279><c> need</c><00:13:25.440><c> to</c><00:13:25.600><c> loop</c><00:13:26.959><c> you</c>
+
+00:13:27.110 --> 00:13:27.120 align:start position:0%
+applicable is that I need to loop you
+ 
+
+00:13:27.120 --> 00:13:31.350 align:start position:0%
+applicable is that I need to loop you
+know<00:13:27.760><c> uh</c><00:13:28.399><c> throughout</c><00:13:28.880><c> this</c><00:13:29.360><c> items</c><00:13:30.800><c> and</c><00:13:31.120><c> that</c>
+
+00:13:31.350 --> 00:13:31.360 align:start position:0%
+know uh throughout this items and that
+ 
+
+00:13:31.360 --> 00:13:33.269 align:start position:0%
+know uh throughout this items and that
+would<00:13:31.519><c> be</c><00:13:31.680><c> something</c><00:13:31.920><c> that</c><00:13:32.160><c> the</c><00:13:32.399><c> for</c><00:13:32.639><c> loop</c><00:13:32.959><c> is</c>
+
+00:13:33.269 --> 00:13:33.279 align:start position:0%
+would be something that the for loop is
+ 
+
+00:13:33.279 --> 00:13:35.110 align:start position:0%
+would be something that the for loop is
+typically<00:13:33.680><c> used</c><00:13:34.160><c> rather</c><00:13:34.480><c> than</c><00:13:34.639><c> just</c>
+
+00:13:35.110 --> 00:13:35.120 align:start position:0%
+typically used rather than just
+ 
+
+00:13:35.120 --> 00:13:38.870 align:start position:0%
+typically used rather than just
+outputting<00:13:36.240><c> the</c><00:13:36.560><c> number</c><00:13:36.959><c> of</c><00:13:37.760><c> like</c><00:13:38.160><c> 1</c><00:13:38.320><c> to</c><00:13:38.560><c> 10,</c>
+
+00:13:38.870 --> 00:13:38.880 align:start position:0%
+outputting the number of like 1 to 10,
+ 
+
+00:13:38.880 --> 00:13:42.230 align:start position:0%
+outputting the number of like 1 to 10,
+right?<00:13:39.680><c> So</c><00:13:40.079><c> in</c><00:13:40.320><c> in</c><00:13:40.639><c> this</c><00:13:40.880><c> case</c><00:13:41.600><c> I</c><00:13:41.920><c> can</c><00:13:42.000><c> do</c>
+
+00:13:42.230 --> 00:13:42.240 align:start position:0%
+right? So in in this case I can do
+ 
+
+00:13:42.240 --> 00:13:46.550 align:start position:0%
+right? So in in this case I can do
+something<00:13:42.480><c> like</c><00:13:42.639><c> this</c><00:13:42.959><c> four.</c><00:13:43.760><c> Okay,</c><00:13:44.720><c> cons</c><00:13:45.920><c> cat</c>
+
+00:13:46.550 --> 00:13:46.560 align:start position:0%
+something like this four. Okay, cons cat
+ 
+
+00:13:46.560 --> 00:13:48.870 align:start position:0%
+something like this four. Okay, cons cat
+of<00:13:46.959><c> cats</c>
+
+00:13:48.870 --> 00:13:48.880 align:start position:0%
+of cats
+ 
+
+00:13:48.880 --> 00:13:53.750 align:start position:0%
+of cats
+and<00:13:49.120><c> then</c><00:13:49.279><c> I</c><00:13:49.519><c> can</c><00:13:49.600><c> just</c><00:13:49.839><c> do</c><00:13:50.000><c> print</c><00:13:50.639><c> of</c><00:13:51.200><c> cat</c>
+
+00:13:53.750 --> 00:13:53.760 align:start position:0%
+and then I can just do print of cat
+ 
+
+00:13:53.760 --> 00:13:55.670 align:start position:0%
+and then I can just do print of cat
+or<00:13:53.920><c> console.lo</c><00:13:54.720><c> not</c><00:13:54.959><c> print</c><00:13:55.200><c> that's</c><00:13:55.440><c> that's</c>
+
+00:13:55.670 --> 00:13:55.680 align:start position:0%
+or console.lo not print that's that's
+ 
+
+00:13:55.680 --> 00:13:59.750 align:start position:0%
+or console.lo not print that's that's
+Python.<00:13:56.639><c> Okay,</c><00:13:56.959><c> console.loc</c><00:13:57.920><c> cat.</c><00:13:58.639><c> Okay,</c><00:13:59.440><c> so</c>
+
+00:13:59.750 --> 00:13:59.760 align:start position:0%
+Python. Okay, console.loc cat. Okay, so
+ 
+
+00:13:59.760 --> 00:14:01.670 align:start position:0%
+Python. Okay, console.loc cat. Okay, so
+this<00:14:00.000><c> is</c><00:14:00.160><c> something</c><00:14:00.399><c> that</c><00:14:00.639><c> I</c><00:14:00.880><c> find</c><00:14:01.120><c> myself</c>
+
+00:14:01.670 --> 00:14:01.680 align:start position:0%
+this is something that I find myself
+ 
+
+00:14:01.680 --> 00:14:03.189 align:start position:0%
+this is something that I find myself
+doing
+
+00:14:03.189 --> 00:14:03.199 align:start position:0%
+doing
+ 
+
+00:14:03.199 --> 00:14:06.389 align:start position:0%
+doing
+much<00:14:03.519><c> much</c><00:14:03.920><c> more</c><00:14:04.240><c> than</c><00:14:05.440><c> make</c><00:14:05.680><c> a</c><00:14:05.920><c> number</c><00:14:06.160><c> like</c>
+
+00:14:06.389 --> 00:14:06.399 align:start position:0%
+much much more than make a number like
+ 
+
+00:14:06.399 --> 00:14:09.030 align:start position:0%
+much much more than make a number like
+this.<00:14:07.120><c> Okay,</c>
+
+00:14:09.030 --> 00:14:09.040 align:start position:0%
+this. Okay,
+ 
+
+00:14:09.040 --> 00:14:10.790 align:start position:0%
+this. Okay,
+and<00:14:09.199><c> I</c><00:14:09.360><c> mean</c><00:14:09.519><c> in</c><00:14:09.680><c> Python</c><00:14:10.079><c> you</c><00:14:10.240><c> can</c><00:14:10.320><c> also</c><00:14:10.639><c> do</c>
+
+00:14:10.790 --> 00:14:10.800 align:start position:0%
+and I mean in Python you can also do
+ 
+
+00:14:10.800 --> 00:14:12.310 align:start position:0%
+and I mean in Python you can also do
+something<00:14:11.040><c> like</c><00:14:11.199><c> this</c><00:14:11.440><c> already,</c><00:14:11.839><c> right?</c><00:14:12.160><c> In</c>
+
+00:14:12.310 --> 00:14:12.320 align:start position:0%
+something like this already, right? In
+ 
+
+00:14:12.320 --> 00:14:16.870 align:start position:0%
+something like this already, right? In
+Python<00:14:12.720><c> you</c><00:14:12.959><c> would</c><00:14:13.120><c> do</c><00:14:13.279><c> like</c><00:14:13.680><c> for</c><00:14:14.560><c> cat</c><00:14:15.199><c> in</c><00:14:15.519><c> cats</c>
+
+00:14:16.870 --> 00:14:16.880 align:start position:0%
+Python you would do like for cat in cats
+ 
+
+00:14:16.880 --> 00:14:20.470 align:start position:0%
+Python you would do like for cat in cats
+Jew.<00:14:17.360><c> So</c><00:14:18.160><c> typically</c><00:14:18.639><c> that's</c><00:14:19.040><c> how</c><00:14:19.839><c> looping</c><00:14:20.320><c> is</c>
+
+00:14:20.470 --> 00:14:20.480 align:start position:0%
+Jew. So typically that's how looping is
+ 
+
+00:14:20.480 --> 00:14:23.750 align:start position:0%
+Jew. So typically that's how looping is
+going<00:14:20.560><c> to</c><00:14:20.639><c> be</c><00:14:20.800><c> done</c><00:14:21.440><c> per</c><00:14:21.680><c> se.</c><00:14:22.480><c> Okay.</c><00:14:22.800><c> Not</c><00:14:23.440><c> not</c>
+
+00:14:23.750 --> 00:14:23.760 align:start position:0%
+going to be done per se. Okay. Not not
+ 
+
+00:14:23.760 --> 00:14:27.030 align:start position:0%
+going to be done per se. Okay. Not not
+the<00:14:24.240><c> uh</c><00:14:24.800><c> not</c><00:14:25.040><c> the</c><00:14:25.279><c> number.</c><00:14:25.839><c> So</c><00:14:26.000><c> I</c><00:14:26.240><c> don't</c><00:14:26.399><c> do</c><00:14:26.720><c> the</c>
+
+00:14:27.030 --> 00:14:27.040 align:start position:0%
+the uh not the number. So I don't do the
+ 
+
+00:14:27.040 --> 00:14:30.069 align:start position:0%
+the uh not the number. So I don't do the
+number<00:14:27.279><c> at</c><00:14:27.519><c> all.</c><00:14:28.240><c> Okay.</c><00:14:28.560><c> So</c><00:14:29.440><c> check</c><00:14:29.839><c> something</c>
+
+00:14:30.069 --> 00:14:30.079 align:start position:0%
+number at all. Okay. So check something
+ 
+
+00:14:30.079 --> 00:14:45.590 align:start position:0%
+number at all. Okay. So check something
+like<00:14:30.320><c> this</c><00:14:30.720><c> more</c><00:14:31.040><c> useful.</c>
+
+00:14:45.590 --> 00:14:45.600 align:start position:0%
+ 
+ 
+
+00:14:45.600 --> 00:14:47.509 align:start position:0%
+ 
+And<00:14:45.920><c> by</c><00:14:46.079><c> the</c><00:14:46.240><c> way,</c><00:14:46.639><c> uh</c><00:14:46.720><c> just</c><00:14:46.880><c> just</c><00:14:47.199><c> to</c><00:14:47.360><c> make</c>
+
+00:14:47.509 --> 00:14:47.519 align:start position:0%
+And by the way, uh just just to make
+ 
+
+00:14:47.519 --> 00:14:49.750 align:start position:0%
+And by the way, uh just just to make
+sure<00:14:47.680><c> that</c><00:14:47.920><c> I</c><00:14:48.079><c> cover</c><00:14:48.399><c> this</c><00:14:48.639><c> before</c><00:14:48.880><c> I</c><00:14:49.120><c> go</c><00:14:49.279><c> on</c><00:14:49.600><c> is</c>
+
+00:14:49.750 --> 00:14:49.760 align:start position:0%
+sure that I cover this before I go on is
+ 
+
+00:14:49.760 --> 00:14:51.509 align:start position:0%
+sure that I cover this before I go on is
+that<00:14:50.079><c> you</c><00:14:50.240><c> know</c><00:14:50.560><c> it's</c><00:14:50.880><c> same</c><00:14:51.199><c> thing</c><00:14:51.279><c> with</c>
+
+00:14:51.509 --> 00:14:51.519 align:start position:0%
+that you know it's same thing with
+ 
+
+00:14:51.519 --> 00:14:55.350 align:start position:0%
+that you know it's same thing with
+Python.<00:14:52.560><c> If</c><00:14:52.720><c> you</c><00:14:52.880><c> ever</c><00:14:53.120><c> want</c><00:14:53.360><c> to</c><00:14:53.760><c> access</c><00:14:54.480><c> the</c>
+
+00:14:55.350 --> 00:14:55.360 align:start position:0%
+Python. If you ever want to access the
+ 
+
+00:14:55.360 --> 00:14:58.389 align:start position:0%
+Python. If you ever want to access the
+things<00:14:55.680><c> in</c><00:14:56.000><c> your</c><00:14:56.160><c> array,</c><00:14:56.880><c> you</c><00:14:57.120><c> can</c><00:14:57.199><c> do</c><00:14:57.360><c> the</c><00:14:58.079><c> uh</c>
+
+00:14:58.389 --> 00:14:58.399 align:start position:0%
+things in your array, you can do the uh
+ 
+
+00:14:58.399 --> 00:15:00.629 align:start position:0%
+things in your array, you can do the uh
+square<00:14:58.720><c> brackets</c><00:14:59.279><c> with</c><00:14:59.519><c> the</c><00:14:59.680><c> index.</c><00:15:00.320><c> Okay,</c>
+
+00:15:00.629 --> 00:15:00.639 align:start position:0%
+square brackets with the index. Okay,
+ 
+
+00:15:00.639 --> 00:15:03.430 align:start position:0%
+square brackets with the index. Okay,
+for<00:15:00.720><c> example,</c><00:15:01.040><c> I</c><00:15:01.279><c> can</c><00:15:01.360><c> do</c><00:15:01.519><c> console.lo</c>
+
+00:15:03.430 --> 00:15:03.440 align:start position:0%
+for example, I can do console.lo
+ 
+
+00:15:03.440 --> 00:15:05.430 align:start position:0%
+for example, I can do console.lo
+because<00:15:03.680><c> I</c><00:15:03.920><c> forgot</c><00:15:04.160><c> to</c><00:15:04.320><c> tell</c><00:15:04.399><c> you</c><00:15:04.639><c> this.</c><00:15:05.120><c> If</c><00:15:05.199><c> I</c>
+
+00:15:05.430 --> 00:15:05.440 align:start position:0%
+because I forgot to tell you this. If I
+ 
+
+00:15:05.440 --> 00:15:08.470 align:start position:0%
+because I forgot to tell you this. If I
+do<00:15:05.600><c> cat</c><00:15:06.399><c> and</c><00:15:06.639><c> then</c><00:15:07.120><c> right</c><00:15:07.440><c> now</c><00:15:07.600><c> I</c><00:15:07.839><c> got</c>
+
+00:15:08.470 --> 00:15:08.480 align:start position:0%
+do cat and then right now I got
+ 
+
+00:15:08.480 --> 00:15:10.550 align:start position:0%
+do cat and then right now I got
+everything<00:15:09.040><c> in</c><00:15:09.279><c> an</c><00:15:09.519><c> array.</c><00:15:09.839><c> I</c><00:15:10.079><c> just</c><00:15:10.240><c> want</c><00:15:10.399><c> the</c>
+
+00:15:10.550 --> 00:15:10.560 align:start position:0%
+everything in an array. I just want the
+ 
+
+00:15:10.560 --> 00:15:14.230 align:start position:0%
+everything in an array. I just want the
+first<00:15:10.800><c> cat.</c><00:15:11.519><c> I</c><00:15:11.760><c> just</c><00:15:11.920><c> do</c><00:15:12.959><c> square</c><00:15:13.279><c> brackets</c><00:15:14.000><c> and</c>
+
+00:15:14.230 --> 00:15:14.240 align:start position:0%
+first cat. I just do square brackets and
+ 
+
+00:15:14.240 --> 00:15:17.030 align:start position:0%
+first cat. I just do square brackets and
+then<00:15:14.880><c> followed</c><00:15:15.199><c> by</c><00:15:15.360><c> the</c><00:15:15.600><c> index.</c><00:15:16.399><c> This</c><00:15:16.560><c> is</c><00:15:16.800><c> the</c>
+
+00:15:17.030 --> 00:15:17.040 align:start position:0%
+then followed by the index. This is the
+ 
+
+00:15:17.040 --> 00:15:19.829 align:start position:0%
+then followed by the index. This is the
+same<00:15:17.199><c> thing</c><00:15:17.279><c> as</c><00:15:17.519><c> Python,</c><00:15:18.560><c> right?</c><00:15:18.880><c> Zero</c><00:15:19.360><c> index</c>
+
+00:15:19.829 --> 00:15:19.839 align:start position:0%
+same thing as Python, right? Zero index
+ 
+
+00:15:19.839 --> 00:15:21.990 align:start position:0%
+same thing as Python, right? Zero index
+meaning<00:15:20.160><c> it's</c><00:15:20.399><c> the</c><00:15:20.560><c> first</c><00:15:20.720><c> item.</c><00:15:21.440><c> All</c><00:15:21.440><c> right?</c>
+
+00:15:21.990 --> 00:15:22.000 align:start position:0%
+meaning it's the first item. All right?
+ 
+
+00:15:22.000 --> 00:15:25.590 align:start position:0%
+meaning it's the first item. All right?
+If<00:15:22.160><c> you</c><00:15:22.399><c> do</c><00:15:22.639><c> one</c><00:15:23.440><c> that</c><00:15:23.680><c> the</c><00:15:23.920><c> second</c><00:15:24.160><c> item,</c>
+
+00:15:25.590 --> 00:15:25.600 align:start position:0%
+If you do one that the second item,
+ 
+
+00:15:25.600 --> 00:15:27.829 align:start position:0%
+If you do one that the second item,
+okay,<00:15:26.000><c> something</c><00:15:26.240><c> like</c><00:15:26.399><c> that.</c><00:15:26.880><c> Okay?</c>
+
+00:15:27.829 --> 00:15:27.839 align:start position:0%
+okay, something like that. Okay?
+ 
+
+00:15:27.839 --> 00:15:30.550 align:start position:0%
+okay, something like that. Okay?
+Although<00:15:28.480><c> I</c><00:15:28.800><c> wish</c><00:15:29.440><c> I</c><00:15:29.760><c> can</c><00:15:29.920><c> do</c><00:15:30.079><c> something</c><00:15:30.320><c> like</c>
+
+00:15:30.550 --> 00:15:30.560 align:start position:0%
+Although I wish I can do something like
+ 
+
+00:15:30.560 --> 00:15:34.710 align:start position:0%
+Although I wish I can do something like
+this<00:15:31.839><c> but</c><00:15:32.160><c> in</c><00:15:32.399><c> JavaScript</c><00:15:33.360><c> doesn't</c><00:15:33.760><c> work.</c><00:15:34.480><c> In</c>
+
+00:15:34.710 --> 00:15:34.720 align:start position:0%
+this but in JavaScript doesn't work. In
+ 
+
+00:15:34.720 --> 00:15:37.269 align:start position:0%
+this but in JavaScript doesn't work. In
+Python<00:15:35.360><c> if</c><00:15:35.519><c> you</c><00:15:35.680><c> do</c><00:15:36.160><c> negative</c><00:15:36.560><c> one</c><00:15:36.880><c> it</c><00:15:37.120><c> will</c>
+
+00:15:37.269 --> 00:15:37.279 align:start position:0%
+Python if you do negative one it will
+ 
+
+00:15:37.279 --> 00:15:40.230 align:start position:0%
+Python if you do negative one it will
+mean<00:15:37.440><c> the</c><00:15:37.839><c> last</c><00:15:38.160><c> item</c><00:15:39.120><c> but</c><00:15:39.360><c> in</c><00:15:39.600><c> JavaScript</c>
+
+00:15:40.230 --> 00:15:40.240 align:start position:0%
+mean the last item but in JavaScript
+ 
+
+00:15:40.240 --> 00:15:43.030 align:start position:0%
+mean the last item but in JavaScript
+land<00:15:40.880><c> there's</c><00:15:41.120><c> no</c><00:15:41.360><c> such</c><00:15:41.600><c> thing.</c><00:15:42.399><c> So</c><00:15:42.639><c> you</c><00:15:42.880><c> got</c>
+
+00:15:43.030 --> 00:15:43.040 align:start position:0%
+land there's no such thing. So you got
+ 
+
+00:15:43.040 --> 00:15:46.550 align:start position:0%
+land there's no such thing. So you got
+to<00:15:43.360><c> know</c><00:15:44.000><c> what</c><00:15:44.240><c> is</c><00:15:44.399><c> the</c><00:15:44.639><c> length</c><00:15:45.040><c> of</c><00:15:45.279><c> your</c><00:15:45.600><c> array</c>
+
+00:15:46.550 --> 00:15:46.560 align:start position:0%
+to know what is the length of your array
+ 
+
+00:15:46.560 --> 00:15:49.430 align:start position:0%
+to know what is the length of your array
+and<00:15:46.800><c> you</c><00:15:47.040><c> have</c><00:15:47.199><c> to</c><00:15:47.920><c> specify</c><00:15:48.480><c> what</c><00:15:48.720><c> that</c><00:15:48.959><c> is.</c>
+
+00:15:49.430 --> 00:15:49.440 align:start position:0%
+and you have to specify what that is.
+ 
+
+00:15:49.440 --> 00:15:52.230 align:start position:0%
+and you have to specify what that is.
+Okay.
+
+00:15:52.230 --> 00:15:52.240 align:start position:0%
+Okay.
+ 
+
+00:15:52.240 --> 00:15:56.300 align:start position:0%
+Okay.
+Unfortunately,<00:15:53.040><c> no.</c>
+
+00:15:56.300 --> 00:15:56.310 align:start position:0%
+ 
+ 
+
+00:15:56.310 --> 00:15:58.265 align:start position:0%
+ 
+[clears throat]
+
+00:15:58.265 --> 00:15:58.275 align:start position:0%
+[clears throat]
+ 
+
+00:15:58.275 --> 00:16:28.870 align:start position:0%
+[clears throat]
+[snorts]
+
+00:16:28.870 --> 00:16:28.880 align:start position:0%
+ 
+ 
+
+00:16:28.880 --> 00:16:30.790 align:start position:0%
+ 
+Okay.<00:16:29.360><c> And</c><00:16:29.519><c> the</c><00:16:29.759><c> last</c><00:16:29.920><c> thing</c><00:16:30.079><c> I</c><00:16:30.320><c> want</c><00:16:30.399><c> to</c><00:16:30.639><c> show</c>
+
+00:16:30.790 --> 00:16:30.800 align:start position:0%
+Okay. And the last thing I want to show
+ 
+
+00:16:30.800 --> 00:16:33.910 align:start position:0%
+Okay. And the last thing I want to show
+you<00:16:31.040><c> for</c><00:16:31.360><c> the</c><00:16:31.920><c> uh</c><00:16:32.079><c> JavaScript</c><00:16:32.880><c> intro</c><00:16:33.360><c> part</c><00:16:33.600><c> is</c>
+
+00:16:33.910 --> 00:16:33.920 align:start position:0%
+you for the uh JavaScript intro part is
+ 
+
+00:16:33.920 --> 00:16:36.629 align:start position:0%
+you for the uh JavaScript intro part is
+this<00:16:34.079><c> one.</c><00:16:35.040><c> So</c><00:16:35.680><c> just</c><00:16:35.920><c> how</c><00:16:36.079><c> to</c><00:16:36.240><c> work</c><00:16:36.399><c> with</c>
+
+00:16:36.629 --> 00:16:36.639 align:start position:0%
+this one. So just how to work with
+ 
+
+00:16:36.639 --> 00:16:39.189 align:start position:0%
+this one. So just how to work with
+objects.<00:16:37.279><c> Okay.</c><00:16:37.600><c> So</c><00:16:38.160><c> let's</c><00:16:38.480><c> do</c><00:16:38.639><c> this</c><00:16:38.880><c> one.</c>
+
+00:16:39.189 --> 00:16:39.199 align:start position:0%
+objects. Okay. So let's do this one.
+ 
+
+00:16:39.199 --> 00:16:41.350 align:start position:0%
+objects. Okay. So let's do this one.
+Okay.<00:16:39.440><c> So</c><00:16:39.600><c> I'm</c><00:16:39.759><c> going</c><00:16:39.920><c> to</c><00:16:40.079><c> follow</c><00:16:40.399><c> the</c><00:16:40.720><c> example</c>
+
+00:16:41.350 --> 00:16:41.360 align:start position:0%
+Okay. So I'm going to follow the example
+ 
+
+00:16:41.360 --> 00:16:45.030 align:start position:0%
+Okay. So I'm going to follow the example
+in<00:16:41.839><c> page</c><00:16:42.240><c> 23.</c><00:16:42.959><c> Okay.</c><00:16:43.360><c> So</c><00:16:43.519><c> I'm</c><00:16:43.759><c> going</c><00:16:43.839><c> to</c><00:16:43.920><c> copy</c>
+
+00:16:45.030 --> 00:16:45.040 align:start position:0%
+in page 23. Okay. So I'm going to copy
+ 
+
+00:16:45.040 --> 00:16:47.910 align:start position:0%
+in page 23. Okay. So I'm going to copy
+the<00:16:45.440><c> the</c><00:16:45.839><c> object</c><00:16:46.240><c> right</c><00:16:46.480><c> away.</c><00:16:46.880><c> So</c><00:16:47.519><c> uh</c><00:16:47.600><c> take</c><00:16:47.759><c> a</c>
+
+00:16:47.910 --> 00:16:47.920 align:start position:0%
+the the object right away. So uh take a
+ 
+
+00:16:47.920 --> 00:16:50.069 align:start position:0%
+the the object right away. So uh take a
+note<00:16:48.160><c> that</c><00:16:48.320><c> what</c><00:16:48.560><c> I</c><00:16:48.720><c> just</c><00:16:48.959><c> highlight</c><00:16:49.360><c> here</c>
+
+00:16:50.069 --> 00:16:50.079 align:start position:0%
+note that what I just highlight here
+ 
+
+00:16:50.079 --> 00:16:52.470 align:start position:0%
+note that what I just highlight here
+it's<00:16:50.399><c> like</c><00:16:50.560><c> a</c><00:16:50.880><c> dictionary</c><00:16:51.360><c> in</c><00:16:51.600><c> Python</c><00:16:52.240><c> right</c>
+
+00:16:52.470 --> 00:16:52.480 align:start position:0%
+it's like a dictionary in Python right
+ 
+
+00:16:52.480 --> 00:16:56.949 align:start position:0%
+it's like a dictionary in Python right
+in<00:16:52.800><c> here</c><00:16:53.360><c> the</c><00:16:53.680><c> students</c><00:16:54.560><c> is</c><00:16:55.279><c> a</c><00:16:55.920><c> a</c><00:16:56.320><c> collection</c>
+
+00:16:56.949 --> 00:16:56.959 align:start position:0%
+in here the students is a a collection
+ 
+
+00:16:56.959 --> 00:16:58.949 align:start position:0%
+in here the students is a a collection
+of<00:16:57.279><c> three</c><00:16:57.600><c> things</c><00:16:58.079><c> right</c><00:16:58.399><c> there</c><00:16:58.560><c> are</c><00:16:58.720><c> three</c>
+
+00:16:58.949 --> 00:16:58.959 align:start position:0%
+of three things right there are three
+ 
+
+00:16:58.959 --> 00:17:01.590 align:start position:0%
+of three things right there are three
+pairs<00:16:59.360><c> of</c><00:16:59.920><c> informations</c><00:17:00.480><c> in</c><00:17:00.720><c> here</c><00:17:01.199><c> the</c><00:17:01.440><c> first</c>
+
+00:17:01.590 --> 00:17:01.600 align:start position:0%
+pairs of informations in here the first
+ 
+
+00:17:01.600 --> 00:17:03.910 align:start position:0%
+pairs of informations in here the first
+pair<00:17:01.839><c> is</c><00:17:02.000><c> like</c><00:17:02.160><c> name</c><00:17:02.560><c> and</c><00:17:02.880><c> area</c><00:17:03.360><c> that's</c><00:17:03.680><c> one</c>
+
+00:17:03.910 --> 00:17:03.920 align:start position:0%
+pair is like name and area that's one
+ 
+
+00:17:03.920 --> 00:17:07.909 align:start position:0%
+pair is like name and area that's one
+item<00:17:04.720><c> and</c><00:17:04.880><c> then</c><00:17:05.120><c> another</c><00:17:05.919><c> item</c><00:17:06.400><c> is</c><00:17:06.799><c> age</c><00:17:07.120><c> and</c><00:17:07.439><c> 20</c>
+
+00:17:07.909 --> 00:17:07.919 align:start position:0%
+item and then another item is age and 20
+ 
+
+00:17:07.919 --> 00:17:10.150 align:start position:0%
+item and then another item is age and 20
+it<00:17:08.160><c> comes</c><00:17:08.319><c> in</c><00:17:08.559><c> pair</c><00:17:09.120><c> okay</c><00:17:09.360><c> so</c><00:17:09.520><c> that's</c>
+
+00:17:10.150 --> 00:17:10.160 align:start position:0%
+it comes in pair okay so that's
+ 
+
+00:17:10.160 --> 00:17:12.470 align:start position:0%
+it comes in pair okay so that's
+dictionary<00:17:10.640><c> in</c><00:17:10.880><c> Python</c><00:17:11.520><c> it's</c><00:17:11.839><c> called</c><00:17:12.000><c> object</c>
+
+00:17:12.470 --> 00:17:12.480 align:start position:0%
+dictionary in Python it's called object
+ 
+
+00:17:12.480 --> 00:17:16.069 align:start position:0%
+dictionary in Python it's called object
+in<00:17:12.799><c> JavaScript</c><00:17:13.600><c> okay</c><00:17:14.240><c> so</c><00:17:14.559><c> if</c><00:17:14.880><c> I</c><00:17:15.280><c> copy</c><00:17:15.600><c> this</c><00:17:15.839><c> one</c>
+
+00:17:16.069 --> 00:17:16.079 align:start position:0%
+in JavaScript okay so if I copy this one
+ 
+
+00:17:16.079 --> 00:17:17.829 align:start position:0%
+in JavaScript okay so if I copy this one
+and<00:17:16.240><c> I</c><00:17:16.720><c> you</c><00:17:16.880><c> know</c><00:17:17.039><c> delete</c><00:17:17.360><c> everything</c><00:17:17.600><c> in</c>
+
+00:17:17.829 --> 00:17:17.839 align:start position:0%
+and I you know delete everything in
+ 
+
+00:17:17.839 --> 00:17:21.110 align:start position:0%
+and I you know delete everything in
+here.<00:17:18.240><c> Okay,</c><00:17:19.120><c> I</c><00:17:19.439><c> can</c><00:17:19.600><c> work</c><00:17:19.760><c> with</c><00:17:20.000><c> object</c><00:17:20.640><c> by</c>
+
+00:17:21.110 --> 00:17:21.120 align:start position:0%
+here. Okay, I can work with object by
+ 
+
+00:17:21.120 --> 00:17:23.189 align:start position:0%
+here. Okay, I can work with object by
+for<00:17:21.280><c> example</c><00:17:21.679><c> I</c><00:17:21.919><c> can</c><00:17:22.000><c> access</c><00:17:22.400><c> the</c><00:17:22.640><c> property</c>
+
+00:17:23.189 --> 00:17:23.199 align:start position:0%
+for example I can access the property
+ 
+
+00:17:23.199 --> 00:17:26.230 align:start position:0%
+for example I can access the property
+right<00:17:23.839><c> in</c><00:17:24.160><c> Python</c><00:17:24.640><c> if</c><00:17:24.880><c> you</c><00:17:24.959><c> have</c><00:17:25.120><c> dictionary</c>
+
+00:17:26.230 --> 00:17:26.240 align:start position:0%
+right in Python if you have dictionary
+ 
+
+00:17:26.240 --> 00:17:29.110 align:start position:0%
+right in Python if you have dictionary
+and<00:17:26.480><c> you</c><00:17:26.720><c> want</c><00:17:26.880><c> to</c><00:17:27.439><c> access</c><00:17:27.839><c> the</c><00:17:28.240><c> the</c><00:17:28.640><c> property</c>
+
+00:17:29.110 --> 00:17:29.120 align:start position:0%
+and you want to access the the property
+ 
+
+00:17:29.120 --> 00:17:31.669 align:start position:0%
+and you want to access the the property
+you<00:17:29.280><c> got</c><00:17:29.440><c> to</c><00:17:29.600><c> have</c><00:17:29.840><c> the</c><00:17:30.160><c> key</c><00:17:30.720><c> right</c><00:17:31.360><c> in</c>
+
+00:17:31.669 --> 00:17:31.679 align:start position:0%
+you got to have the key right in
+ 
+
+00:17:31.679 --> 00:17:33.750 align:start position:0%
+you got to have the key right in
+JavaScript<00:17:32.320><c> is</c><00:17:32.559><c> the</c><00:17:32.799><c> same</c><00:17:33.039><c> but</c><00:17:33.280><c> I</c><00:17:33.520><c> like</c><00:17:33.600><c> the</c>
+
+00:17:33.750 --> 00:17:33.760 align:start position:0%
+JavaScript is the same but I like the
+ 
+
+00:17:33.760 --> 00:17:37.830 align:start position:0%
+JavaScript is the same but I like the
+syntax<00:17:34.240><c> even</c><00:17:34.480><c> better</c><00:17:34.799><c> I</c><00:17:35.039><c> can</c><00:17:35.120><c> do</c><00:17:35.280><c> student</c><00:17:36.240><c> okay</c>
+
+00:17:37.830 --> 00:17:37.840 align:start position:0%
+syntax even better I can do student okay
+ 
+
+00:17:37.840 --> 00:17:42.390 align:start position:0%
+syntax even better I can do student okay
+uh<00:17:38.000><c> I</c><00:17:38.160><c> can</c><00:17:38.320><c> do</c><00:17:38.480><c> dot</c><00:17:39.679><c> and</c><00:17:39.919><c> I</c><00:17:40.080><c> can</c><00:17:40.160><c> do</c><00:17:40.320><c> dot</c><00:17:41.360><c> name</c>
+
+00:17:42.390 --> 00:17:42.400 align:start position:0%
+uh I can do dot and I can do dot name
+ 
+
+00:17:42.400 --> 00:17:46.470 align:start position:0%
+uh I can do dot and I can do dot name
+okay<00:17:43.120><c> I</c><00:17:43.360><c> get</c><00:17:43.919><c> every</c><00:17:44.240><c> right</c><00:17:44.480><c> away</c><00:17:45.039><c> okay</c><00:17:46.080><c> if</c><00:17:46.320><c> you</c>
+
+00:17:46.470 --> 00:17:46.480 align:start position:0%
+okay I get every right away okay if you
+ 
+
+00:17:46.480 --> 00:17:49.110 align:start position:0%
+okay I get every right away okay if you
+were<00:17:46.559><c> to</c><00:17:46.720><c> do</c><00:17:46.880><c> the</c><00:17:47.120><c> same</c><00:17:47.280><c> thing</c><00:17:47.840><c> With</c><00:17:48.240><c> Python</c><00:17:48.880><c> it</c>
+
+00:17:49.110 --> 00:17:49.120 align:start position:0%
+were to do the same thing With Python it
+ 
+
+00:17:49.120 --> 00:17:50.549 align:start position:0%
+were to do the same thing With Python it
+will<00:17:49.280><c> be</c><00:17:49.360><c> something</c><00:17:49.600><c> like</c><00:17:49.840><c> this.</c><00:17:50.080><c> You</c><00:17:50.240><c> can</c><00:17:50.400><c> do</c>
+
+00:17:50.549 --> 00:17:50.559 align:start position:0%
+will be something like this. You can do
+ 
+
+00:17:50.559 --> 00:17:54.870 align:start position:0%
+will be something like this. You can do
+print<00:17:51.360><c> and</c><00:17:51.679><c> then</c><00:17:51.919><c> student</c><00:17:52.640><c> and</c><00:17:52.960><c> then</c><00:17:53.440><c> name.</c><00:17:54.640><c> So</c>
+
+00:17:54.870 --> 00:17:54.880 align:start position:0%
+print and then student and then name. So
+ 
+
+00:17:54.880 --> 00:17:58.070 align:start position:0%
+print and then student and then name. So
+in<00:17:55.120><c> Python</c><00:17:56.160><c> uh</c><00:17:56.320><c> you</c><00:17:56.640><c> are</c><00:17:57.120><c> locked</c><00:17:57.520><c> into</c><00:17:57.840><c> the</c>
+
+00:17:58.070 --> 00:17:58.080 align:start position:0%
+in Python uh you are locked into the
+ 
+
+00:17:58.080 --> 00:18:01.430 align:start position:0%
+in Python uh you are locked into the
+syntax<00:17:58.559><c> of</c><00:17:58.880><c> the</c><00:17:59.760><c> square</c><00:18:00.160><c> bracket</c><00:18:00.960><c> and</c><00:18:01.200><c> then</c>
+
+00:18:01.430 --> 00:18:01.440 align:start position:0%
+syntax of the square bracket and then
+ 
+
+00:18:01.440 --> 00:18:04.310 align:start position:0%
+syntax of the square bracket and then
+you<00:18:01.679><c> have</c><00:18:01.760><c> to</c><00:18:01.919><c> do</c><00:18:02.080><c> the</c><00:18:02.400><c> quotation</c><00:18:03.120><c> on</c><00:18:03.360><c> the</c><00:18:03.600><c> key.</c>
+
+00:18:04.310 --> 00:18:04.320 align:start position:0%
+you have to do the quotation on the key.
+ 
+
+00:18:04.320 --> 00:18:07.190 align:start position:0%
+you have to do the quotation on the key.
+But<00:18:04.559><c> JavaScript</c><00:18:05.440><c> I</c><00:18:05.679><c> write</c><00:18:06.000><c> I</c><00:18:06.240><c> like</c><00:18:06.400><c> this</c><00:18:06.640><c> one</c><00:18:06.960><c> a</c>
+
+00:18:07.190 --> 00:18:07.200 align:start position:0%
+But JavaScript I write I like this one a
+ 
+
+00:18:07.200 --> 00:18:09.190 align:start position:0%
+But JavaScript I write I like this one a
+lot<00:18:07.360><c> more.</c><00:18:07.679><c> You</c><00:18:07.840><c> can</c><00:18:07.919><c> just</c><00:18:08.080><c> do</c><00:18:08.320><c> dot</c><00:18:08.799><c> and</c><00:18:09.039><c> then</c>
+
+00:18:09.190 --> 00:18:09.200 align:start position:0%
+lot more. You can just do dot and then
+ 
+
+00:18:09.200 --> 00:18:11.510 align:start position:0%
+lot more. You can just do dot and then
+name.<00:18:10.080><c> You</c><00:18:10.320><c> can</c><00:18:10.400><c> see</c><00:18:10.559><c> that</c><00:18:10.720><c> it</c><00:18:10.960><c> correspond</c><00:18:11.360><c> to</c>
+
+00:18:11.510 --> 00:18:11.520 align:start position:0%
+name. You can see that it correspond to
+ 
+
+00:18:11.520 --> 00:18:14.549 align:start position:0%
+name. You can see that it correspond to
+the<00:18:11.760><c> key</c><00:18:12.240><c> of</c><00:18:12.480><c> that</c><00:18:13.280><c> uh</c><00:18:13.440><c> of</c><00:18:13.600><c> the</c><00:18:13.840><c> object</c><00:18:14.080><c> that</c><00:18:14.320><c> I</c>
+
+00:18:14.549 --> 00:18:14.559 align:start position:0%
+the key of that uh of the object that I
+ 
+
+00:18:14.559 --> 00:18:17.350 align:start position:0%
+the key of that uh of the object that I
+defined.<00:18:15.120><c> Okay.</c><00:18:16.080><c> Although</c><00:18:16.559><c> there</c><00:18:16.799><c> is</c><00:18:17.039><c> nothing</c>
+
+00:18:17.350 --> 00:18:17.360 align:start position:0%
+defined. Okay. Although there is nothing
+ 
+
+00:18:17.360 --> 00:18:20.070 align:start position:0%
+defined. Okay. Although there is nothing
+to<00:18:17.600><c> prevent</c><00:18:17.919><c> me</c><00:18:18.160><c> from</c><00:18:18.480><c> actually</c><00:18:18.880><c> doing</c><00:18:19.840><c> same</c>
+
+00:18:20.070 --> 00:18:20.080 align:start position:0%
+to prevent me from actually doing same
+ 
+
+00:18:20.080 --> 00:18:23.029 align:start position:0%
+to prevent me from actually doing same
+thing<00:18:20.240><c> with</c><00:18:20.480><c> Python,</c><00:18:20.960><c> I</c><00:18:21.120><c> can</c><00:18:21.280><c> do</c><00:18:21.760><c> this</c><00:18:22.160><c> too.</c>
+
+00:18:23.029 --> 00:18:23.039 align:start position:0%
+thing with Python, I can do this too.
+ 
+
+00:18:23.039 --> 00:18:25.750 align:start position:0%
+thing with Python, I can do this too.
+Okay,<00:18:23.919><c> it</c><00:18:24.160><c> will</c><00:18:24.400><c> be</c><00:18:24.480><c> the</c><00:18:24.720><c> same.</c><00:18:25.280><c> Although</c>
+
+00:18:25.750 --> 00:18:25.760 align:start position:0%
+Okay, it will be the same. Although
+ 
+
+00:18:25.760 --> 00:18:28.230 align:start position:0%
+Okay, it will be the same. Although
+normally<00:18:26.320><c> write</c><00:18:26.640><c> it</c><00:18:27.360><c> uh</c><00:18:27.520><c> the</c><00:18:27.760><c> second</c><00:18:28.000><c> way</c>
+
+00:18:28.230 --> 00:18:28.240 align:start position:0%
+normally write it uh the second way
+ 
+
+00:18:28.240 --> 00:18:30.549 align:start position:0%
+normally write it uh the second way
+because<00:18:28.559><c> it's</c><00:18:29.120><c> much</c><00:18:29.440><c> longer</c><00:18:29.919><c> like</c><00:18:30.160><c> it's</c><00:18:30.400><c> much</c>
+
+00:18:30.549 --> 00:18:30.559 align:start position:0%
+because it's much longer like it's much
+ 
+
+00:18:30.559 --> 00:18:36.150 align:start position:0%
+because it's much longer like it's much
+more<00:18:30.799><c> to</c><00:18:31.039><c> type,</c><00:18:31.840><c> right?</c><00:18:33.200><c> So</c><00:18:34.320><c> uh</c><00:18:35.280><c> the</c><00:18:35.520><c> the</c><00:18:35.600><c> the</c>
+
+00:18:36.150 --> 00:18:36.160 align:start position:0%
+more to type, right? So uh the the the
+ 
+
+00:18:36.160 --> 00:18:38.230 align:start position:0%
+more to type, right? So uh the the the
+way<00:18:36.320><c> that</c><00:18:36.559><c> you</c><00:18:36.720><c> would</c><00:18:36.880><c> do</c><00:18:37.039><c> is</c><00:18:37.360><c> actually</c><00:18:37.840><c> just</c>
+
+00:18:38.230 --> 00:18:38.240 align:start position:0%
+way that you would do is actually just
+ 
+
+00:18:38.240 --> 00:18:40.950 align:start position:0%
+way that you would do is actually just
+you<00:18:38.400><c> know</c><00:18:38.559><c> go</c><00:18:38.799><c> through</c><00:18:39.679><c> uh</c><00:18:40.080><c> each</c><00:18:40.320><c> of</c><00:18:40.480><c> the</c><00:18:40.640><c> key</c>
+
+00:18:40.950 --> 00:18:40.960 align:start position:0%
+you know go through uh each of the key
+ 
+
+00:18:40.960 --> 00:18:45.430 align:start position:0%
+you know go through uh each of the key
+like<00:18:41.280><c> this</c><00:18:41.520><c> major</c><00:18:42.559><c> and</c><00:18:42.799><c> I</c><00:18:43.039><c> can</c><00:18:43.200><c> do</c><00:18:43.919><c> uh</c><00:18:44.080><c> the</c><00:18:44.400><c> age.</c>
+
+00:18:45.430 --> 00:18:45.440 align:start position:0%
+like this major and I can do uh the age.
+ 
+
+00:18:45.440 --> 00:18:48.070 align:start position:0%
+like this major and I can do uh the age.
+Okay.<00:18:46.000><c> Student.h</c>
+
+00:18:48.070 --> 00:18:48.080 align:start position:0%
+Okay. Student.h
+ 
+
+00:18:48.080 --> 00:18:50.470 align:start position:0%
+Okay. Student.h
+something<00:18:48.320><c> like</c><00:18:48.480><c> that.</c><00:18:48.799><c> Okay.</c><00:18:49.039><c> So,</c><00:18:50.080><c> I</c><00:18:50.320><c> like</c>
+
+00:18:50.470 --> 00:18:50.480 align:start position:0%
+something like that. Okay. So, I like
+ 
+
+00:18:50.480 --> 00:18:52.390 align:start position:0%
+something like that. Okay. So, I like
+this<00:18:50.640><c> one</c><00:18:50.880><c> even</c><00:18:51.120><c> more.</c><00:18:51.440><c> Okay.</c><00:18:51.840><c> Even</c><00:18:52.080><c> like</c>
+
+00:18:52.390 --> 00:18:52.400 align:start position:0%
+this one even more. Okay. Even like
+ 
+
+00:18:52.400 --> 00:18:54.630 align:start position:0%
+this one even more. Okay. Even like
+especially<00:18:52.799><c> when</c><00:18:53.120><c> you</c><00:18:53.280><c> have</c><00:18:53.679><c> uh</c><00:18:54.080><c> lots</c><00:18:54.400><c> of</c>
+
+00:18:54.630 --> 00:18:54.640 align:start position:0%
+especially when you have uh lots of
+ 
+
+00:18:54.640 --> 00:18:57.430 align:start position:0%
+especially when you have uh lots of
+fields<00:18:54.960><c> in</c><00:18:55.200><c> here</c><00:18:55.520><c> like</c><00:18:55.919><c> typing</c>
+
+00:18:57.430 --> 00:18:57.440 align:start position:0%
+fields in here like typing
+ 
+
+00:18:57.440 --> 00:19:00.070 align:start position:0%
+fields in here like typing
+the<00:18:57.919><c> quotation</c><00:18:58.480><c> is</c><00:18:58.799><c> quite</c><00:18:59.039><c> tedious.</c><00:18:59.760><c> I</c><00:19:00.000><c> don't</c>
+
+00:19:00.070 --> 00:19:00.080 align:start position:0%
+the quotation is quite tedious. I don't
+ 
+
+00:19:00.080 --> 00:19:02.789 align:start position:0%
+the quotation is quite tedious. I don't
+like<00:19:00.240><c> it</c><00:19:00.400><c> at</c><00:19:00.640><c> all.</c><00:19:00.960><c> So,</c><00:19:01.360><c> this</c><00:19:01.600><c> one</c><00:19:02.400><c> quite</c>
+
+00:19:02.789 --> 00:19:02.799 align:start position:0%
+like it at all. So, this one quite
+ 
+
+00:19:02.799 --> 00:19:05.590 align:start position:0%
+like it at all. So, this one quite
+concise<00:19:03.360><c> and</c><00:19:03.679><c> a</c><00:19:04.000><c> lot</c><00:19:04.080><c> of</c><00:19:04.240><c> languages</c><00:19:05.200><c> actually</c>
+
+00:19:05.590 --> 00:19:05.600 align:start position:0%
+concise and a lot of languages actually
+ 
+
+00:19:05.600 --> 00:19:08.070 align:start position:0%
+concise and a lot of languages actually
+follow<00:19:06.000><c> this</c><00:19:06.240><c> type</c><00:19:06.480><c> of</c><00:19:06.960><c> conventions</c><00:19:07.600><c> too</c><00:19:07.919><c> like</c>
+
+00:19:08.070 --> 00:19:08.080 align:start position:0%
+follow this type of conventions too like
+ 
+
+00:19:08.080 --> 00:19:12.310 align:start position:0%
+follow this type of conventions too like
+syntax<00:19:08.640><c> too.</c><00:19:09.360><c> So,</c><00:19:09.600><c> Python</c><00:19:10.160><c> again</c><00:19:10.400><c> is</c><00:19:10.640><c> a</c><00:19:11.840><c> it's</c><00:19:12.080><c> a</c>
+
+00:19:12.310 --> 00:19:12.320 align:start position:0%
+syntax too. So, Python again is a it's a
+ 
+
+00:19:12.320 --> 00:19:14.950 align:start position:0%
+syntax too. So, Python again is a it's a
+rare<00:19:12.799><c> uh</c><00:19:12.960><c> it's</c><00:19:13.120><c> a</c><00:19:13.360><c> it's</c><00:19:13.600><c> a</c><00:19:13.760><c> rare</c><00:19:14.480><c> um</c>
+
+00:19:14.950 --> 00:19:14.960 align:start position:0%
+rare uh it's a it's a rare um
+ 
+
+00:19:14.960 --> 00:19:21.990 align:start position:0%
+rare uh it's a it's a rare um
+convention,<00:19:15.600><c> I</c><00:19:15.840><c> guess.</c>
+
+00:19:21.990 --> 00:19:22.000 align:start position:0%
+ 
+ 
+
+00:19:22.000 --> 00:19:31.669 align:start position:0%
+ 
+That's<00:19:22.160><c> a</c><00:19:22.320><c> rare</c><00:19:22.640><c> convention.</c>
+
+00:19:31.669 --> 00:19:31.679 align:start position:0%
+ 
+ 
+
+00:19:31.679 --> 00:19:33.510 align:start position:0%
+ 
+Okay.<00:19:32.160><c> So,</c><00:19:32.320><c> I</c><00:19:32.559><c> think</c><00:19:32.640><c> this</c><00:19:32.799><c> is</c><00:19:33.039><c> uh</c><00:19:33.200><c> what</c><00:19:33.360><c> I'm</c>
+
+00:19:33.510 --> 00:19:33.520 align:start position:0%
+Okay. So, I think this is uh what I'm
+ 
+
+00:19:33.520 --> 00:19:35.350 align:start position:0%
+Okay. So, I think this is uh what I'm
+going<00:19:33.600><c> to</c><00:19:33.679><c> stop</c><00:19:33.919><c> for</c><00:19:34.160><c> now</c><00:19:34.400><c> for</c><00:19:34.640><c> the</c><00:19:35.039><c> uh</c><00:19:35.120><c> the</c>
+
+00:19:35.350 --> 00:19:35.360 align:start position:0%
+going to stop for now for the uh the
+ 
+
+00:19:35.360 --> 00:19:37.110 align:start position:0%
+going to stop for now for the uh the
+TypeScript<00:19:35.840><c> JavaScript</c><00:19:36.400><c> part.</c><00:19:36.720><c> We'll</c><00:19:36.960><c> come</c>
+
+00:19:37.110 --> 00:19:37.120 align:start position:0%
+TypeScript JavaScript part. We'll come
+ 
+
+00:19:37.120 --> 00:19:39.190 align:start position:0%
+TypeScript JavaScript part. We'll come
+back<00:19:37.440><c> definitely</c><00:19:38.000><c> because</c><00:19:38.400><c> you</c><00:19:38.640><c> can</c><00:19:38.799><c> see</c><00:19:38.960><c> that</c>
+
+00:19:39.190 --> 00:19:39.200 align:start position:0%
+back definitely because you can see that
+ 
+
+00:19:39.200 --> 00:19:41.270 align:start position:0%
+back definitely because you can see that
+there<00:19:39.440><c> are</c><00:19:39.520><c> a</c><00:19:39.600><c> lot</c><00:19:40.000><c> lots</c><00:19:40.320><c> and</c><00:19:40.559><c> lot</c><00:19:40.799><c> more</c><00:19:40.960><c> things</c>
+
+00:19:41.270 --> 00:19:41.280 align:start position:0%
+there are a lot lots and lot more things
+ 
+
+00:19:41.280 --> 00:19:44.390 align:start position:0%
+there are a lot lots and lot more things
+that<00:19:42.080><c> we</c><00:19:42.320><c> can</c><00:19:42.640><c> talk</c><00:19:42.880><c> about</c><00:19:43.200><c> right</c><00:19:43.440><c> but</c><00:19:43.760><c> I</c><00:19:44.000><c> think</c>
+
+00:19:44.390 --> 00:19:44.400 align:start position:0%
+that we can talk about right but I think
+ 
+
+00:19:44.400 --> 00:19:46.310 align:start position:0%
+that we can talk about right but I think
+uh<00:19:44.480><c> it</c><00:19:44.640><c> should</c><00:19:44.799><c> be</c><00:19:44.880><c> on</c><00:19:45.120><c> the</c><00:19:45.200><c> the</c><00:19:45.679><c> need</c><00:19:45.919><c> to</c><00:19:46.080><c> know</c>
+
+00:19:46.310 --> 00:19:46.320 align:start position:0%
+uh it should be on the the need to know
+ 
+
+00:19:46.320 --> 00:19:48.559 align:start position:0%
+uh it should be on the the need to know
+basis.
+

@@ -1,0 +1,1062 @@
+Okay, good afternoon everyone. Let's
+start. Okay. Um, so while you get
+started, let me uh kind of uh give you
+some introduction of today's uh
+activity. So today we are going to dive
+deep into the coding especially
+JavaScript but actually I'm going to
+teach you something even better. It's
+called the TypeScript. Okay. So last
+time we just kind of see how it works,
+right? JavaScript it's the language that
+can be run on the web browser and that's
+why everybody who do web uh web
+development has to know JavaScript but
+today actually I'm going to tell you
+another things called TypeScript which
+is an even better tool for uh working
+with JavaScript okay so today TypeScript
+it is
+Okay. So, let me give you some
+information on the the language itself
+because we haven't talked about it that
+much. Okay. So, JavaScript is a
+programming language. Finally, HTML and
+CSS is not a programming language. You
+typically don't do calculation with HTML
+and CSS. Although technically you can
+with CSS but it's not the full feature
+programming language. Okay. But
+JavaScript is the one that is fully uh
+capable of doing all kinds of
+programming stuff and it's very
+important because it's can be run on
+browser web browser you know I have uh
+mentioned this many many times. Okay.
+And uh another thing that we will do we
+will uh explore uh I I think maybe the
+second half of the class is that
+JavaScript cannot uh not only can be run
+on the web browser but can also be run
+on the operating system itself like your
+Windows laptop your Mac or Linux uh
+Linux operating system. So you can also
+use JavaScript on your computer similar
+way to how how would you use Python uh
+running on your computer. You can run
+JavaScript on your computer. And why
+would you want to do that? Because we
+want to develop a server application.
+And this is not the the kind of like the
+miss the the missing pieces for the uh
+for the first half of the class because
+we will be doing some web uh application
+but we will do something called the
+front end meaning that something that
+the user see from the web browser but
+actually to make a full feature uh web
+application the things that user don't
+see is something that is run on the
+server and for that we're going to be
+using JavaScript that is run on the
+server side and that uh required a bit
+of a uh uh you know some getting used to
+and also you need to install something
+called NodeJS
+it's called the JavaScript runtime okay
+we'll talk about this later okay and uh
+you know to give you a feel of you know
+the popular popularity of the language
+let me introduce you to Stack Overflow
+survey okay so Stack Overflow is the
+website that people who uh do lots of
+coding go there and ask questions. Okay.
+And it's very popular. Although nowadays
+with the rise of AI, this website become
+less and less popular, but it's still a
+very good source for uh answers. And
+actually the AI probably train on this
+website a lot too. uh every year this
+stack overflow website conduct a survey
+where you know more than 20,000
+developer answer the survey so it's very
+popular and uh quite reliable I would
+say okay and I want you to focus on the
+section called the programming scripting
+and markup language and as you can see
+that JavaScript is number one okay it's
+even more popular than HTML and CSS
+although this is the uh the the opinion
+from the web developer or the uh uh
+developer community. So not everyone in
+the world answer this uh survey. So uh
+take it with a grain of salt. But I
+would say that if you learn JavaScript
+there there are tons of you use use
+cases that you can do you know uh
+outside the the web development world
+because it's so popular. Okay. So I want
+to I want to in uh give you this
+information because I think it's not a
+waste of your time at all to learn this
+programming language. If you even want
+to do anything techreated, you will come
+across JavaScript very very uh very
+often I would say.
+Okay. But today we are not going to
+learn JavaScript uh directly although
+we're going to be using it a lot. uh but
+then there is a tool that actually even
+better or I would say a programming
+language that is even better than
+JavaScript it's called TypeScript okay
+the name similar right but the different
+it it hasn't it has the the name script
+at the end but the the different is type
+okay and that is the big word so
+Typescript is another programming
+language that actually a superset first
+I need to I need you to understand that
+it is a supererset of JavaScript. So it
+encompasses JavaScript inside the
+programming syntax and everything but it
+has even more uh functionality than
+JavaScripts. Okay. And the thing that is
+adding is called the static typing.
+Okay. You guys might not appreciate the
+static typing feature of the language
+just yet because when you were learning
+Python, Python does not have static
+typing either. Okay, JavaScript doesn't
+have static typing, but TypeScript and a
+lot of the programming in this world has
+static typing. And this is something
+that if you start to do more serious
+work on programming, static typing is
+really really useful. Okay, I will show
+you once we get there. But that's the
+that's the main point about the
+creation. So why TypeScript exists?
+Because of the static typing feature.
+Okay. All right. So it shares the same
+syntax as JavaScript. So by teaching you
+TypeScript, you will know JavaScript
+automatically. Okay. H but it add the
+static typing to it. Okay. So much
+better than JavaScript. Trust me. Okay.
+I I've been through this. So I've been
+on the denial for a long time because I
+don't want to learn new things. But once
+I get into Typescript, I don't want to
+go back to JavaScript anymore. Okay.
+All right. So in order to do that today,
+we're going to uh get our hands dirty on
+the actual uh coding itself. Okay. And
+in order to do that, you need the
+interactive environment so that you can
+type things, break things, and then
+iterate very quickly. And the tools that
+I recommend is called the Qua extension
+in VS Code. Okay. So, why don't everyone
+uh open VS Code and uh make sure that
+you have the extension called Quoka.
+This one right here.
+Okay. If you don't have it installed,
+yeah, why not? Okay.
+Next up, we are going to create a folder
+anywhere we want.
+Okay, I'm going to say TypeScript or
+something. Just name anything you want.
+Okay, and we are going to drag this
+folder into VS Code as usual
+like that.
+Okay,
+the first step is to create a file. So
+I'm going to create the file. It can be
+called anything. Doesn't really matter.
+I'm just saying test dot. So first I
+want you to try JavaScript first. Okay.
+So type.js.
+Again the name does not matter. What
+matters is the extension.js.
+Okay. Let's let's write something in
+here. And customary for every new
+language you're going to do hello world,
+right? So let's do console.lo.
+Okay. Hello world.
+Okay.
+And again, if you uh if you have this
+format on saved uh enabled, you should
+be able to have something like this,
+like say I, you know, I I just have a
+lot of space in front of it. If I hit
+save, kind of format it back to the to
+the right one. If not, you have to
+enable uh the you have to do format
+document once. So I guess for the first
+time that you use JavaScript, the VS
+code needs to know which formatter are
+you going to are you going to use. So if
+you right click at your file and say
+format document, it should ask you for
+which uh formatter to use. And the one
+that I recommend is called prettier
+which uh you already install uh during
+the first class. Okay? So choose this
+one and from now on every time you save
+it should format everything for you. And
+what I find particularly useful is this
+semicolon thing. So notice that uh in
+JavaScript uh we do uh I guess it's not
+mandatory but it's recommended to end
+the line with semicolon and you don't
+want to be typing semicolon every line.
+You want the formatter to do it for you
+right? So for example if I were to
+delete this right I can just hit save
+and then it adds a semicolon for me. So
+use formatter to your advantage please.
+So okay the next thing is how do I run
+this because this one is just a text
+file right I want to run this
+interactively. Okay the way to do is uh
+to bring up something called the context
+menu. So in VS Code, there's a bunch of
+menus in here, right? But there are menu
+that doesn't that's not in here and it's
+called the context menu. So to do that,
+you're going to do Ctrl P.
+Okay? Ctrl P will bring up a bar, right?
+And if you want to do context menu,
+you're going to do the larger than.
+Okay? And again, there are ton and tons
+of commands or menu that you can choose.
+Okay? The one that we want is called Ka.
+Okay. And once you start typing on it,
+then it should select uh you know filter
+uh some of the uh match matches for you.
+I want you to select the one called
+start on the current file. Okay, it
+could be somewhere you know below. Okay,
+so kind of search for it. But once you
+start using it, it will come to the top
+because you recently use it. So it's
+kind of it's aware of your history.
+Okay. So I want you to click uh hit
+enter on this particular option. Okay.
+So again to bring up the context menu
+we're going to do Ctrl P. Okay. And then
+larger than and then type Koka and then
+choose the option called start on
+current file file. Okay. And hit enter.
+and wait for for a second because the
+first time it needs to kind of start up
+the engine. But if you do this correctly
+then you should be greeted with more
+windows basically a more uh windows uh
+at the bottom. Okay.
+And now you should be able to see maybe
+the output of your console.log.
+Okay. Let me let me go and help you
+because the first time
+okay and uh you know certainly if you
+don't save the file right it will uh I
+mean it the the I think the change do
+get reflected this time but you know I
+usually just save the file just for just
+for a peace of mind right but you know
+you can also do something else like you
+can write console.lo block another thing
+like yes. Okay. And you can see that
+even before you saved it, it kind of run
+things automatically. So this is how
+quick it is for you to iterate on this
+file. It's like super interactive like
+new things coming up right away. I can
+even do console.lo
+like oneplus one, you know, I get two.
+Okay, you know, but keep in mind that um
+you know, it's the uh it's not the same
+as Jupyter notebook where if you just
+type oneplus 1 uh it will give you two
+right away. So let's say let me show you
+if I do this nothing happened but it
+does run like if you write oneplus 1 it
+runs in the it already ran but then you
+didn't tell it to output anything so you
+don't see any any output. It's not like
+Python Jupyter notebook in a way. So if
+you want to see something uh you know
+writing out you have to do console.log.
+Okay. You will be writing something like
+this a lot. Okay. So if I want to see
+this I do console.log
+and then I I see two in here. Okay.
+Something like that. Okay.
+And if you want to quit so right now you
+can imagine that the engine is running
+right. If you want to quit this, all you
+need to do is to hit this button right
+here. So, there's a stop button. Just
+hit stop and then the the interactivity
+is done. Okay. So, I'm going to hit
+stop. It's gone. Right now, nothing's
+printing anything. Right. If you want to
+bring it up again, you can bring the
+context menu back, which is control P,
+or even better control shift P. It
+already writes the larger than symbol
+for you. So you can do control P and
+larger than or control shift P and then
+you can just do uh you know scroll
+through the history and then I can just
+bring it up again. Okay. So you can
+start, you can finish. Okay. So that's
+the first thing you need to know how to
+use this tool. Okay.
+Okay. So let me show you one more couple
+more things that uh kind of it uh
+illustrate what I mean by using
+TypeScript. Okay. So uh I'm going to
+kind of I'm kind of jump through this uh
+uh uh back and forth. Okay. So bear with
+me. So So right now if I want to uh
+initialize a variable, right? I can do
+something like con okay a okay equal 10.
+Okay. And you know it's like Python,
+right? Python will have you'll be you'll
+be writing a equal 10 but for JavaScript
+you kind of need the decoration like
+constant a equal to 10 right of course
+if you console.lo lock right you'll get
+10 okay and again right now I'm not
+running anything right I don't have qua
+running so I I need to do just control
+shift p and then just start and now I
+should have 10 okay
+so you know the uh the javascript has
+this uh this this this trick where you
+know if I want to do a but then I want
+the digits I can do dot to fix Okay, I
+kind of jumped through this a little
+bit. So bear with me. But I just want to
+uh show you the feature of Typescript.
+That's why I'm showing you this. If I do
+two fix of two, you can see that uh the
+two fix part simply just make the
+digits. Okay. So a equal to 10. But if
+you want to do [clears throat] a and
+then dot two fix with two then you get
+10.00. Okay. You can you can you can
+change the number, right? You can do two
+fix of four and you get four digits.
+Okay, something like this.
+Okay, but watch this. What if I were to
+change this into a string? A string is
+like things with quotation, right? What
+if I do this?
+You can see that right now there's an
+error. Okay. And this error it just
+tells you exactly what it mean because
+if you have a number then you can do a
+number with two fix which which mean
+adding uh adding the digits right but if
+it's a string there's no such
+capability. That's why that's why it's
+saying that you know you cannot do this
+because a is not a number anymore. Okay.
+And you can see that you get this error.
+So then you can fix it accordingly.
+Right? But let me show you this. If I
+were to turn off this engine, right? I'm
+going to hit stop.
+You don't see this error anymore. Okay?
+And this is what I mean by static
+typing. So right now we are using
+JavaScript. JavaScript doesn't have
+static typing, meaning that it doesn't
+really care what data type you're doing.
+Okay? So, if you were to write this,
+this is a valid JavaScript expression.
+Okay? It doesn't care and it doesn't
+tell you if there's an error. There will
+be an error whenever you try to run this
+file. For example, if I were to run it
+with hooka, okay, I will say control
+shiftp and then start on the current
+file. See, I get an error when I'm
+running this file. This is called the
+runtime error. I only get error when I
+run the file. Okay? And this is
+something that I I would say most
+programming language apart from
+JavaScript and Python do have this
+capability called static typing. Okay.
+And okay so I think you're not convinced
+because you haven't seen this static
+typing language yet. Let me show you
+TypeScript. Okay. So I'm going to keep
+thing like it. Okay. And I'm going to
+stop it for now. Okay. See this one. No
+error whatsoever. Okay. So I'm going to
+create another file called test.ts.
+Okay. So now do this with me. So TS will
+initialize another type of language
+called TypeScript.
+Okay.
+And I'm going to do similar things.
+Okay. So con B equal 10.
+You cannot use a by the way. If you use
+a there will be error because you
+already use a in the first file. It kind
+of link one another. So it kind of know
+that in your project there's many you
+cannot do the same variable twice. Okay.
+So I have to use another name. So B
+equal 10.
+I can do console.lo
+B
+fine. Right. I can do console B.2 to fix
+4.
+Fine.
+I mean, it's essentially the same thing
+as the other file. It just change from A
+to B, right?
+But check this one out. What if I change
+from 10 to the string of 10?
+You see that?
+That is the power of static typing. I
+haven't run anything. I'm just typing
+things. I'm just writing my code. All
+right. And suddenly it just tell me that
+wait you got some error in your code
+even before I run anything. What is the
+error? Let me just you can move your
+mouse into it.
+There you go. I mean it looks kind of
+daunting but you can kind of follow
+the two fix does not exist on the type
+10. Okay. So it's uh you you'll get used
+to it but it's it is what it is. It's
+just saying that wait you have the
+string of 10 you cannot use the method
+to fix on it. You can only use it on the
+number. Okay. So if I want so I mean
+while I'm typing I start to see
+something like this I'll say oh I made
+mistakes right then I can just change it
+back
+okay even before I I run it okay I mean
+if you run it you'll see definitely I
+mean if I were to to run it with the
+TypeScript on I'm pretty sure it's going
+to fail okay so again I'm going to do
+control shiftp and then start on the
+current file
+It's going to fail.
+There you go. Same thing. Okay.
+You might not see much of the efficiency
+improvement here, but think about larger
+application. You don't run things like
+this. When you run things in large
+application, it takes time. And then
+sometime you don't see bugs like this
+right away. Sometime you get uh the
+error that kind of hidden somewhere and
+only shows up when you click only this
+button which you might not be testing it
+all the time. So having something that
+kind of guiding you while you're coding
+is like super super useful and it's like
+everywhere in all the languages except
+for Python and JavaScript unfortunately.
+Although if you want to I I there is a
+reason why okay it's not like Python is
+neglecting but it's targeting a
+different use case that's why it doesn't
+have static typing because static typing
+will come with the overhead of having to
+take care of a lot of things uh um for
+example all this uh like all this uh
+decoration and things like that which
+make things more uh slower to get
+started. So, Python is like I need to go
+very quickly. I need to get start right
+now. If it you have to do static typing,
+uh it's not too efficient in that way.
+So, Python has the philosophy uh a
+different philosophy than than most uh
+some of the languages that I'm using
+right now. Okay. So, I hope I'm
+convinced you why I'm teaching you
+TypeScript. Okay. Because for the larger
+application, it's really really a win.
+Okay. So, uh I'm going to start teaching
+you from the beginning now. Okay. And
+before we go, I think we should uh just
+make sure that everything here is
+commented out because if you leave it
+like this, it's going to interfere with
+the code that you are writing
+subsequently. So, what I can do is I'm
+going to select like this and then I'm
+going to do control and forward slash to
+comment things out. Okay? So, you don't
+need to delete things, right? You can
+just comment things out using control
+forward slash like this. Okay. And then
+I'm going to save it. So right now my
+JavaScript doesn't do anything which is
+good. Okay. We're going to focus on the
+TypeScript right now.
+Okay. So first thing uh is the uh
+variable. Okay. And then you can also
+turn on qua if you want just to make
+sure that um the engine is on. Yeah. But
+you know when you use TypeScript usually
+you can just kind of see uh the error
+from the from during the typing itself
+you don't even need to run it. Okay.
+Okay. So first thing is if I have
+variable I can have different type of
+decoration. So let is one thing I
+haven't told you yet. So say my name
+equal
+uh nitan. Okay. And I can also say cons.
+Okay. Your name equal
+sah.
+Okay.
+I don't know why the uh the color is
+different. It doesn't really matter. But
+in JavaScript there are two ways or
+typescript there are two ways. I guess
+there are more but two common ways of
+declaring variables. Right. So right now
+I just set my name and your name to a
+string, right? And of course I can
+console lock up both of them. So I can
+call console lock of my name. Okay, just
+send me run, right? Console.lo
+your name. Okay,
+Sarah.
+Okay. Okay. So the difference between
+let and cons is uh the fact that you
+cannot uh change the value of of so you
+can do something like this. Okay. For
+let right I say my name equal to sorry
+my name equal Tom.
+Okay. Of course in Python you can always
+do that when you declare something you
+can always change it but JavaScript uh
+not always. Okay. So this is fine. I can
+even console.lo
+my name.
+It's going to say Tom. Okay.
+But then if I were to change uh your
+name like your name equal uh
+uh win
+now it doesn't work.
+Okay. Because your name uh is declare
+with cons. Okay. So con come from
+constant. So you cannot redeclare or
+change the variable like this. Okay, it
+doesn't work. And again this error is
+not TypeScript error. This is JavaScript
+error. Okay, so even if you use
+JavaScript, you should be able to catch
+this error right away. It's not
+TypeScript.
+Okay, so you cannot do that. Uh so uh as
+a rule of thumb if you can always use
+con first. If you ever need to change
+the value of your variable then you can
+allow some variable to start with let.
+Okay. So but from now on you're going to
+see me using con all the time first.
+Okay.
+Oh, and by the way, I am following uh
+the the lectures in here. If uh if you
+cannot uh type in time, you can just
+copy and paste if you want. I'm kind of
+following this one. Okay. Okay. Uh next
+up, let's run down through some of the
+variables that you can use. It's going
+to be quite similar to Python. Okay.
+First of all, I can have different type
+of number uh different type of sorry,
+different type of data. Okay. So con
+number type. Okay. And again the name
+doesn't really matter but I'm just
+following my example uh in the slide.
+That's all. Okay. So this one can equal
+to maybe one if you so and this one's
+not the right one anymore. So I'm going
+to I'm going to comment it out. But so I
+can set a number I can set a variable to
+have a number as the value. Right? And
+the thing about TypeScript is that if
+you uh okay that never mind I'll show
+you later. Okay. Next uh it can be
+string. So string type equal uh and then
+this is a string. Okay.
+Okay. You have seen this before number
+and string. Okay.
+uh in JavaScript there is not much I
+guess not uh not a uh not much different
+if you were to use one or if you were to
+use like 1.0 zero. Okay. Although
+internally it's different between
+integer and float, right? But the way
+that you would interact with this is
+kind of the same. The same with Python.
+You don't really care if it's integer or
+float. It kind of it can change from one
+another uh throughout your language. So
+I I guess it's it's not too strict on
+whether it's float or integer. Okay. So
+that's fine. Uh the next one is boolean.
+So boolean is used a lot in the uh
+condition conditions. Okay. So maybe
+true.
+Okay. So true is uh a keyword. Okay. So
+you have to write it like this. In
+Python it will be true with the capital
+T. For here it will be the lowerase T.
+Okay. And of course if you want to be
+false yeah you can do that too, right?
+Con
+boolean type equal false.
+Okay. So, true false like this. Okay.
+Okay. What else? Uh I can also have
+something that is kind of empty. Okay.
+So, undefined
+type. Okay. Equal. So, again the name
+doesn't matter but I can just say this
+thing is I don't know undefined.
+Okay. So undefined is another keyword
+that signify that this value is I don't
+know. Okay.
+And also you can say the value is
+nothing.
+I can be null.
+Okay.
+Python also has something called none.
+Okay. You might not have used it that
+much but every language should have
+something that is say nothing. Okay. So
+uh so in JavaScript it's a little bit uh
+more detailed. So undefined meaning I
+don't know but now meaning nothing.
+Okay. So so when you use null is almost
+like I know that this is going to be I
+know that it is nothing right but
+undefined it's like I don't really know
+what it is. That's uh that's the meaning
+but but this is just a semantic
+semantics meaning that you can use it in
+what in what whichever way you design
+doesn't really matter uh but typically
+that's uh that's how the convention is
+maybe
+okay and also uh we can have an uh a
+list of variable okay so but in
+JavaScript it's called array in Python
+it's called list So array type equal and
+this one is going to be similar to
+Python list which is going to be
+enclosing in the square brackets. Okay.
+And inside you can do uh item uh
+separated by the commas similar to
+Python right is called list. This one is
+called array.
+Left.
+Okay. And in JavaScript and even
+TypeScript you are allowed to mix and
+match different data type. So I can do
+hello in here. It doesn't really matter.
+I can also do true. I can do undefined.
+I can do now. Okay. So I can keep a lot
+of value inside the array
+which is kind of good and bad things. I
+would say this is kind of bad but it's
+allowed. Okay.
+Okay. And the last thing uh it is
+something that's very similar to
+dictionary in Python but in JavaScript
+is called object. Okay. So cons
+object type equal. Okay. Similar to
+Python we're going to use the curry
+curly braces. Okay. And inside there
+will be item that comprises of the key
+and the value right. So key of one
+is going to have the value of one. Okay.
+And key of two is going to have value of
+two. Okay.
+So basically think about this as the
+dictionary in Python. So in Python you
+would write something like this.
+in Python. Okay,
+it will be like object type
+equal key one
+one key two
+something this is this would this is
+what you would write in Python. Okay.
+Although you can see the different in
+JavaScript it's less verbose meaning
+that you don't need the quotation for
+the key. In Python you are forced to put
+the enclosing uh quotation in front of
+the key but in JavaScript you don't need
+to. Okay. So even if you you can see you
+can try to do it. You can put the
+quotation in front of the key uh
+enclosing the key and the formatter will
+take it out automatically. Like you can
+even try it. Okay. So I can show you
+this. If I were to put the quotation
+enclosing key one, if I did save, it's
+gone. Okay. So the formatter is going to
+take it out for you anyway. So no need
+to do it. Okay.
+Okay. So, uh if you ever need to inspect
+your uh variable uh the type of
+variable, I think you can do something
+like this. Actually, let me see. I think
+Qua should have like a variable panel or
+something. Let me check.
+Oh, it's a pro features. Okay, never
+mind.
+Okay, never mind. It's an it's a pro
+feature. Okay. All right. So, if you
+ever need to um inspect your type of
+your uh your your variable, then you can
+do console.lo lock.
+Okay. And then you can do type of. Okay.
+And then just pick a pick a a variable
+that you want like number type. Okay.
+It'll be number. Okay. It will be
+number. Okay. If you do uh console lock
+of string type,
+you should get string.
+So uh
+you might come across this one but I
+rarely do something like this but you
+know you can. Okay. Uh boolean type you
+get boolean right. Uh what else I have?
+Uh undefined. So undefined is
+interesting. Undefined type.
+It's actually the type is called
+undefined. Okay. And if you do now type
+this is this one interesting. Now type
+is object. Okay. And then uh array type
+is an object too. And then what if I do
+console.log
+uh type of object object type.
+Okay. Object.
+All right. So
+uh JavaScript has a lot of uh weird
+things I would say or I would say that
+the uh a
+exception right this is one of them. So
+basically I was telling you that you
+know that you have a lot of types in
+here right you have string array number
+and things like that that is called
+primitive type meaning that it's a it's
+a simple type okay and that one you
+usually have a have the type that
+correspond to that exact name for
+example number string boolean that's
+called the primitive type it's uh it's
+pretty simple and it has that exact type
+right but then once you go to something
+that a little bit more complicated like
+now array object JavaScript treat
+everything as an object like it's kind
+of like a composite type so it's non-
+primitive type so uh in other language I
+think it handles the typing more
+elegantly but JavaScript is kind of like
+I don't really care I just it's it's
+either you know the primitive type or
+the object which is kind of encompassing
+everything so that that is the part
+where I think that JavaScript might not
+uh I guess have uh a lot of consistency
+in the in the non-primitive type
+specification. Okay. And and and
+JavaScript it's uh it has a very uh uh
+strange beginning because it wasn't
+really creating uh created for to be
+used in a mass in such a uh a massive
+application uh like today. So it was
+creating just to do little things. So
+that's why some of this thing is
+actually not planned. it's kind of
+adding in later and that's why it has a
+lot of little little exception that is
+not consistent unlike the uh the
+language that is creating for a large
+application
+and I digress. Okay.
+All right. So you got the the variable.
+So next up okay let's do something more
+fun. Function. Okay.
+Okay. Let me just delete everything.
+It's fine. Okay. So function it's in
+Python. I should tell you in Python in
+Python you would do like def right hello
+world something like that right
+I should I should just write in Python
+right okay so Python you would do like
+def hello hello right and then like that
+and then print uh hello something like
+that right that would be Python which is
+not work doesn't work in here okay but
+in JavaScript you would do like function
+you would use a keyword called function
+which I make more sense to me. Okay,
+then I want to do hello. Okay, and this
+one I just use hello one because I have
+two of them. Okay, so first uh in the
+function uh in JavaScript you have to uh
+enclose the body of the function inside
+the curly braces. Okay, you cannot you
+cannot do the indentation like Python.
+It doesn't work. It will give you error.
+Okay. So, and actually Python is
+probably one of the very few language
+that use indentation. So, all the other
+languages using curly braces which I
+think makes more sense. Okay. So, Python
+is uh kind of kind of a weird thing on
+its own. So, I have to do curly bracelet
+and inside here I can write you know the
+logic that I need to do. For example, I
+can say uh console.log
+hello world. Okay.
+Like that. Okay. And notice that if I
+write function like this, it doesn't
+print anything onto the console yet.
+Okay. Because function needs to be
+called for the body to be executed.
+Okay? In order to call it, you got to
+use the name hello one and then followed
+by the calling procedure which is the
+enclosing parenthesis. Okay. And that is
+when you are going to get the hello
+world. Okay. This is not different from
+Python. Same thing, same concept.
+Function something that you define and
+then you would call or execute it later
+like this. Okay.
+The thing that you cannot do in Python
+but you can do it here is that you can
+even move this to the top which uh I
+find it quite interesting. Okay.
+You can move hello to the top and it
+will just do the same thing. If you try
+to do this in Python, it will give you
+error. It will say that I don't know
+what function you're talking about
+because you define the function later.
+But JavaScript is actually not doing
+that. It's actually putting the function
+on top automatically when it was
+running. So, uh just a little thing that
+um some people might find uh strange. I
+can do this too. Okay. Anyhow, okay, I
+want to put it back.
+Uh, a function like this, I would say
+it's not that useful. You know, what is
+more useful is when you are having the
+argument. Okay, so the argument is like
+this. You use name. Okay,
+for example, I want to get the name and
+then I'm going to hello that name. Okay,
+so I'm going to use this hello. Okay,
+plus name.
+And again you can uh you can add string
+to the number and it will just
+concatenate string. This is similar I
+guess not similar to Python. In Python
+you got to convert things but JavaScript
+uh I guess it's more lenient in this uh
+in this regard. So you can add string to
+the name right. So if I were to call
+this one,
+so first of all, if I try to call this
+one, it will give me error because when
+I call hello, I need to uh give it
+something, right? And you know, even if
+I don't give it anything, do you see
+what happened here? It's actually hello
+undefined.
+So undefined as I was telling you, it's
+like I don't know, right? So when you
+have the value that is missing it's like
+I don't know. So you get I don't know.
+Okay. Again this thing I don't I don't
+like this one at all because as a
+JavaScript it can run. So the fact that
+it can run I think it's bad because this
+one is definitely a bug in your code. It
+should not run but it actually run. So
+uh but Typescript is here to help you
+because this quickly squiggly red line
+this is the TypeScript coming to your
+aid meaning that it will tell you that
+something is wrong. So that is why I
+love TypeScript so much because it tells
+me that you know in your code even if
+you don't run anything there are two
+places that you need to fix. Okay. So
+let's fix fix the two places together.
+So the first error I'm going to put the
+mouse in here and you can see that wow
+I'm expecting one argument but I got
+zero because I haven't give you a name
+right right here. So let's give you a
+name. Okay.
+So I'm going to say nit run.
+Okay. And right away I got hello new
+run. Pretty cool.
+So check this out. It runs perfectly,
+right? But then there's still one error.
+Uh and this one I'll again come from
+TypeScript. It's not JavaScript at all.
+Let me just tell you, let me show you.
+Okay, it has uh this one might look
+foreign to you. Is it says that the
+parameter name has any type. Okay, so
+the thing is that Typescript doesn't
+really know what type of variable this
+is. So it cannot know whether this code
+below is going to be right or wrong.
+Okay. And if it doesn't know anything,
+it will just uh give it as the benefit
+of the doubt as any type. Okay. So any
+type meaning that it can do anything
+which is kind of wrong, right? So with
+not wrong but it's not secure. So we
+want to give we want to tell Typescript
+that you know what when I was when I'm
+using this name right here I want this
+one to be string
+okay so notice this one right here this
+part
+this part is actually not JavaScript
+like this colon and string
+this is not JavaScript this is
+TypeScript this is something that we add
+in addition to the the the the vanilla
+the pure JavaScript so that when we
+write the code we can we have an
+assistance to make sure that we're doing
+the right thing. Okay. And this one
+we're telling Typescript that okay name
+is going to be string. So then once it
+knows that the name is string then it
+can confirm that the code inside the
+body is correct. Okay, let me show you
+this. What if I were to change this into
+number? Okay, let me show you. If I
+change this into number uh let me uh if
+I do this. If I do name dot to fix four.
+Okay,
+it's going to it's going to tell me
+right away, right, that wait, if your
+variable is a string, you cannot call to
+fix four inside the body, right? But
+take a note that if I was to change this
+into a number,
+then it's gone,
+right?
+No int
+No number. It has to be number.
+Oh, okay. It's kind of confusing. Let me
+just stop qua for a bit. So, it's a it's
+a it's a runtime error with the compile
+error. So, if I were to stop the runtime
+the quoka, you can see that if I if if I
+tell Typescript that whatever coming
+into my function is number, then it
+allows me to call to fix four. Okay. But
+then it's going to give me another error
+because right now this is not number.
+Okay. So it kind of helps me uh go
+through my code and see if I make any
+mistakes. Okay. So if I want to do this,
+I got to make sure that whatever goes
+into my function when I call it this
+will be number. Okay. So let's let's fix
+the whole thing again. I'm going to
+change it back to string.
+Okay. And then I'm going to delete this.
+So then everything's happy. And again
+it's happy even before I run anything.
+This one I'm not running it. I'm just
+typing and then it already help me check
+the uh uh the correction uh the uh the
+type safety of my code. Okay. Again if I
+were to run it I should be pretty con
+confident that it should run without
+error. Okay. And that's probably one of
+the best thing that I found. Okay.
+Okay, before we take a break, I would
+like to tell you a one more way of
+writing function. Okay, which will come
+up a lot in this course. This is kind of
+like the uh standard way of writing
+function. There are another way is
+called the arrow function. Okay. So I
+would say that this one is like standard
+standard. Okay. But then there is the
+arrow function way. Okay. And what we do
+is we're going to say con hello to. So
+hello to is the name of the function.
+Okay. It's going to be equal to the
+parenthesis
+arrow and then the curly braces.
+Okay, this is you you you never seen
+this before, I'm pretty sure. Okay, uh
+but the syntax is analogous meaning that
+if I want to do the same function, same
+functionality, right? Of course, my body
+has to be inside the curly braces. Okay.
+So, I'm going to put this one in here.
+Okay. Same thing, right? Same same
+thing. Body inside the curly braces.
+Okay.
+The the name of the function first in
+here for the second way is here. So, the
+name is hello one or two. Okay. The
+argument. So, if I want to get the name
+argument, I have to names in here. Okay.
+And then I'm just say it's going to be
+string.
+Okay.
+That's it. Okay. It's uh it gets some it
+takes some getting used to I would say
+to be able to see the second one and
+kind of register this as a function. But
+trust me uh you will be seeing this a
+lot because this is kind of like the a
+modern way of writing function in many
+languages except Python again.
+All right. So if I were to uh call this
+function I can do the same thing. I can
+do hello to and then uh Sara.
+Okay. And I and I get Sara. Okay. So uh
+take your time to let this the second
+way sink in and convince yourself that
+it's the same uh for the most part.
+Although if you want to dig dive uh into
+the detail, there is actually difference
+between writing these two ways. Okay, it
+depend on the scope of the variable. So
+we will not go into that this in this
+this class but it does have some
+different
+Okay. So uh take some five minute breaks
+and come back and see you again.

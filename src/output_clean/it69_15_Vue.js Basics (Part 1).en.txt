@@ -1,0 +1,1181 @@
+Okay, let's continue, shall we?
+&gt;&gt; So the next stuff we are going to d uh
+dig deeper into Vue.js and you can kind
+of and after this we're going to be
+building all the cool applications you
+know that you can do and also uh you
+know anything is your imagination limit
+by your imagination now. Okay. So let's
+go.
+Okay. So again, so why do I choose
+Vue.js, you know, I think I choose this
+because it's easier to start like I
+mentioned last time uh you know the year
+before I choose another framework and I
+think students struggle to understand
+and to me I think the easier one uh is
+more fun. So this one it's going to
+you're going to write it like you just
+write HTML, CSS and JavaScript and then
+there are you know a great syntax and in
+no way in shape or form you know uh less
+powerful than the other solution that I
+chose last year. So no no less powerful
+than than the other one. So this is fine
+for building complex application. Okay.
+So uh let's open the uh VS code and
+hopefully you still uh back at the
+existing project. Okay. And it looks
+kind of daunting but we go through some
+of the files one at a time. So the uh uh
+the thing is when the things that
+happening on the root folder like all of
+these files actually just kind of set up
+files the actual code that you are going
+to write is mostly going to be in the
+source folder. So that's why you know
+can you expand this source folder? Okay.
+And then the uh I guess the the starting
+point for all of this actually called
+main.ts. Okay. So this is a starting
+point and right away you're going to be
+seeing that wait uh you see uh something
+called CSS and called style. CSS right
+so the entry point of our application
+actually load the CSS file. Okay. So
+that's another mechanism like normally
+you would write you would load CSS from
+the uh header file the header tag right
+but then now we are actually importing
+the CSS file from here okay and where is
+that CSS file it's actually next next to
+it so this guy right here right so this
+part okay import this part right so
+let's try something real quick right if
+I were to comment on it so I'm not going
+to import this and to comment you can do
+control and forward slash. Okay. Uh the
+common syntax in here is the double
+forward slash, but you can also do
+control forward slash to toggle it off
+like this. So no need to write it down
+uh to type it manually. Okay. And if I
+saved it, don't forget to save. Okay.
+Again, if you see something like this,
+that means you haven't saved it. So
+saved. Okay.
+And if I were to run p npm rundef one
+more time
+and then open it
+then you're going to see that the style
+is gone. Okay. So check that out. See if
+you can make it work like this. I can
+actually make it worse. Make it work.
+Okay. So again, this is the this is one
+way of importing CSS, right? If I put it
+back, I can just make it back here,
+right? And you know what? I can even
+just clear everything's in here, right?
+Just make sure that it's kind of clear.
+And I just write one thing like this
+body like similar to what you just did,
+right? Uh background color and we just
+do something like red,
+right? So kind of work almost the same,
+right? But then you just have you just
+have to know where things are, right?
+But uh to tell you the truth actually uh
+typically we don't write much CSS in
+here and you will see why because when
+you write things in here this is called
+the global style. is going to apply to
+all the entire website which you might
+want some like fonts and then the color
+some typical colors and things like that
+but you know when you kind of go deep
+into like specific things on your
+website this is not where you put the
+CSS file uh the CSS stuff okay
+so I'm going to I'm going to remove it
+for now so make my website like that
+Okay. So, next up is going to be uh and
+again the rest of the thing uh you kind
+of absorb do it uh uh through the
+through the time. Okay. So, the next
+thing is it's actually importing another
+thing called app do.view. Okay. So,
+that's the we cannot go try to follow
+the trail here. So what about app dot
+view? What happening here? What's
+happening here? So it's actually right
+here. Okay. And now you're going to
+start to see that this is actually the
+kind of like the the syntax or the
+template of view. Okay. So first thing
+is you're going to see something called
+script. Okay. And then you're going to
+see thing called template. Okay. So
+let's uh let's work something out first.
+So uh let let me just clear everything
+in here first. Just clear everything in
+app.view view first.
+Okay. And let's start with a very very
+simple things that you can do which is
+template. Okay. So the template is a
+starting point actually. Okay. I don't
+need this.
+Okay. And then you're going to close it.
+So almost like HTML, right? Okay.
+And maybe this is a good place for me to
+actually open side by side. So now it's
+empty, right? So in app dot view, right,
+if I delete everything and just have the
+templates, uh it's empty, right? If I
+just write maybe H1
+and maybe hello. Now I get hello. Okay.
+Oh, oh, by the way, you guys might not
+see color like this. So can you do this
+with me? There's another extension
+called Vue Official.
+I guess you need to install this one too
+or else you're going to see you're not
+going to see color which is uh hard to
+write code. Okay. So go to extension
+install this one and then your your code
+should start to look like a a more
+formatted one.
+Okay. And you know once you identify
+that this is the way that view is uh
+working then why don't you kind of go
+crazy right you can go crazy like before
+hello right you can do p tag you know
+like before like almost like when you
+were writing HTML right
+and then uh you can do you know h2 like
+my pet right you can do image tag you
+can do list right
+like Same thing that we did before,
+right?
+You know, like that.
+Okay. But notice that you you should
+have the behavior where if you change
+something uh on on your code, the the
+things that display it kind of change
+automatically. So that's kind of
+important behavior you want to get.
+Yeah.
+And also if it doesn't format things for
+you, you should uh you should right
+click and set uh and choose format
+document once like and then it's going
+to remember the formatter. So right now
+it might not format automatically for
+you. You have to format document
+manually one time and then after that
+it's going to do automatic formats.
+Okay?
+If not then maybe there are some other
+settings that you need to do. We we'll
+go through that uh later.
+&gt;&gt; So I guess for my computer, so I I never
+noticed this because when I do it, I
+just H1 and then it kind of do that,
+right? But yours not working. How was
+how is Mac doing? Is Mac off.
+Okay. Um let's let's move on, shall we?
+Okay. So what else can we do apart from
+just typing HTML because if that's the
+only uh capability then we don't need to
+use Vue at all. Okay. But the cool thing
+is that we can also uh incorporate
+JavaScript right away in this file. So
+we're going to have something called
+script okay uh setup and lang equal ts.
+Okay. And there you go. And again see
+the see the fact that I don't even need
+to do anything like I if I just close it
+it's uh it automatically fill in the
+remaining parts for me. So so uh uh see
+if that behavior uh is available on your
+editor. If not maybe I can take a look
+one more time but it should help you
+type basically. Right.
+Right. Uh and again if I just type
+script right now right I think it's also
+see it actually help me pick the one
+that I want. So I want the one that had
+setup lang equal ts I just pick that one
+and then just go there you go right and
+close it. So so typically you don't need
+to type anything much just start typing
+a little bit and you should be able to
+select the right option. Okay.
+Set up.
+Oh, by the way, if you open and close VS
+Code, uh, close and open, then you need
+to pm run diff one more time because
+your server is already stopped. Okay?
+So you need to uh turn on your server
+one more time.
+Sorry.
+Okay. So let's try something uh new in
+here. Between the script tag is actually
+uh you can write JavaScript. Okay. So
+right now if you make the typos in here
+it's actually going to yell at you. Like
+if you type something that's nonsense
+and you save it's actually going to be
+your website's going to crash. Okay. So
+you need to type a valid JavaScript in
+here like I don't know con message equal
+hello world. So that is the a valid
+JavaScript syntax.
+Okay.
+And I noticed that once your uh I guess
+your website clash sometime you can
+refresh and it comes back. So before you
+uh uh before you uh call for me maybe
+you can try refresh uh just one time you
+know save myself some walking
+right
+and I and I can even console.log lock.
+Remember when you write JavaScript uh if
+you want to see something you can
+console lock something right into in in
+Qua uh and you know if I console lock
+message then where is it right where
+where is this get locked it's actually
+going to be in console in your uh
+developer tool against that is your
+friend let me show you okay if I go to
+the more tools and developer tools
+And I can go to my console.
+Okay. And you see hello worlds in here
+here. So check uh see if you can do
+this. So if you console lock here, it
+should work in here.
+And that mean that things start to work
+for you. Okay. And I use this a lot when
+I uh write code when I want to debug
+things, you know, I just console log and
+check it out in here.
+That's enough.
+Yes.
+&gt;&gt; Oh, okay. You're going to be seeing this
+a lot from now on.
+Okay. Token left some typos in here.
+You need this. Yep. There you go. And
+then saved.
+Okay. And then you can uh do the
+console.
+&gt;&gt; I don't see anything. Oh, here. Okay.
+Next. Good.
+&gt;&gt; And again, I open console all the time.
+So, my go-to keyword is control shift J.
+I can open console. uh like with my uh
+keyboard shortcut. Okay, so you're going
+to see me do this all the time. Like
+when I want to see something, I just do
+console control shift J.
+Okay, let's try one more thing. All
+right, let's do uh I want to show what
+this is in here.
+Okay, that that that's my uh that's my
+problem because I have one a variable
+called hello world, right? I want to
+show the value of this in here. And uh
+if you recall, if you want to do that in
+JavaScript, you got to select the
+element like query selector and you're
+going to do that with the text content.
+So you you it does take a bunch of lines
+of JavaScript in order for the variable
+to get display onto the HTML. But check
+out how easy it is to do it here. Okay.
+All I need to do is actually I don't
+even need this anymore. Okay.
+Okay, I'm going to do this double
+mustache. This is called the double
+mustache syntax. Okay, and you write
+message.
+See that? It's pretty cool, right?
+This is like crazily easy, right? Um,
+compared to what you would have to do
+with the raw JavaScript. And this is
+kind of like the benefit of using a
+framework like this.
+And you can test that too if you change
+the text on top
+the text on the screen to change. Okay,
+just verify that with me.
+And this is called interpolation.
+Okay, we're going to interpolate the
+value of the variable right onto your
+templating syntax. That's pretty that's
+a very convenient way to do. Okay.
+And now I want to show you I want to
+highlight the difference between if you
+just write something like this too.
+Okay. Okay. I have another P tag and
+this time I only write maybe a single
+curly uh mustache curly brace,
+right? uh compare with if I were to
+write another one and even without any
+curly braces.
+Okay, I hope that is clear the whether I
+was writing three ways, right?
+The last two sent uh the last two thing
+it's just a text. It doesn't mean it's
+just a normal text. So, it's going to
+display whatever it is literally, right?
+But then for the double mustache uh
+syntax, it's actually going to
+interpolate things from the JavaScript
+land which is on top. Okay? So if you
+were to use the wrong variable name,
+then you're going to get error. Okay. So
+let's try that too. Okay. So if I were
+to choose like message to so I type the
+wrong v variable name. It's not going to
+work. So it's not going to clash your
+website as you can see here. But then it
+doesn't know what it is. So it's going
+to display undefined. So undefined
+turned out to be nothing here. Okay. And
+then even it even gives you the error
+where you can see that it doesn't really
+know what the message to is. Okay. So,
+uh you you have to be more careful from
+now on. You can't just type things
+randomly and expect it to work. Okay.
+And actually this the uh this double
+mustache uh syntax is quite powerful
+because you can even just write a normal
+JavaScript inside your template. So let
+me show you one + one. It's actually
+work too.
+Okay, you can even write um
+say let's say you have uh another
+variable called num equal uh one. So
+it's a number. Okay, you can even do
+some calculations in here. You can do uh
+double mustache and then num plus one.
+that will work too. Okay. Maybe I'll
+just change the number to be different
+like five. Okay.
+And if you wanted to do this with the
+pure JavaScript, it can you can you
+certainly can. It just take more work
+and then once your application get more
+gets more complex, things going to blow
+up. So this part this way of writing
+kind of keep your your code you know
+readable and maintainable.
+Okay. So, one application that you can
+do with this right away is why don't we
+show our age. Okay. I'm not so proud,
+but I will show my I will show you my
+age. Okay. So, if I were to, you know,
+I'm uh I think I'm like 43 years old. I
+lose count. But if I were to have
+something like this, right? Hello.
+Right.
+Okay. Hello, I am 43 years old. Right.
+That's fine. You know that's that's
+okay. Like if I publish this online,
+then yeah, people are going to see my
+age, right? But then what happen if
+people come back next year like this
+this information is going to be
+obsolete, right? So I think we want
+something that is more um dynamic and
+this is where you know coding will help
+you. Okay. So instead of coding hardcode
+that 43 years in here, why don't we
+calculate the age dynamically? Okay. And
+in order to do that we're going to go
+for birth year. Okay.
+Equal. Okay. I was born on 1982.
+Okay. which is quite long time ago,
+right? Okay. And if you want to see your
+age, you just have to subtract the birth
+year from the current year. And again,
+we can we can do that in JavaScript. So,
+we're going to do current year.
+Okay. I need more space here
+equal. Okay. And now this is going to be
+the syntax you might not seen, but you
+know, take my word for it. New date. So
+then get the get the new date and then
+get full year.
+Okay. All you need to do is to look it
+up. You know how do you find the current
+year in JavaScript? You know it's Google
+or AI is going to answer you correctly.
+Okay. So once I got the two years then I
+can just you know uh interpolate it into
+my uh HTML right. So I can say you know
+I don't want 43 to be hardcoded anymore.
+I want current year subtract by birth
+year.
+Okay. Actually, I'm 44 years old. Like I
+kind of lose count. So, yeah,
+I kind of lose count.
+So, why don't you uh help me put in your
+birth year and you can uh make a website
+that is actually showing the dynamic
+content now. Okay.
+Okay. And uh so that's is uh the basic
+templating. So next up what we can do
+next is style. Okay. So again uh style I
+mean just CSS. Okay. And you have seen
+one way to do it which is to uh add
+stuff into the style CSS file which
+lives in here right because in here
+there's a file called main that imports
+the style CSS right so if you make a
+change here one more time just to make
+sure body background color right red
+then I should see red okay so I Just
+just for uh if you want you can clear
+this file and then just make it empty if
+you want. Okay, but just certainly you
+can change anything in here and that
+will affect the whole website. It's
+called the global style. But view offer
+you an even more fine grain way of uh
+styling your your things because we can
+off we can also do this style.
+Okay. And uh I'm going to I'm just going
+to reset this. Okay. I don't need this
+anymore. Okay.
+Okay. I'm just going to delete it. It's
+okay. You don't need to keep it. Okay.
+So, let me show you this. If I if I
+write some things in here. Okay. Oh,
+actually, I forgot the another keyword
+called scope. That's kind of important.
+Scope. Okay. So, let's see. My HTML will
+have a div. Okay. And then there's a
+class called wrapper. Okay.
+uh you know from your homework everybody
+use class onto uh your CSS uh selector
+right and then I have H2 which another
+class called header okay like that so
+let's see if I want to style these two
+things uh let me just write something in
+here like uh test CSS or something
+okay so now I have something on my on my
+sites very simple
+So all you need to do if you want to
+style this thing you just you just write
+the normal CSS. Okay. So if you want to
+target the uh the class called wrapper
+then you just dot wrapper and this is
+just the normal CSS you know you can
+write anything you want like background
+color
+and then light gray light blue. You got
+light blue.
+Okay. You want to target H2 but dot H uh
+sorry the class called header, right?
+And then you just do uh I don't know
+color teal.
+There you go. Okay. Just the normal CSS.
+Okay.
+And then I just want to highlight the
+fact that you know when you write it
+this way uh the idea is that everything
+is contained in one file instead of go
+into different files like you might see
+you might come across some uh
+inconvenience where you see something on
+the HTML and then you have to go find
+that in your CSS file and that's kind of
+a you know how this approach is trying
+to solve that problems okay everything
+is colllocated
+Okay. And just want to point out that um
+the fact that I write scope in here,
+it's actually intentional because you're
+going to see that you know even from
+your homework, some of you has a pretty
+complicated looking website, right? and
+you're going to start to have problem
+trying to name your class to be uh
+unique, right? And that's that's a
+problem for big application. So when you
+use style with the scope uh keyword like
+this, it's going to make sure that the
+name that you uh that you pick for your
+class, okay, it's only valid in here.
+Okay. So it means that uh later on if
+you start to writing more complex uh
+application a different parts of your
+application can also reuse the name but
+then you can define the new style on it.
+So it kind of take like that the uh
+overhead uh kind of like mental overhead
+for you to kind of remember have to
+remember all the class name. So you you
+can always just say okay I'm gonna I'm
+gonna name my container wrapper always
+in every places but then in every in all
+the places we're gonna have different
+style for the for the class wrapper and
+you can do that in here because of the
+scope uh keywords in here and and you
+you you'll see that later on when we
+start to have multiple things combined
+into one another. you don't have to
+create the new class name all the time
+and that's a huge uh mental uh you know
+less mental overhead for you when you
+you know start coding. Okay.
+Okay. So next up the things that we can
+do uh is again event handling right
+remember uh I think last time we go
+through like click events and we go
+through maybe like form typing so maybe
+we can revisit that. Okay.
+Again, I'm just going to clear
+everything's up. I don't need this. I
+don't need this. Okay.
+There you go. And for that, I have a
+very very simple uh template. This is
+going to be a button. Okay. Button.
+Okay. And then click me.
+Okay. So the uh the idea is I want to
+click and then alert you know show the
+alert box. That's all I want. Right. So
+all I need to do is actually to write in
+here. So notice that this is a
+JavaScript parts, right? The JavaScript
+is where interactivity begins. So I'm
+going to define something called the
+event handler. Remember the same concept
+still hold right when you want to uh
+react to some events like click events
+you have to write a function that
+trigger when that event gets captured
+okay so it's called the event handler
+it's just a function in JavaScript so
+I'm going to say handle click
+okay
+and in here all I need to do is just to
+say alert hello
+Okay. So, think about this as stuff that
+you would write in your JS file before
+you write something like this, right?
+But now if you only have this uh this
+code right here then nothing's going to
+get fired because another thing you need
+to do apart from writing the event
+handler which is a function that reacts
+when something's happen you got to
+attach that function into your listener
+right so basically you have to tell uh
+the button to keep listening for the
+click events and then fire that events
+handler. Okay, it's called the listening
+to the events, right? Uh in your
+JavaScript, you would say button.listen
+to that event listener in here. You
+don't even need to do that. All you need
+to do is to do app click. Okay, it's the
+uh it's called the directive. It's a
+special directive uh creating by the
+view uh the view framework and then it
+allows you to listen to that particular
+click and then fire the handle click
+handler automatically.
+So that's it. No more button dot listen
+to listener and then that thing anymore.
+All you need to do is just add click
+equal
+some handler
+and check that out works. Okay, like I
+don't have I don't even have to write
+much and then you'll start to see that
+you can accomplish the same thing but
+which a much more cleaner way and that's
+the appeal of the framework.
+Okay. So, a couple things to keep in
+mind. Again, this is like almost like a
+code, right? So, you cannot misspell.
+For example, if I do handle click two,
+it doesn't work anymore. Okay? It might
+not crash your website, but it doesn't
+work. And then it's going to yell at
+you. It doesn't know what this is. So, I
+mean, it's not like it almost like a
+normal text, right? when you put things
+into the quotation, but actually the
+view uh uh extension actually kind of
+check things for you as if this click
+part is like a JavaScript like it's
+actually has to be uh kind of like
+consistent with your with your code in
+the script tag above. Okay, so you
+cannot uh just pick things randomly or
+just you know hopefully that it work it
+doesn't work. You gota you got to get it
+correctly like this. Okay.
+And there are many many things that you
+can do. Okay. So let's let's try
+something else. Like last time I think
+we do like mouse over like hover, right?
+You can do that too like mouse over.
+Okay. And then you can say that this
+thing is going to have uh like some
+mouse handler
+handler
+or handles or handle mouse or something.
+Just pick a name, right? And now you can
+come up here and then uh add another
+listener or handler, sorry. So handle
+mouse, right? And then just pick any
+action that you want. Okay, the easiest
+one we do console.lo lock, right? And
+say I a mouse here or something.
+Okay, you can see that it's pretty uh
+it's pretty concise syntax like no more
+add event listener anymore. Okay, just
+kind of so let me let me check if it
+works now first before I move on. Okay,
+so if I look at my console then if I see
+there's going to be mouse here right
+here. Okay. So, it works.
+Okay. You can you can pick another uh
+there's there are a couple more events
+that you want. Uh if you want to check
+out uh more directives for the events,
+then you can you can do key down submit
+and things like that. So, there are many
+many things that you can use uh similar
+to how you would do in the pure
+JavaScript too. Okay. I I'll leave this
+up for you to uh because it uh takes
+some typing.
+Okay. Okay. So let's uh let's explore
+more things shall we? So another thing
+that we can do is called components and
+that's is the uh the big things that
+will help you um make the application
+bigger and more maintainable is the
+concept of the components. Okay. And the
+component is the reusable UI blocks.
+Okay. And each component will have its
+own template script and style. Okay.
+Actually what you just did before before
+this topic you already write a
+component. Okay the fact that you have
+something like this in your file called
+app doview like this is actually a
+component. Okay but I it will make more
+sense if you have another component.
+Okay so let let's do this with me. I'm
+going to create a new file. Okay. And
+when you create a new file so make sure
+that it's actually in the source folder.
+Okay. So, if I I make sure that I'm
+somewhere in the source and I click new
+file right here. And I'm going to name
+this file nav.view.
+All right. So, notice the location. Uh
+please make sure that it's actually on
+the same location as your app doview.
+Okay. So, nav view and app.view. Okay.
+So we're going to we're going to create
+another I can say UI component called
+nav which you might be able to guess
+this is the navbar basically the
+navigation bar. Okay. So let's let's go
+through that shall we
+first start with template. Okay.
+You know what? We don't even need the
+style uh the the the um the script part
+if we don't need JavaScript. This is
+just going to be the template. Okay. So,
+I'm going to say div, right? And inside
+we're going to do two span
+and then like this. Okay. And this is
+going to be maybe like a a navigation
+bar. So, home and then uh about
+So again, make sure that you create a
+new file called nav.view and that's it's
+actually uh at the same level as your
+app.view. Okay. And just write something
+like this. Very simple. Okay.
+So right now if I look at my website
+again you won't see this home and
+uh you know you don't see this home and
+about anywhere like I want to you know
+where is this I want this to be in here
+right because it's a navigation bar so I
+want to put this thing in here and what
+I can do is actually go back to my appj
+view sorry okay and let's let's just
+remove this one I don't need this one
+anymore This one's kind of in a way.
+Okay,
+I'm just going to write something very e
+like this is the homepage, right?
+Homepage.
+Okay, so right now I have an homepage,
+right? But I want a navigation bar on
+top. Okay, so what I can do is I can
+import. Okay, so I'm going to say
+import. Okay, nav from dot forward
+slashnav.view
+view.
+Okay, so check this out. So we can
+import the navigation bar UI component
+from another files.
+And again, you have to make sure that
+the files are on the same level for this
+exact code to work. Okay, if you move
+the NAS component file into somewhere
+else, then the path is going to be
+different when you import.
+Right. And again, I'm almost done. I'm
+not done yet because this is the
+JavaScript part. Right. But I want to
+show this nav onto my page. Right. So,
+what I can do is I can just come right
+here and check this one out. I'm going
+to still do this that and then nav and
+then close.
+Isn't that weird?
+Okay, this might throw you off, but take
+some time to get that sink in. It's kind
+of important.
+Okay. But make sure. But first, let me
+show. See, it works, right? I can see
+the home and about appearing right now.
+Okay, so let that sink in. It's a it's a
+new concept, but it's used in all of the
+JavaScript framework nowadays. Like this
+is
+&gt;&gt; enough. Okay, you're good.
+&gt;&gt; Oh, yeah, it's inside the template.
+&gt;&gt; Okay, let me see.
+Nath from
+&gt;&gt; Oh, F is the lower case. Yeah.
+&gt;&gt; There's a button here. So, it works.
+It's actually work.
+&gt;&gt; But then I don't I don't see this nav.
+Okay. So, where's your nav?
+you actually import uh it uh this this
+part go to the app. See see when I
+import it's actually in the app doview
+you put it in the wrong place. Okay. So
+can you change that? So nav stay clean
+but you go to app and import nav into
+app. Okay.
+Okay.
+&gt;&gt; Okay.
+Okay. So, uh for those who get it to
+work, so I just want to point out that
+the uh the fact that I name my file with
+capital letter is actually intentional.
+And if you I think if you name your
+stuff uh with a lower case, it it's
+probably going to yell at you. I think I
+I haven't checked it uh in in detail but
+um so another thing is uh when you
+import things like this you know this is
+like a JavaScript things right it's is
+in the JavaScript land but for some
+reasons you were able to use this thing
+as if it was the uh HTML tag okay I
+don't know I don't know about you but
+when I when I was first introduced to
+this concept I find it very very
+confusing like how can I write my
+JavaScript object as if it was the HTML
+tag. Okay, the the explanation is that
+actually
+the whole things in here like this
+things in here is no longer HTML. It's
+just HTML in disguise. Actually behind
+the scene view actually format or
+compile all of this into JavaScript. So
+actually the whole thing that you're
+working with is actually JavaScript
+disguised as HTML. Okay. So that's why
+Vue was able to introduce like a at
+click to you because it's actually
+JavaScript inside. Okay. So uh and and
+the fact that you can write it like this
+is almost like a calling a function
+behind the scene. Okay. You don't have
+to understand that for now but this is
+like function basically. Okay. All
+right. So for if I can do this, there's
+nothing to stop me from doing this.
+Another one. Try that.
+And try that a lot.
+See that?
+Okay.
+And what's cool about this is you know
+what? Your stuff looks very, very ugly.
+So I'm going to start it a little bit.
+Okay. Scope.
+Now I'm back in nav.view. Okay.
+Okay. So, let's let me style something a
+little bit. So, I'm going to say this
+one class equal nav, right? You usually
+you style your your navbar, right? In
+your website, your nav looks pretty
+cool, right? So, let's do that.
+Okay. Let's do display flex
+and let's do uh gap of 0.5 rim
+and let's do uh
+padding of uh 0.2 m rim.
+Check that out. Right? Whenever I make
+changes to nav view like everything's
+here on my homepage changes. Okay. And
+that's that is the idea of component.
+It's called the component because it's
+actually reusable.
+Like think about this, you know, navbar
+is something that you don't reuse a lot.
+But if you make a card like a lot of you
+make like a list of something like maybe
+I remember like I don't know like drama.
+Some of you make like flowers right and
+you have like a card that shows on your
+page. You can think about the card as
+like a components here and you can fix
+one thing and the whole your all the
+cards on your site suddenly just change
+and that's very powerful when you
+compose a complex UI. You want to make
+things into a composible component like
+this.
+Okay. Uh we we'll keep things a bit more
+fun. Let's do background color so that
+you know we'll see some color.
+Okay. Still light gray but yeah. Right.
+And I can even just show you that it's
+actually a separate one. So I'm going to
+do like margin
+uh 0.1
+just to make sure that you're aware
+that's a different one. Okay. Something
+like that. Get the idea. Okay.
+And this is actually super powerful
+concept the component you know and and
+and Vue or any JavaScript framework has
+this concept and and it's extremely
+useful for complex website. Okay.
+And and again, I think this might be a
+good way to se segue into the the scope
+style. Okay, finally. Okay, so let me
+let me let me do this. And actually, I'm
+exper I'm experimenting with this too
+because I'm kind of new to Vue. So I
+want to see if it works exactly what I I
+think it works. Okay. So um if I I'm
+going to change something. I'm gonna say
+uh this class is called I'm gonna say
+this class is called header.
+Okay.
+I want to experiment with this and I
+will have another uh specifications in
+here. So let's say color it's going to
+be red.
+Okay. So nothing out of the ordinary
+yet. Okay. But I want to try this. If I
+come back here and this one, there's a
+class called head. So header, right? I
+think it's called header. Yeah. So I'm
+going to reuse the same class name,
+right? But I'm going to style
+differently. So header is in here.
+Dot header, right? This one is going to
+be color. It's going to be blue. Check
+that one out. It's actually work, right?
+This is exactly the the cool thing about
+component too because when you use the
+same class name right like in in your
+homework if you do this it's going to
+only pick one thing one color but in
+view or in you know a lot of the
+JavaScript framework that has component
+uh concept actually what whatever you
+define in the component doesn't get
+leaked into the global scope. So you can
+define the same class name but style it
+differently and it's going to reflect
+that into each component. I think that's
+very cool. I don't know I don't know if
+you agree with me. I don't know if you
+realize how cool this is but this is so
+cool.
+I wonder if I can do the uh the actual
+uh element this uh selection too. Okay,
+let me let me this is out of my
+curiosity. So I want to do uh
+maybe I'll change this into H1.
+H1. Okay, I want to style H1 differently
+here. So, I want to do H1 and then I
+want to do uh font size, right? And then
+0.5 frame.
+Okay. So, this one's super small, but
+then in here I want to do H1 with the
+bigger font side. I think that will work
+because already I don't see the same
+size here. So, two rim
+Does it work? Three. Okay. Yeah, that
+works. Okay. So, even the uh uh the
+element selector is coke into that
+component. So, like I, you know, I can
+even select H1 from my homepage, but
+then I select H1 from another component
+and I style it differently. It actually
+works too. I didn't know that, but yeah,
+that's pretty cool.
+ever want to go.
+Okay. So, I'm going to I'm going to uh
+keep things back into whatever it is
+before. Okay. I don't want to confuse
+you too much. Okay. So enough. I think
+we only need I think one website, one
+navigation bar is enough. So I don't
+need this that. Okay, we're good. Okay.
+Like that. Good.
+All right. Okay. Moving along. I think
+this will be the last concept for today.
+Okay. So states. Okay. So uh know the
+customary things for everyone building
+the interactive application is counter.
+Okay. So let's do a counter application.
+Okay.
+So what I want is I want a button with
+the uh um the number that can increment.
+Okay. So I'm going to delete everything
+one more time. I don't need all of this.
+Delete. Clear. Okay. And let's do a
+button, shall we? So diff.
+Okay. And then some counter. Okay.
+And then that's going to be a button
+here. So button and then let's do add.
+Okay. Let's zero. Okay. So I want
+something like if I click add then the
+counter uh increments. That's all I
+want. Okay.
+Okay. So, I'm going to make things a
+little bit more um close to the the
+final results uh because I don't want to
+hardcode this zero right here. So, I'm
+going to say con count counter equals
+zero. Okay. And now I want to
+interpolate that variable in here. Okay.
+So, that's better. So in so you never
+want to uh hardcode that number into
+your template, right? You want to
+interpolate it from the variable.
+All right. So you can test something
+real quick, right? If you change a
+number then the starting point is going
+to be different. Okay. So you can check
+that if it's actually using uh the
+number. Okay.
+Okay. So next up is I want to uh respond
+to the click event. So we're going to
+have to have something with the handle
+click function. So the uh event
+listener. Okay. So handle click
+like that
+and in here you know uh just uh console
+lock uh just do something first. Okay
+increment okay
+counter there and I want to add this one
+to the uh uh I guess I want to listen to
+the click events and fire this handler.
+So at click equal handle click like
+before.
+And just for uh a test sake I I'm I'm
+not going to do anything yet. I'm just
+going to console.log
+with the word click.
+So that way I know that whenever I click
+it's actually working. Okay. So you can
+kind of go like step by step like this.
+So if I were to do if I were to click
+then I see that something happened in
+the console. So that's a good sign you
+know I already attach my uh handler to
+the uh uh to the to the events
+basically.
+Okay. So you know actually the increment
+the incremental part is actually not
+that difficult right I mean you already
+have the counter okay actually let me
+let me fix one thing this one has to be
+let not cons because if you use cons
+then you cannot change it so my my bad
+sorry you have to do the let because
+this thing can be changed okay so let's
+do this I'm going to do counter equal
+counter + one All right, that's the
+basic counting stuff. Well,
+all right. So, let's see.
+Doesn't work. Okay, which is kind of
+weird, right? I'm expecting things to
+work here. So, let me just try to lock
+what the counter value is. So, counter.
+And you're going to see something quite
+interesting. Okay. So if I click,
+I actually can see the number changing
+in my console.
+But this number and this number, it's
+actually not linked to one another. Is
+that isn't that weird?
+Right? You can click it's actually
+worked, right? But then uh the website
+doesn't work. Okay. So, so first I'm
+going to pause here because I want you
+to uh be on the same page here first.
+So, you're going to you're going to make
+the mistakes first before we fix it.
+Okay. So, I'll wait for you guys.
+Okay. So the reason that this one
+doesn't work is that
+uh you know actually in JavaScript the
+memory get changed. Okay. But there is a
+very time consuming stage between what
+gets changed in the JavaScript and what
+gets displayed. Okay. The process of
+getting the JavaScript things back into
+your um h HTML page. Right. The process
+is called render. Okay, if you if you
+see something change in here, that means
+that the application has rendered. Okay,
+and the rendering process is actually
+quite time consuming. Okay, so the
+framework, any framework will try to
+render as little as possible. Okay, so
+right now the framework is not rendering
+anything. So that's why you don't see
+anything change even though inside the
+memory the the the the counter is
+changing the value. Okay. The framework
+doesn't want to render unnecessary.
+Okay. And we need to tell the the
+framework that actually you need to
+render whenever counter is changed. We
+need to do that explicitly. We cannot
+just assume that the framework will be
+smart enough. That's not how it works.
+Okay. So the reason that your counter
+doesn't work yet because view doesn't
+know that counter is supposed to reflect
+the rendering process.
+Okay. So you have to to tell view
+explicitly to look for that change and
+render the new page the new uh graphics
+for you. Okay. And to do that you got to
+use another uh I I would guess another
+syntax to tell view about the dynamic
+states. Okay. And that's what we call
+ref. Okay. So do this with me. Okay.
+You're almost done and we can go. Okay.
+So I'm going to add one more thing at
+the top of the script. Okay. So I'm
+going to import. Okay. And this time
+it's going to be inside the curly braces
+something called ref. Okay. So ref is a
+function. It's a special function from
+view. Okay, view is your framework.
+Okay, so view supply this special
+function called ref. Okay, and ref is
+going to be the mechanics to tell view
+what it needs to to keep track of and
+rerender. Okay,
+so I'm not going to write counter
+normally anymore. So I'm not going to
+initialize it like this. I'm going to do
+this. So I'm going to do cons. Okay.
+Counter equal ref of zero.
+Okay. So notice the change. I'm not So
+counter is no longer just another number
+anymore. It's actually the result of uh
+a function ref. Okay. And it's no longer
+just the primitive data anymore. It has
+actually quite complicated object. It's
+an object. Okay? It's not a number.
+So in order to use it here, you got to
+change one more thing. Okay? So whenever
+you want to update its value, you no
+longer do it uh as if it was a number.
+So this part is wrong. Okay? So I got to
+change like this. So counter dot value.
+So you have to do dot value equal
+counter dot value. Okay. And the
+explanation for this is that counter
+once it's the results of that ref call
+is not a normal number. It's actually an
+object. So you need to dot the the
+attributes. Okay. And I think it works
+now judging from that uh number. So
+click right. So let's check it out.
+Nope, doesn't work. Why? Oh, I hit I
+just saved it. Try again. There you go.
+It works. See, that's how You know what?
+I want to I want to, you know, I want
+you to to think about this. This is so
+easy compared to if you would have to
+write it with the pure JavaScript.
+That's a lot of things you have to take
+care of. This one is super simple. Okay.
+I mean, I uh I know that the syntax is
+kind of alien to you right now, but once
+you get comfortable with it, it's
+actually very very intuitive. Okay? And
+you're going to be writing things that
+are more complex in a much more com uh
+composible and scalable way. Okay?
+Good. Anybody see red things? Nope.
+Okay, that's good. All right. All right.
+So before we go, I'd like to uh remind
+you that the this ref thing is actually
+not just the uh the normal value, right?
+Whatever you get from ref is an object
+object. Okay? And it has the value
+properties that you can uh that you can
+update. Okay? And notice two things that
+kind of uh might not be that consistent.
+Okay. So in template you can use ref
+without dot value but in JavaScript you
+have to use dot value. So that is the
+thing that can throw new people off.
+Okay. What I mean by this is if you come
+back here notice that if I want to
+update the value I use counter dot
+value. But when I want to show the value
+I only use counter. If you write counter
+dot value, it's actually wrong. We can
+try that too. If you write counter dot
+value, which I mean even for me, I think
+it makes more sense to do this, right?
+But it's not right. And it even going to
+warn you about this too. Okay, so check
+this one out. It doesn't work. Okay, so
+even if you try to write it like this,
+it does not work. So there is a mismatch
+between how counter is used in
+JavaScript so in the script track and
+how it is used in the template. Okay. So
+keep that in mind. Okay. But you know
+the uh uh the the editor is smart enough
+to warn you uh during your typing. So it
+should not be too much of a problem.
+Okay. All right. Okay. So that would be
+okay. So that's a thing that I always uh
+want to warn you. Okay.
+Okay. So, I think that will be it for
+today. Thank you. See you next week.
+Okay.

@@ -1,0 +1,1017 @@
+Good afternoon everyone. So, welcome
+back to another session for the IT
+class. Okay? So, today we will continue
+on
+uh the the last topic that we had last
+time, which is DOM. So, document object
+model. Okay? And hopefully, we can go to
+the uh the Vue.js, which is the uh the
+progressive front end that I think is
+like I It's uh it's a newer technology.
+Uh the DOM part is pretty old, but quite
+important for you to know. Okay? So,
+let's let's finish the DOM topic for
+now. Okay?
+Uh let let me actually recap on what we
+did last time. So, last time we talked
+about how to uh
+kind of interact with the the stuff that
+is on the web page, right? Using
+JavaScripts. Okay? So, I think the best
+way to recap is to actually start uh you
+know, the uh the template like last
+time.
+So, what we can do is uh I'm going to
+build uh create a new folder on my
+desktop.
+Like this.
+And I'll just say it's DOM.
+Uh if you already have this this this
+folder like last time, that's okay. No
+worry. Okay? But, I'm going to just
+create a new one.
+And then I'm going to open my VS Code.
+Okay? And then I'm going to drag this
+folder in here. Okay? So, just a
+standard setup for uh the new project uh
+the the new folder with HTML, CSS, and
+JavaScripts. Okay?
+Uh so, first thing I'm going to create
+an index.html.
+Okay?
+And then, I'm going to uh create the the
+boilerplate, which is uh I'm going to
+exclamation and then just do tab, so
+that I can have uh something to work
+with. Okay?
+And then uh in here, I think if I want
+to recap the something from last time, I
+think we can start from page 17.
+So, last time we have a button, right?
+So, let's see. I'm going to copy the
+button part from page 17.
+And then I'm going to paste between my
+body.
+Okay, so make sure that you already have
+[clears throat] something like this.
+Okay. And if I were to open this with
+live server,
+I should already see a button on my
+page.
+Okay, so I should have to wait for it to
+start. Okay. So, right now I think last
+time we have something like this, click
+me. Okay.
+So, that's will be the HTML. So, the
+only thing that you need to do is to
+create an HTML or use the one from last
+time and just make sure that you have a
+button. Okay.
+So, next step we're going to create the
+script file, so the JavaScript, so
+script.js.
+Okay.
+And I think we can just copy the code
+from the lecture. Okay, so I'm going to
+go to page 18. Okay.
+And then I'm going to copy something
+like this.
+Okay.
+&gt;&gt; [snorts]
+&gt;&gt; So,
+if you you know, you should start
+reading the code and see what's doing.
+Okay, so this code is actually going to
+connect to the stuff that is displaying
+on your your web page through the
+document object model, so DOM. Right?
+So, actually the the the link part, the
+uh
+the [snorts] bridge between JavaScript
+and kind of like the web browser is
+actually the object called the document
+object. And this one you are going to
+select a button. Okay. And then you are
+going to add the listener. So, we talked
+about events last time. Like if you
+click a button, then I want to assign
+some uh some some action to it. So, a
+button, I want to add some listener
+uh for the click events, okay? And if
+the user click at the button, I want to
+execute this action called the click
+handler click handler. And the click
+handler is nothing uh more than just a
+function that do something, okay? And
+this one just happened to change the
+background of the page, okay?
+So, right now, if I were to go back to
+my web page, right, and I click,
+nothing's going to happen.
+Okay? And that's because right now, I
+haven't linked the two files together
+yet, okay? So, there is one more thing
+you need to do. These two files have not
+doesn't talk to one another yet, okay?
+So, I got to go back to my HTML one more
+time, okay? So, let me see. Script and
+HTML, right? And inside my head tag, I
+need to have another one called script.
+Okay? And then source equal and that and
+this is the the link between, you know,
+what's display on the website and the
+your JavaScript that's controlling the
+behavior, okay? So, I would say
+script.js because that's the name of my
+files, okay?
+And the last thing that I think I will
+talk to I will talk about it uh very
+soon, which is called defer.
+Okay? So, that one's kind of important.
+If you don't have defer here, might not
+work, okay? So, let me just make sure
+that my code just work first, okay? So,
+that's the one.
+Okay? So, if you have something like
+this, then that means that you have
+uh set up
+uh the template correctly, okay?
+Okay?
+All right. So, maybe it's a good time
+for me to mention uh the the keyword
+defer here because I haven't told you
+why we actually this guy over here,
+right? Normally, if you just, you know,
+like maybe if even if you go into uh an
+example on the on the web on on, you
+know, the public uh page, you might not
+see the defer keyword being used. It
+It's very possible, okay? And let me
+show you this. If If I
+delete this one,
+it might not work. Let me show you. It
+might not work. Yep, it doesn't work,
+okay?
+But if I include this one,
+it works.
+Okay? And the reason that uh and the
+reason that it doesn't work without the
+keyword defer
+uh can be shown like this.
+If I were to go here and I want to
+console.log
+what the what the BTN is, okay? So,
+So, here I just want to show, you know,
+like just just just tell me just log
+this one onto my console. Okay? So, if
+it's working, I should see something
+like this. So, I'm going to open my
+console, which uh for you guys, if you
+don't remember the the uh the
+combination, you go to
+uh more tools and then developer tools.
+And then you go to the console. So, this
+one is your friends. You want If you
+want to inspect any variable, you can
+just console.log and then just see it
+here. And you see it here, right? That
+if I console.log, then I can see that
+there's a button
+uh on here, and this is this guy over
+here, okay?
+But if I were to remove the keyword
+defer
+like this,
+and then I refresh it again. See this?
+It says null. Okay? So, null meaning
+nothing, okay? So, the uh So, so the
+clue on why this doesn't happen uh
+relies on the fact that if I don't
+include the word defer, then I don't
+have access to my buttons anymore, okay?
+And and the reason is that when you were
+when you were running this uh this
+script right here,
+okay? It's very possible that this
+script is run it runs too fast too soon,
+meaning that for this to work uh the the
+DOM or the the mapping or stuff that's
+going on on your web has to be created
+first. And then the script, if it's
+running, then uh it has to run after all
+of the stuff is getting created on your
+web web browser, okay? For in order for
+this particular line to work. Like if
+you want to select a button on your
+website, that means that the button has
+to be there has to be created, okay? And
+without the keyword defer, it might be
+it might be possible that your
+JavaScript session run soon too soon. It
+run first before the stuff getting
+created. That's why it cannot find the
+uh the link to your button, okay? So so
+so the keyword defer is here to make
+sure that like here, if I do defer here,
+it makes sure that the JavaScript is run
+after uh the stuff on the DOM gets
+created. So that means that I can be get
+I can guarantee that whatever I want to
+find should be there for me to find. And
+that is the reason
+uh why I I kind of stress that if you
+don't have this, it's quite dangerous
+for uh for the script to sometimes it
+could run sometimes it might not run
+correctly. We don't know, but with the
+defer, we make sure that the script runs
+after the DOM is created, okay?
+All right, that's uh that's what it is,
+okay?
+Okay, so let me uh let me show you, you
+know, one more uh cool example, okay?
+Uh let's go to page number uh this one
+here.
+Okay.
+Right here.
+Okay.
+Oh, maybe I should tell you this one
+first, okay? So, you know, in uh in
+addition to the something called the
+event handler, right? Last time we
+talked about the event handler.
+Okay, so and if I go back to my to our
+example, it's going to be this function
+right here.
+This function is called event handler
+because we attach to the click event,
+right? It is a normal function, but if
+we attach this to the click of the
+button, we call them the event handler,
+okay?
+So, uh the event handler is a function
+that you can actually have access to
+something called the event object. Okay,
+so that's a new concept that you have to
+know.
+Okay, so event object, okay? So, event
+object, it's like the the detail of that
+particular event, okay? So, for example,
+when the user was clicking that button,
+actually the browser captured a lot of
+information about that particular click,
+right? And if your function or event
+handler needs to know that data for for
+your logic, uh you have access to that
+particular data, and that data is called
+the event object, okay?
+And for the for your function to get
+access to the event object, all you need
+to do is to put the argument in the
+function itself, okay? All you need to
+do is just doing this.
+Right here, okay? Just add one more
+argument, like for example, e.
+So, people usually use uh the letter e
+uh stand for the event object, okay? But
+you can use anything as long as you are
+consistent, meaning if you change e over
+here, whatever you use down inside your
+function needs to be changed
+accordingly, okay?
+So, right now my function does not
+really need that does not need that e,
+but I can just inspect what it is by
+just typing something like this.
+console.log
+e
+Okay, so I don't I don't use it per se,
+but I'm just saying that okay, I want to
+see I want to inspect that particular
+data called the events object, okay? And
+now if you go back to your to your
+website, you should be able to see it.
+Okay, and you refresh it one more time.
+Oh, you have to click first, okay? If
+you were to click, you have to click
+first, okay? Do you see something called
+the pointer events?
+That is called the events object,
+meaning that the browser captured the
+data when you click it, and then it
+feeds that data into the events handler
+or your function. And your function
+actually can use this one to do whatever
+logic you want. Okay? And that's
+something that we can use for a more
+complex interaction. But maybe we can
+inspect this one a little bit more, so
+actually there's a lot of things in
+here, okay? And as you can see there
+are, you know, coordinates, okay?
+I actually know if I press control or
+not, all right? So, maybe we can inspect
+this one a little bit more, all right?
+So, let's say if I were to
+control, I hit I I'm pressing control on
+my keyboard, right? And and I click it
+here.
+See this?
+control true
+So, have you ever wonder like when you
+were to right click on some of the web
+page and then it has some like
+particular like a new menu like that's
+not the the Windows menu, or sometimes
+if you were to click control click shift
+click, that kind of things actually get
+recorded in the event object and your
+function can actually use that data to
+handle particular you know like can can
+have like a more complicated logics
+afterwards.
+Okay?
+And that's called events object. Okay?
+So I think I'm going to show you some of
+the
+use case for this although it's not as
+it's kind of like a fun thing rather
+than
+a real business logic. Okay, so let's
+let's do this with me. Okay, so we're
+going to I'm going to copy this one.
+Okay, on page 22. Okay?
+And I'm going to paste it in my HTML. So
+right now I have button, right? I'll
+just use this one like that.
+So it doesn't really matter what what
+you use what HTML you have just just add
+one more content into your HTML. Okay?
+And let me see.
+And right now you should have a box
+on your website. Okay?
+Have a box on it. Okay?
+And what can we do with it? Let's do
+this.
+Okay, so I'm going to copy this one.
+Okay?
+On page 23.
+And I can just append this to the
+JavaScript file like this.
+Okay?
+So whatever you have before, fine. Just
+just keep it. Okay? But the new stuff is
+actually right over here. So just just
+paste the new stuff, you know, after
+your existing code. That should work
+fine. It doesn't matter. It can you can
+have multiple things doing
+in the same files. Okay?
+Okay?
+And let me let me show you. This is
+going to be uh
+uh
+See this?
+And what what I'm what I was able to do
+is actually I can track my mouse
+position.
+Right? And then with different mouth
+position, which is a coordinate,
+I can change the background color
+accordingly.
+Okay? And in order to do something like
+this, I need to know the the data that
+it relates to how the mouse is moved
+over that particular box.
+Right? And if I don't have access to the
+events object, I don't know what is the
+position of my cursor.
+But, you know, events objects allow me
+to do something like this. Which, I
+mean, you can imagine that people when
+people write games on the web page, you
+know, you do need something like this.
+Like interaction with the mouse, with a
+keyboard, you can use events object to
+drive the interaction. Basically, that's
+a game for you.
+Yeah.
+All right. So, let let me let me go help
+you guys because we already have
+very few people, so I can make sure
+everyone on the same page before we
+Okay. So, while we're waiting for your
+friends to get set up, let me just kind
+of talk through what I was happening on
+here because it's kind of important now
+that you start to read the code and
+understand what it's doing. Okay?
+All right. So,
+uh so first, if you inspect the first
+line, so this line is just telling uh
+the the JavaScript to look for the div.
+Okay? So, the query selector is to
+select the whatever on the DOM, the
+document object model, right? On the map
+of stuff that is getting displayed on
+your web browser, and look for the the
+div element. Which is kind of return the
+first one. If there are many div
+elements on your web page, it's going to
+return the first one. So, this is
+something that people might actually get
+the bug on it. If you think that this
+one's going to be yours, but you have
+many things in it, then you you need to
+find a way to select it more precisely.
+But since we already have one div in our
+HTML, uh this statement should be fine,
+okay? And I'm storing that reference
+into uh the variable called the div,
+which I will use later. Okay?
+So, the second thing I did is actually
+to add the event listener. So, again,
+you can add some uh listener to your
+element. So, I'm going to say that if
+there is a mouse moving over my div
+element, okay? That's the event, mouse
+hovering on the uh the the box. Okay?
+So,
+I activate this particular action. So,
+this action is called the event handler.
+It's actually just a function, okay? So,
+I'm defining the function right here.
+So, that is the action that I want to
+do, okay?
+But notice that this function is
+different from the function we defined
+last time because last time our function
+does not require any argument. So, there
+is no such thing like this guy, okay?
+So, that one is the one that we uh that
+I'm introducing you today. So, this one
+is called the events object. Because my
+my function is going to change the
+background
+uh with respect to the mouse coordinate.
+So, I need to know more information uh
+more than just somebody move the mouse
+over my my my uh my div elements, right?
+I need to know the mouse coordinate.
+That's why I need the uh the
+information, [snorts]
+okay? So, to show you what kind of
+information we're using, I can just also
+uh inspect the the the events object
+itself. So, I can always come here and
+just the console.log
+e. Okay? So, console.log would be your
+friends, okay? And now, if I go back to
+my website,
+and then I'm, you know, moving something
+on here. Can you see that
+every time I move something, my function
+is going to get get triggered, and then
+I'm going to console log that particular
+event object. And as you can imagine
+that this is how we track the mouse
+positions.
+Okay? Like if I were to just inspect one
+of them, then I think the uh
+the the the properties that I'm looking
+for is the offset X and Y.
+And then And then I can use that
+properties to do whatever logics that I
+want. Okay? And that particular logic
+it's in your code.
+Right? What are we What am I doing here?
+I'm just saying that I want to display
+uh that that that uh coordinates onto my
+box. Okay? So, the inner text is just
+the text. I want to change the text to
+something like this. Okay? And this one
+is a bit uh more complicated way of
+constructing the string, but it's called
+it's called a string interpolation.
+Okay? But take my word for it, this one
+is going to uh construct that number on
+your top left. Okay?
+And then, you can kind of guess here,
+right? This one is the part where we
+change the background color of your div
+element, right? And again, I'm using
+kind of complicated way, but you can
+kind of think about this as just the uh
+the color.
+So, I'm I'm doing the three color RGB
+color uh and then that's all I do. Okay?
+So, uh for those who are who who's done
+with this, maybe I can challenge you one
+more thing. Can you create another box
+for me?
+So, two boxes on uh on your website.
+Okay?
+And again, I want those two boxes to
+have the same behavior where if you put
+your mouse on it, you can change the
+background color, too. Okay? Can you Can
+you see if you can do that?
+Okay? So, two boxes on your website with
+that uh changing background color
+features.
+Okay, so my
+I guess my my problem is I need two
+boxes, right? So first I have to go to
+my HTML
+and make sure that I have two things in
+here. Okay.
+Like that. Okay, two things. Okay. If I
+go back to my website, yeah, I do have
+two things in here.
+Okay.
+Like that. Okay.
+But the problem is that the one below is
+not working, right? And the reason is
+that I haven't told the second one to
+have any listener. So the second one
+needs to listen for the the mouse the
+mouse over events and then react to it.
+Okay. So if I go back here, there's a
+problem because I was telling you that
+this one is going to select the div
+element and just return me the first one
+only. So even if I have two things two
+div elements in my DOM, it's I'm only
+I'm I'm only have access to the first
+one only. Okay. So another way to do is
+actually to use another method called
+selector all.
+Like this.
+So if I do this, then whatever I got is
+actually I'm going to get everything
+every div element in my in my website in
+my web page. Okay. But then I need to
+have a way to kind of extract each one.
+It's going to be let let me show if I
+were to do this.
+Actually let me just remove this one
+because it's kind of confusing. Okay.
+So I'm I'm going to name this one with
+the S div with S because it's going to
+return multiple multiple elements to me.
+If I console.log this div right here,
+then you'll see what it is. Yeah.
+Right. If I go back here and I just uh
+turn on my
+here. Okay.
+You can see that what what I got in here
+is actually two things, okay?
+Right? The first one is the top one.
+The the second one is the bottom one,
+okay? So, I have I do have access, okay?
+If I want to target the first one, I
+have to do this. I have to do uh
+I have to use the index like a Python.
+This is like a Python list. So, I have I
+can say like const
+div one equal
+div with the index zero.
+And div two equal div of one.
+Okay.
+So, you can think about this particular
+div as a list in Python.
+So, right now, almost like a list, we
+have a list containing two things in it.
+I just want to have the first thing uh
+named div one and the second item in the
+list named div two, so I can extract it
+out, okay?
+And now I have access to both of my div
+element. I can add listener to it, okay?
+So, let me do that, too.
+All I need to do is just say div one,
+right? I'm going to add listener to the
+div one.
+And then I can say div two
+add event listener.
+Okay. Mouse move.
+And then on mouse move, okay?
+Right? So, the things that I change is
+that I need to make sure that I select
+everything first,
+okay? And then extract it out into like
+each one variable, okay? And then both
+of them, I need to add the listener.
+Okay. Try to see if that works, okay?
+Actually, let me let me verify that
+before I move on. Oh, actually doesn't
+work because why?
+Wait, uh get error.
+Oh, okay. Wait. Oh, okay. Sorry.
+Make mistakes because you know what? I
+forgot this one.
+This one
+it doesn't know what this diff is. I
+totally forgot about this. So, this one
+is not enough. I have to do diff ones in
+here
+and diff ones in here, okay?
+And actually, it doesn't work anymore
+because this one only valid for the diff
+one, right? So, I got to have another
+function called on mouse move one and
+two
+and this one is what two and two.
+Okay, and this one is going to be one
+and two. Okay.
+And as you can you can as you can
+imagine that this is not the way to do,
+right? This is the this is too long.
+But, I just want you to show you like
+the the long way first before we do the
+the more efficient way, okay?
+Uh so, again, I want to Can Can I I want
+to recap, right? So, the first thing is
+I want to grab everything.
+Okay? Then, I want to extract the two
+things into each own variable, okay?
+And each own element or variable get its
+own listener, okay? Notice that I have
+two functions in here.
+Because each function is actually is
+going to be responsible for changing
+each of the elements separately,
+right?
+That's That's why I need two functions
+because the first function all going to
+change the the top element and then the
+second functions can do the bottom
+elements,
+okay? And this is not the most efficient
+way to do, but I think it should work
+now. So, let me let me confirm that.
+Yep.
+So, it works.
+Okay?
+If you don't do this, then you're going
+to
+you're going to have the behavior where
+you change one thing and then it affects
+both of the of the div elements. Like,
+if you use like mouth one, like if both
+of this is mouth one, you can you can
+try that, too. Like, if you add the same
+listener like this,
+I think it's going to change both.
+Actually, it doesn't work at all. Okay,
+that's fine. It doesn't work. Okay, so I
+have to do two.
+Okay.
+Uh see see if
+see if you can make this one work first,
+all right, before we move on to a better
+way.
+Oh my god, better way.
+Okay, so great job for making it work,
+okay? But now we have problem because
+let's say I want three boxes. What
+should I do? You don't have to do this
+with me, okay? But if I want three
+boxes, I have to do this, okay? Three
+boxes, right? Go back to my script. And
+I need three things, so I have
+div three, right?
+Which is the index of two. I need this
+one
+like this.
+And then this one three.
+And then I need to add another function
+here, right?
+That uh this one going to be three.
+And then I need this one to be three,
+okay?
+And hopefully
+this will work, right? They all work.
+But then this is not the efficient way
+to do, right? So,
+and the reason is that we need one more
+thing, one more concept. This is called
+the event target, okay? The reason that
+you have to keep like having more and
+more code is that you don't have the
+access to whatever the mouse is actually
+hovering on. Like, think about this.
+Before we even use the mouse on it,
+right? You have to target whatever that
+div is, right?
+So,
+would it be nice if actually if I hover
+on here
+and the events object actually show me
+what kind of object I'm working with.
+So,
+which I mean it's something that you
+should know, right? Am Am I like which
+object am I moving my mouse on? Like if
+I were to know that information, I could
+just, you know, target that that
+particular objects and change the
+background accordingly. And that is
+exactly what the events target is doing.
+Okay, so right here, events target. So,
+let me show you this.
+If I were to actually just moving the
+mouse here, right?
+Uh if I inspect one of the events, I
+should see the events, right? And
+there's going to be something called the
+target here. Okay?
+And that target is actually like this
+one.
+It's actually this one.
+Okay, notice that the events target is
+targeting whatever I'm moving the mouse
+on. Okay? If I were to move my mouse
+onto the second div right here,
+right? And I just inspect one of the
+events.
+Let's see, there's a target in here.
+And that target is
+Yeah, that target is actually this div
+over here.
+Okay?
+And again, this one, too. If I move my
+mouse on this one
+and I inspect the events target, okay?
+I'm going to I'm going to I'm going to
+see that actually this one is the the
+div that I'm actually move my mouse on.
+So, I can make my code actually more
+scalable by just saying that, you know,
+like that event function that event
+handler, like whatever your mouse is on,
+just change the background color of that
+particular object. You don't need to
+copy many, many functions anymore, okay?
+So, all I need to do
+is go back to my code.
+Okay? And I'm just going to delete all
+of this. All I need is just this one.
+One function only, okay?
+But now I want to say
+div .target.
+And also div.target.
+Okay?
+And if I do this correctly, I think I
+only need one event listener.
+Okay?
+I don't need multiple event listener
+anymore because my event listener is
+actually smart enough to change the
+background color of whatever my mouse is
+on. Okay, so the thing that I'm changing
+is to change from div one, whatever, so
+to be div one. Sorry, sorry, not div
+one. Sorry, sorry. It's e, not e. Sorry,
+e.
+Okay? So, event.target.
+So, think about this part,
+okay? As that the div that we are moving
+my mouse on, okay?
+Okay, let me let me verify if this is
+actually working. Okay, it's working.
+Right? So, right now it works without
+having to write a lot of the listener,
+okay? Like that.
+So, change from div one
+to e.target. And this represents the
+target of what that um event's coming
+from.
+Yeah?
+Well, this part right here.
+Okay, let me let me see if it Okay. So,
+uh so the last thing that I want to show
+you is that if I were to have a lot more
+boxes in here, right? Let's say if I
+have maybe
+uh
+a lot of boxes, right? I don't want to
+be writing something like this all the
+time, right? This one is kind of
+you know, kind of tedious, right? So,
+the best way is actually to use the loop
+uh like for um for this, okay? And that
+is exactly what I did uh in the last
+version of the code, okay? So, why don't
+we just do that, okay? And I'll I'll
+show you what it does, okay?
+So, I'm going to go to page number
+here, okay?
+So,
+so, let's see. We have the body that has
+uh six boxes in here, okay? So, I'm
+going to copy the div, okay?
+And now you can just replace everything
+in your HTML. It's okay. We don't need
+uh all of this, okay? We can just
+replace everything.
+Like that.
+Okay? So, we have six boxes, okay?
+And I think in here I also have the CSS
+file, okay? So, again, you can help me
+copy the style, okay? This one is the
+CSS that is on the uh on the style tag
+on the header, right? So, notice that
+the style uh element is going to go
+between the header tag. It's not in the
+body, okay? So, I'm going to copy this
+one
+and put it in the header, okay?
+Not the body, the header.
+Okay? And I think after this I should
+have a box, okay? I should have a box.
+But right now uh it's not working
+properly yet, okay? I have six boxes in
+here.
+Right?
+And as you can imagine that if I if I
+were to have to write this in
+JavaScript, I have to kind of you know,
+make sure that I have, you know, target
+all the six boxes, but that's kind of
+tedious. So, check out my new code,
+okay?
+This is the one.
+Check out this one first. Okay?
+So, this one is telling me that I am
+going to select all the divs in here.
+Okay? But then, I I I have something
+different in here. So, I'm actually have
+the uh the uh the syntax of for each,
+okay? So, for each is the advanced way
+of looping things in the array, okay?
+So, for this, let me show you in Quokka
+what I what I just did, okay?
+So,
+I'm going to create a new file called
+test. You don't have to do this. I'm I'm
+just showing you, okay? In In Quokka.
+So, I'm going to open Quokka.
+.js
+Okay?
+And again, this file will help me uh
+prototype things uh very quickly, okay?
+Okay? So, if I were to have uh
+a list A, maybe just do list A, just do
+A, okay? A is going to be equal to 1 2 3
+4 5. Like that.
+I don't need to save here.
+And I want to console.log
+A, okay? So, I got 1 2 3 4 5, right? I
+want to print this thing uh line by
+line, okay? So, I want to do something
+like this.
+I want to print the first element. I
+have to do this, right? If I want to
+print the second element, I have Sorry,
+this is not the first element. This The
+first element would be A of 0.
+If I want to print the second element, I
+would do this, right? And and so on and
+so forth, right? Okay?
+Uh 4 5
+Okay? Oh, 1 2 3 4, okay?
+But again, this is very tedious. Like, I
+don't want to write five lines like
+this. So, I'm going to use a loop. Okay?
+So, loop is like four, right?
+Let I
+I plus plus or I equals zero
+I plus plus.
+So, this is a syntax that I showed you I
+mean I guess
+last week or the week before, I don't
+remember, right? And I can do
+console.log
+of I.
+Oh.
+Okay.
+Did I just turn off polka by accident or
+something?
+Let me just make sure.
+Oh.
+Hm?
+Okay.
+Hm?
+For some reason, I thought it would it
+was going to print something in here.
+Okay? Uh hold on.
+It's not printing for me. Oh, actually
+it's not printing. Um
+I equals zero. Did I do something wrong?
+Wait. Oh, sorry. Sorry.
+Uh I equal to ah
+All right.
+Uh the reason is that I never I never
+write a for loop like this ever. So,
+that's why I made mistakes, too. I don't
+write something like this. But, this is
+a way if you were to console.log five
+things, okay? Uh so, you can imagine
+that this one's actually
+better in terms of the uh the quote um
+conciseness, right? But, this is not
+something that people usually write in
+JavaScript. In JavaScript, people write
+something even more I guess more
+advanced, but it's more I guess more
+compact, okay?
+So, the way that I would do, again, I
+would start with A.
+So, A is an array.
+An array will actually have a method
+called for each.
+Okay?
+So, this is the uh this is the syntax.
+So, I want I want to console log five
+things. So, I do a.forEach, right?
+Inside, I'm going to put a function in
+it. So, forEach accept a function that
+do something, okay? So, the function
+that I'm going going to do is called the
+arrow function. So, the syntax is this
+there
+and there.
+Okay?
+Oh, I always hit save for no reason,
+okay?
+And this function can accept the
+element, okay? The element is the
+element inside the A array, okay?
+And then, I can do whatever I want in
+here, which is console
+.log
+of element, okay?
+And again, you can see that I'm ending
+up with the 1 2 3 4 5 one more time,
+okay?
+So, this is the uh the example of many
+ways of writing the same thing in
+JavaScript, which is, you know, for the
+newcomer, it's kind of overwhelming, but
+I will kind of slowly introduce you to
+kind of a more modern syntax like this
+from from time to time, okay? So, again,
+if I have to write a loop, I can do for
+loop, totally fine, but that's not what
+people usually write. Uh people write
+something like this, which is called the
+array methods, okay? So, you don't have
+to understand this completely for now,
+but I just want to show you that this is
+the method that I've used. So,
+A.forEach,
+right? So, if I come back to my code, uh
+the JavaScript code, right? You can see
+that it's the same thing.
+This one, second array, okay? And then,
+there's going to be forEach, okay? So,
+forEach, I'm saying that I want to loop
+over all the elements in my array, which
+is the div that I have in my web page,
+okay?
+And what do I want to do inside? Check
+out the inside logic, right? I want to I
+want all the elements the div element to
+listen to the mouse move.
+Okay, so that would be the way for me to
+without having to write you know line by
+line like div one equal you know the
+first element div two equal the second
+and so on like no matter how many
+elements I have in my page I'm going to
+have them add the event listener to that
+particular handler.
+Okay, and then in the end my handler is
+going to be equal to something like this
+because I already used the
+events.target.
+Okay, so all I do is actually so this
+one is actually reusable right because
+it's using e.target.
+It does not use that particular div
+right it's just saying that whatever
+your mouse is on just change the color
+of that particular event.
+So that's make it really really
+efficient so you don't have to copy a
+lot of things in here. Okay, so that
+will be the ultimate
+way of doing
+a lot of boxes on the page.
+Okay, so that's why I can do something
+like this.
+Okay.
+Okay, I'll give you guys
+5 minute break and we'll come back
+later.

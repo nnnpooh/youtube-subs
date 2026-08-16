@@ -1,0 +1,364 @@
+Okay. Uh let's continue, shall we?
+[clears throat]
+Okay. So, uh we just finished function.
+Uh the next stop is another
+pretty uh useful uh control structure
+called the con conditions. Okay, it's if
+and else and else if and that kind of
+thing. Okay, again uh similar to Python.
+If you want to write Python, then it
+would do like if you know something
+something, right? And then we just be uh
+I don't know if a equal to and then you
+can do print a right and then else if b
+uh a larger than two whatever and then
+just print another thing right and then
+there will be the else
+and then just do whatever okay so in
+python you will have uh a construction
+where it's like if else else if and else
+and then every the body uh goes into the
+the indentation blocks, right? Uh in
+JavaScript it's kind of like that
+although we change from indentation into
+curly braces. That's all. Okay. Okay.
+So, uh just to give you some example,
+I'm going to do less no choice equal a
+and then I'm going to test what the what
+the choice is. Okay. So if choice equal
+equal okay a
+and then uh instead of using the colon
+and the indentation I'm going to use the
+curry the curly braces again similar to
+function
+in here you can you know uh inject your
+logic whenever this condition is true.
+Okay so console.lo
+lock. Okay. And then just say you shows
+a something like that.
+Okay. So I don't see any different much
+different. Okay. Although if you are if
+you have keen eyes, okay, you will see
+that this is not the same as my lecture.
+If you ever look into my lecture, in my
+lecture, I not only have the equal
+double equal sign, I actually have
+triple equal sign. Okay? So notice this
+different in JavaScript. When you want
+to test for equality, there are two
+ways. There are ways that you can do
+equal sign. This is similar to other
+languages like Python or whatever.
+Usually use double equal. That's that's
+fine for most of the p uh the most of
+the cases. But if you want to be extra
+careful, you can do triple equal and
+that one actually test for type uh type
+equality also. Okay, again JavaScript
+actually has a lot of weird things like
+this. Okay, for example, let me show you
+kind of uh let me digress a little bit.
+Okay,
+if I want to test for equality, I can do
+console
+lock, right? And then I can say one
+equal one. I don't know if you ever done
+that in Python. You can test for
+equality like this. One has to be equal
+to one, right? But check this one out.
+If I say one and then do that. Isn't
+that weird? Like one equal the string of
+one. Like in other languages, this would
+equal to false. But in JavaScript, this
+is true, which is totally strange. And
+that has to do with the history of
+JavaScript how it is developed and
+things like that. So when you do double
+equal sign that's not test for the type
+equality it it makes something like this
+true which is not good. Okay. So if you
+want to be uh I guess equivalent to like
+how the other language were testing for
+equality you have to do triple equal
+sign and that's going to give you false.
+Okay. So that's what I mean in
+JavaScript. It's a weird thing like this
+that kind of throw people's off. And
+this is one of them. Yeah. Equal, double
+equal, and triple equals. It's not the
+same. And I would recommend using the
+triple equal all the time. Okay. So that
+you will have the strict um uh the
+strict validation. Okay.
+All right. So I'm going to go back here
+and I'm going to say if choice uh triple
+equal. Okay. I have to define what the
+choice are. The choice is okay. And I
+can I can be done with this. But if I
+want to check for more uh logics, then I
+can do else if. Okay. And then another
+curly braces. Okay. And notice that
+actually I have to do this too. Okay. Uh
+inside I'm going to test for choice.
+Okay. Triple equal
+triple equal B. Okay. And in here I can
+say print console.lo
+U shows B.
+Okay.
+And again, you know, the the fact that
+it's formatting like this, it's just
+because of the formatter, you know, I
+can just put this anywhere doesn't
+really matter. Like JavaScript doesn't
+have or actually other type other
+languages too except Python doesn't
+really have the notion of like the new
+line or the indentation like this is
+actually a valid JavaScript syntax, you
+know, unlike Python where you have to be
+careful about indentation, right?
+JavaScript doesn't really care. You can
+do this this one perfectly fine. But you
+know that's why I'm suggesting I I I
+highly recommend using the formatter
+because once you format it, it looks the
+same as everyone else. Okay.
+Okay. And now we can start to uh to
+change our logic, right? Because if I
+were to change from A to B, then you can
+see that the uh the line that get
+executed become different, right? So
+that's uh that's what it is you know and
+super and I really like the qua because
+even if you do this then you're going to
+see that it even tells you like which
+line get executed which line get skipped
+which is uh and this one will come in
+very handy when you do asynchronous
+operation you'll see that later okayh
+else if another one choice triple equal
+c okay and again you can do console
+lock U
+shows C.
+Okay, like that. And then maybe I just
+do the catch all else and then
+console.lo
+you show us something else.
+Okay. So that would be kind of like the
+the condition where it's catching all
+the logics even the uh the final one uh
+it's uh catch all uh conditions.
+&gt;&gt; [clears throat]
+&gt;&gt; I guess the thing that might throw you
+off or uh causing the syntax error when
+you use this if you're familiar with
+Python is else if notice that it's
+actually spelled different. So in Python
+is more concise in JavaScript. Actually
+I like JavaScript way better.
+&gt;&gt; [clears throat]
+&gt;&gt; Okay. And I mean if you can kind of see
+uh you know like C D you kind of see
+that things are changing. Okay.
+Okay. So uh as you can see that my
+lecture contain tons and tons of
+information. Uh don't worry about it.
+I'm not going to go through all of them
+because it makes more sense if I go
+through them whenever we need it later.
+So, for example, like I'm at page number
+seven, right? I'm gonna skip to page
+number
+actually that's a lot, right? It's okay.
+I'm going to skip to 19. So, I'm going
+to skip like 11 pages because all the
+things that I had in here will come
+later. I just need it when I need to
+reference it. Okay. So, I'm going to
+test some looping, you know, in in
+Python. in JavaScript. Okay.
+Okay. So, in order to loop something,
+let's see in Python usually like for I
+in range 10, right? If in Python and
+then I can do maybe like print I. So
+that would be the easiest way to print
+some a number from actually zero to
+nine. Okay, that would be in Python. But
+in JavaScript, it would be something
+like this.
+Wait, where is it? Uh,
+okay. Sorry, I uh just find it. Okay,
+four. Okay. And then let I equal zero.
+I less than 10 and then I plus+.
+Okay. So again, this one super verbose,
+right? I will tell you later that nobody
+write it like this. But this one is the
+the first entry point to the looping in
+in JavaScript. But nobody write it like
+this. Okay. Uh but anyway, it's like
+this. And then uh your logic will leave
+inside will leave inside the curry brace
+again. And this one I'll just do
+console.lo
+I.
+And right away you can see that I got
+zero to9. Okay. So uh take take your
+time to type this out because it's uh
+it's a lot of syntax.
+And once you write it like this then you
+should try to change it to see what
+happened. For example, if I say I equal
+to five start from five, right? If say I
+less than 20 then it loops longer. If
+say I minus minus then it goes down. I
+think 20.
+Okay. This is changing too much. Let me
+just write another one.
+Okay. So if I do another loop where I do
+I start from 10 and then I larger than
+zero and then do I minus minus. Does it
+work? Yeah, it works. Okay. So, you can
+go up and down basically, right? Let me
+just show write it in a more uh standard
+way like this. So, we can go up and go
+down. So, that
+Okay, we should start with nine. Okay,
+something like that.
+Again,
+nobody write it like this. I I don't
+find myself write this type of things
+almost ever. Okay.
+Okay. So, the reason that I don't like
+it like this because I never find myself
+in a situation where I need to loop a
+number like this.
+uh what I find myself more off is
+actually I need to loop something in an
+array. Okay. So let's work through
+something uh more I guess more more
+applicable to the the real use case.
+Okay. So for example I can do cats. Well
+so this one will have several types of
+cats. Okay. Which I don't want to type
+it myself. So I'm going to copy from my
+example page number 17.
+Okay, see I got a bunch of cats in here.
+Okay, and what makes you know it's more
+applicable is that I need to loop you
+know uh throughout this items and that
+would be something that the for loop is
+typically used rather than just
+outputting the number of like 1 to 10,
+right? So in in this case I can do
+something like this four. Okay, cons cat
+of cats
+and then I can just do print of cat
+or console.lo not print that's that's
+Python. Okay, console.loc cat. Okay, so
+this is something that I find myself
+doing
+much much more than make a number like
+this. Okay,
+and I mean in Python you can also do
+something like this already, right? In
+Python you would do like for cat in cats
+Jew. So typically that's how looping is
+going to be done per se. Okay. Not not
+the uh not the number. So I don't do the
+number at all. Okay. So check something
+like this more useful.
+And by the way, uh just just to make
+sure that I cover this before I go on is
+that you know it's same thing with
+Python. If you ever want to access the
+things in your array, you can do the uh
+square brackets with the index. Okay,
+for example, I can do console.lo
+because I forgot to tell you this. If I
+do cat and then right now I got
+everything in an array. I just want the
+first cat. I just do square brackets and
+then followed by the index. This is the
+same thing as Python, right? Zero index
+meaning it's the first item. All right?
+If you do one that the second item,
+okay, something like that. Okay?
+Although I wish I can do something like
+this but in JavaScript doesn't work. In
+Python if you do negative one it will
+mean the last item but in JavaScript
+land there's no such thing. So you got
+to know what is the length of your array
+and you have to specify what that is.
+Okay.
+Unfortunately, no.
+[clears throat]
+[snorts]
+Okay. And the last thing I want to show
+you for the uh JavaScript intro part is
+this one. So just how to work with
+objects. Okay. So let's do this one.
+Okay. So I'm going to follow the example
+in page 23. Okay. So I'm going to copy
+the the object right away. So uh take a
+note that what I just highlight here
+it's like a dictionary in Python right
+in here the students is a a collection
+of three things right there are three
+pairs of informations in here the first
+pair is like name and area that's one
+item and then another item is age and 20
+it comes in pair okay so that's
+dictionary in Python it's called object
+in JavaScript okay so if I copy this one
+and I you know delete everything in
+here. Okay, I can work with object by
+for example I can access the property
+right in Python if you have dictionary
+and you want to access the the property
+you got to have the key right in
+JavaScript is the same but I like the
+syntax even better I can do student okay
+uh I can do dot and I can do dot name
+okay I get every right away okay if you
+were to do the same thing With Python it
+will be something like this. You can do
+print and then student and then name. So
+in Python uh you are locked into the
+syntax of the square bracket and then
+you have to do the quotation on the key.
+But JavaScript I write I like this one a
+lot more. You can just do dot and then
+name. You can see that it correspond to
+the key of that uh of the object that I
+defined. Okay. Although there is nothing
+to prevent me from actually doing same
+thing with Python, I can do this too.
+Okay, it will be the same. Although
+normally write it uh the second way
+because it's much longer like it's much
+more to type, right? So uh the the the
+way that you would do is actually just
+you know go through uh each of the key
+like this major and I can do uh the age.
+Okay. Student.h
+something like that. Okay. So, I like
+this one even more. Okay. Even like
+especially when you have uh lots of
+fields in here like typing
+the quotation is quite tedious. I don't
+like it at all. So, this one quite
+concise and a lot of languages actually
+follow this type of conventions too like
+syntax too. So, Python again is a it's a
+rare uh it's a it's a rare um
+convention, I guess.
+That's a rare convention.
+Okay. So, I think this is uh what I'm
+going to stop for now for the uh the
+TypeScript JavaScript part. We'll come
+back definitely because you can see that
+there are a lot lots and lot more things
+that we can talk about right but I think
+uh it should be on the the need to know
+basis.

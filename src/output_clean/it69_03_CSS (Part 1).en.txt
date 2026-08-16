@@ -1,0 +1,1404 @@
+Okay. So, uh once you I hope everyone
+got a chance to publish your own
+website. Okay. Again, I don't think you
+want to publish this one advertise this
+one as yet because it looks really
+really bland. It looks uh very very
+plain like looks like website from you
+know like 2000, right? So, we're going
+to make it we're going to we're going to
+spice things up. Okay. And which is HTML
+that's not enough. There will be another
+technology that you need to know. It's
+called CSS. Okay. So that's the the top
+the second topic right here.
+Okay. Uh CSS stand for the cascading
+stylesheet. The name doesn't ring a bell
+at all. I think it's a it's a very
+interesting name. Okay. Uh it it has
+some reason, but I don't think it's a
+good name. It doesn't mean anything to
+me either when I first learn it. Okay.
+You you'll you'll understand it later.
+Okay. But it's the it's the language
+that uh control the presentation of the
+HTML uh documents basically. Okay. And
+you're going to use it to style up your
+uh the web page basically. Okay. So
+there are many ways you can do uh you
+can do all we're going to do all of
+them. Uh the most powerful one would be
+the third one. That's the one that you
+would do if your website become more
+complicated. Okay. And that's typically
+what your AI would do too. Okay.
+Okay. For uh in order to uh make sure
+everyone has the same structure, uh
+maybe we can start with this starter
+code. Okay. I mean you can start with
+your website too, but then it will have
+a different structure from what I'm
+teaching you. So maybe it's good for you
+to uh I guess replace your website with
+whatever the content in here. Okay. So
+what you can do is I can open it in
+another tab, right? And this is a
+document uh HTML document that you can
+just copy. So I'm going to copy like
+this.
+Okay.
+And then I'm going to paste it. So I
+mean if you uh if you want to put this
+file if you feel you want to save this
+just put it somewhere else. For me I
+don't care about this. I'm just going to
+replace it. Okay. If you don't if you if
+you do care about the content that you
+just make, save your file, put it
+somewhere, and then replace the file
+with a new content. Okay?
+And then it should look like this.
+Okay?
+So this will be a good starting point to
+learn CSS so that everybody has the same
+structure. Basically,
+uh you need the live server open. Okay.
+If you haven't closed it yet, if you I
+don't know. Close it. Just put it up
+again. Okay.
+Okay. When you Oh, sorry. Uh, I might be
+I I might uh I forgot to tell you this.
+You only need the index.html.
+You don't need uh anything below it just
+yet. Okay. Just use the HTML only. Okay.
+Okay. And you should see something like
+this on your screen. Okay. Again, you
+know, I want you to make sure that your
+stuff is actually updating. If I were to
+just put random stuffs in here, it
+should it should reflect your change,
+right? Or else, you know, you're not
+going to be able to see anything, right?
+So make sure that that's the case,
+right? You you should be able to to to
+change it and then dynamically change
+according to your stuff. Okay.
+Okay.
+Please uh stop me if you not at this uh
+at this page.
+All right. So assuming that everybody uh
+see something like this. Okay. So the
+first thing that we're going to try to
+do is we we want to the we want to make
+the color change. Okay. So the the
+easiest one is actually to just write
+something in here directly. For example,
+in here I'm going to add an attribute.
+Okay, attribute it's like an extra
+information. Okay, and this one is
+called style.
+Okay, so notice where I put it, right? I
+put it inside the opening tag of the
+first header, right?
+And then that's be equal to and then I
+got the uh the quotation automatically.
+Okay. All you need to do is to put a uh
+and uh some information like color colon
+blue.
+Okay. And there you go. You got blue.
+Okay. So you have to do when when you
+when you coding like this sometime if
+you make a typo it might not work. So,
+uh, if you cannot find the typo, let me
+know. I'm pretty good at finding typo at
+this point. I've been looking at code a
+lot. So, I'm I'm usually faster to spot
+code typo. Okay. Something like this.
+Okay. And again, you know, for if you
+you know, get some familiar uh if you
+already know this, just feel free to go
+crazy on it. Okay. Like for example, you
+know, there's a box in here. Why don't
+we just click on it and change it?
+Okay. And that's something uh nice about
+the we sculpt. Okay. It it has a color
+picker for you too. Right. Okay. Uh
+let's explore something else. I mean you
+know apart from blue there are red I
+mean obviously right it's yellow
+yellow right brown like all kind of
+color you know. Actually there is many
+many color you can use like right off
+the bat. Right. Okay. By the way what I
+just did is called the intellisense.
+IntelliSense meaning that it kind of
+guess what you want to type. Okay. The
+intellisense uh windows uh can you can
+be activated by doing control and space.
+Okay. If you like anywhere that you want
+like you can control space to see what
+the editor think you might want to type
+something like this. So, and now it
+knows that you know whatever come next
+should be the color name. So, it gives
+me other colors. Is that pretty nice
+like that? Okay.
+And you you use this a lot, you know, uh
+later on, but just want to let you know
+that there like a intellisense thing for
+you to use. Okay.
+Okay. But this one, I would not
+recommend this style much. It's kind of
+long and it makes thing look cluttered.
+Okay, a better way, not the best way,
+it's actually Let's just remove this one
+for now. Okay, go back. Okay, and I want
+to go in the header itself. Okay, so
+right now, notice that right now I'm in
+the header. Okay. Uh, I'm gonna I I have
+another tag called style.
+Okay. Notice that I just type style and
+then hit tab to bring me up the style
+and the closing tab of that. Okay.
+In here, I'm going to type H1. Okay. And
+then I'm going to do that. Okay. Color
+blue.
+and you see something like this.
+Okay. So, right now it might not make
+much sense, but I just want you to to
+see if it works first and then I'm I'm
+going to explain what we're working
+with. Okay. You're going to have to go
+uh I guess you're going to have to
+follow this exactly. You know, if you
+make typo, it might not work. Okay.
+But note and and for those who who got
+it to work, so can you can you can you
+guess why right now my uh my three
+header changes at the same time instead
+of just one like last you know just a
+moment ago we make it just one color uh
+change on the first header right but now
+all three header changes color. Okay,
+you might be able to guess why. Where
+to guess why?
+Okay. Uh, if you got it to work, good.
+If not, we can come back again. I mean,
+this is a method that I would not
+recommend either. Okay. I It's okay. It
+an AI might do this for you because it's
+in one file, but for me, I like to do it
+the third way, which I will show you
+later. Okay.
+All right. But uh just to make sure that
+I uh oh actually let's just do all the
+style all the things first before we go
+on. Okay. Uh the the third method is the
+one that I would recommend and more
+scalable uh to a much more complex
+website is to actually I'm going to
+delete it.
+Okay. Oh, by the way, if you don't want
+to delete it, you can comment it.
+comment uh the comment uh way to in
+order to comment code uh you can select
+code. Okay, see what I do? I uh I hit
+shift and then arrow to select all the
+lines at once, right? And then I do
+control and then forward slash. That
+would be the comment. Okay, because I I
+don't remember how to comment things in
+HTML. Sometime I do I just let the
+editor do it for me. Okay, one more
+time. If I want to comment this out,
+right? Uh you if you want to type it in,
+you have to know how to comment, right?
+But I don't remember what I should do is
+to select multi-line like this. I hit
+shift I hold the shift key to select
+like this and do control forward slash.
+And that is a way to comment in HTML
+which I never write manually. I do this
+all the time. Okay.
+And this will be uh I mean this method
+works for all type of languages that
+we're going to use from now on like
+whenever you want to comment just for a
+control forward slash okay and it will
+change according to the language so it
+will be quite convenient right okay so
+right now if I were to comment this you
+might have guessed that everything else
+go back to black okay makes sense the
+third way that I want to show you is to
+go to the file explorers and we're going
+to create another file called style.css.
+Okay. Uh this one can be named anything
+although for this for the sake of
+illustration and example for today just
+use style CSS. in the future it can be
+the file name doesn't matter. Okay.
+Okay.
+And in here we're going to type very
+very similar to what we did before.
+Okay. So H1. Okay. Color blue.
+So notice that this is similar to the
+second method. Okay. The only thing I
+did is I put this I guess uh this
+specification of color in another file.
+Okay.
+And this one in particular doesn't work
+yet. Okay. If it works then I think
+that's something wrong. It should not
+work. Okay. Uh the reason it doesn't
+work is that right now the two files are
+not linked. Okay, there's there's no
+there's no way in in in any of this file
+that says that you know you got to kind
+of link the two information together.
+Okay, so what we should do is actually
+we're going to go in the HTML. Okay, and
+inside the head tag we're going to have
+another uh tag called the link tag.
+Okay. Again, I never type the whole
+thing manually. Okay. I always just do
+this again. I just do link and then tap
+and then it automp completes for me.
+Okay? Or I mean if you want to type it,
+be my guess. Okay? But if you do this,
+the only thing you need to uh to tell
+the file is the name of the CSS file.
+Okay? So that's going to be style.css.
+Okay. So, the only thing that you need
+to change uh is the name of the file.
+And notice that the name of the file has
+to match exactly.
+So, if you were to change the name of
+the files later, you got to come back
+here and change it to here.
+And now if I go back to my website
+should work. Okay.
+Very cool.
+Okay, so as you can imagine that the
+third way is kind of like the most
+complicated way, right? Because you got
+to create a new files, you got to link
+it here. But the nice thing about this
+is that uh the rest of the this file can
+go as crazy as you want, right? This
+file stay the same. So there is a
+separation between the content and the
+style. And that's uh that help
+organization. Okay. Although I mean
+people's uh nowadays people actually uh
+are not favoring this type of
+construction anymore. There are new ways
+of writing style inside HTML that much
+more compact. Uh I don't think we're
+going to go through that in this course.
+It's kind of the advanced stuff. But um
+this type of separation is not
+encouraged as much nowadays. But, you
+know, for the new beginner, I think this
+one makes sense, at least for me, when I
+was starting to do this. Okay. All
+right.
+Okay. If it doesn't work for you, can
+you let me know because I'm pretty good
+at catching bugs. Okay.
+All right. Okay. Okay. So, let's let's
+try to understand what we just did. All
+right. And I mean CSS is pretty
+selfexplanatory.
+Once you get a hold of a certain syntax,
+you can just kind of read it like an
+English. Okay. So the anatomy of what of
+what of this is first we are going to uh
+type in the selector.
+Okay. Selector is uh where in our
+website do we want to target? So the
+target of the style, right? Okay. So if
+I write P, it means that whatever um uh
+whatever the style that I have, I'm
+going to target that to the the P tag
+basically. Okay, so that is the reason
+why if I were to go back to my code,
+right, this code is saying that I want
+to target the H1 tag in the HTML, right?
+I want to apply this style to the H1.
+Okay. And that is why all three of this
+get blue because they're all H1. Okay.
+That's called the selector.
+And then what comes after the selector
+is the style itself. Style meaning
+whatever you want to change. Right? So
+uh and the anatomy of that is there's a
+properties and the value and then
+separated by the semicolon. Okay? That's
+all that's all you need to know. Okay.
+So let's uh let's explore uh some of the
+things that we can do. Okay. Although
+there are many many type of selector.
+Okay. Uh the first thing is I I guess
+the the hard the hard part about CSS is
+understand the selector. I think that's
+the the the first part. If you
+understand the selector part, you can
+read pretty much any CSS file and you
+kind of understand what you're what what
+they're doing. Okay. uh this the the
+property part is pretty self-explanatory
+I think uh up to a certain extent like
+color size you know uh gap margin
+padding I that's pretty uh pretty
+understandable okay so uh so let's let's
+understand the selector first okay so
+the first thing is called the element
+selector uh what we just did right so we
+do uh h1 which uh we're going to select
+all the h1 in the HTML and make it blue
+Okay. So that's pretty pretty clear I
+hope. Okay.
+See there are other things that people
+use a lot which is ID selector. Okay. So
+this one is when you need something more
+specific. You know an example would be
+you know the first thing that I that we
+did we make the first header blue. The
+rest of the header is actually not blue.
+Okay. [snorts] If you only have the
+class the element selector
+you know all the H1 is always going to
+be blue. But we we we need that first
+one to be something else, right? So
+that's when the ID selector come in.
+Okay. So what I can do, I can do
+something like this. Okay. This. So
+let's say I have uh a tax in here. Okay.
+And I want to say that this tag in
+particular has more has this ID
+information in it. Again, this is the
+attributes, right? I'm putting more I'm
+saying that this particular tag has
+special information called ID equal to
+my ID. Okay. And in my CSS file I can
+select just that tag with this
+particular ID. Okay. And the and the
+syntax is the hashtag and then the ID
+value. Okay. So notice that the my ID
+and the my ID is in here has to match.
+Okay. And this selector doesn't care
+about the type of text. Doesn't care
+whether it's P H1. Doesn't really care.
+It only care about the tag that has the
+ID called my ID. That's all it does. And
+then it's going to apply the blue into
+it. Okay. So, let's let's let's try them
+right now. Okay.
+[clears throat]
+Uh okay. So, uh first of all, I like to
+maybe I'll just comment this one out. So
+again, if I want to comment this thing
+out, I can just do control and uh
+control forward slash. And you notice
+that uh when you want to comment in CSS
+file, it's different from comments in
+HTML. So that's why you know using the
+control forward slash probably the best
+way. Okay. Okay. So first let's uh let's
+see if there's any ID that I can use.
+Okay. H is there some IDs in here? Can
+you find something's in here that has
+ID?
+I remember one or not.
+Okay,
+I should have one but if not that's
+okay.
+Okay, if not we can just create one.
+Okay, so uh as an example let's do this
+one. So H1 the first one right? I'm
+going to say ID equal. Okay. And then
+just come up with any name. Let's say I
+Lel. Okay. I don't want to be my ID.
+It's just something else. Okay.
+Okay. So, let's add this one in like
+this.
+Okay. Next step is I'm going to let let
+me do this. Okay. So that you can see
+both of them. So, I want to target this
+one in particular. I don't care about
+the type. I just want ID. So, I'm going
+to say hashtag Lel
+and then color
+blue
+and see what happened.
+So again, the reason that it works, let
+me let me let me let me test if it works
+or not. Yep, it works, right? Only the
+first one got the blue color. Okay. And
+the reason that it works like this is
+because of the special selector called
+the hashtag. So it only select the one
+with that particular ID. Okay.
+I want I want you to try one more thing.
+I want you to put the same ID in the
+second header. See what happen. I want a
+second header to have the same ID. Try
+it to see if it works or not.
+Same ID, just and see if it works.
+It works, right? Okay.
+So you could be very very tempting to
+say that okay if I want to have uh you
+know like a more granular control about
+you know different like which one get
+the blue color I can just put ID you
+know in several places that I want okay
+but this is actually discouraged okay
+although it's not an error in the code
+like nobody's going to you know like
+it's it it works perfectly right but
+this is not the right uh I guess the the
+uh I would say the the right way or the
+recommended way. Okay, so the
+recommended way to do this is that you
+keep the ID unique meaning that if you
+use the ID, you only use it once in the
+in once in the I guess in the uh uh in
+in one place. You don't use ID in
+multiple places like this because there
+are another type of attribute that
+actually like people that that's kind of
+creating for this uh type of type of uh
+reasons. Okay, that's called the class.
+Okay, if if you want to do something
+like this, it's better to use class and
+that's more like a coding style. Okay,
+not not the uh not mandatory. Okay. So
+the best way or the I guess the
+recommended way is actually to keep it
+uh unique meaning that I only get an ID
+for just one thing only. Okay. But if I
+want the two header to have the blue
+color, I will use another uh another
+attribute called class. So I will do
+this class equal.
+Okay. And again I can do the same thing
+with this class equal.
+Okay. Oh, not like this.
+So class is something that you expect to
+have to put it into many places. Okay.
+So again this is not mandatory at all
+but it's a style that has been
+convention for a long time. So maybe if
+you read another people person's code
+and you see class you can expect that
+this class will be used several places
+and that's why the class is created for
+ID usually we use it at uh in in a more
+unique way like just one element got one
+ID in in a in a unique sense okay so if
+you go back to your um to your code
+doesn't work anymore okay because you
+need another selector okay the select
+selector is called the class selector.
+Okay, if you put class then the selector
+become dot. So why don't you change your
+code from hashtag to dot? It will work.
+Okay, try it.
+That will work.
+Mhm. Yeah. Right.
+Okay. So I want to change the head. So
+actually you don't even need to change
+it. You just I mean you one way to
+change it. Another way is actually to
+just do that. Okay. Actually this is a
+bad way because I don't want the same
+name in class and ID. So actually I'm
+going to do that. Okay. So Iel, right?
+We'll make this one blue again.
+Okay. So that's there are two things in
+here. Okay.
+[clears throat]
+So the uh the element selector, the ID
+selector and class selector
+cover pretty much I don't know 80% of
+what you will see in all the CSS file
+out there in the world right now. So if
+you just know three things you can start
+reading CSS and kind of guess you know
+what is this going to do basing on the
+notation in front. Okay.
+You know, and and just for this just for
+the uh the uh the good practice, right?
+When you name the class, you know, like
+if I were to do this, I would not name
+it. That doesn't make any sense, right?
+I would name it
+text blue. Right? If you name the class
+text blue, then I can do this, right?
+Class equal text blue. This one equal
+text blue.
+And that way when people read your code,
+it's actually know what you're doing,
+right? That's kind of a a good practice.
+If you write the code and you get the
+name that actually makes sense,
+you know, it's uh will be uh it will uh
+it will make make it easier to uh to
+make your code more understandable,
+right? Something like that.
+Okay. I'm going to I'm going to leave uh
+the the the rest of the selector for
+now. I will come back. But I just want
+to to go through some of the common
+things that you might encounter in in
+CSS. Okay.
+Okay. So, let let's go through some of
+the common stuff you can see. Okay. So,
+okay,
+you you can keep this with you. Uh, but
+for me, I think I'm just going to delete
+everything. Okay,
+it should not make anything uh change
+too much for my example, but just just
+to be sure, I'm going to delete
+everything. I'm going to start over.
+Okay. So, uh no class and then just
+clear everything. Okay. So, when you
+start with CSS, uh what you want to do
+generally is actually target the body
+tag. Okay. The body is actually uh the
+one that encompasses all the content.
+Right? If I were to look at the body
+tag, right? The body tag is the whole
+content on the page. So, if you need
+something the global style, right, the
+body tag is the best place to do it.
+Okay. So, let me just show you this one.
+I'm going to write uh
+So, I'm going to my CSS files, right?
+I'm going to say body.
+And there you go. Okay. So, I'm
+targeting the body. Okay. And what do I
+want to do? Okay. I want to say font
+size. Okay. So, all of this you just
+have to know that it exists, right? And
+then um I can say uh I don't know 20
+pixel
+and now my and then the whole thing in
+uh in the page changes the size right
+you say uh 32
+bigger right if you say eight pixel
+smaller okay it's like a font size in
+your word documents okay
+getting
+Okay. If you ever want to do this, you
+can too. Color, right? You want the
+whole text to be maybe, I don't know,
+gray,
+you can do that, right? Again, the body
+uh actually encompasses everything,
+right? So if you specify something here,
+it kind of like almost like a global
+style. Okay.
+Uh but I don't want to do that right now
+actually. Okay. Because usually I the
+color stuff I like to do it in the more
+specific tags. I don't want to do it on
+the body. Okay. Uh I can do font family.
+So this is something that uh you you
+might want to take a look at because you
+know the fonts actually matter the most
+I think. Uh, and the font of the colors
+actually changes the look and feel of
+your websites a lot. So, you should be
+able to change the fonts, right? So, I'm
+going to say Ariel.
+Okay. And now I get different fonts from
+my uh from my websites, right?
+Okay. And notice that I don't have to
+type much. Okay. I usually relies on the
+intellisense, right? So, font family,
+right? Right now it's auto suggest for
+me to type this. I just do tap. I just
+press tab. Right. And then it also auto
+suggest some of the fonts that uh
+typically used in the browsers like
+Ariel everywhere. Right. So again if you
+use the uh the custom fonts then there
+there will be a way to download this one
+uh later on. So uh stay tuned for that.
+But right now these are all the common
+fonts that ship with the browser. So you
+should be fine using all of this. Okay.
+Uh, so what else I can do? I can do H1,
+right? This is the same stuff that we
+have before. Color. Okay. Red.
+Okay. Again, not surprising that, you
+know, you target the whole uh the whole
+H1, right? So, it doesn't pick anything
+in particular. Just all the header got
+red colors. Okay. Uh, another thing you
+can do, oh, actually I forgot about the
+font size. Okay. So the font size uh the
+16 pixel is called the default. Okay, if
+you write 16 this is the uh the the the
+typical size that you would normally
+see. Okay, again if I were to zoom with
+the 100%. This is the normal size. Okay,
+if you do 32 that's twice as much. Okay,
+right? That's twice as big. Sorry, twice
+as big. Right? Uh but nowadays there are
+actually a better way to specify the
+font size. Okay. Uh instead of doing 16
+pixel okay I want to do one re
+okay
+so
+is called the relative units. Okay it's
+the uh uh the the unit that uh gets uh
+it's a size that relates to the specific
+uh specific device per se. Okay, onem is
+the default size for that particular
+device. Okay, if and for this particular
+browser is 16 pixel that equal to onem.
+It's called the relative
+relative em. Okay, I I forgot what what
+it stands for, right? But uh but the the
+nice thing about using something like
+this is that you don't have to specify
+the actual pixel number. You just say
+that I want the fonts to be the equal to
+the default size of that particular
+device. Meaning that if you view this
+from the iPhone, a tablet, mobile phones
+or even anything else, then it will it
+will get that default font from the uh
+from the from the software itself.
+Right? But if I want the fonts to be a
+little bit bigger, maybe like 20%
+bigger, I just do 1.2mm
+for something like this.
+Okay, if I do 1.2mm, it means that it's
+20% bigger than the default fonts on any
+particular device. So right now, because
+people look at the website from
+different devices. So it doesn't make
+that much sense to encode you know the
+16 pixel because some of the device
+might have the default smaller or bigger
+depending right. So it's actually much
+more convenient to use the relative
+units like this. You will see this all
+the time like uh for for actual
+production code we don't usually use
+pixel we use the relative unit like
+this. Okay. So you can do something like
+this. All right. Uh so H1 let's uh let's
+explore H1 a little bit. Uh we can do
+font weight. Okay.
+All right. So font weight is uh the the
+thickness of the font. Right. And there
+are nine from 100 to 900. Okay. So let's
+say if I do 100 what what does it mean?
+It become thinner. Okay. If I do 900
+it's super super thick. Okay. So you can
+kind of fine-tune you know how how thick
+you want your uh header to be. Okay. Or
+you can also do bold. Okay. Bold is
+equal to 400. Okay. It's like middle in
+the middle. Okay. There are uh other
+things again if you want to see you know
+the your option you can do control space
+and then it will give you the
+intelligence like you bolder lighter
+normal. You can do that too if you want.
+Okay. So I'm going to keep it uh pretty
+pretty standard 400 actually. That's
+actually sorry B is 600 I think. Yeah B
+is 600. Normal is 400 I think. I think
+that's the one.
+Okay. All right. So, the next stop I
+want to do P. Okay. So, P I want the
+color to be something else.
+Uh I don't know, blue. Uh let's do
+brown. Green. Okay. I want something
+different. Okay.
+And for that, I get all the paragraph to
+be green, right? Okay.
+But notice some things in here. My P tag
+is green. But then there is something
+blacks in here, right? Is that weird?
+Like why is this not green?
+You just have to go look into your HTML,
+right? Because this text is not in the P
+tag. It's in the LI tag. Okay. So there
+might be a time where you just want both
+of them to be green. like I don't need I
+mean the long way would be to write it
+again
+and change this to one to li I can
+certainly do that okay but there's a
+better way okay because when you write
+the selector there is more uh a more
+detail a more control you can you can do
+for example I don't need to do this I
+can do p and then I can do comma l i
+okay so notice this one so the selector
+you can add more I guess more uh more
+syntax to it. For example, you can do P
+and LI meaning that both of them get
+this style. Okay.
+But then I can also uh you know target
+just the alli tag to change something
+else. For example, if I do all, I can
+change something called list style uh
+style
+and then type, right? Yeah, type. Okay.
+And I have a lot of things that I can
+use. For example, let's do square.
+And now this one become square. Okay. So
+the bullet shape for example. Okay.
+The classical special.
+attribute.
+Okay. Uh the next step that I can do is
+you know what in our HTML there is
+something called the special class.
+Okay. In here I already put something
+specials in here. There's there's a
+class called specials in here. Okay. And
+there's also another another tag that
+has the class called special. Okay. Uh
+the span tag is actually it just the the
+tag that has no style to it. Okay. So
+span it just make sure that you it it
+just a tag that you put in so that you
+can put some special attributes into it.
+So the span it's uh uh just just kind of
+a placeholder basically. Okay. So I have
+two things in here. Actually I have
+three things in here. So this one
+special this one has a class called
+special and then there's uh H1 up there.
+Okay. So let let me show you if I do dot
+special meaning that I'm I'm targeting
+the the the attri uh the tag that has
+this special class. Okay.
+And I'm going to uh say color to be
+magenta.
+So this one
+Okay. So, make sure that you understand
+what why this happened like this. Okay.
+There are three tags in the HTML
+document that has attribute class equal
+special. Okay. There are the H1 over
+there and then I think that all actually
+there are four places there. Span text
+and then the alli. Okay. So you know you
+can when when you do the CSS you can
+start to mix and match between the
+element selector and then special things
+that you want to do within uh the class.
+So you can do kind of like a different
+way of selecting things basically. Okay.
+[clears throat]
+Okay. I want to show you one more thing.
+Although this thing is get used less
+often now. Okay. So if I do li
+and em.
+Okay. And I want color to be brown.
+Okay.
+I want you to see what is going to get
+the brown color.
+Okay. Although I forgot to tell you that
+em is another type of tag that emphasize
+the text. Okay. So for example there are
+two places in here that has the em tag.
+Okay. I didn't I didn't show you when we
+were doing the HTML but in your HTML
+document there is an em tag in your
+code. Okay. If I were to do this,
+there's only one place that actually get
+the brown color. Okay.
+Okay. This guy's in here. Okay. But this
+one does not get the brown color. Okay.
+And notice that this thing is actually
+different from the one above. Right?
+This one
+is comma. There's a comma, isn't it?
+This one there's no comma. It's just a
+space and there's a difference. Okay. So
+this one mean it means that it's the
+parents and child relationship. Okay. So
+I want to target the M tag inside the
+ally tag. Okay. So only this content
+over here is the em tag that inside the
+alli tag that gets this particular
+style. Okay. These kind of things come
+up less frequently I would say. Uh so
+you don't have to worry about it too
+much. I'm just want to tell you that
+there are many many little things in CSS
+that might throw you off if you want to
+you know dig deep into it. But this is
+one of the thing like you could you know
+I don't remember all of this. I usually
+just look it up. You can look it up very
+easily. But pay attention to like
+detail. For example if it's comma or if
+it's space it's actually different
+things. Okay.
+Okay. Another thing that might be in uh
+that you might have seen is something
+like this A. Okay.
+So, A is interesting because A is called
+the anchor tag. Okay. So, I didn't show
+you in the uh in the HTML, but let me
+show you the anchor tag real quick.
+Right? The anchor tag is something you
+use a lot of time, right? So a is
+whatever is actually the link tag right
+basically right. So when I when I type a
+in here okay you can see that there is
+an attribute called the href which tells
+you that this particular link is going
+to google.com right if I were to click
+here. Oh I cannot go to google. I think
+I forgot the http
+s
+I think. Let me say let me see one more
+time.
+I have to go back here. Okay, one more
+time. If I go here, then I can go to
+google.com. Okay, sorry guys. I I forgot
+that uh if I don't put https in here,
+then it's not the same as it's not the
+same. Okay, so if I were to do this, you
+can see that the link is in here, right?
+I can change it. And then this one is
+going to reflected in this particular
+text in here. Okay. So anchor tag is
+used a lot. Right? And if I want to
+change the style of the anchor tag, what
+can I do? Okay. There are things that I
+can do it here. For example, a right.
+Let me first do this. A right color.
+Let's say red.
+Okay. Sorry. Color.
+Okay. I can do that.
+Okay. But actually anchor tag there are
+more I guess more states to it basically
+because anchor tag usually change color
+when you click it right. If I were if I
+were to do this right you can see that
+anchor tag is a little bit different
+because once you click it it become
+another color. If you don't click it,
+there's another color like there are
+multiple colors instead uh associating
+with the anchor tag and that's it called
+the state. Okay, so some of the element
+has a state for example the anchor tag
+and has a state where it hasn't been
+clicked yet and that's a tag that has
+been clicked. Okay, and we can actually
+target all of this. Okay, by using a
+syntax like this. Okay, I can do a okay
+and then I can do comma. Okay, I can do
+visited.
+Okay,
+and now I can only if I do this and I
+say color equal to uh I don't know uh
+let's say uh let's say red. Okay. Now
+it's changing the color where if I were
+to visit the link then the anchor tag
+the state with the state visited will be
+red. Okay. But the one that I hasn't
+clicked yet it's going to be blue. Okay.
+So what about the one that hasn't been
+visit uh that I haven't clicked yet? The
+state is called link. Okay. So I can now
+change something like this color. Okay.
+green
+which is uh not which is uh blend too
+much. So let me change to something else
+like brown.
+Okay. So I can make it such that the
+link that hasn't been clicked yet is
+brown and the link that has been clicked
+is red, right? By uh selecting the state
+instead of something else. Okay. And the
+way that I did just did this, it's
+actually called the pseudo selector. So
+it's another type of selector. So we
+selecting things based on the state
+instead of just the normal uh selector.
+Okay. So let let me let me point you out
+where I was mentioning this in my uh in
+my lecture. This is called the pseudo
+class selector. Okay. So something like
+this. Okay. There there are many more
+things you can do. Let me show you.
+Okay. So but first I want you to to test
+this one first. Okay. And kind of to
+hammer down this concept a little bit
+more. Maybe you don't want the link to
+has the underline like this. Right. I
+can say style
+list. Uh maybe
+none. Can you sign none? Nope. Uh, under
+I forgot the underline. Let me let me
+just look it up. Okay.
+Text style. I think it's called text
+style. Oh, text decoration. Okay. See, I
+I don't remember everything, so I just
+look it up. So, so I'm going to say text
+decoration
+and then none. See? And now my link
+doesn't contain any underline anymore.
+Okay. But then if I were to do this text
+decoration
+uh I don't know uh dotted
+uh I mean I can say something else like
+underline
+H. It doesn't work. Why
+should work here
+h in interesting? Okay, let me let me
+try this one real quick.
+H
+I don't know. I have to look it up why
+this one is not the case, but I thought
+it would work. Okay, never mind. Never
+mind. Okay.
+Okay. Another thing that I think might
+be useful in the future is this hover.
+Okay. You know any element that you
+hover you know there is there is a state
+of that elements. Okay. For example, if
+I say H1 with the state hover,
+I can also uh target that particular
+states and then change the style
+accordingly. Okay, for example, I can
+say color, it's going to be uh blue.
+Okay, so check this one out. If I hover
+over the H1, now it's blue. Okay. Again,
+I'm targeting the state. Okay. So, this
+is called a pseudo class selector. Okay.
+It's not selecting the class, selecting
+the state. Okay.
+And what people typically do, you know,
+when you hover things, okay, is to maybe
+change your mouse cursor to be something
+that signifies something that you can
+interact, right? For example, I can do
+pointer cursor.
+or pointer
+pointer.
+Hm. Interesting. It's giving me command.
+Okay. Cursor. Sorry. Cursor. Pointer.
+Not pointer. Cursor. Pointer. Cursor.
+Pointer. Okay. And now if I do this you
+can see that my mouse
+become like the the the pointer okay the
+cursor become pointer okay and kind of
+signify that you can click even though
+it doesn't really do anything right but
+you can change your pointer like that
+too okay you can even make the font size
+bigger like you can say font size right
+okay uh I don't know 1.5
+And now if you hover on it, actually
+that's smaller, right? I can do two.
+Actually that's smaller. Okay. Okay. So
+I have to do something bigger like that.
+Okay. So super ugly but it works anyway,
+right? Okay.
+Okay. That that's essentially targeting
+the state of your tag, right? rather
+than the tech. But yeah, it's a tech
+tool, but you know the the hover states
+it's used a lot when you uh try to do
+some little animation to to tell to to
+signify something that you can uh
+interact with. Okay. So hover states.
+Okay.
+There are much much more
+Okay, hopefully you have some uh some
+get your hands dirty on CSS a little
+bit. Okay. Uh so feel free to to
+experiment. There's nothing wrongs in
+here. Like if it's if you mess it up, it
+just doesn't show it on the page. That's
+all. So there's no uh penalty for for
+writing the wrong CSS per se. You just
+uh nothing happened basically. Okay.
+Okay. So I think the last topic I want
+to show you today is called specificity.
+Okay. So actually I didn't tell you
+everything because there is something
+called the attribute selector but I
+never use it at all. So let's skip it.
+So this one I use hover the most. Okay.
+Uh and then sudo element. This one very
+very detailed. We can skip it. Okay. But
+another important thing about CSS is
+called the specificity. So specificity.
+Okay. That's going to be fun to say.
+Okay. Um it's the uh it's a rule
+basically to tell the browser which uh
+what to do when you when you specify uh
+you know when when when the style start
+to clash with one another. So you can
+start to see that there are many type of
+selector. So you can basically just
+select the same thing and then target
+them with different style and what wins
+that's the that's the rule uh specify
+specified by this particular
+specificity. Okay. Okay. So first I like
+I like to tell you that there are levels
+of specificity. Okay. So first the one
+that is the most uh the least specific
+is the type. Okay. The one that goes to
+the last is the most specific. All
+right. And the most the more specificity
+the that style wins. Okay. So uh so for
+now you can kind of imagine that if you
+were to specify different style on the
+same thing the style that has more
+specificity which one below is going to
+it's going to override the one that from
+above. Okay. So it's best to show you
+the example rather than just tell you
+what it is. Okay. So first I'm gonna
+make the style starting to clash with
+one another. For example, I'm going to
+say H1. So H1 is going to be blue,
+right? So I'm going to say all the all
+the header is going to be blue. But then
+I'm going to say I want particular class
+to be red. Okay, so let's do this one. I
+think I already did, but let me just
+delete everything in here and show you
+just one specific example. Okay.
+Maybe I can do this one. Okay.
+Okay. So, uh, so first if I were to
+write H1 and then color blue. Okay. As
+you can imagine that all of my header
+should be blue. Okay. Nothing new in
+here. Okay. Let me just delete this one.
+Okay. Like this. Okay. Oh, no. Nope.
+Okay. Makes sense, right? If I do H1
+blue, all the H1 is blue. Okay. Let me
+do this. But if I were to go to my HTML,
+right? I'm I'm going to say that this
+particular H1 has a class called text
+rate.
+Okay.
+this particular class on the second
+header. Okay, this one if I were to say
+dot text red, okay, and then color red,
+then the second one get red. Okay, but
+you have to imagine that actually the
+this guy right here get to
+specification, get to style. The first
+one come from here because the because
+this guy is H1. So it got the blue style
+from the this specification and then it
+also got another style from the class
+selector. So there are two things that
+goes in here. So blue and red goes in
+here, right? But which one wins is the
+one with more specificity. Okay,
+specificity.
+That's hard to say. Okay. And again,
+this one wins because this one is the
+class selector. This one is the element
+selector. If we go to that list one more
+time,
+you can see that the class sele uh the
+the type or element selector has less
+specific specificity but the class
+selector wins because it's the the one
+below. Okay.
+Okay. So, let's one more thing. What
+about the ID selector? Because ID
+selector is even more specific, right?
+It should win. Let's do it. Let's do
+this.
+Specificity.
+Okay. On the same uh on the same uh H1
+that has the class text rate, I'm going
+to say id equal. Okay. Text brown text
+yellow.
+Okay. I can do that too. So the same
+element, the same tag, get the class and
+also get the ID. Okay. And then I'm
+going to put another hashtag. Hashtag is
+the ID selector. Okay. Text yellow.
+And of course, color yellow.
+What? Oh, wait. What? No.
+Okay, thank you very much that guy.
+Okay, and again I want you to understand
+that this particular guy right here, it
+got all of this style,
+right? But the one that win is the one
+with the most specificity which is the
+one that on the the class the class
+select the ID selector has more
+specificity than the one above. Okay. So
+it wins. Okay. Okay. And this type of
+construction is called cascading.
+And this is why this is called the CSS
+the cascading of style. Okay. Again, I
+think this is a bad name like it doesn't
+really make sense, but that's this is
+cascading of style. Okay,
+so uh I and I know this one is very is
+quite complicated once you get the huge
+styles in here. Okay, and this is going
+to be a problem to debug. So, uh the
+ability to use the debugging tool is
+very very important when you want to
+see, you know, like why is my style not
+happening? Okay. So, let's let's explore
+the debugging tool. This is like the the
+most useful tool that I use all the
+time. Okay. So, I'm going to go to
+website, right? And now I'm going to go
+to here option uh menu. Okay. And then
+more tools and then developer tools
+right here. So, let's let's explore this
+one because it's very very useful. Okay.
+to detect any of this like when you
+start to get something that's not
+expected like why does it happen this
+one super useful develop developer tools
+okay
+I don't know you have to use chrome
+first okay uh nowadays I think all the
+browsers are chromium based like except
+mozzilla
+okay
+and again if you want to be Uh if you
+you want to be even faster, you do
+control shift I. Okay? Like I do this
+all the time. Like once I you know when
+I want to see something uh under the
+hood, I just do control shift I. Bring
+up the developer tools. It's even
+faster. Like you'll uh if you find
+yourself having to do this a lot, you
+know, control shift I. It's your friend,
+right? Control shift I. And I got my
+tools right up here. Okay. Okay. Okay.
+So, the thing that you want is actually
+uh you want this one. Uh let's do
+uh what what source? Nope. I want you to
+do elements. Sorry. Armen, sorry. In
+here. So, once you bring up your uh de
+developer tools, you want to go to the
+element tab. Okay. And again, you can
+see something very fi familiar, right?
+This one is your HTML, right? Exactly
+what we just did in the code, right?
+Okay. And the nice thing about this is
+that once I kind of move my mouse, you
+can see where it is on the page, too.
+Okay. That's super useful, right?
+Okay. But the thing that I that I find
+very very cool is that I'm going to
+click on this particular uh so let's say
+I I I want to to to check like why is
+this uh head heading yellow, right? I
+can press this button right here. Okay,
+this one is called like inspector. Okay,
+so I'm going to press the inspector and
+then I'm going to go here and click here
+one more time. Okay, as you can see that
+it now select this particular part that
+I uh in in my HTML documents, right?
+Okay, so again I want to select this
+thing. I want to see why it's yellow.
+Okay, and now you can see the something
+called the style tab. Okay, let me let
+me bring that one up a little bit more.
+Okay. The style tab.
+Okay. All right. And you can see that
+this style tab is going to tell you, you
+know, why is this yellow? Okay. So, the
+first thing is there is this
+specification of yellows in here. Where
+is it from? It is from the style. CSS
+line 14. Is that cool? So, first if you
+inspect this, you know exactly where the
+yellow come from in your CSS file. like
+if you have 10 CSS files you know which
+file it is okay so that's the first
+thing uh you can do the second thing is
+that
+actually this particular elements got
+another style called text rate right
+where is it from it's from the style CSS
+line number 10 okay but then because the
+specificity is is lower that's why it
+get override okay you can see that the
+the get overridden, right? That that's
+very useful to know too. If your style
+get overridden and that's something that
+happens a lot when you want to change
+something and it doesn't happen is
+probably because there is something that
+overrides your style. So this is
+something to look at. Okay. And also you
+can see that there is another blue style
+that get overwritten. Where is this
+from? It is from the style CSS line
+number six. Okay. So that's super useful
+when something doesn't work. You come to
+inspect this particular element and
+start to see where does it go wrong.
+Okay, I use this all the time. Although
+I I don't do front end that much
+nowadays. So I don't do CSS that much
+now, but before when I was developing
+the front end part, this is my friend
+right here. Inspecting where things go
+wrong. Okay. And you know, you can even
+change thing right here too. I can uh
+change this thing to other color like uh
+brown.
+It change to brown right away. Okay. But
+then if I were to refresh it, it goes
+away. Okay. It it's temporary. Like I
+can even uh input more things in here
+like uh I want the font size to be like
+I don't know bigger 10 for RAM. See?
+Okay. I can do that. So anything that
+you want to try you can kind of put in
+this. Although I never do this, okay? I
+just put things in code because it goes
+away when I refresh things, you know,
+but it's kind of fun to be able to
+modify this. For example, let me show
+you this.
+Okay, I I can even modify things on the
+fly like I I can change the text in here
+using this this developer tools like um
+uh let's see where where is my text in
+here?
+Oh, okay. Right here. I forgot. I can
+say this one is xxx.
+And now I got different things in here.
+Okay. So, uh might be might be good to
+if you if you if you like this kind of
+workflow, you can try things in here if
+you want and then you can put things
+back into your code. I've seen people do
+that, but I never do this. So, again,
+this thing is your friend basically. You
+can go crazy on it and then if it
+doesn't work, you can just uh refresh
+it, go back to the same thing. Okay? And
+you know, and you know that you can do
+this too, right? If you go to any web
+page, you know, like let's say you want
+the new iPhone, right?
+Okay. Let's say uh this guy right here.
+It's too expensive, right?
+Let's buy it.
+Okay, it's too complicated. Okay, let's
+buy it.
+Okay, so let's do this. I'm going to uh
+take up the uh element inspector. Oh,
+this is too much. I don't need this one.
+Okay, let's uh let's let's inspect this
+price right here.
+Okay,
+let's change the the price.
+How about uh 4,000 B?
+It worked, right? Check this one out.
+Yay. I can buy new iPhone with 4,000 B.
+Right, you can do that, too. All right,
+but it doesn't work if you submit it. It
+doesn't work. But you can change thing
+online like this. You know, it's just
+the browser stuff, right? It's the same.
+Yeah. Yeah. Something like So, you can
+you can fool your friend right now.
+Right now. Hey, I get the new iPhone
+right
+um Okay. Uh Okay. And and the last thing
+I want to mention is you know this thing
+uh beats every every uh every
+specificity. Okay. If nothing else work
+in your code like you know you always
+you know get overwritten style and then
+you want things to work you know the
+inline style works all the time. So but
+then this one for example if I were to
+do another
+uh specification like you know I have
+red, blue and yellow right? I just do
+one more color. It's in here, but I put
+it in here. Style, right? Equal. And
+then color. Uh I ran out of color idea.
+Let's do uh uh purple. Okay. Okay. Now
+the purple wins.
+See, purple wins because inline style
+wins basically. Okay. Something like
+that. Okay. Oh, and then one more thing.
+One more thing before I go. You might
+see something like this
+important. Okay. Actually I lie to you.
+Okay. If nothing else worked like you
+when you try to modify something and
+then it always gets overridden. Uh two
+ways. One is to use inline style like
+this works. Another one is to say that
+it's kind of important. Okay. So if you
+say important it this one win. Okay. So
+let me show you kind of funny but yeah.
+Okay. So let's say I have purpose in
+here right? So this one's supposed to
+win but then I come in here and say no
+no no this one is very important.
+Okay then this one should win. See win
+the so I can change my importance
+right here.
+And then this one win. Okay. But here's
+the thing. If you use this too much,
+important is not important anymore. For
+example, if there are two importance,
+which one win? Right? Both of them is
+important. I want you to guess which one
+wins.
+Am I going to get red or yellow?
+Who Who thinks red?
+Who thinks it's yellow? Okay, I think
+you're right. I think the yellow is
+right. I I don't remember but I think
+it's yellow. You know why? Because
+yellow comes later. There is also the
+sequence of specification. So sometimes
+I use important but sometime it does not
+work too because in somewhere in the
+code there's a importance below me. It
+happen too. Okay. And that's the same
+and that's the thing in like in so so
+use importance sparingly uh because it
+can make the code super super hard to
+debug. Okay. Uh the good thing is if you
+were to do this, you can kind of you can
+kind of see it happening or specifies in
+here. There are importance in you can
+kind of see okay this thing supposed to
+win because this one has more
+specificity but then there's something
+important that wins over here. So you
+can kind of track that with the with the
+help of the developer too. So so uh this
+is your friends basically. Okay.
+Okay. I think that should be good for
+today. Okay. So, next time we'll do a
+little bit more CSS and then we'll jump
+right into the coding. Okay. See you.

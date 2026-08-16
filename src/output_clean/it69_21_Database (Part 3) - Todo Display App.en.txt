@@ -1,0 +1,952 @@
+Hi everyone. So in this video I would
+like to go through the process of
+setting up uh the application in uh
+written in view uh JS and then connect
+to the database from the superbase so
+that we can uh you know see how we
+actually built uh the real application
+that has the persistence data. So this
+is going to be the direct uh SQL from
+the the last time we met where uh we
+only go up to setting up the database
+and then we canot kind of test uh just
+copy and paste the whole application.
+But today in this video I'm going to go
+through the process of writing the
+application itself so you can see uh you
+know what kind of pieces that you need
+to do in order to get the application
+running. Okay. So uh let's go into this
+uh topic uh database and uh you know
+just uh just to make sure everyone can
+do this. I'm going to start uh from the
+from the beginning where I set up the
+database but I'm going to go through it
+uh rather uh quickly. Okay. So uh we're
+going to use superbase.
+So you need the account over there and
+you need also to uh uh you know create
+an organization and create the project.
+But just for uh you know just just for
+kicks, I'm just gonna delete my project.
+Okay. And then I'm I'm gonna start a new
+one.
+So I'm gonna delete the old one and to
+do test. Okay.
+All right. And then so this is my uh I
+guess empty organization. So this is my
+organization. I don't have any project
+yet. So uh create a new project. Uh I'm
+just going to say uh name the same thing
+to do test. Okay. and just come up with
+any any password that should be okay and
+then just uh create the new one.
+Okay. Uh the next step is that we are
+going to create a new table. So I'm
+going to go through. So this one let's
+let's use the uh SQL script. Okay. We
+don't need to do it by hand. So this is
+the one we want. Okay. So I want to run
+this script. I'm going to go to the SQL
+SQL editor and then just pipe type this
+in and then just run it. Okay. Uh again
+I we have found this issue in the in the
+class. So you want to run uh and without
+the RLS so the world level security. So
+because that's going to be a problem
+when you try to fetch the data if you
+enable the RLS. Okay. So without the
+RLS.
+Okay. So it's done and then it's
+successful. So let's go back into the
+table and then this is the one. So what
+I saw in class is that if you don't have
+this unrestricted markers in here, uh
+you need to go into the table and then
+you're going to go to the um edit. Can
+you edit it? Yes, edit the table and
+make sure that this one is disabled.
+Okay. Uh in production like I was
+mentioning, you should enable this but
+then you it requires more setup. uh in
+order to access the data. So we're going
+to not uh enable this one for for now
+the uh row level security. Okay. And
+that's the only thing we need in terms
+of the uh the table structure. But you
+know we should have some data in it so
+that you can see if it's successful or
+not on the application. So um I'm going
+to insert a row which I should be able
+to do that somewhere in here if I can
+find. Oh here insert a row. So just do
+uh todo one. No, no creativity here.
+And maybe just another one just to make
+sure. So todo two. Okay. Just make sure
+that you have some some data in it.
+Okay. So the next stop is that we're
+going to get some credentials so that we
+can connect uh through uh our
+application. So I'm going to bring up my
+notepad.
+Okay.
+And then I need a project ID. I also
+need URL and I also need API key. Okay.
+And this can be found from the
+following. So you go to the project
+settings and the project ID it's this
+one right here. Okay. Project ID. Copy
+and paste it here. Okay. And then the
+URL. Actually the API is actually
+faster. So I'm going to grab the API
+first. API key. Uh you want the
+publishable key. So this one. Okay. I
+think it's going to start with sh
+publishable. So some pattern to uh to to
+verify. So this one
+and also the URL. So uh you have to go
+to data API and then this is the one you
+want. Okay. So uh something that ends
+with superbase.co.
+Uh okay. And then I'm going to just do
+it right here. So, uh it turns out that
+you don't need this extra parts right
+here. So, that you know like this part.
+So, just for a kick uh just just to make
+it complete uh right here. So, I'm I'm
+just going to delete them. Okay. So, you
+only need up to uh the part that says
+superbase.co. You don't need that uh
+extra uh slash and you know the the sub
+routes. Okay. Okay. Okay, so this is the
+part that I need. Okay, then I can go
+ahead and then set up my view
+application. So I'm going to go to my
+terminal and again make sure that you
+are at the location that is not synced
+by the one drive because that's going to
+be a little problematic for the one
+drive to sync so many files. So I'm in
+my desktop. I'm going to run uh pnpm
+create with at latest. Okay. And then
+just you know view to do something like
+that
+uh view and then TypeScript of course
+and then just uh do this.
+Okay. And then I'm going to stop the
+server. So Ctrl C. Okay. I don't need
+this one now. I just I can just close
+this. Okay. I'm going to open VS Code.
+Okay. And then I'm going to open the
+folder. So I found that this is a method
+that works for both Mac and PC. So all
+right. So you need to know where uh
+that's the folder that you just created
+is. Okay. So it depending on you know
+the the the location of the parents
+folder. So for me it will be in my
+desktop. I can just click view to-do and
+then uh you know I'm in so my my
+workspace is at the uh the project
+folder that I want. Okay. Again, I can
+open the terminal one more time just to
+make sure that I can run it. Okay. And
+then I'm going to do P npm rundef. So
+that's going to be uh serving the
+application. So if I click uh
+control-click or if I can just run. Oh,
+okay. It's actually here. Um here. So
+it's it's running. Okay. I should put it
+here uh side by side so that you can uh
+see the change right away. Okay.
+Okay. So, a couple things this I can do
+right now is actually I'm going to clean
+things up. Say, so I'm going to go to my
+source and then first I want to get rid
+of all the CSS. I'm going to control and
+delete and then saved. So now it's uh
+the styles uh the styles are gone. And
+then I'm going to go to my uh app
+doview. So that's our stuff here. So
+let's delete the hello world component
+because we don't need that. So
+everything's gone, right? and then
+including oh actually I should uh turn
+this one off so disable okay and then I
+can also delete this import statement so
+we are very uh we are starting from
+scratch basically okay and then you know
+we can just try something if you type
+something in here then stuff should be
+appearing on the uh you know on the
+screen so that that means that we're
+good to go okay and basically I'm going
+to uh f oh actually I I actually forgot
+a lot of things. Okay, so I need to
+install Superbase first. So let's let's
+do that. Okay, so now I kind of went o,
+you know, just overboard here, but it's
+it's fine. Okay, you have to do this
+anyway. Setting up. Okay, so I'm going
+to uh turn off the the server one more
+time so that I can type in the prompt.
+Okay. Okay. Uh cleared it. Okay. So the
+next thing is PNPM install at superbates
+uh-js. So that is the what's this called
+the software development kit SDK. So
+it's a library from superbase. Uh it's
+not universal at all but because you're
+using this superbase cloud service uh in
+order to connect to this service you
+have to use the the library that uh the
+company provide. Okay. And then the next
+thing is I'm going to install what is
+called the command line interface. So
+this one allows us to uh connect to
+superbase service from this command
+because we want to log in. We want to
+get some uh database uh type and
+structure in our file. Okay. So uh just
+just go through with me. Okay. Don't
+don't worry if don't worry if you don't
+understand anything uh most of the
+things. It's okay. Okay. So the next
+thing is we want to uh uh grab the
+database structure from superbase and we
+can do that through the command line
+interface. So first thing is going to
+lock we are going to lock in like this.
+Okay. And then uh it's going to ask me
+to enter press enter. So I'm going to
+press enter. Okay. And then you can see
+that the uh uh the the browser show me
+the um the verification code. So, I'm
+going to copy and then I'm going to
+click back at the uh the prompt so that
+it's active and then I'm going to type
+uh CtrlV
+to paste the verification code and hit
+enter. And now I'm in. So, this one it's
+kind of like a way to log in but you
+know from the Canam line. It's a little
+bit different from what you would do
+from the from the web browser, right?
+Okay. Okay. So the next stop is I'm
+going to copy the second line from the
+page 19, but don't paste it in your uh
+terminal yet. So you want you want to
+modify it uh so that your own
+information is uh replaced uh into the
+uh the command. Okay. So, first I want
+you to uh copy your project ID from the
+note that you just uh collect and then
+uh replace the project ID placeholder.
+Okay. So, make sure that the project ID
+has the uh the quotation. I think it's
+optional, but just, you know, it works
+for me. So, let's just make sure that's
+the case. Okay. So once you replace the
+project ID placeholder with your own
+project ID, then you can copy the whole
+command. Ctrl C and back into here and
+uh Ctrl + V.
+Done. Okay. And if it's successful, that
+means that you are going to have a file
+that appears on your project. It should
+be called a tight.ts.
+Okay, it's going to live in the source
+folder and this is basically the
+TypeScript uh type definition of your
+database and this going to help us so
+that we don't have to remember you know
+what is our table name, what is the
+field, what is the name of the column
+because it's already uh specified in
+here. So this is kind of a um a nice way
+for you know for for writing code
+without uh knowing that we can have we
+don't make typo uh you know errors in in
+terms of the uh uh database query. Okay
+so quality of life basically.
+Okay we're almost done. Okay. Next up
+we're going to create the uh what's
+called the environment file. So a file
+that contain our secret. Okay. And in
+here I want you to create a new files.
+But make sure that you create the file
+at the project root. Okay. So again I
+want to uh come out. So so maybe click
+outside you know at the explorer bar.
+Click couple times right. And then you
+can uh create a new file. Okay. And
+notice that the file is going to appear
+at the the root right not inside any
+folder. This file should be called
+env.lo.
+Okay, the name has to be specific
+because the framework is actually
+looking for this type of name uh for
+this secret. Okay, so we are going to
+copy uh the place the the placeholder
+text and place it in here. And your job
+is actually to uh replace the
+placeholder part with your own
+information. So right now I want to
+replace my superbase UR URL. So this
+part right here. Okay. Okay. So, make
+sure that you don't have this the uh the
+brackets. Okay. It's just going to be
+purely the the text, no brackets or
+anything. Okay.
+And also for the key uh the the API key
+too. Okay. So, I'm going to copy this
+part.
+Okay. So, and then don't don't forget to
+save it too. Okay. Ctrl S. Okay. Okay.
+Okay. So, just want to make sure that
+that you're aware that there there would
+be no brackets, you know, uh enclosing
+your information. So, because I've seen
+this in class and uh that's going to
+cause uh error. So, make sure that no
+brackets at all. Okay. Once we do this,
+I think we're good to go. Okay. So, we
+can start actually just uh oh, actually
+not yet. One more thing. Okay. Uh the
+other thing that you need to do is we're
+going to go into the source folder and
+then uh create a new file. So this file
+has to be inside the source folder.
+Okay. So it's going to be named db.tsf.
+And we're going to copy the content on
+page 21. Okay. And again I have uh
+described I have mentioned this in class
+that this file is actually the uh the
+interface from your code and then goes
+into the superbase uh uh cloud service.
+Okay. uh what it's essentially doing is
+essentially creating a an object called
+superbase right here and then you're
+going to export and then so you can
+import it uh on in in in your view
+application and that is going to be the
+the connecting point where you can write
+some uh some code uh that that um you
+can uh interact with your database okay
+so superbase that's going to be the
+object that we want okay
+all right so uh I think we are ready to
+And the rest of the code uh is going to
+be actually written in this link right
+here. So I'm going to follow what I uh
+what I have in here. Okay. So but then
+you know it's it's easier to do it uh
+you know uh little by little rather than
+seeing the whole thing. So I'm going to
+start uh small uh start slowly. Okay.
+Okay. So uh I want to uh turn on my
+server again. So pnpm rundef one more
+time. Okay. And now my stuff should be
+running. So just make sure that it's
+running. If I type something on between
+the template tags, then I should see the
+same that stuff appearing on my screen.
+Okay. So we're good. We're good to go.
+Okay. We don't need this.
+Okay. So uh the starting point for us is
+you know I always want to you know I
+always start I want to start from the
+template because that's something that
+we can see. Okay. So, let's start with
+H1. H1. Okay. And then to-do todo. Okay.
+To-do. And then, you know, I want
+something uh I want to fetch my to-dos
+in here so that I can show it in uh on
+on the screen. So, let me just kind of
+template what what it's going to look
+like. Okay. So, first I want to have a
+div. Okay. And then inside there will be
+another div. Okay.
+And inside that will be so let so so for
+now it's going to be static. So todo
+one. Okay. And this just going to be
+todo number two.
+Okay. Something like that. Okay. And
+then you know what? Uh let let's do some
+some styling so that our stuff looks
+nice. Okay. So it might help for for you
+if you do this. If you go to the link
+that I have in here uh in my slides,
+right? You can grab the uh the style. So
+essentially there is the the style tag
+that say style sculpt right you can copy
+the whole thing and then just place just
+the style text in here. Okay so
+essentially as you can imagine that uh
+essentially in view right you have the
+script the templates and the style. So
+I'm going to you just grab the styles in
+here and and here I already have some
+you know I'm loading some Google fonts
+in here and then I uh I have some class
+that you can use. So we're going to use
+it right away so that our step look you
+know kind of nice uh uh from the
+beginning. Okay. So uh first I have the
+class called to-do wrapper. So why don't
+we just do that dip. Okay. Class equal
+to
+wrapper. Okay. So that's going to make
+the style you know a little nicer. Okay.
+And this one uh we also have a class
+called to-do item. So here we're going
+to have class call to do item. Oh, I
+misspelled item. Okay. And again for the
+second one too. Okay.
+Something like that. Okay. And uh you
+know I I'll just kind of uh you know do
+do some stylings in here. So for example
+if I have you know inside there might be
+some information about to-do right? For
+example I can have span. So span is like
+an empty text for me to kind of separate
+things into different blocks, right? So
+maybe like number one. Okay. And then I
+can also have span another span. Okay.
+And let me just Okay. To-do
+to-do one. Okay. Right. Something like
+that. And then kind and I can also have
+another span. And then this one is going
+to be uh a the date. Okay. So maybe like
+I don't know uh 2nd of August or
+something something like that. Okay.
+Actually this one has to be here. Okay.
+And then maybe time. That's going to be
+time. Okay. So I can have uh the clock.
+So essentially I'm copying this emoji
+from my from my code. Okay. And then I
+don't know 10 p.m. 10. Okay. And that's
+going to be the title. Actually the
+title go last. Okay. So I'm going to do
+this. Okay.
+Okay, I'm going to move this down. Okay,
+so that's going to be the skeleton of
+what I want to uh to to show on onto my
+my stuff. But uh right now I'm just
+going to hardcode uh and then another
+one too like that. Oh, I made mistakes
+in here. I have to do the whole thing.
+Okay, so I'm going to show you I have
+two to-do. Okay, and maybe this one is
+going to be number two and then to-do
+two. Okay. All right. So our app's going
+to look like this. But then now the data
+is still static. So but you know in the
+end we want to fetch this thing from the
+database. Okay. So how do we do that?
+So that's going to involve going into
+the JavaScript. So the script text right
+here. Okay. So the first thing is we're
+going to we're going to import the the
+database um uh connector. Okay. I that's
+what I think. So import. Okay. And then
+inside the curly braces uh superbase.
+Okay. from so from the file that we have
+uh just a moment ago it's going to be
+called uh with a quotation dot slash so
+at the same location db.tm tm.
+Okay. So, and what can we do with it,
+right? So, uh I guess we can I can just
+show you this. Okay. So, if I were to uh
+actually I need a function first. Okay.
+So, I'm I'm going to create a function
+that's called the fetch todo. Okay. And
+this and inside this function I'm going
+to you know proceed with the procedure
+to you know call the stuff from the
+database. Okay. And this one you have to
+look at the documentation. This is not
+universal. This is only for the this
+particular service. Okay. So the way
+that we can uh you know get stuff from
+our database we're going to start with
+superbase. Okay.
+And then dot okay from okay and that is
+going to be from our table. Okay. So
+let's see. So the nice thing about this
+is I think I can just do control and
+space. And you can see right away that
+the to-do pop up. And so and this
+happened because we have that file that
+called types.ts. And then so uh you know
+the the the library actually knows that
+we already have one table called to-do
+and so I can just tap away. So control
+space and then tap. So from the table
+called to-do I want to select. Okay. And
+this is where it kind of closely closely
+related to the SQL. Okay. So you can you
+can write uh a more advanced uh uh
+string to select particular things. But
+right now I'm going to select
+everything. So star. Okay. And then uh
+once you select it then you have to tell
+uh the library like what do you want to
+do with the data once it arrived. Okay.
+But uh the thing is that this is going
+to be it's going to take some time. So
+this is kind of relate back to the data
+fetching uh topic that we did because
+this is uh this is going to be promise
+based. So it can come whenever it's
+ready right so we have to write it in
+such a way that it kind of waits for the
+things to arrive. So it's going to be
+the then a promise and then so that's
+the uh the way that we do. So then okay
+and in here you are supposed to write a
+function that uh do something with the
+data that arrive. So I'm going to go do
+an arrow function like this. Okay. And
+in here you are allowed to have one
+argument uh you know from on the left
+side. Okay. And that is going to be your
+data. Right. So you can do something
+with it. So first I'm going do
+console.log so that I can you know uh
+inspect you know if it works or not
+first. Okay. Uh so this one is almost
+done but you haven't called this
+function yet. Okay. So it's not going to
+do anything. So let's just call this
+function to fetch to-do. Okay. And then
+with the the parenthesis. Okay. So keep
+in mind that the stuff that we are
+writing inside the script is going to be
+run once only. Okay. So it's not going
+to be run multiple times. So just run
+once when you're kind of start your
+application. Okay. So we're not going to
+see anything here unless we open the
+console. So let me just do that. Okay.
+So uh go into the developer tools and
+just refresh your page one more time.
+Okay. And as you can see that you have
+something on your screen right and this
+is an object that comes back to us.
+Okay. But the things that we want is
+actually in the data field right here.
+And you can see that I have the row.
+Basically this is the these are the rows
+from the database itself. Okay. Right
+here.
+Okay.
+And just to show you, I have two to-do,
+right? To do one and to-do two. Uh just
+to make sure that, you know, hammer this
+point one more time. I'm going to insert
+another row and say to-do three.
+Okay.
+And then I'm going to go back here and
+then I'm going to refresh my app one
+more time. I should have three things in
+here, right? It's pretty cool, right? I
+have to do three. So, it's actually
+working. Okay. So now I we we got a way
+to uh uh to get our data. So the next
+question is how do we actually display
+this data into you know our templates,
+right? And in order to do that we need
+something that's actually reactive to
+the change. Okay, we don't want to
+hardcode anything here. So that's why
+we're going to have to import the ref.
+Okay, so the state
+from view
+Okay. And when you use the ref, then
+it's actually you have to start uh it's
+very uh helpful and I think it's
+probably a good idea to start with the
+empty state first. So I'm going to start
+with to-do. So keep in mind that I'm
+declaring this on the main uh body,
+okay? Not inside the function. Okay.
+Equal ref. Okay. And then I'm going to
+start with just the blank uh just blank
+array. Okay. Okay. So, right now, if I
+were to um I guess if I were to do
+console, actually, I'm going to console
+locks in here. Okay. In here,
+console.lo.
+Okay. And then just todos. Okay. Then
+you should see the the blank uh the
+blank strings in here. Okay.
+Well, actually, it has to do to-do
+value. So, it's a little bit special. Uh
+right here. Wait. Right. Uh, okay. An
+array. Yeah, it's an array. Okay. So,
+it's it's a little bit more complicated,
+but uh essentially it's an array. Okay.
+Okay. So, my the job that I want is
+actually I want the uh I want to assign
+um the value that I got which is in
+inside the rest variable into my state.
+So, because right now nothing's going to
+change, nothing's going to show up,
+right? But I want this to be equal to
+this. Uh so let me just do that right
+now. So all we need to do is to-do dot
+value. It's going to be equal to rest.
+Okay. But it's not just the rest because
+actually what we need is rest dot data,
+right? Because that's that's the object
+that's this is a res but then we want to
+get the field the content of the field
+called data. So that's why it has to be
+rest data. Okay. And let me just
+actually uh let's just ignore the value
+uh the the error for now because that's
+going to be fixed uh later on. But I
+just want to show you that it should
+work now. If I were to do that, you can
+see that the the second console log you
+already have the value. Okay, if I can
+kind of see what it is. Yeah, right
+here. Okay, so now we have a way uh to
+actually uh assign you know the our uh
+data into our state variable in here. So
+this is good, right? So the next step
+that we need to do is actually to uh uh
+to to put it in our template. So uh
+remember that this part it's actually uh
+hardcode, right? So I'm not going to use
+it anymore.
+Okay, you know what? Before we do that,
+let's just let's fix this error right
+now. So, we have the TypeScript error.
+Okay, so this one is called uh the error
+because it doesn't know if you're doing
+the right job or not. Right now, we are
+assigning this data into here, but we're
+not we're not sure if it's the right
+one, right? So, let let's fix that.
+Okay, so the first thing that we can fix
+is we need to tell view, you know, what
+kind of what kind of data are we
+expecting from from this, you know, from
+this array in here. Okay, in in order to
+do that, we can import the type, you
+know, from our from our type.ts file
+right here. So, this one a little bit
+more advanced, but um but just just take
+my word for it. So, this one already
+contain, you know, the things that will
+be in the data. So, we want to use that
+so to tell view what kind of a uh you
+know, the the shape of the structure
+that we're working with. Okay. So, the
+for this one, I'm going, you know, I'm
+going to copy from my uh from my code.
+Okay, this is going to be on line number
+seven. Okay, so this this is a type of
+the to-do data. Okay, so I'm going to
+put it in here. Okay, and this type
+thing, this is actually TypeScript. This
+is not JavaScript at all. Okay. Oh, and
+I actually need the database too. Okay,
+so I'm I'm going to import another type
+in here. Okay, so these two things,
+import type database and also the type
+to-do. This part is kind of extra. If
+you use JavaScript, you don't have to be
+concerned with this. But for TypeScript,
+it's a little bit more um complicated. I
+know uh but just take my word for it
+that you know this two part two lines uh
+you can get access to what the your
+to-do data is going to look like. Okay.
+So I want to first I want to tell view
+you know what kind of a array that we're
+working with. So in here I'm going to
+open with the brackets in here and then
+I'm going to say to do with the array.
+Okay. And now view know what kind of
+data we're working with. Okay. Again, uh
+the official name for for this
+particular syntax is called generics.
+Okay. Uh it's a little bit advanced, but
+just just kind of take my word for it
+that this one tell view what what is the
+the data structure in our state. Okay.
+And we're almost done because actually
+right now uh you know our data has the
+correct type. uh the TypeScript already
+know and in here actually it's actually
+expecting the right uh data structure.
+The only thing that um that is yelling
+at me is is because you know this rest
+right here could also be empty. Okay, so
+this is kind of a a way that when you
+write code if you're fetching data from
+somewhere else your data could be empty
+if there's an errors or anything, right?
+So we want to have a fall back where if
+it's empty we can have just an empty
+state again. Okay. So the way that we
+write it is this one. So we're going to
+do the uh the double vertical line. This
+one is called or. Okay. And then just do
+the empty array. And now the error goes
+away. Okay. So this is a good practice
+you know uh when you uh assign a value
+that might be empty. It's called null
+level. Okay. So this part right here is
+saying that if this value is empty rest
+of data just uh assigning our uh state
+variable which is the empty array so
+that our uh code is never fail like
+sometime you can just you know get the
+back during the runtime if uh the the
+the servers the superbase server you
+know is supposed to it's down or it's
+giving us wrong things. Okay. Okay. So
+after a while you know I think we are
+successfully uh you know fix our error
+and now we can you know finally just
+write something uh just uh display the
+stuff on the screen. Okay. All right. So
+in order to do that uh let me just show
+you uh uh that that works first. Okay.
+So let me just do this JSON dot
+stringify
+stringy.
+Right. And then I can do todo.
+Sorry, I just need to do this one. Okay,
+I think it works. Oh, not works. Um,
+actually because I miss I'm missing the
+diff. Okay, so actually I need to
+uncomment this one. No, actually not I
+comment too much. Okay, hold on. Okay,
+let me just uncomment this one first.
+Okay. And then I need to just do the
+inside.
+Actually, I made mistakes. Right. That
+should be the closing. Okay. I don't
+know why. Yeah. So, sorry. So, I need to
+just comment this one out. Okay. And now
+I can write JSON dot string.
+Oh, actually, sorry. Double. Okay. I
+kind of slipped my mind. Okay. and then
+to-do. Okay. Okay. So, this one just
+show you that um you know I can just
+take my uh state variable and then I can
+just display it on the uh on on on the
+page, right? Uh and and the JSON the
+stringify is the uh um I think it would
+be the uh the built-in function in
+JavaScript to just you know stringify.
+So, so make the your your complicated
+looking data into the string so that you
+can display it onto the uh on onto any
+page like this. So, this part I did this
+uh you know regularly just to kind of
+make sure that I'm on the right uh on
+the right path. So, so my job is only
+just you know make sure that this data
+is displayed correctly, right? But I
+already have the data that ready to be
+displayed. Okay. So, I don't need this
+one. Permit it out again. All right. So
+in order to do this, I'm going to repeat
+things again. So diff, right? And this
+one is going to be the wrapper. So uh
+class equal, okay,
+todo wrapper.
+Okay. And I don't need to do anything
+else but inside. Okay. Actually, I
+already do this, right? I'm just I don't
+need to do this again. But I only need
+to do the item. Sorry. Okay. So diff one
+more time.
+Okay. And now instead of hard coding it
+right I want to loop through the data.
+So in for here we're going to use the
+directive called V4 that we have learned
+previously. Okay. And in here I want to
+get the to-do and then the index okay in
+from okay on to-do. So my to-do is my
+array of objects. Okay. And you know you
+need to use a key so that view uh so
+that view can optimize the rendering.
+Okay. And key you just need to give it
+the unique ID for each of the item. And
+that's going to be todo. And notice
+something cool here because I can do
+dot. Okay. And right away uh VS code
+intellisense shows me that I can have
+three things available. And this is kind
+of nice and this is this happened
+because of the fact that we have include
+this parts in here you know the the
+bracket with a to-do. So this part tells
+you that you know we have the shape of
+our object that has three things inside.
+So when we come here and then we do key
+and then equal to and then dot we escort
+knows that you know there are three
+things inside. This is super nice. Okay.
+So I can choose ID. Usually ID would be
+the best because it doesn't change uh if
+your uh title changes. Okay. And I think
+that's it. Uh okay. And then inside here
+we can uh we can do uh you know whatever
+we need to loop, right? And in here we
+can do again I can copy the stuff that
+we have here. Okay.
+But uh I don't want to hardcode any of
+this. So the first thing would be your
+index. Okay. So idx okay and now you can
+see that it's zero one and two right so
+the index always start with zero so
+maybe I can do plus one so that it start
+from it go one to three like this okay
+the next thing is going to be the date
+okay let's do something easier first so
+let's do the title okay so here I'm
+going to interpolate so double curly
+braces and then todo and again check
+this one out if I dot here I have access
+to the uh the field inside my object. So
+I'm going to go with title. Press tab
+and hit save. And now I got to do one,
+two, three. That is dynamically
+displayed. Okay.
+Okay. The last tool is a little bit more
+complicated because you have to know uh
+uh about the the the date uh objects in
+JavaScript. Uh you know what? Let me
+just uh show you this inside the console
+first. Okay. So in here let me just okay
+so first I can do this if I say uh con
+okay uh dt okay that's the name of the
+variable called new date okay so my dt
+is like a date object in javascript okay
+so this one I can access a function
+called to locale
+lowal
+uh date string okay so the the
+uh the capital letter has to be exact
+right oh to I misspelled local without t
+see and I can get the date okay so
+that's something that I want to do okay
+and also dt to locale
+um time string okay oh I always misspel
+local so c a l e okay wait
+local time string see I got the date and
+time so this is the one that I want so I
+want to get the new date okay date
+object and then I want to call the
+function to local date string and two
+local time string okay so the things
+that uh that I want to do here but I
+don't want to get the date the the time
+now right I want to get the date and
+time of the from my object right so let
+me show you if I console lock I think I
+I should be able to get uh some of the
+data from here yep okay so let me just
+show you this. So, so right now see my
+created that uh field that comes from
+the object, right? So, let me if I just
+copy this one. Copy and then say con dt
+equal
+um new date and then I just paste that
+particular string inside. I actually
+have access to the time and then the
+date string. So, dt.2
+local date string. Okay. And that's
+going to be exactly the one that we have
+here uh inside. Okay. So it's today. So
+maybe the time might make more sense.
+Okay. So two local time string. Okay.
+And this is going to be, you know,
+10:23, right? So that's the the time
+that I have here. So let me just expand
+this one. Okay. Right here. Uh 10:23.
+Actually, this one is in the uh UTC, but
+if it's in the local time zone, it's uh
+the 10:23 uh p a.m. Okay. All right. So,
+this is the kind of like the mechanics
+that I want to do, but I we can write
+everything in one line uh inside our uh
+you know uh templates. Okay. So, first
+double brackets like this. Okay. I'm
+going to say to-do uh so new date. Okay.
+And inside I want to uh fill in the the
+data from our object. So todo again dot
+and then now I have access to my created
+at. Okay. So remember the way that I do
+it here. I don't if I still have it.
+Nope, I don't have it here, but okay. So
+you get the idea. The created at is
+actually the the UTC time string. So I'm
+going to input that into the date. Okay.
+And then I will do dot to local uh date
+string with the parenthesis. And voila,
+I have my date right here. Okay. And
+that's is the date that comes from the
+the database. It's not coming from right
+now. Okay. Uh but that's not clear,
+right? Because it's it's today still. So
+let's let's do the time and then that
+will be more clear. So again, I will do
+um the interpolation new. Okay. date.
+Okay. And then todo dot created at.
+Okay. And then dot to local time string.
+And check this one out. Right. I have 10
+uh 23 and 43. And that's the time
+exactly the time in my database, not the
+time right now. Okay. Because right now
+it's 11 a.m. if you want to know. Okay.
+So yeah, that's very cool. Right. So,
+right now, if I were to do it again,
+like I can go back to my database and I
+can just add another one to do four.
+Okay. And then come back here and
+refresh.
+Then you should be able to get your uh
+data um pretty much uh uh in sync. Okay.
+All right. So, so I guess we're done for
+this part, but just kind of complete
+things up. I want to build it. Okay. So,
+let's do this. View to-do, right? I can
+close the server. I can do PNPM run
+build.
+Okay. Done. Okay. And just to show you
+right now, I have stuff in my this
+folder. Right. I can even put this on
+Netlifi and it should work. Okay. So,
+let's let's do that. Netlify.
+and lock in.
+Okay, I need to lock in here again.
+Okay. And then I'm going to upload. So
+when you upload you can choose the
+folder
+okay and again go into your folder your
+project folder and then you only need
+the d folder this folder. Okay you don't
+need everything else that's too much you
+only need this folder. Okay upload.
+And there you go. Let's check if it
+works or not. Okay. So, I'm going to
+open this one one more time. And yeah,
+it works. Right now, my stuff is
+actually in sync. Okay, let's just just
+test it one more time just to make sure
+that we nothing hard code in here. To-do
+five.
+Okay, five to-do. Refresh the uh netifi
+link. Okay, and to-do five here. Okay,
+so it works. All right, so uh that's
+going to be it for this video. Thank
+you.

@@ -1,0 +1,1062 @@
+Good afternoon everyone. Welcome back to
+another sessions for information
+technology for industrial engineers.
+Okay, thank you for coming on time and
+today you will see that I we have a lot
+more things uh on the pipeline. So let's
+get through it. Okay, so today we are
+going to continue on our journey on CSS.
+Okay, the the technology to make the web
+page look more modern and nicer. And we
+are at part two. Okay,
+let's check it out.
+Okay, and uh I guess to get started, we
+can uh set up our project so that we can
+uh have on the same page. Okay, so can
+you visit this link?
+Okay, the I have the template for HTML
+and then uh you don't have to copy the
+CSS just yet. This one is for me to uh
+tell you uh more slowly. Okay. Uh so
+what you can do now is to start with
+your uh we uh folder on your desktop
+anywhere that you want. So I'm going to
+create a new folder called CSS
+part two. Maybe that doesn't really
+matter. just something that uh signified
+what it is. And I'm going to open VS
+Code
+and then I'm going to drag the folder in
+it to center my workspace onto this
+folder.
+So right now I have CSS part two uh
+ready to go. And first thing is I'm
+going to create a file called
+index.html.
+So that would be the HTML files right of
+course. Okay. And for here uh we are
+going to start with the same uh the same
+template so that when we use CSS it's
+targeting the same thing. So this is
+where uh can you copy the content on the
+HTML. So there's only this part right.
+You don't need to copy the CSS file yet.
+Of course this one is for me to uh go
+through it line by line.
+Okay. So, if I copied it, then it's
+going to look like this, right?
+And again, if you ever want to run this
+file, there will be an extension called
+live server. Okay. So, I'm not sure how
+your setup is right now, but uh if you
+right click on it and you don't have
+open with live server, that means that
+you haven't had the extension installed.
+So, you might need to install it. Uh
+again, the computer on the computer lab
+might might be know reverted back to the
+old states. So, that's why I want you to
+bring your computer because uh it never
+change, right? It's we have a lot of
+things to set up. Uh so it's going to
+get quite annoying uh at later time. But
+anyhow, if you can open it, it just it
+will look like this.
+Really really bland. Just uh you know
+just information on uh like personal
+websites or something.
+Okay, again just to recap, we're on CSS
+part two. Okay, part two and I'm setting
+up the template for HTML. So, you can go
+to this demo code and then use the code
+on HTML and then set it up on your uh VS
+code and get it running like this
+accordingly.
+Okay. And the goal here is to start
+styling things up uh uh with a lot of
+the the techniques that we will learn
+today. Okay.
+Okay, I'll give you guys some couple
+minutes to set things up.
+Okay, so the first step is to actually
+uh set up the the the the um the project
+such that we can write some CSS into
+this file. Right, this file is very very
+bland, very simple. So what I what I'm
+going to do is I'm going to create a new
+file called style.css.
+Okay. And this is what I mean by
+external CSS file. So in your
+assignment, you're going to have to do
+this because this is a more this is a
+common way to do rather than do do it uh
+with the inline style or put it into the
+style tags. Okay.
+And uh in order to link this thing into
+your HTML uh we have actually this HTML
+already has that link. So if you notice
+there will be a link tag in the HTML
+file and and this is the reason why you
+are naming the file with style CSS
+because the name has to match. That's
+it. That is the only reason. If you
+change the name uh at in the HTML file,
+you got to change the name on on the
+file system accordingly. That's all it
+is. Okay. So once you put uh you create
+the file, then we can test if it's
+working or not. Okay. So let's see.
+Let's do body again. The body is called
+the selector. Meaning that it's
+selecting the body tag. And where is the
+body tag? It's actually here. So, it's
+selecting the entire content on your web
+page. Okay. And what can we do about it?
+Usually, I just do background color. And
+again, notice that I don't have to type
+the whole thing. I just type a little
+bit and then use my arrow key and then
+tap to autocomplete. Okay. And let's do
+something really really ugly like this.
+Okay. So, first I want to make sure that
+you can change something on your page.
+Okay. I want to see some color on your
+on your page. Okay.
+Okay. So, let me go through some of the
+concept because right now I want to fix
+a couple more things. The first thing I
+want to fix is actually the margin or I
+would say the margin and the padding.
+Okay. I want to control how things are
+are kind of spacing around things in
+here. Okay. So the first concept is
+called the box model. Okay. So in any of
+the uh I would say that the the element
+is called the element like whenever you
+write you place something onto onto your
+web page is called an element. So that
+particular thing like an header is an
+element. The paragraph text is a an
+element. Okay. So the elements will
+follow something called the box model.
+Okay. something that you see like a text
+is actually called the content. Okay. So
+that's like if you write hello then
+there will be the hello text. Okay. But
+then there is uh a border. Okay. The
+border is like the line that you know uh
+encapsulate your content right border.
+Okay. But then between the border there
+is a space called padding. Okay. And
+also between the border and the other
+content there will be a space called
+margin. Okay. So what when when you try
+to space thing around okay you can
+control that spacing by controlling what
+the padding and the margin is going to
+be. Okay. So the best thing to try this
+out is actually to uh just try it out on
+on the real one. Okay.
+right here
+like this.
+Okay. So, I'm going to turn off the
+Actually, I should I should take the
+background colors on. I think that's
+good, right? But then, let me do that.
+If I do margin Okay, and then I just do
+zero.
+What happened?
+Right. Okay.
+Actually, even better. Let me just do
+this. I would do border. Okay. So, what
+is the border? Right. I can do border uh
+black. Okay. Solid one pixel.
+Okay. I think the color is too strong. I
+want to tone it down a little bit. You
+see uh do you see the black line? I can
+make it a little bit more uh thicker.
+Right. Like that. And and keep in mind
+that I'm targeting the body. So it means
+that the the whole body is an element,
+right? And then that element has a box
+model and then I'm putting the borders
+on it. Okay. So notice the first thing
+if if I were to write margin of zero,
+what would happen?
+You see that the uh the the border
+actually flush against the windows.
+Okay. And now you can kind of see if you
+experiment around the number of the
+margin you can see that there will be a
+space outside the border. Okay, for
+example, I can do 10,
+right? I can do 20. I can do something
+crazy like 50. Wait, it doesn't go to 50
+pixel. I think pixel. Okay, sorry. I
+should have unit. So I I I'll tell you
+about the units later on. But uh usually
+getting a unit is better because we
+don't uh rely on the default units.
+Okay. So if you do 50 pixel, you do 100
+pixel. You can see that the concept of
+the margin is a space outside the
+border. Okay. So that's margin.
+We can do padding. Let's do padding too.
+Okay. Padding
+zero pixel. Okay. Let me let me just
+write the the unit just to be sure.
+Okay.
+If I were to do padding of let I think
+margin is too much. Okay. If I do
+padding of 10 pixel
+uh 20 30
+40 you can kind of see that the content
+the the space uh between the content and
+the border increases. Okay. And that's
+the margin uh that's the padding. Okay.
+So playing with the margin and padding
+is critical to make your content have
+the breathing space. Usually if you
+don't use any margin or padding it will
+clutter be close to another and it looks
+too intent like it looks too crammed
+together. So this one make it more um I
+guess more spaced out. Okay.
+And again the cool thing the cool things
+about being able to inspect or using the
+developer tool is that if I want to
+inspect any of the margin or padding I
+can always pull up the developer tools.
+Remember, if you want to uh bring it up,
+we're going to go to the options, right?
+And then go to more tools and then
+developer tools.
+Okay? And again, from here, we can uh go
+to the elements. Okay? And then we can
+select whatever elements we want to see.
+So, if I were to click at this
+particular things in here, it will
+select the element on the page. Okay?
+And right away you can see that if I
+select on the on the connect of the
+space in here, I'm selecting on the body
+tag, right? And then it's going to show
+me that the margin is in uh orange and
+then the padding space is in green.
+Okay? And the content is in blue. Okay?
+And then now you can start to move
+around to see what are the margin and
+padding on all the other elements by
+just moving things around like this.
+See? And you can see that for the header
+number one, so H1, it does have some
+pre-existing
+uh margin, right? The uh the orange one
+is margin. Okay. And you can certainly
+change any of this by targeting um in
+the CSS file. Okay. So let's let's uh
+let's imagine that we want to make sure
+that make the margin on the hello text
+uh larger, then you can certainly do
+that with the CSS, right?
+Okay. So, I'm going to target H1 like
+this,
+right? I'm going to say margin again.
+And then maybe I just do uh if I do zero
+first. Okay, so no margin for the for
+the hello, right? It's kind of hard to
+see now, right? But if I were to use my
+uh uh inspect tool, right, you can see
+that my hello no longer has the orange
+uh color. It does it doesn't have any
+margin and things are actually flush
+against it uh vertically. Okay. And then
+if I were to use margin again uh maybe
+like 10, then you can see that uh things
+are further apart. Okay. Like that.
+Right. And then if I were to use my uh
+inspection tool again, I'm I'm using the
+keyboard shortcut because I want to turn
+things on and off very fast. So I do
+control shift I. I can put things on and
+out very easily. And then I can do oh
+right now this uh I guess this title uh
+H1 has uh a lot of margin like you maybe
+you want to fix that and things like
+that. Okay.
+Okay. So this is the first way to do but
+I guess doesn't have much control right
+so you can do something like this. I can
+even do margin top okay and this one
+will just target only the top one. So if
+I do margin top of zero
+right now it will be different. Okay,
+right now if I do like this, you will
+see that I only turn the margin on the
+top to be zero. Okay, and the bottom
+still exists. So, uh so a lot like this
+this kind of thing is kind of is uh will
+be used all the time because sometime
+you want things to have some spacing
+after the paragraph. So you do margin
+top or bottom only. You don't have to do
+the whole thing. Okay. And uh there are
+many many ways for you to uh play around
+with how you specify the margin. For
+example, I think I have some example in
+my website. Let me show you.
+Okay.
+Oh, okay. Actually, I don't have uh I
+think I do. Yeah. So, I have some
+example for you to play around too. So,
+uh, this website is particularly useful
+because, um, I can write HTML and CSS
+and kind of show you what happened.
+Okay, so let me kind of play around with
+this link a little bit. So, this one is
+on page number six. Okay, so this one is
+like a option that you can do with the
+margin. Okay, so I'm going to do it like
+this. Okay, and if I turn this down. So,
+so don't worry about all this
+complicating looking things. You will
+learn about it very soon. Okay. But just
+I want you to focus on the margin. Okay.
+So for example like I can turn on this
+thing. So I can do control forward
+slash. Okay. That's a shortcut for
+turning on the margin. Okay. And you can
+see that uh specifying things like this
+make it very easy for me to target. I
+think I always forgot but I put it on
+here. Right. So it's top, right, bottom,
+left. So all the elements that I targets
+in here will have uh you know like the
+margin that are not equal in all sides.
+Okay. So you can do something like this.
+Okay. You can also do the margin uh with
+the three number like this. But this one
+will be uh this one will be top, right,
+left and bottom. So top, left and right
+together and then the bottom. Okay. So
+three number it's possible. Okay. Uh but
+usually the one that I use the most is
+actually the two number because usually
+when you do like you know web design you
+want things to be symmetrical. So if you
+do left and right usually be equal and
+then top and bottom usually equal. So
+the the margin specification with two
+number is probably the one I use the
+most. Okay. So let me show you this that
+one. So this one means that the top and
+bottom will get 25 pixel and then left
+and right will get 75 pixel. Okay. So in
+your uh in your templates in your VS
+code you can also uh specify the margin
+with the multiple numbers accordingly.
+Okay. And again the same thing goes with
+padding too. Okay. If I were to do
+padding. So padding is uh on the uh on
+the lower content. I can do padding with
+four numbers and then everything will be
+adjusted with an equal padding which
+looks kind of weird right? You don't you
+normally won't do this. Uh the one that
+you will do most often is actually the
+two number against in here like this one
+will make things look symmetrical. Okay.
+So uh left and right, top and bottom.
+Okay. And I always forget which one
+comes first. I need to look it up all
+the time. But you can kind of play
+around in here. Okay. And again if you
+only use numbers one number always going
+to be equal in all sides. Okay.
+So play around. Again, I expect you to
+use like margin and padding a lot in
+your uh webpage design. Okay, that's
+very very uh important to make things
+looks uh not clutter uh to one another
+too much.
+Okay. So, I just
+and okay, so explain is in here. Uh you
+can kind of look in detail. Uh there's
+nothing much in here. Okay. And the
+border. Okay. So the border is also uh
+there are tons of customization that you
+can do with the border. So this one you
+just kind of look around to see what's
+possible. Okay. So right now I can see
+that the uh the first thing that is very
+common is called the solid border. So
+right here solid. Okay. So if you were
+to do this onto your file you will get
+the purple border. Okay. Let me show
+you. If I do this right and I go back to
+my web page and can and can do border
+like this
+like oh sorry I can do this one
+right it will look purple okay
+where is it uh right here it will look
+purple okay but then that's not the only
+thing that you can do there's actually
+tons of thing that you can do so you can
+do the double border make it make it
+here okay uh the one that I use a But
+actually it's called dash. Okay.
+Sometime you might want to have the dash
+border. Okay. Uh the rest I don't really
+use that much. It looks kind of ugly,
+right? Uh the other one is hidden. So
+hidden is something that you might want
+to specify if you need to toggle things
+between hidden and not hidden. So
+sometime you might want to do hidden
+border. Okay. And sometime you can also
+do none too if it's uh I don't know if
+it suits your needs. Okay. And another
+thing that's I really like is actually
+the border radius. This one make thing
+looks rounded. And nowadays when you
+when thing looks rounded, it looks
+nicer. Like you can you can notice that
+a lot of things in the web design
+doesn't have the sharp corners anymore.
+Like for example, if I go to uh pixel,
+you can see that see all of this all of
+this around it, right? because sharp
+corner is very very uh it's not it's not
+in trend anymore. Okay, so we we want
+things to be rounded, right? So all you
+need to do is to apply that border
+radius in here. So let me just show you.
+So I'm going to say uh border radius and
+again I don't need to type the whole
+thing, right? I just tap right and then
+maybe just to 10 pixel and you can see
+that now things are rounded. So why
+don't you try that? Okay. And you can
+make anything with border and make it
+round like a little uh I could say like
+little um sign or little things that so
+uh for example I can do this too like I
+can make the uh the H1 with the border
+right I can do border uh border and then
+I can do dash right
+uh uh black I don't know black okay and
+then uh one two pixel
+like that.
+Dash.
+Ah, like that. Okay. And this one looks
+kind of ugly. So, I'm just applying the
+border radius. Something like that.
+Okay. And then 10 pixel. Okay. Kind of
+like that, right? Maybe this look that
+nice. So, maybe I should do background
+color to be gray.
+You know, something like that. Or you
+can make things uh pretty cool. Okay. So
+again it's just a matter of seeing
+things and this kind of things you can
+use AI to do very very easily. You just
+have to uh kind of understand what it's
+doing. Okay. And usually that's all I
+did. I just do border radius and I call
+it a day. Actually there are many many
+ways of doing the border radius that I
+never never use in my whole career. So
+just border radius is good enough. Okay.
+And if you make the border radius large
+enough it will turn into a circle. by
+the way, you know, as the uh just a
+trick, right? So, if you make the border
+super super high.
+So, again, this one doesn't turn into
+circle because it has a lot of width,
+right? But if you create a box with a
+lot of border radius, it will turn into
+circle. So, that's a way that you get
+circle basically, right?
+Okay. Uh, next up,
+let me see.
+Oh, okay. Uh, can I can I uh take a
+All right. Okay. So, uh I mentioned
+about the unit couple times, but this
+one you can kind of see what's what's
+our option. Okay. I have been using
+pixel for why did I do this?
+I have been using pixel for for all this
+time right but pixel is actually not a
+not a good uh unit to be using in the
+design nowaday now that the user
+actually use uh you know view your your
+website from many devices many type of
+devices pixel is kind of too rigid per
+se it's going to be 10 pixel all the
+time no matter how small or large the
+screen is sometime it doesn't look nice
+right so I would I would argue that the
+percentage head or something that's more
+relative to the size of something else
+might be better. So keep that in mind.
+Okay, it's not in here yet, but you can
+do something like this. Okay.
+Okay. So, uh if you want to go for
+absolute units, you do have lots of
+things in here. Okay. I mainly just
+choose pixel because I do web design and
+the number of pixel makes sense to me.
+Although, if you do like print stuff on
+CSS, you might want to use like inches.
+That's very common too. Okay.
+Okay. But I would argue that relative
+units is better for web design because
+screen are large and small. Uh it kind
+of handle that very nicely. Okay. And
+the one that I will recommend for you
+guys is actually these two M and R.
+Okay. I used it last time. I never tell
+you what it is. So here it is. Okay. So
+m is the relative unit based on the font
+size of the parents or the width of
+itself. Okay, it's kind of detailed but
+think about the fact that m looks around
+and see what is the size of the things
+of my parents. I'm going to use that
+size and it's kind of nice because
+depending on the size of the device then
+you might see things in the different
+size and this one kind of accommodate
+that very nicely. And also another thing
+called R EM. So R mean reference. Okay.
+So it's a em with the R in front. So the
+reference meaning it references the root
+element. Okay. What is the root element?
+The root element is the parents of all
+the things in here. Okay. The the the
+the biggest guy. So if you goes into our
+HTML you can see that the root element
+is called
+HTML. So HTML is the the first guy in
+the document. So that's the root
+element. So whatever the font size the
+size of that is the RM is going to
+inherit that size. Okay. So the question
+that you need to ask yourself which one
+do I use right there are two things that
+I recommend and you can kind of judge it
+from these two examples.
+Okay. So first if I want to do the font
+size again I don't I I don't need to do
+the pixels anymore. So let me let me
+just uh back off a little bit and show
+you how to do the font size. Okay.
+Okay. Uh
+okay. So I do font size. Okay. If I were
+to do the absolute unit, I would say 16
+pixel. Okay. So 16 pixel is considered
+the normal size. Okay. If you want to do
+something a bit bigger then you can do
+24. Okay. Something like that. It's I
+don't know why it's start with 16 but 16
+is like a normal size. Okay. But if you
+want to do the relative units, you can
+also change this to be 1 em.
+Okay, so one em is like the the size of
+your parents and then it kind of inherit
+down. So it's 16. So 16 is like the
+normal size, right? Start from the root,
+right? And then it kind of trickle down,
+right? So I can also do onem
+it's the same at this moment. Nothing
+changed, right? If I do 1.2, 2 you can
+imagine that it's like 20% larger than
+the normal size. So this is something I
+like because when I see 1.2 I see 20%
+larger on any given devices. So I think
+this one makes sense to me. All right.
+So again you have two choices. Which one
+uh should you use? Let me show you this
+one.
+Oh, sorry. I I should do a new page.
+Okay. So these are the example of using
+em andm. Okay. So let me show you this
+one. So again uh if you inspect uh uh
+the structure of it I have two things
+nested in one another. So the child two
+is in the child one is in the parent. So
+there are three layer of the deep
+elements. Also by the way I never told
+you the div element. So the div element
+is just the container for you to style
+things. So usually when you want to
+style things I do div so that and then
+anything inside has the same style. So
+same thing with span and div. So that's
+used a lot for just styling. Okay. So I
+have three uh three layer of the div
+element one two three. Okay. And all of
+them has the same class called em right.
+And if I were to say that anything with
+the class em get 1.5 the size of its
+parents you can see that the size are
+increased from the parents to the sec to
+the first child to the second child
+because it inherits the parent and then
+increases by 50%.
+Okay. But contrast it with the use of if
+I were to dom. So again I have the same
+uh structure div diff div diff div diff
+div diff div diff div diff div diff div
+diff div diff div diff div diff div diff
+div diff nested inside one another right
+but then all of them get the font size
+of 1.5mm
+can you notice that actually uh the size
+is just 1.5 because it's uh referencing
+the root element which is always going
+to be 16 pixel for the uh for the web
+for the uh the screen the normal screen
+so even child one and child two will get
+the same size because of the R in front
+of the EM. So that what make it
+consistent. Okay. So for for me what I
+would recommend for the font size RM
+would be a good way to go because it's
+more it's safer so it you don't get
+something that get uh you know
+progressively bigger once it's get
+nested inside other elements. Okay.
+But then is there uh a use case for EM
+then because I would say that for font
+size use rem
+that will be something with the width
+and the height. Okay, again this is
+quite small point I would say you know I
+don't run into this problem quite often
+but I just want you to keep in mind that
+if thing doesn't look right you know
+that this thing might be worth uh
+investigating.
+For example, I have two boxes right
+here.
+Okay. So, the first one I have the box
+in here, which is the first box and then
+the second box. Okay. And the box has
+the class. Remember the class, right?
+And then there's a class called outline.
+Okay. This the same thing. And then the
+M box. So, this is what I I'm going to
+change. So, this one got the M size.
+Okay. And mbox what what does mbox get?
+Mbox gets something like this.
+Okay,
+the width of two em. So I can again I
+can make the box bigger or smaller by
+specifying the relative unit not the
+absolute unit. Right? You can make it uh
+maybe if I I will show this. If I do
+like maybe 20 pixel I can do that too.
+that will be the absolute unit. or okay
+something like that right okay but if I
+do like 2 em right that will be the uh
+the relative unit okay the the width and
+the height of the box right so notice
+that the box is uh you know I guess the
+box size is I guess uh is appropriate
+right it's enclosing the content right
+you can see the border right but what
+happened if I were to do the rem right
+is actually this one right here so the
+first box which is the the box in here.
+And then the second box, which is this
+one right here, it gets the em box
+class.
+Okay. And the remm box class gives you
+this one, the width and height of 2mm,
+right? And as you can see that this is
+kind of weird but it makes sense because
+if you were to give the width and height
+to be the relative unit with the
+reference it's always going to be the
+same size of the box right but then
+since your content already changed you
+want the size of the box to reflect the
+change of the content right so that's
+why em would make more sense in this
+case okay again I don't run into this
+problem that much I just want to show
+you that this is something that if you
+master CSS, you got to know little
+things like this to fix the problem. Uh
+but again, you can ask AI too. AI is
+pretty good at it. But uh just keep in
+mind that um you might run into this
+problem if you use it a lot. Okay. All
+right. So I the explanation is that E
+sorry I always close it again. So the
+the explanation is that em
+is uh more considerate in terms of the
+content. So it's going to look into the
+font the own font side but I am never do
+that. So anything that change relative
+to what what the font side of itself I
+think em would make more sense. Okay.
+All right. So with that in with with
+that in mind, why don't we go back into
+our website and uh put in some font size
+withm shall we? If you haven't done so,
+we're going to change the font size.
+Okay, I guess you did it already. If
+not, put it in here. Okay. And again,
+you want you can change the font size of
+other elements too, right? You can do
+font size for the H1 if you if you uh if
+you desired.
+em. I don't know why you want to do
+that, but certainly you can. Maybe 2.5.
+Make it super big like that. Okay.
+Okay. Moving along. Okay. The fonts.
+Okay. The font is quite important
+because it dictates the look and feel of
+your website. Right? Usually what I what
+I decide the uh during the first phase
+of uh you know web design is what fonts
+I'm going to use. What color is it going
+to be? Okay. So that's usually the thing
+the fonts are the color that kind of
+dictate the overall feeling of your web.
+Right? So there are many ways of
+including the font size. Okay. So the
+first thing is actually to use the
+system fonts. Okay, I might have uh
+showed you this one already but again
+you can do with the uh the the field
+called font family. Okay.
+Okay. And again the the the autocomplete
+just tells you the typical font that's
+been installed in all the major
+operating systems. So keep in mind that
+whatever you writing in here, you got to
+have that fonts in your computer for
+this to be displayed correctly. Okay. So
+if I were to choose the first one maybe
+okay typically you don't need to type
+just autocomplete your way to it. Okay.
+Okay. What this is saying is that choose
+the font. Choose this font first. Okay.
+If your system does not have it then
+pick the second one. If not, pick the
+third one and so on and so forth. Okay,
+so this is a reason why you would want a
+long line like this because it have the
+fall back option.
+Okay, so that would be system font.
+Okay, but normally when I do all the web
+design, I want to use the font that is
+much cooler than this. So I will use the
+font that can be uh download from the uh
+the cloud basically. So do the the
+online fonts, not the system font. Okay?
+and I will show you how to do that.
+So, first we're going to go to Google
+font
+because this has the I guess ample
+collections of the fonts that you might
+need in in any case. Okay?
+And then you can search for the fonts
+that you want. Uh because actually the
+one that I use a lot is called Noto
+Sans.
+Okay.
+Sans. Okay. But I don't feel free to
+choose any font you want. Okay. Doesn't
+really matter. Okay. So I think I like
+something because this one for me looks
+uh looks modern and it look uh it's but
+not too uh too casual. So I usually use
+this one for my work basically. Okay. So
+if I if I like this font, I'm just going
+to click on it. Okay. And then, you
+know, show me some of the preview. And
+but then in order to get that font,
+we're going to press the the button get
+font.
+Okay. And if you need to install this
+font on your computer, so feel free to
+download, right? But then we're not
+going to do that because we want this
+web page to show the font regardless of
+where this is uh being run, right? In
+other computer too. So we're going to
+get the embedded code. So this one's
+going to give us the link to the online
+uh form that is hosted. Okay.
+And what we want to do is actually we
+want to press on the import statement
+right here. Okay.
+And what we want to grab in the end is
+actually this part. We want to grab this
+import statement in here. Okay. I will
+show I will tell you what this import
+means. But what you want, you want the
+at import. Okay. Start from here
+like that. Okay. And we're going to
+place it. Come back here. And we're
+going to place it on the very top of
+your file like that.
+Okay. Let me let me go through that one
+more time. Okay. So, when you go to
+Google Fonts, Okay.
+You can search for your favorite fonts.
+For me, I like Noto Sans. Okay, I'm
+going to set get font and then get
+embedded code and then add import. Okay,
+and you want to grab the at import uh
+lines in here.
+And then we're going to paste it on top.
+Okay. So, this one might look a little
+bit strange like why would it be here,
+right? But, you know, let's uh let's
+look in here. Let's look into what this
+means, right? I'm going to copy this
+very very long link, right? And I'm
+going to paste it onto the web browser
+and you can see what happened.
+Right? You know what? This is actually
+the CSS file uh the CSS for specifying
+the fonts in your website. Okay? It has
+a special directive called at font face.
+Okay. And the font family is called the
+noto sands. Okay. So the import
+statement is just saying that grab all
+of this and put it on the CSS file
+before anything else. Okay. So we want
+to basically load the fonts before we do
+anything with our website. Okay. So
+that's why we put it on top and it's
+going to grab all of this and put it in
+our CSS file. Okay.
+Okay. So once we do that, what you need
+to uh use is actually this part right
+here. You see that now we have the font
+the new font family called noto sand. So
+I can just use it man. So I will just
+use it like this.
+Yeah. Okay. Instead of having all of
+this right, I can do no toe sand.
+And what and where is this? Where does
+this come from? It's actually come from
+here.
+Oh, actually with the s. Okay. Okay.
+It's actually come from here, here, and
+here. That's why.
+And again, the reason that I can write
+no to sand and it works is because of
+the import statement on top. It's going
+to load all of this. And where are where
+is this font file being hosted? It's
+being hosted on fonts.gstatic.com
+and whatever that is. So it's the online
+fonts that the web browser will load it
+uh whenever it call this CSS file. Okay.
+So that is the way that I use all the
+time. Like I don't use system font
+because I don't rely on the client
+having the fonts that I need. I want
+everyone to just download it and you're
+good to go.
+Okay. And if you did it correctly, then
+you should see the new fonts on your um
+on your website hopefully. Right. Okay.
+I think you're going to have to convince
+yourself that this is a new font. I
+actually actually I forgot to say. Okay.
+So, this is a new font. Okay.
+Wait, what is this? Okay.
+Okay. You know what? I um I want to
+change one more thing because right now
+the tie font doesn't change, right? I
+want the Thai font to change too. So I
+want to go back to my fonts again and I
+will search for another one called noto
+Thai. Actually that's that's another
+noto sense tai.
+Okay, because this one will make your uh
+tie font uh a bit more modern. Okay, I'm
+going to go through the same process.
+Uh, so I'm going to get the font. Choose
+the font. Get the font and then the
+embedded code and import. Okay. And then
+I can, you know, when I use the import
+statement, I can also import multiple
+fonts in here. It doesn't matter. I can
+do many fonts in here, right? I just
+have to know which what what is the name
+of it, right? If I were to copy
+of all of this and paste it in my uh web
+browser, I should be able to see that uh
+the new one actually the new one is
+called notoan. I'm not sure. Let me let
+me check.
+Oh, actually this is called no to stand
+tie already. So, okay. So, maybe I
+should use the right one. Let me let me
+search for it. Okay.
+I didn't I didn't know that. Okay.
+Notoai.
+Okay. So, actually the font is actually
+down here. So, there are many names in
+it. So, I can choose noto sand which
+give me the just the English one. But I
+can have no to Thai. So, maybe I can use
+that too. Okay. So, I don't I should I
+don't even need um this one anymore. But
+I just do no to sands Thai.
+Okay. And I should get the Thai fonts to
+be much more modern. Now, where is it?
+Where's my website? Okay, I cannot find
+it.
+Wait, where?
+Ah, right one. This one. Okay. So,
+notice that now my my Thai font looks
+much better. Okay. And usually if you
+see the website that has the tie font
+that looks kind of bland, mean they
+forgot to change the font, right? you
+can do that and and right away right
+your website will look more modern just
+to change a font. So that's the most
+simple thing that very very effective
+for the design and you can do that uh
+very very easily too. Okay.
+All right. Uh there are many many things
+regarding the fonts or if you want to
+deep uh you know dig deep down in it
+there are standards many different types
+of fonts. So I I think I'm going to go
+through that. Uh but just keep in mind
+that you can uh you can you can specify
+your own fonts if you have the fonts on
+your local fonts like you can do the
+font face directive on this but uh I
+would just do the hosted font from the
+Google font that's my go-to solution
+nowadays. Okay.
+All right. Another thing that uh you
+might have seen from one of my example
+online is uh something with the root and
+then the dash dash and then whatever
+that is. Okay. And this is called custom
+properties. Okay. I would like to to uh
+explore into this too in your in your
+assignment. It's very nice. Okay. So the
+thing is if I were to you know specify
+some of the colors in here
+right here. Okay. So let's say I have a
+background color that that is this
+particular color, right? Maybe I'll just
+use uh pink. Okay, I have many colors in
+here. And then I will just do a darker
+pink. Okay,
+like that. Okay,
+so it might be possible that you know
+what I want my H1 to have the same color
+as the uh I I actually this one looks
+kind of bad. So, let me just uh let me
+just do that. Um let me just get the
+background color out for now. Okay. And
+this one's kind of ugly. Just get the
+border. Ah. Okay.
+Actually, I'll just do that. I just
+comment it out. Okay. So, it might be
+possible that I really like this color,
+the the the purple color, right? And if
+I want to have the same color throughout
+my website, for example, I will need to
+do this. I will have to say that my H1
+will have the color of that particular
+one.
+Okay, it works right now. My border
+which is uh you know defined it over
+there and also the color of my H1 is the
+same. Right. But you can imagine that if
+somebody is something really really
+tragic happened today and we need to
+change our website into gray like you've
+seen that right once there are tragic
+events all the website in Thailand
+change into gray color and if you are
+the developer and you have many many
+places where you need to change the
+color that's really really bad. So you
+want to change one place and the whole
+thing change and that's where custom
+properties will help you. Okay. So, I'm
+not going to hardcode my colors in here,
+but I'm going to define the custom
+property. Okay.
+I need to look into my uh Okay. So, what
+I can do is I'm going to go into
+uh the top right. I'm going to say root.
+Okay. And again, root is a special
+selector. Okay. It's it's called the
+root because it's uh adhering to the
+very top of your element tree. So this
+is going to be the HTML tag. So I'm
+defining thing at the very very top of
+the parent tree. So that's why I call it
+root. I said that's kind of a special
+syntax. Okay, that's all you need to
+know for now. But root can be many
+things in different web browser. But for
+the typical one is HTML tag. Okay. What
+I want to do is I want to do uh it has
+to start with the two dash and then it
+can be anything else like uh primary
+color.
+Okay. So you have to have two dashes
+first. The rest can be anything but uh
+the convention is you can do uh the name
+and then if you have space into your
+name you put the dash into it. Okay. And
+then I'm going to do uh this color now.
+like that. Okay. And if I have this
+variable, I can use it somewhere else
+like this. Instead of using this, I'm
+going to use va. Okay. And then primary
+color. And notice that VS Code is smart
+enough to suggest that well, you already
+have the custom properties. Let's use
+it, shall we? So I don't even need to
+type the whole thing. I just tap my way
+through it. Okay. And again I can do the
+one down here say va and then dash dash
+primary color. Okay. Again the syntax is
+this one. And then you can use it here
+and here.
+And now you can notice that the cool
+thing about this design is that whenever
+I need to change the color of my whole
+site, yeah, just sh at the at the top
+and the whole thing changes accordingly.
+Okay, so let me show you like whenever
+you want your site to be gray, just go
+done. Okay, you want chain to be red.
+Done. See how cool that is? So this is
+something that is used a lot in the web
+design. So you never want to hardcode
+things in it. Instead using the the
+custom color, the custom property is
+your way to go. So I'm looking for this
+type of design or this type of
+construction in your assignment too.
+Okay, let's use something like this.
+It's more advanced but very very good.
+Okay. Maybe a couple more before we uh
+take some breaks. Okay.
+Oh, actually we can take some break
+right now because this one is a big one.
+So, let's take five minute breaks, shall
+we?

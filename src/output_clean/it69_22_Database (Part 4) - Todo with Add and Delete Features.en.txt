@@ -1,0 +1,726 @@
+Hi everyone. So, in this video, I'm
+going to add one more, actually two more
+features into the application. It's
+going to be adding and deleting to-dos.
+Okay, so let's go.
+So, here I'm going to follow the code
+that I wrote in this link in particular.
+And I guess to get everyone on the same
+page, let's let's copy the code from
+this viewing to-do part so that we can
+start at the at the same at the same
+point. Okay?
+So, let me do that.
+Okay, so I'm going to
+select everything's in here. Okay, and
+then go to my view project. Okay, so if
+you're setting things up from
+scratch, that's fine. Just you know,
+just delete everything from app.view and
+replace
+everything's with the code that I have
+for the the viewing to-do parts. Okay,
+so the last part. All right.
+Okay, so let's run this real quick just
+to see if it works.
+And again, you got to have all the the
+environments the DB.ts type the TS
+setup, okay, in order for this to work.
+Okay.
+And then I'm going to
+open it. See if I have it already in
+here.
+Okay, not yet. So, let me just do that.
+localhost
+5173
+Okay.
+So, this is what where we left off from
+last time.
+Okay.
+Okay, let me just make sure. Okay.
+Okay, so what do we do? I usually I I
+like to start with the
+kind of like the the templates first
+because then I can see the things that I
+want to do.
+So, I want to have
+um
+a button, I think. So, let's do a button
+and and a field input field. So, let's
+do input.
+Okay.
+I think I have to do type equal text. I
+don't think I think that's kind of
+default, but it's good to just make
+things apparent like this.
+&gt;&gt; [sighs]
+&gt;&gt; And let's do a placeholder. Okay, so
+that's going to be that's going to guide
+the user like add to do.
+Okay, all right, you get the idea. And
+then I also need a button.
+Okay.
+And then just going to be add.
+Okay.
+That's for the addition
+functionality. Okay. And I also need,
+you know, a way that I can delete to do.
+So let's do that. So I'm going to add
+one more span inside this list item in
+here.
+Okay. And then I'm going to
+use the emoji. So this one I'm copying
+from this part right here. Copying from
+my code. Okay, but you can find that
+that trash anywhere in on the internet.
+Okay.
+Okay, so right now I have
+I I but I don't need the titles in here.
+That's too long.
+Okay, so basically
+there's going to be, you know, a trash
+can on every item. And if I click on
+here, I should, you know, the to do
+should be deleted. Okay.
+Another thing that I want to do is
+actually I want to grab one more
+class that's styles in here. So can do
+can you do the to do item hover and dot
+trash. So that's going to make it so
+that we have some visual indicator of
+the things that we can click when we
+hover onto the
+onto the [snorts] trash can. So I'm
+going to put it here.
+And
+I think I need to
+put the class on it, too. Okay, so so to
+that dot to do item hover, so that's
+going to be
+the
+Actually I forgot to copper this to copy
+this one from from last time. I think I
+think I should actually need that. So
+right now, yeah, the hover part didn't
+exist from last time, but that's okay.
+That's minor. But what I want uh the new
+one is called the dot trash class. So,
+that's going to make the cursor into
+pointer.
+So, that's going to indicate that we can
+click here. So, this one going to be
+class equal trash.
+Okay? And now, if you hover over the the
+trash can, then the the cursor become
+the pointer. So, that signify that you
+can click it. But, right now, doesn't
+nothing works yet.
+Okay?
+All right. So, let's move on.
+Okay. So, the things that we need uh to
+do is first let's let's do the addition
+first. Okay. So, if we add some things
+in here,
+and then we click here, click the add
+button, right? It should do something.
+Okay. So, the first thing that I want to
+do is I want to actually store whatever
+the user is typing into a state
+variable, so that we can use that uh
+that text, the user type text uh when we
+are about to submit uh add data. Okay.
+So, for that, we're going to have
+another state variable. So, const So,
+come uh right below the the to-do uh the
+ref uh the the ref decoration. So, to-do
+text. Okay. Just to make sure that this
+this one is just a text, right?
+A ref, okay? And here, I'm just going to
+start with the the blank string.
+Okay?
+And what we want to do is we want to
+bind this to-do text in here uh with
+whatever the user is typing, okay? And
+there is a long way and a short way.
+Okay. The long way would be to create a
+function called, you know, handle
+change, bind that into the
+uh into the the input, and then you have
+to do like a the assignment with
+e.target.value.
+I think we talked about this in the uh a
+couple lectures ago.
+Uh but, Vue already has a mechanism to
+to bind whatever our stuff and into the
+input uh very nicely. That is called the
+V model. And we're going to use that,
+okay? So, all you need to do, we're
+going to do in the input v-model
+equal to do text.
+And this is so easy, incredibly easy
+compare comparing with the other
+framework that I that I used to teach.
+There are, you know, more stuff you need
+to to type, but this one, that's it. So,
+whenever you type in your in your input
+box, actually your state variable called
+to do text has already been updated. If
+you don't believe me, we can do this.
+You can just just test it in here. So,
+to do double curly braces and then to do
+text, okay? And you can see that your
+stuff
+Nope.
+Why not? Okay.
+Okay, so take take me a little bit of
+time to figure this one out. I forgot to
+refresh. Okay, so that's that that kind
+of error come, you know, that kind of uh
+uh niche or uh little technical
+difficulty comes in here every time. I
+adding in like a binding. So, I kind of
+remember that two two lectures ago when
+if I add some binding,
+then it doesn't work right away. I have
+to kind of I have to refresh it for that
+thing that connection to work. So, right
+now it works, okay? There's nothing
+wrong with I just type. I just need to
+refresh it, okay? So, as you can see
+that I was able to uh display whatever
+the user types somewhere else. So,
+that's the indicative of, you know, the
+state variable working.
+Okay, and I'm going to delete that
+because I don't need to show it twice.
+Okay.
+That one go. Okay.
+So, the next thing that I can do is I
+can work with the add button, okay? So,
+the add button you need the click
+handler. So,
+uh you know, you can name it anywhere
+else, but I usually like to name it so
+that I know what this handler is is
+handle which action.
+So, I'm going to
+So, actually, you know,
+you can name it click handler, but
+actually, let's name it something else.
+Handle
+add to do because this is something that
+I that I had in my code, so I want to
+make sure it's the same, okay? You can
+name it anything, but just handle add to
+do because you know, you're adding to
+do, basically, right?
+So, what I can do in here? Usually, what
+I want to do is actually I just console
+log something.
+Okay?
+So, that I know that this one works,
+right? So, I want this function to fire
+whenever user click the button, right?
+All I need to do is go to my button and
+do at click. So, that is the view
+directive that binds this function
+this action, okay? Handle add to do
+with the click with the click events,
+basically. Okay, so, let's let's just
+check it right now to see if the click
+works or not.
+There you go. So, you know, I can see
+the stuff that I put it
+in here, right? Here and here is the
+same.
+Okay, so, that that's good, right?
+So, but that's not what I want, right? I
+actually want to add the user
+new text, right? So, let let let's just
+make sure one more thing. I want to see
+if I can display whatever the user
+typing inside this function. So, I want
+to do to do text dot value. Okay, so,
+inside the JavaScript your state
+variable has to be dot value because
+it's not the it's not the primitive
+type, it's the it's the object type.
+Okay, so, let so, let me just type
+something. One one two three whatever
+number and I can add it, okay?
+And you can see that I can display
+whatever the user typing inside this
+handle add to do.
+So that means that I can actually start
+you know creating a new entry in the
+database with this particular data
+basically.
+Okay.
+So the way that we can do this is we
+need to go into the Super Bass
+object one more time because that's the
+interface to
+the cloud database right.
+And to do that we're going to have to
+type some code so okay and that's going
+to be um
+Super Bass okay. Again this one
+nothing universal you just have to look
+up the documentation okay from okay and
+again I I can show you again that if I
+do control and then space bar I only
+have one table called to do so I'm going
+to tap okay.
+And then instead of select right I can
+do insert okay.
+And in here I can also insert a value
+okay so um usually you want to you can
+insert multiple values in here so that's
+why we're going to start with the array.
+Okay.
+And in here that's going to be an object
+that you can use to
+insert your information okay and the
+first thing that we can do actually we
+can do control and do space bar and this
+is the coolest thing is that you know
+type script is smart enough to know that
+whatever we need the data that the the
+the database need is actually three
+things the title created at an ID. But
+the one that is not optional this one
+yeah because if you see the question
+marks in here that's mean it's optional.
+And we see that right away right because
+if we go back to our database which I
+unfortunately just close it. Let me just
+open it again.
+Um hold on.
+I need to see my dashboard.
+Then here and then my to-do table.
+Okay?
+Um let me show you this one, right? Oh.
+Okay.
+When I when I create my new row, right?
+You can see that I can I have three
+things in here. ID, title, and created
+at. But normally I would just type in
+here only because the rest is
+automatically generated. And we can it's
+exactly the same thing when you do it
+from the uh from view, okay? Uh if I do
+control and space bar, then the things
+that I need only is the title. The the
+rest I don't need, so
+title, okay? And this one is where
+whatever the user just type. Like I
+don't want to hard code it, right? So
+let's do to-do text {dot} value. So
+exactly what we just console logged just
+a moment ago, right? But actually we are
+putting that data into uh the database
+itself, okay?
+So right now it's kind of a little bit
+uh too complex for what we need because,
+you know, we only adding one row. But
+you know, the the way that we write it
+as the array of objects, meaning that we
+can add more value at the at so add more
+rows at the same uh in in the same
+query. So that's uh that's the template
+that I want to keep. So the array of
+object, okay?
+All right. So actually this one already
+works. I think, okay? So let's let's
+test it.
+Okay?
+So I'm going to come here and then to-do
+six and then just hit add.
+Okay?
+Nothing's happening on your screen yet,
+but if I go back to my table and refresh
+it one more time,
+you're going to see to-do six.
+And nope. Okay, so let me test it one
+one more time.
+Okay, so uh turns out that um I need to
+refresh my page again. So nothing wrong
+with the code that I just typed and but
+then for some reason that that's that's
+and this part is actually new to me
+because I I just start uh view uh not
+long time ago, but there is a the things
+that, you know, if I just, you know,
+typing things and save sometime the the
+code that uh is not fully functional. I
+need to refresh one more time, and this
+one is going to work, okay? So, okay, so
+that that's little things actually uh
+you kind of have to take note of the
+different framework has a different
+quirks and things that you need to to to
+know, I guess, to get over it. Okay, so,
+let's type again one to do six.
+Add. Okay? And nothing's happened here,
+that's expected, but I expect that my
+database should be should be uh updated
+with the new to do.
+And not yet. Wait, why?
+Add one more time.
+And then update.
+Hm.
+Okay, sorry, guys. Uh one more time.
+Actually, I know what happened, okay?
+Because the thing is that I I stopped
+too early, okay? And and and that's
+that's the reason, okay? So,
+uh kind of turns out that this one I
+kind of need to uh do the then, or else
+it's seems like it's not firing this
+this request, okay? So, if I were to
+just uh type then, so which which kind
+of makes sense, right? In the whole
+process you should have the then because
+it's the uh it's the uh it's the things
+that we need to wait for it to finish
+and then uh for some reason, if you
+don't type the then uh function, then
+it's not firing. It's kind of not
+expected. I thought it would fire
+without the then function, but anyway,
+uh you should write the then function
+anyway, right? So, for example, I can
+do, you know, just a simple thing like,
+you know, if I get something back, which
+I mean in here you don't really need to
+get something back, but usually you
+might might want to get like
+confirmation of some sort, right? I can
+do console.log
+with the rest.
+Okay? And I let's let's let's do that
+like right now. Uh you should see
+something from here, right? Okay.
+Okay, so if I say to do six, okay? And
+then hit add.
+Right, so you can see that there is the
+confirmation success true, right? But
+there's no data.
+And if we get confirmation like this,
+then we can be pretty sure that our
+database should be updated finally,
+right? Maybe I already see it.
+There you go. I got to do six, okay? So
+uh the moral of the story is that
+sometime I stop too quickly, too early,
+and then it doesn't fire the
+um [snorts] I guess the request, but uh
+it's not about the refresh. I think this
+one is because I forgot to get the then
+part, okay?
+Right? So, but then the thing is that if
+we come back here to our application, uh
+it's not showing to do number six just
+yet, right? I need to refresh it one
+more time to get the to do six. So,
+that's kind of a
+not not the best UI, right? User needs
+to refresh the app to update the data.
+So, why don't we, you know, fetch the
+data for them, and we already have the
+mechanism to do that. And that function
+is called fetch to do right here, okay?
+So, this is particularly nice because we
+don't need to call this one just at the
+beginning. We can call this function
+whenever we want to refresh our data,
+right? And this is exactly why we put it
+into a function because instead of just
+console.log with this, why don't I just
+call fetch to do here?
+Right? And that's all I need to do.
+If I do this, it's going to fetch to do,
+and then reassigning
+our state variable to the fresh data,
+and then it's going to re-render our
+to-do item down here automatically. And
+that is the beauty of writing a working
+with the framework like this because all
+we need to do is just, you know, like
+this function and then we're good to go.
+Okay?
+All right, so let's test it one more
+time. To-do seven.
+And then add.
+And now, see?
+You have to-do seven appearing right
+away. And you know,
+you know,
+if you if you come to at this point, you
+should know that actually it's about the
+the whole data is being refreshed,
+right? But Vue is going to be smart
+enough to just change only one thing.
+And that is the thing with the virtual
+DOM, the rendering mechanism
+optimization that you kind of get for
+free by using this framework.
+Okay, so we're almost done, but there's
+one thing I want to I want to fix
+because, you know, to-do if I add to-do
+eight,
+you know, when I click add, then I don't
+want this to
+to be here. I want to clear
+I want to clear the the input, right?
+And all you need to do is to to do text
+equal empty string.
+Uh dot value, sorry. I mean dot value,
+okay? So, not only would you fetch the
+new value, you also want to clear the
+input box. So, let's do
+to-do nine.
+Add.
+See? Very good. Okay.
+We're almost done. Actually, there's one
+more thing that's is going to be
+problematic because I can also click add
+and then it's not going to it's going to
+add the new entry, but there's no title,
+right? So, we want to prevent adding
+the entry into the the database where
+the title is empty. And we can do that
+very easily here. Okay?
+So, this is kind of similar to the to-do
+things that we did before. This is
+nothing new. So,
+before I, you know, go ahead with the
+Superbase things, I want to check. So,
+if to do text.value
+equal
+uh oh, actually I'm I'm just going to
+test for falsey value. So, with the
+question marks here and then I'm going
+to return.
+Okay? So, right now if uh to do text
+value is empty, uh
+if I check for not empty, I'm sorry
+sorry, if if this is falsey, meaning
+that if it's empty, uh then then we can
+return. So, basically the question uh
+uh sorry, uh actually, if this is falsey
+and if it's negative of false, this is
+going to be true. So, this line is
+actually testing for the empty value.
+Sorry.
+Uh difficult to say, but uh essentially,
+it's checking for the empty string,
+basically. Okay, so right now if I
+click add to do, nothing's going to
+happen until I type something and then
+it's going to add to do. Okay, so we're
+good with the uh adding to do. So, then
+the deleting to do is the next part.
+Okay, let's do that.
+Okay, so uh I'm going to have another uh
+handler. So, function and then handle
+handle delete to do. Okay?
+And then I'm going to just console.log
+something in here
+and just make sure that it works, too.
+Uh so, I'm going to go into my trash can
+div, right? And then I'm going to add
+the click handler, uh the click
+listener, I guess.
+Um at click
+equal
+Okay, and in here I'm going to do the
+handle delete to do first.
+Delete to do.
+Okay, and just make sure that it works
+first, right? So, I'm going to do
+console.log in here and let's refresh
+one more time just to make sure.
+If I click here, you can see that I have
+uh something showing, right? Uh the my
+just my dummy text showing here and
+here. So, I know that the click works,
+okay?
+But, here's the thing. When you want to
+delete anything in here, uh let's let's
+let's just kind of go back into our uh
+our SQL data.
+If you want to delete something, you
+need to know the ID, right? We we tried
+this before, uh I guess in class, okay?
+If you want to delete some some row, you
+have to know which row you're going to
+delete. And the and the easiest way is
+to identify it by the ID, okay? So, if
+you want to delete the first row, you
+need ID number one. And and uh you know,
+and then the ID for other rows uh
+subsequently, right?
+So, not only did I click here, you know,
+I need to be able to identify like which
+row did I click?
+Right? And how do I do that, right? So,
+I need a way that I can pass, right? So,
+so essentially, I already know the ID.
+Like, if I were to uh do this, right?
+ID.
+Right? Oh, sorry. Uh it's just to-do.
+{dot} ID. Right? If I I already have the
+access to it, right? If I do this, you
+can see that I can print out my to-do ID
+in here. Uh it's kind of hard to see,
+right? So, let's do this. Make some
+arrow.
+Okay? See, I already have my IDs in
+here.
+Okay? So, that means that um you know, I
+can I can pass this data into the
+function handler. And at the function
+handler can actually get this ID and
+then tell the database which row to
+delete, basically. Okay? And in order to
+do that, I can do something like this.
+Okay, so instead of just, you know, uh
+just write the name of the function like
+this, I can pass thing into the
+function. So, I can pass thing like
+to-do {dot} ID.
+Okay, so this is a little bit extra, but
+this part just means that, you know,
+instead of just you giving the the the
+handler function, you're just calling it
+right away, just you give it some data.
+Okay?
+So, let's do that. And then so, we can
+come here and then we can say that
+actually we are going to have a data in
+here called ID.
+And then ID is actually a number. So,
+I'm actually telling TypeScript that I'm
+expecting a number in here. Okay?
+Oh, sorry. This is the wrong function.
+Sorry, go back. This one right here. So,
+ID
+it's going to be the number.
+Okay? And let's just check something
+real quick. I'm going to print out the
+ID.
+And now see this.
+Okay?
+Let's refresh one more time. Now I kind
+of learned my lesson. So, I click here,
+I get one, right? I click here, I get
+two.
+Isn't that cool?
+So now, see I have a way that I can uh
+uh I I I that I can access the ID of
+each of the items. Okay?
+to do dot ID. Yeah, I think so. Okay.
+I'm kind of wondering why I get one. I
+should I should get zero, right? Okay, I
+am getting one right here. Hm.
+Okay, let let's just continue, but
+I Oh, yeah, yeah. Sorry, ID start from I
+I think the ID is one, right? Yeah,
+exactly. Sorry, sorry, that's I'm I'm
+I'm confused with the index for just a
+second, but no. It's the the ID X. So,
+this one start from zero. But to do dot
+ID actually come from the database.
+Start with one. Okay, that that's that's
+correct, right? So, I have a way that I
+can do it here. So, the next job is to
+just tell the database, you know,
+you know, delete the correct the
+corresponding rows. Okay?
+And for that, I'm going to uh use
+Supabase again.
+Okay, dot from again.
+And then do the control uh control space
+space bar and to do.
+And then dot delete. Okay?
+So it's not not done yet. Okay? And then
+I'm going to say, you know, which one
+you want to delete? And this is kind of
+mirror this exact way of doing this like
+where ID equal one from the sequel. But
+the syntax is a little bit different.
+Okay? So this is going to be dot equal.
+Okay? Equal what? I want to test ID
+that's going to be equal to ID.
+Okay?
+Wait, sorry. It has to be the comma.
+Okay? So essentially, I want you to see
+kind of like the the similar things were
+here. Like so I want to delete from to
+do, right? Like this part. Okay?
+And this second part
+is
+kind of equal to where ID equal the
+numbers in here. Okay? So that's kind of
+like how the how the syntax works.
+Again, I don't remember this off my
+head. I look it up. I ask AI. That's
+totally fine. Okay?
+And then I learn my lesson. I need to do
+then. I got then. Okay? And then in here
+I want to do another arrow function. And
+then just console.log
+the rest the response.
+Again.
+Okay?
+And now the moment of truth. Let's just
+try it.
+Refresh just to make sure. Okay? And
+then I'm going to click
+the last one.
+Okay? And again, if I see that I have
+the the response that say success, I can
+be pretty sure that my
+like number row row ID 12 is going to be
+gone. Okay? So right now I have
+this one, right?
+Okay, not 12 13, right? 13 not 12 13.
+Okay? So let's refresh.
+And now I don't have the row 13 anymore.
+Okay? So let's let's just make sure.
+Okay?
+I'm going to delete
+Okay, and and again we don't see it
+reflected in here because we need to
+refresh our page, right? Let me delete
+another one.
+And me delete another one, okay?
+Refresh. Now it's gone, right? And then
+if I go to my database again, it should
+be gone.
+So, I have I've cleared all the to-do
+until to-do nine. Okay?
+All right. So, as you might have
+guessed, you know, we could have we
+could do this better by just refreshing
+uh update the data for the user. And all
+you need to do, very very easy, just
+fetch to-do one more time.
+Okay? So, this is the
+uh this is very convenient. Once we
+write things to the function, we can
+reuse the functionality here. So, right
+now it's done, okay? So, I can delete
+to-do nine, it's gone. Eight, it's gone.
+One, it's gone. Two,
+right? I can delete everything,
+basically, right? I can clear my
+database now. And then to-do
+one again.
+Okay? It's good. And then if I refresh
+my database, then
+voilà!
+Now I can add and delete my to-dos.
+Okay, that's going to be it for two for
+this video. Thank you.

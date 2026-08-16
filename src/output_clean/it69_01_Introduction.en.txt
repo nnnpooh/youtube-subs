@@ -1,0 +1,669 @@
+Okay, good afternoon everyone. Welcome
+back to school and welcome back to the
+first class the first session for the
+class 255441.
+So I'm glad to see you all in here. That
+means that you you like computer and
+technology
+or you have no choices. I'm not sure,
+but either way
+we'll be we'll have a good time together
+because this is the class that I really
+really enjoy teaching and it is the area
+that I'm mostly
+enjoy doing pretty much of software
+development basically. So I I'm pretty
+much in love with writing code, you
+know, making things up making software
+and make make sure that it's available
+and it's usable. It's really really fun
+for me. I hope that I can convey some of
+this interest to you, okay, by the end
+of this course, okay. And the lecture
+materials as always going to be in this
+link
+on the top right and you can always
+access it from here similar to the
+the the the last semester way that I've
+been doing.
+Okay, so let's get started.
+So today we are going to cover maybe a
+couple of topics. So let's start with
+the introduction.
+Shall we?
+Okay, so this class is going to be it's
+255411.
+It is the major elective.
+The name is information technology for
+industrial engineers, okay, IT.
+Okay, and you know me already. So no
+need to introduce myself.
+Okay, so first I'd like to start with
+the questions. What do you think about
+when you hear the words information
+technology?
+Go.
+Telephone, go.
+iPad, go.
+Computer, go.
+Notebook, go.
+Software.
+Something new.
+What is it?
+Internet, yes.
+Network.
+I don't I
+I think that's only two of you.
+AI.
+Okay, sorry. You were the last one.
+Okay, let's ask AI, shall we? I prepared
+the answer from AI.
+Okay, it's still here. Okay? So, it's
+everything that you guys just mentioned.
+Computer, network, storage, and all kind
+of things, right?
+Uh and if you want to kind of boil down
+to specific topics that people usually
+learn when they take maybe like IT
+courses. Yeah, that would be the one.
+Hardware, software, networking, data
+management, cybersecurity, and you know,
+a lot more of the new things I guess
+that uh some of you mentioned. Okay? So,
+yeah. So, IT, basically, right? So,
+for me, you know, I'm I view myself as
+the IT guy. Okay? If you ask, you know,
+other faculty, uh they they they I think
+that they think about uh they view me as
+the same uh as the same thing because I
+always kind of
+uh volunteer to solve IT problem in the
+department uh for for many, many years.
+So, I'm the IT guy. Okay? And, you know,
+I also uh expose myself to some of the
+IT activity. Like, I teach in computer
+engineering department. I teach software
+development. And I also work in a
+software company. Uh and then I also
+advise
+uh many software-related projects from
+the Ministry of Industrial Promotion.
+So, I do a lot of software related
+things, right?
+But, I never really learn IT in school.
+I actually had material science degree.
+Material science. So, how did I learn
+IT, right? I actually I learn IT by just
+trying to build software.
+Okay? And that process of trying to
+build software and trying to make it
+available to the end user,
+it kind of forced me to picked up a lot
+of the IT concepts. Okay? So, I'm the IT
+guy by just trying to build software.
+And I guess that's
+that's one of the path that I think you
+might I'm trying to
+make you experience in this class in
+this class. So, this class is going to
+be IT class, but I want you to learn IT
+through the process of trying to make
+software. Okay? So, that's
+I guess relieve my experience per se.
+Okay? So,
+so what I like what I like being an IT
+guy? You know, being the IT guy has some
+some perks, okay? So, first I understand
+how computer works. And I feel like I
+can control them
+more in in a in a deeper manner.
+Right? I can start terminal and maybe
+control automate the process. Like as
+you have as you might have seen what I
+did last semesters, right? And you know,
+by being an IT guy, I have a lot more
+tools to solve my problem. Okay? And
+nowadays you as you can imagine that a
+lot of a lot of the problems in
+industrial engineer can be solved by
+IT, okay? IT skills, okay?
+And also, you know, it it is a basis for
+the fastest growing job according to the
+World Economic Forum. Okay? So, if you
+look into the reports by uh, the World
+Economic Forum's
+uh, 2025, the job that is the fastest
+growing jobs, okay? And you can read uh,
+a little bit small, but big data, uh, AI
+software, security, data warehouse, uh,
+Internet of Things, data analysis. All
+of them has something to do with having
+a good IT skills. Okay? So, I hope that
+I have convinced you,
+uh, you know, up to a certain extent
+that, you know, having an IT skill is
+not a bad thing in the, you know, in
+2026.
+Okay? So, and then again, uh, you are
+going to experience this IT concept not
+directly, but through trying to build a
+software. Okay?
+Okay, and I just said everything in
+here, right? Instead of teaching you the
+theory of IT, yeah, I just teach you how
+to build software. And we'll we're going
+to have by the end of the term, you're
+going to have, you know, couple cool
+software you can show up to your family
+and your friends, and maybe you can, you
+know, take it and make it something
+really, really cool afterward, being uh,
+you know, put into your portfolio when
+you uh,
+when you apply for jobs, you know?
+So, [snorts] yeah.
+Let's do it.
+Okay, so,
+uh,
+after this class, so this is my
+objective, okay? One,
+after this class, you should be able to
+develop, okay? And then deploy. So,
+develop is writing code, okay?
+Uh, but deploy is putting your software
+into a place where other people can use
+it, okay?
+And when I write when I talk about
+software, I'm actually referring to the
+full stack application. Okay, so, uh,
+you might have, you know, I think you
+learned from me a little bit uh, maybe 2
+years ago, like writing HTML. That's
+only a tiny part of the whole stack,
+okay? but today or in this course,
+you're going to experience the full
+stacks. So, everything that you need to
+make it work, basically. Okay, it's
+called it's called full stack
+application. Okay, with the current
+software technology, okay?
+And also, you know, once you go through
+this process, I think you should be able
+to
+uh look into the new problem and maybe
+uh
+start to be able to architect take the
+solution for it. So, maybe if you if you
+see your next problem and and it needs
+to be it can be solved by a software or
+IT
+uh you know, IT skill, then maybe you
+can start to know, you know, some
+uh technology that we're going to use
+this technology
+to do this and that, connecting all the
+jigsaw in the techno IT world and uh
+solve your IT-related problems. Okay?
+And basically, that's what I've been
+doing for the past 5 years. You know,
+all the things that I did, use the IT
+skills and knowledges to kind of solved
+it, connecting all the pieces together.
+&gt;&gt; [snorts]
+&gt;&gt; Okay?
+And and again, grading uh important,
+too, okay?
+And uh being a major elective class,
+uh you don't have to worry about the
+grade. It will be quite easy.
+Okay, the class I will I will not say
+that the material itself is easy,
+but the grading will be very generous.
+Okay? I never grade anybody below B,
+unless they are they are really, really
+ignorant.
+Okay, so if you follow everything, you
+know,
+normally, like as as a student would,
+you should be some get something around
+B.
+Okay?
+That's kind of like a minimum.
+So, don't worry too much, but do keep
+up, okay? Cuz it's going going
+quite fast. Because I have a lot to
+teach you. Like I have a lot because I
+have been accumulating a lot of
+experiences and
+it's it will be a challenge actually to
+try to convey everything in one
+semester, but I will try nonetheless,
+okay? So again, the the grade will be I
+guess the score will be distributed
+among midterm finals and the assignment.
+As you might have noticed that the
+midterm and final only account for 40%
+of your grade. Assignment will be a
+small project. Usually you know like a
+software homework. Like build a website
+for me, build this and that application.
+Due to the small number of people in the
+class, you can do
+you know
+just just individual assignment. Don't
+need to be in a group, okay?
+So typically I'm I'm thinking about
+assignment about five to six small
+projects and for last year
+that that's what I end up doing, but
+last year there are more students. So
+it's was a challenge for me to
+to grade everyone's, but I think this
+semester will be much easier. So you can
+do individual assignment. Okay? And
+again, I don't have attendance, okay? As
+in you know my style, I don't I mean
+coming to class good, okay? I I I want
+you to come to class,
+but you don't
+I'm not grading you for that, okay? So
+adjust your schedule or your I guess
+your way of learning accordingly, okay?
+Okay. And the course outline is we are
+going to do pretty much full stack
+software development and deployment,
+okay?
+And so the course outline will be
+divided into the the pieces that
+that comprises the full stack
+application. So typically when people
+learn full stack application
+development, they do front end. So front
+end is something that the users see,
+like HTML, CSS, which I mean you have
+done a little bit 2 years ago.
+Uh but then the thing that you might
+have not work on it at all is actually
+something behind the scenes called the
+back-end application. This is something
+that um run on the server
+and actually handle, you know,
+important things like business logic,
+data uh storage, uh security stuff, you
+know, all these very authentication,
+things like that. So, this one might
+take some time.
+And also, once you have both of the
+front-end and the back-end applications,
+you got to have a way to put it on the
+place where people can connect publicly.
+So, people can use your application, and
+that's called deployment. And there's
+also, you know, a huge technology
+regarding how you would deploy your
+software. Like you will use one of the I
+I guess uh
+very, very popular and used
+professionally in the IT world right
+now. Okay, so
+hopefully, I want you to get to to that.
+Okay.
+All right. Uh the front-end technology
+comprises of HTML, CSS, JavaScript, and
+TypeScript. Okay. So, uh unavoidably,
+you got to have to code, and we are
+going to use JavaScript and TypeScript
+uh a lot in this courses. Okay, so brace
+yourself for that. Okay. Uh although
+this is not technically the programming
+courses, so uh
+it would be good if you spend uh the
+time on your own to learn it, but I
+don't have much time to teach it in
+class. Okay, so uh you might need to
+kind of pick it up uh on your own. You
+know, there are ton, ton, and tons of
+resources online, and AI is actually
+pretty good at helping you
+learn. You know, not doing things for
+you. AI I help you learn. Okay, but you
+don't want it to do it for you. Or you
+want to learn. Okay?
+All right. And then the back end
+technology is used for uh the stuff that
+running behind the scene. Okay? And
+we're going to use Node.js, Express.js,
+some databases. Okay, if that doesn't
+ring any bell, don't worry. You will be
+using it. Okay? And all of this is
+actually the technology that power you
+know, many, many uh you know, big
+companies uh products at the moment.
+Like all of this technology. Okay? So,
+it's unavoidably complicated, I would
+say. But it's complicated because it's
+built for complex solution complex
+problems. Okay? So, uh yeah.
+Uh unfortunately. Okay?
+And also for the deployment, uh we're
+going to uh put your application onto
+the server. Okay? And usually,
+unfortunately, the server doesn't run
+Windows or Mac OS. It runs Linux. So,
+we're going to have to learn some Linux
+administration in order to do anything
+with the server. And then also, we're
+going to use a Docker technology, which
+is a containerization technology for uh
+putting our stuff on the cloud. And
+that's also being used nowadays very,
+very widely in the IT world also.
+Okay? So, a lot of name, a lot of
+concept to learn. Uh right. And you know
+what? If you were to look at the course
+description, actually, you might pick up
+some of the words, which is AI and also
+the blockchain. So, this is something
+that I taught last year.
+But um last year, I didn't go into much
+of the full stack application. So, I'm
+I'm trying to teach like little things.
+And for me, uh I feel like I'm only
+teaching like a toy stuff, basically,
+because it's I don't have time to go in
+depth. So, this year I want to change a
+little bit. I want to teach you the
+whole thing, meaning that like the
+actual thing that people use nowadays.
+So, it going to be more time-consuming.
+So, I don't think that I will have time
+to go into like AI stuff.
+Although you are using AI all the time,
+right? But then I don't I don't think I
+have time to make, you know, like go
+deep deep thing into all the AI stuff
+that much. And also definitely
+blockchain. So, so blockchain is
+something that I was interested in maybe
+uh 3 to 4 years ago when Bitcoin was
+really really on the rise.
+Uh and then I was think, you know, like
+at that time I didn't I didn't I'm not
+that interested in Bitcoin. I'm actually
+interested more in the uh the web 3
+ecosystem like Ethereum, uh Cardano.
+Uh and I thought that maybe, you know,
+it will take off, meaning that it can be
+one of the system that can solve
+engineering problems.
+But it turns out that the technology,
+although very very good,
+it's quite hard to use. And the adoption
+is too slow.
+So, right now I think that it might not
+make sense to teach you guys right now
+cuz I think I'm thinking that it's uh
+too niche, meaning that it only solve
+like too few problems, uh basically
+financial as you might have have I seen.
+Uh I I I thought it would, you know,
+become more uh wide widely adopted and,
+you know, be people be maybe begin to
+use it to solve other kind of problems.
+But turns out that it's still, you know,
+very very niche, uh very very small in
+uh in terms of uh the area of usage. So,
+might not make sense to teach you right
+now unless, you know, I know things
+change in the future or suddenly people
+just get, you know, more interested in
+blockchain all of a sudden, which I
+don't think so. Right now Bitcoin is on
+the
+on the uh
+dip, I guess, right? So, and everything
+is falling down. So, might not be block
+blockchain this year, okay?
+All right. So, if we talk about the full
+stack uh being a full stack developers,
+okay? So, what do we need to know? Okay,
+you guys can click on this link. And
+again, don't panic.
+Okay?
+Okay, when I say don't panic is that
+there are a lot of concept that you need
+to learn, right?
+And you know, once you pass maybe just a
+couple of blocks, right?
+Things start to not make sense at all,
+right? It just found very foreign to
+you, okay? And that's happened to me,
+too, okay? It's very, very overwhelming
+with all this new information and things
+that you need to learn.
+But, we'll go through each of them, you
+know, one by one.
+Okay, and by the time uh this class end,
+I was hoping that you could touch on
+some of this stuff, you know, still a
+certain extent, okay? And at least you
+know that they exist, right? And then in
+the future, you can maybe leverage them
+using AI for help and things like that.
+But, at least you got to know that there
+is such thing in the world first, right?
+So, yeah.
+And you know,
+this is not even the uh the detailed
+version of that, okay? So, this is just
+a very broad or bird's-eye view version
+of the things that you need to know. You
+want to know If you want to see the
+official one, then you can go to uh I
+guess the uh
+the front the the the front page, okay?
+And actually, there are
+three roadmaps
+that you go. For example, the front end,
+and then there's back end, and then
+there is devops, okay? So, these three
+roadmaps is actually a more uh detailed
+version. Like if you want to be
+professional software engineer in
+front-end development, then you go
+through this roadmap. And if you click
+on it, then you'll see even more stuff
+that you need to know.
+And for the back-end
+software engineer, then there is even
+more stuff. And then for the deployment,
+which is called the DevOps,
+even more stuff. Okay, so that's a lot
+of things to learn. And that's why, you
+know,
+teaching you the full stack only, I
+think it will take the entire semester,
+okay? Discount all these AI and
+blockchain stuff. Okay, so that that's
+kind of my plan, okay?
+All right, so just just take a look at
+it. Maybe, you know, might be might be
+kind of fun if
+you take a look at it now, right? And
+then maybe by the end of the class, take
+a look at it again, okay? And hopefully,
+you know, a lot of things might ring a
+bell, okay?
+Okay, and I cannot talk about this
+without talking about that, okay?
+Again, you know, using AI, okay? So, the
+goal of this course is to, you know,
+expose you to the IT world, right? I'm
+not teaching you to be a professional
+software engineer, unlike what I teach
+at the computer engineering department.
+So, um um it's okay for you to help you
+code, okay? So, this is something that I
+would not tell my computer engineer
+student to do. But for you guys,
+um I'm allowed you to do. You know, it's
+okay to use AI to help you code. Meaning
+that you can use AI to generate code for
+you,
+okay?
+Uh however, okay, there's always a
+catch, right? So, you you you want to
+learn something. You don't want to just
+go through the course without learning
+anything. So,
+uh the more you outsource your thinking
+or learning to AI, the less you will
+learn.
+All right, so you kind of have to use
+this wisely. Okay, so uh
+I think it would be impossible for you
+not to use it at all cuz, you know, you
+have to learn coding, you have to learn
+all the fundamental. It's kind of it's a
+lot, right? Compare with the computer
+engineering student that already have
+some background in programming, right?
+So, but then if you use it all the time,
+then you will never learn anything, and
+that's not what I want to do.
+So, uh my suggestions is there's a good
+way
+and there's a bad way to do. Okay? The
+good way is
+I would say the bad way is obviously
+don't learn anything. Just, you know,
+use Claude code. Oh, by the way, Claude
+would be the best AI for coding. No, not
+ChatGPT. Okay, if you want to subscribe
+to Claude,
+that would be, I guess, the the the most
+powerful AI for coding, right? Uh you
+can use Claude to go through the whole
+course without learning anything. I'm
+sure it's possible, right? But don't do
+that. Okay? I want you to understand
+something, okay?
+But uh a good way to use it is actually
+use it like what I what people do uh
+you know, 3 to 5 years ago. Just Google,
+right? 3 to 5 years ago, and you get
+stuck, you Google, you search on the
+website called Stack Overflow.
+Uh
+today, if you use it like that, but just
+a better version of Google or Stack
+Overflow, I think it will be uh
+it will be good for your learning. Okay,
+you will force yourself to learn first,
+and then you ask later.
+Or uh another way is to use AI to review
+your code, but I guess this one is more
+like if you really really want to be the
+professional software engineer.
+Uh but for you, I would recommend that
+you try to use AI
+as a better version of Google.
+The more you can do it like this, the
+more you can learn, and the more you
+pick up things from this course and
+hopefully it will be beneficial to your
+future career. Okay?
+You know, when when I when I talk to
+some of the students from
+I guess from the curriculum, some of
+them actually write mobile mobile
+application during their internship,
+too. Uh, so yeah, I I I start to see,
+you know, a lot of
+IT solution being implemented, you know,
+even by the non perfect uh the non
+software engineer, too. Okay? So, maybe
+you can do that. Okay?
+All right. So, and another thing that
+I'm trying to encourage you to use AI
+appropriately is, you know, in your
+assignment, you know, when I ask you to
+build me some website, right? I'm not
+going to just look at your code. I will
+ask you to explain your code in the
+video.
+So, at least you kind of force you to
+look into the code and try to understand
+what it does. Okay?
+You know, when I teach the computer
+engineering students, I ask them to
+change the code. So, so there there's
+like a level of learning, right? If you
+can understand the code, that's deeper
+understanding. But, if you can make
+change to it, then it's another level.
+But, I'm not going to ask you to change
+it. Okay? That's too much. Okay? But, uh
+keep in mind that I I still want you to
+learn. I'm not I don't want you to just
+fly through the course with AI, and
+that's not what I want. Okay?
+All right. So, let's get started.
+Okay. So, the first thing is we're going
+to start with the tools. Okay?
+Uh, I don't see laptop, right? So, we're
+going to So, next time you can bring
+your laptop. Okay? I think it will be
+better cuz
+uh when you do homework,
+you you want the same environment, okay?
+Because it will be a more um a more uh
+set up environments now, okay? And this
+computer is not going to cut it. But
+today, it will be perfectly fine. It
+actually it will be perfectly fine for
+many weeks. But once we started get into
+like back-end stuff, your deployment, uh
+this thing is not going to cut it, okay?
+So, uh bring your uh laptop, okay? And
+then, you know, when you work with
+computers, uh the best or I I guess the
+most powerful way is to use terminal.
+So, I'm going to help you guys set up
+the terminal
+the right way, okay? We're going to use
+PowerShell and C shell for Macs, okay? I
+see you have Macs, right? Some of you
+have Macs, and most of you have Windows.
+So, we're going to do it the right way,
+okay? So, but then, this requires you to
+actually bring your laptop. So, next
+time, uh bring your laptop. And uh you
+know, and it's not like when you do all
+of this stuff, it's actually requires
+computer to be somewhat uh
+uh resourceful, meaning it needs to
+have, you know, hard drive space. You it
+needs to have some RAMs, okay? So, and
+that way, when you bring your laptop, I
+can take a look and see if you need to
+do something with your computer. Mostly
+just freeing the stuff on your laptop on
+your hard drive. Okay, it needs to you
+know, a somewhat uh
+you know, uh
+uh ample space uh in in the hard drive
+to install the new programs, okay?
+All right, so today, I think we can just
+get by with just VS Code, cuz today
+we're going to do like front-end.
+Front-end stuff is relatively easy.
+I shouldn't say that. I mean, HTML part
+is relatively easy, okay?
+All right, so let's uh see if you can
+open VS Code, okay? You have used it
+before. I'm sure you know where it is,
+right?
+This guy over here.
+See?
+This guy over here.

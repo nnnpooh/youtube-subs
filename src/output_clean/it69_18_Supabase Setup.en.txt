@@ -1,0 +1,260 @@
+Hi. So, in this video, I would like to
+walk you through the
+the process of setting up the Superbase
+service. So, this is going to be
+the cloud database service that we can
+use to make our app more data
+persistence. Okay.
+So, the service that we are going to use
+is called Superbase. Okay. So, you can
+search for the name right here, and this
+is the the landing page. Okay. So, first
+thing that you are going to do is to
+create an account and and logged in.
+Okay. So, I already have
+my account right here.
+I used an and GitHub credential. So, you
+will be
+getting an account in GitHub soon. But
+right now, I think you can just do email
+and you know, do the email verification
+and things like that, you know,
+certainly normal things when you have to
+sign in for new service. But for me, I'm
+just I'm just going to log in here.
+Because I already have an account there.
+Okay. So, the first thing that we're
+going to build
+you have to create is called
+organization. So, organization is the
+collection is like a the biggest folder
+maybe and inside you can create multiple
+projects within the organization. So, I
+already have one organization, but I'm
+going to create a new one just to show
+you. So, you can click the button new
+organization. Okay. And I'm going to
+name this IT for IE. So, you can choose
+your own name.
+Personal would be appropriate and then
+of course, we want a free free tier.
+Okay.
+All right. And then there should be some
+new setting. So, right now, after you
+create the new organization, it's going
+to ask you to create a new project. So,
+the So, one organization can contain
+multiple projects, but I think for now
+we're going to have one organization and
+one project. So, you are allowed to have
+up to two projects for free. After that,
+you have to pay. So, yeah, this is I'm
+I'm actually approaching my limits right
+now. I This is my second project, okay?
+All right, so this project can be named
+anything. So, I'm just going to say I
+don't database
+test or something. So, you can name your
+project anything.
+And then there's going to be the
+password. Okay, so I'm going to choose
+my password.
+I don't need this one.
+I guess I can choose something here.
+And then I mean you can certainly you
+should keep this password safe
+somewhere. Although, I mean if it's if
+this is a toy project, you can just
+simply just delete this project and
+create a new one. But I'm going to I'm
+going to keep it in my notepad just
+you know, just for a piece of mind,
+okay?
+And then the rest should be pretty much
+leave it by default. Should be okay. And
+then we can just create new project.
+Okay, so right now I got the landing
+page into my project, okay? So, my
+project is called database test.
+My organization is called IT for IE,
+okay? So, if you want to create more
+project, you can go back to your
+organization.
+And you can create more project right
+here, okay? So, I'm going to I'm in my
+new project. Okay? And just to just to
+test real quick, you know, I'm sure it
+works once if you're if you're here, it
+should work. But then, you know, why why
+don't we try creating like new table,
+okay? So, because it's a database, so we
+should have a new table in the database.
+So, we're going to go to the table
+editor.
+Okay, and we we're just going to test
+create table, okay?
+And we can name this table anything like
+test test table. So, think about this as
+an Excel
+Excel sheet, right? And then so so for
+now, just just to make sure that we
+don't run into any complication, I'm
+going to go go and
+unselect this enable
+RLS, which is a row level security. Uh
+in the production system, you should
+always do this. But now, I I don't want
+to uh just kind of prevent any
+complication in in in for for this
+tutorial. Uh I'm going to
+disable this one for now. Okay, for now.
+All right? And then uh when you come
+down here, then you're going to see
+there are columns. So, think about like
+Excel sheet, there are columns and rows.
+So, this is the name of the columns. So,
+let's uh let's create a new one. Uh for
+example, I I can create like name or
+username. Maybe this is a table that
+store the the user account in your
+system.
+Okay, and this one maybe you can do
+varchar. Okay, we'll we'll uh you'll get
+used to this
+uh
+taxonomy
+uh
+as time progress, but right now varchar
+mean it's the string. Okay, we don't
+call it string, call varchar. Okay? And
+that's it. Okay, and then you can just
+go ahead and saved it.
+Okay, see, there you go. And then uh so,
+this is your table. Okay? And then you
+can create new uh like a new row,
+basically. Uh so, these are the columns,
+right? If you want to add new rows, you
+can insert row.
+Okay, and then maybe you can do uh it's
+automatically generate, so I'm going to
+leave it right here. And we can say uh
+test user,
+which is a username, right? I can save
+it.
+And right away, right? So, it just you
+know, it's uh it works like your Excel
+sheet, basically, right? You can add
+more rows. You want to add more columns,
+you can do it here. Okay, so that's the
+uh
+the basically what you can do and you
+know, on the uh on this interface. Okay?
+And then, you know, the name of the
+table is going to be here. So, if you
+create more table, it's going to
+populate this list over here.
+And then it says unrestricted. And this
+one is because we disable the RLS, which
+I want to mention that I want to stress
+again that in the real production
+system, you should not disable this one.
+Okay, but this one we're going to do it
+because we don't want to run into
+complication. Okay, I'm I I don't think
+that's going to be complication though,
+uh but just to make sure, okay. And then
+um if you want to delete uh of course
+you can delete the table. So, it just
+work like a normal, you know, like the
+uh Excel, you can delete the Excel
+sheet, you can delete the table, okay?
+All right, so uh the last thing I want
+you to do is uh
+prepare some information because we are
+going to connect to this database from
+our application. So, then we need some
+information, uh credentials basically.
+Uh so, right now I want to I'm going to
+write something like this. So, project
+ID, okay? I I need a project ID. I need
+URL, okay? And then I need API key,
+okay? So, that uh so there are three
+pieces of information I need you to get
+for your project, okay? So, for the
+project ID, you're going to go to uh
+settings, project setting.
+Okay, so make sure you're in the project
+and then you go to project settings.
+And then it's going to be in general and
+then the project ID it's right here.
+Okay, so I'm going to copy
+and then I'm going to go paste it in
+here.
+Okay?
+Okay, and next stuff we're going to have
+uh URL. So, this one is going to be in
+data API.
+So, I don't know why it's here. It's
+right here.
+And then the the URL it's right here.
+Okay, so I'm going to copy. Okay, so
+notice the uh the format. It's going to
+be like
+stuff with superbase.co.
+So, that's the uh
+uh the the pattern here.
+Okay, so right here.
+Okay.
+And last thing is going to be the API
+key. So, I'm going to go back to project
+setting one more time.
+And then there's going to be API key
+over here.
+And so, make sure that you select the
+first tab, which is by default. And then
+you can
+uh copy the API key. It's called the
+publishable key, okay?
+That one.
+There you go. Okay. And uh if you uh if
+you uh
+if you already have this one in the text
+file, then please save your stuff and
+then, you know, just keep it somewhere
+safe. You can email it to yourself, keep
+it in the chat, or any anything that's
+fine, okay? But, keep in mind that if
+this is a real production system, you
+don't want to be uh exposing this
+information, you know, to the uh social
+media or something, right? So, you want
+to keep it secret. But, for now, you
+know, like for example, you know, if I
+put this online, I don't want people to
+come and just abuse use my project.
+Actually, I'm going to delete it so that
+this key or this information is pretty
+much useless.
+Okay, so if you want to delete your
+project, you can go back to your um I
+guess your organization.
+Uh so, right here I'm in IE for IT for
+IE organization. I'm in this uh I want
+to delete this project. I'm going to go
+for setting.
+Actually, the same setting. And then I
+think we can do uh general, right? And
+then lastly, we can just delete my
+project. Delete project, okay?
+And then I need to type this thing in
+here one more time, and I'm going to
+delete it.
+Okay, so this information is pretty much
+useless now. Okay, so uh for testing,
+this is fine, but for real things, you
+know, uh all of this information should
+be kept secret. All right? So, uh if you
+have any uh question, uh you can we can
+uh I can help you in class, but uh this
+will help uh us progress more quickly.
+Thank you.
