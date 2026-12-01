@@ -1,0 +1,2824 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:03.200 --> 00:00:05.349 align:start position:0%
+ 
+Good<00:00:03.520><c> afternoon</c><00:00:03.919><c> everyone.</c><00:00:04.400><c> So</c><00:00:04.640><c> welcome</c><00:00:04.960><c> to</c>
+
+00:00:05.349 --> 00:00:05.359 align:start position:0%
+Good afternoon everyone. So welcome to
+ 
+
+00:00:05.359 --> 00:00:08.790 align:start position:0%
+Good afternoon everyone. So welcome to
+the<00:00:05.680><c> third</c><00:00:06.000><c> session</c><00:00:06.480><c> for</c><00:00:07.120><c> uh</c><00:00:07.359><c> ERP</c><00:00:07.839><c> next.</c><00:00:08.480><c> Okay.</c>
+
+00:00:08.790 --> 00:00:08.800 align:start position:0%
+the third session for uh ERP next. Okay.
+ 
+
+00:00:08.800 --> 00:00:11.110 align:start position:0%
+the third session for uh ERP next. Okay.
+So<00:00:09.040><c> today</c><00:00:09.519><c> uh</c><00:00:09.599><c> I</c><00:00:09.920><c> have</c><00:00:10.240><c> uh</c><00:00:10.400><c> inventory</c><00:00:10.880><c> and</c>
+
+00:00:11.110 --> 00:00:11.120 align:start position:0%
+So today uh I have uh inventory and
+ 
+
+00:00:11.120 --> 00:00:13.830 align:start position:0%
+So today uh I have uh inventory and
+manufacturing<00:00:11.759><c> module</c><00:00:12.400><c> for</c><00:00:12.719><c> you.</c><00:00:13.280><c> But</c><00:00:13.440><c> let's</c>
+
+00:00:13.830 --> 00:00:13.840 align:start position:0%
+manufacturing module for you. But let's
+ 
+
+00:00:13.840 --> 00:00:15.910 align:start position:0%
+manufacturing module for you. But let's
+uh<00:00:14.000><c> first</c><00:00:14.240><c> talk</c><00:00:14.400><c> about</c><00:00:14.559><c> the</c><00:00:14.880><c> project</c><00:00:15.280><c> which</c><00:00:15.519><c> is</c>
+
+00:00:15.910 --> 00:00:15.920 align:start position:0%
+uh first talk about the project which is
+ 
+
+00:00:15.920 --> 00:00:18.710 align:start position:0%
+uh first talk about the project which is
+uh<00:00:16.240><c> the</c><00:00:16.560><c> actually</c><00:00:17.199><c> the</c><00:00:17.520><c> actual</c><00:00:17.920><c> score</c><00:00:18.320><c> that</c><00:00:18.480><c> I</c>
+
+00:00:18.710 --> 00:00:18.720 align:start position:0%
+uh the actually the actual score that I
+ 
+
+00:00:18.720 --> 00:00:21.910 align:start position:0%
+uh the actually the actual score that I
+will<00:00:18.880><c> give</c><00:00:19.039><c> you.</c><00:00:19.439><c> Okay.</c><00:00:20.560><c> So</c><00:00:20.880><c> let's</c><00:00:21.279><c> just</c><00:00:21.600><c> jump</c>
+
+00:00:21.910 --> 00:00:21.920 align:start position:0%
+will give you. Okay. So let's just jump
+ 
+
+00:00:21.920 --> 00:00:24.390 align:start position:0%
+will give you. Okay. So let's just jump
+right<00:00:22.240><c> into</c><00:00:22.960><c> uh</c><00:00:23.039><c> the</c><00:00:23.279><c> last</c><00:00:23.519><c> section</c><00:00:23.920><c> first</c>
+
+00:00:24.390 --> 00:00:24.400 align:start position:0%
+right into uh the last section first
+ 
+
+00:00:24.400 --> 00:00:27.750 align:start position:0%
+right into uh the last section first
+shall<00:00:24.640><c> we?</c>
+
+00:00:27.750 --> 00:00:27.760 align:start position:0%
+ 
+ 
+
+00:00:27.760 --> 00:00:31.589 align:start position:0%
+ 
+Okay.<00:00:28.400><c> So</c><00:00:28.880><c> uh</c><00:00:29.039><c> I</c><00:00:29.279><c> guess</c><00:00:29.679><c> it</c><00:00:29.920><c> might</c><00:00:30.480><c> it</c><00:00:30.960><c> probably</c>
+
+00:00:31.589 --> 00:00:31.599 align:start position:0%
+Okay. So uh I guess it might it probably
+ 
+
+00:00:31.599 --> 00:00:33.590 align:start position:0%
+Okay. So uh I guess it might it probably
+appropriate<00:00:32.640><c> uh</c><00:00:32.800><c> you</c><00:00:32.960><c> know</c><00:00:33.040><c> when</c><00:00:33.200><c> you</c><00:00:33.440><c> learn</c>
+
+00:00:33.590 --> 00:00:33.600 align:start position:0%
+appropriate uh you know when you learn
+ 
+
+00:00:33.600 --> 00:00:36.470 align:start position:0%
+appropriate uh you know when you learn
+about<00:00:33.840><c> ERP</c><00:00:34.320><c> to</c><00:00:34.559><c> actually</c><00:00:34.960><c> try</c><00:00:35.520><c> to</c><00:00:35.760><c> use</c><00:00:36.000><c> it</c><00:00:36.239><c> for</c>
+
+00:00:36.470 --> 00:00:36.480 align:start position:0%
+about ERP to actually try to use it for
+ 
+
+00:00:36.480 --> 00:00:39.270 align:start position:0%
+about ERP to actually try to use it for
+the<00:00:36.880><c> uh</c><00:00:37.280><c> fictional</c><00:00:37.920><c> or</c><00:00:38.160><c> actual</c><00:00:38.640><c> business.</c>
+
+00:00:39.270 --> 00:00:39.280 align:start position:0%
+the uh fictional or actual business.
+ 
+
+00:00:39.280 --> 00:00:42.150 align:start position:0%
+the uh fictional or actual business.
+Okay.<00:00:39.840><c> So</c><00:00:40.079><c> I</c><00:00:40.399><c> named</c><00:00:40.640><c> this</c><00:00:40.879><c> project</c><00:00:41.360><c> ERP</c><00:00:41.840><c> next</c>
+
+00:00:42.150 --> 00:00:42.160 align:start position:0%
+Okay. So I named this project ERP next
+ 
+
+00:00:42.160 --> 00:00:44.310 align:start position:0%
+Okay. So I named this project ERP next
+business<00:00:42.480><c> simulation.</c><00:00:43.520><c> Okay.</c><00:00:43.760><c> So</c><00:00:44.000><c> you</c><00:00:44.160><c> can</c>
+
+00:00:44.310 --> 00:00:44.320 align:start position:0%
+business simulation. Okay. So you can
+ 
+
+00:00:44.320 --> 00:00:47.830 align:start position:0%
+business simulation. Okay. So you can
+base<00:00:44.960><c> uh</c><00:00:45.520><c> I</c><00:00:45.760><c> guess</c><00:00:45.920><c> your</c><00:00:46.559><c> uh</c><00:00:46.719><c> your</c><00:00:47.039><c> process</c><00:00:47.520><c> on</c>
+
+00:00:47.830 --> 00:00:47.840 align:start position:0%
+base uh I guess your uh your process on
+ 
+
+00:00:47.840 --> 00:00:49.990 align:start position:0%
+base uh I guess your uh your process on
+the<00:00:48.160><c> actual</c><00:00:48.559><c> business</c><00:00:48.960><c> like</c><00:00:49.200><c> could</c><00:00:49.440><c> it</c><00:00:49.840><c> you</c>
+
+00:00:49.990 --> 00:00:50.000 align:start position:0%
+the actual business like could it you
+ 
+
+00:00:50.000 --> 00:00:52.389 align:start position:0%
+the actual business like could it you
+know<00:00:50.879><c> if</c><00:00:51.120><c> it's</c><00:00:51.360><c> if</c><00:00:51.520><c> you</c><00:00:51.680><c> have</c><00:00:52.000><c> uh</c><00:00:52.079><c> you</c><00:00:52.239><c> know</c>
+
+00:00:52.389 --> 00:00:52.399 align:start position:0%
+know if it's if you have uh you know
+ 
+
+00:00:52.399 --> 00:00:53.910 align:start position:0%
+know if it's if you have uh you know
+family<00:00:52.719><c> business</c><00:00:53.120><c> that</c><00:00:53.280><c> would</c><00:00:53.440><c> be</c><00:00:53.520><c> the</c><00:00:53.760><c> best</c>
+
+00:00:53.910 --> 00:00:53.920 align:start position:0%
+family business that would be the best
+ 
+
+00:00:53.920 --> 00:00:55.910 align:start position:0%
+family business that would be the best
+because<00:00:54.160><c> you</c><00:00:54.399><c> you</c><00:00:54.800><c> have</c><00:00:54.960><c> access</c><00:00:55.280><c> to</c><00:00:55.440><c> all</c><00:00:55.680><c> the</c>
+
+00:00:55.910 --> 00:00:55.920 align:start position:0%
+because you you have access to all the
+ 
+
+00:00:55.920 --> 00:00:58.229 align:start position:0%
+because you you have access to all the
+information<00:00:56.879><c> but</c><00:00:57.280><c> know</c><00:00:57.440><c> if</c><00:00:57.600><c> you</c><00:00:57.680><c> don't</c><00:00:57.920><c> then</c>
+
+00:00:58.229 --> 00:00:58.239 align:start position:0%
+information but know if you don't then
+ 
+
+00:00:58.239 --> 00:01:01.510 align:start position:0%
+information but know if you don't then
+fictional<00:00:58.800><c> company</c><00:00:59.199><c> would</c><00:00:59.359><c> be</c><00:00:59.520><c> fine.</c><00:00:59.920><c> Okay.</c>
+
+00:01:01.510 --> 00:01:01.520 align:start position:0%
+fictional company would be fine. Okay.
+ 
+
+00:01:01.520 --> 00:01:03.910 align:start position:0%
+fictional company would be fine. Okay.
+All right.<00:01:01.840><c> So</c><00:01:01.920><c> the</c><00:01:02.239><c> project</c><00:01:02.879><c> uh</c><00:01:03.600><c> uh</c><00:01:03.680><c> the</c>
+
+00:01:03.910 --> 00:01:03.920 align:start position:0%
+All right. So the project uh uh the
+ 
+
+00:01:03.920 --> 00:01:06.070 align:start position:0%
+All right. So the project uh uh the
+overview<00:01:04.559><c> with</c><00:01:05.040><c> uh</c><00:01:05.199><c> this</c><00:01:05.360><c> is</c><00:01:05.519><c> going</c><00:01:05.600><c> to</c><00:01:05.680><c> be</c><00:01:05.920><c> in</c>
+
+00:01:06.070 --> 00:01:06.080 align:start position:0%
+overview with uh this is going to be in
+ 
+
+00:01:06.080 --> 00:01:09.270 align:start position:0%
+overview with uh this is going to be in
+individual<00:01:06.720><c> projects.</c><00:01:07.439><c> Okay.</c><00:01:08.240><c> and</c><00:01:08.799><c> uh</c><00:01:08.960><c> you</c>
+
+00:01:09.270 --> 00:01:09.280 align:start position:0%
+individual projects. Okay. and uh you
+ 
+
+00:01:09.280 --> 00:01:11.109 align:start position:0%
+individual projects. Okay. and uh you
+are<00:01:09.439><c> going</c><00:01:09.680><c> to</c><00:01:09.840><c> implement</c><00:01:10.400><c> you</c><00:01:10.560><c> know</c><00:01:10.640><c> a</c><00:01:10.880><c> small</c>
+
+00:01:11.109 --> 00:01:11.119 align:start position:0%
+are going to implement you know a small
+ 
+
+00:01:11.119 --> 00:01:12.469 align:start position:0%
+are going to implement you know a small
+business<00:01:11.520><c> you</c><00:01:11.680><c> know</c><00:01:11.920><c> doesn't</c><00:01:12.159><c> have</c><00:01:12.240><c> to</c><00:01:12.400><c> be</c>
+
+00:01:12.469 --> 00:01:12.479 align:start position:0%
+business you know doesn't have to be
+ 
+
+00:01:12.479 --> 00:01:14.710 align:start position:0%
+business you know doesn't have to be
+small<00:01:12.799><c> but</c><00:01:13.119><c> small</c><00:01:13.439><c> is</c><00:01:13.680><c> easier</c><00:01:13.920><c> for</c><00:01:14.159><c> like</c><00:01:14.400><c> the</c>
+
+00:01:14.710 --> 00:01:14.720 align:start position:0%
+small but small is easier for like the
+ 
+
+00:01:14.720 --> 00:01:16.469 align:start position:0%
+small but small is easier for like the
+data<00:01:15.040><c> that</c><00:01:15.280><c> you</c><00:01:15.439><c> have</c><00:01:15.600><c> to</c><00:01:15.760><c> input</c><00:01:16.080><c> at</c><00:01:16.320><c> the</c>
+
+00:01:16.469 --> 00:01:16.479 align:start position:0%
+data that you have to input at the
+ 
+
+00:01:16.479 --> 00:01:18.390 align:start position:0%
+data that you have to input at the
+beginning<00:01:17.040><c> so</c><00:01:17.439><c> you</c><00:01:17.680><c> know</c><00:01:17.840><c> small</c><00:01:18.159><c> business</c>
+
+00:01:18.390 --> 00:01:18.400 align:start position:0%
+beginning so you know small business
+ 
+
+00:01:18.400 --> 00:01:21.990 align:start position:0%
+beginning so you know small business
+inside<00:01:18.799><c> ERP</c><00:01:19.280><c> next</c><00:01:19.680><c> okay</c><00:01:20.560><c> and</c><00:01:21.200><c> you</c><00:01:21.360><c> know</c><00:01:21.759><c> when</c>
+
+00:01:21.990 --> 00:01:22.000 align:start position:0%
+inside ERP next okay and you know when
+ 
+
+00:01:22.000 --> 00:01:23.830 align:start position:0%
+inside ERP next okay and you know when
+you<00:01:22.320><c> come</c><00:01:22.479><c> up</c><00:01:22.640><c> with</c><00:01:22.799><c> your</c><00:01:23.040><c> business</c><00:01:23.360><c> then</c><00:01:23.600><c> you</c>
+
+00:01:23.830 --> 00:01:23.840 align:start position:0%
+you come up with your business then you
+ 
+
+00:01:23.840 --> 00:01:26.390 align:start position:0%
+you come up with your business then you
+h<00:01:24.000><c> you</c><00:01:24.320><c> have</c><00:01:24.479><c> to</c><00:01:24.720><c> prepare</c><00:01:25.200><c> your</c><00:01:25.520><c> master</c><00:01:25.920><c> data</c>
+
+00:01:26.390 --> 00:01:26.400 align:start position:0%
+h you have to prepare your master data
+ 
+
+00:01:26.400 --> 00:01:28.390 align:start position:0%
+h you have to prepare your master data
+right<00:01:26.720><c> I'll</c><00:01:26.880><c> I'll</c><00:01:27.200><c> talk</c><00:01:27.360><c> about</c><00:01:27.520><c> it</c><00:01:27.840><c> in</c><00:01:28.000><c> in</c><00:01:28.240><c> a</c>
+
+00:01:28.390 --> 00:01:28.400 align:start position:0%
+right I'll I'll talk about it in in a
+ 
+
+00:01:28.400 --> 00:01:30.870 align:start position:0%
+right I'll I'll talk about it in in a
+minute<00:01:28.960><c> so</c><00:01:29.360><c> configure</c><00:01:29.840><c> the</c><00:01:30.000><c> master</c><00:01:30.400><c> data</c><00:01:30.720><c> for</c>
+
+00:01:30.870 --> 00:01:30.880 align:start position:0%
+minute so configure the master data for
+ 
+
+00:01:30.880 --> 00:01:33.030 align:start position:0%
+minute so configure the master data for
+the<00:01:31.040><c> ERP</c><00:01:31.520><c> system</c><00:01:32.240><c> and</c><00:01:32.400><c> this</c><00:01:32.640><c> is</c><00:01:32.799><c> going</c><00:01:32.880><c> to</c><00:01:32.960><c> be</c>
+
+00:01:33.030 --> 00:01:33.040 align:start position:0%
+the ERP system and this is going to be
+ 
+
+00:01:33.040 --> 00:01:34.630 align:start position:0%
+the ERP system and this is going to be
+the<00:01:33.280><c> same</c><00:01:33.439><c> thing</c><00:01:33.759><c> you</c><00:01:33.840><c> know</c><00:01:34.000><c> even</c><00:01:34.159><c> if</c><00:01:34.320><c> you</c><00:01:34.479><c> go</c>
+
+00:01:34.630 --> 00:01:34.640 align:start position:0%
+the same thing you know even if you go
+ 
+
+00:01:34.640 --> 00:01:37.590 align:start position:0%
+the same thing you know even if you go
+to<00:01:35.119><c> uh</c><00:01:35.200><c> the</c><00:01:35.600><c> the</c><00:01:35.840><c> next</c><00:01:36.000><c> session</c><00:01:36.640><c> it's</c><00:01:36.799><c> for</c><00:01:37.040><c> SAP</c>
+
+00:01:37.590 --> 00:01:37.600 align:start position:0%
+to uh the the next session it's for SAP
+ 
+
+00:01:37.600 --> 00:01:38.630 align:start position:0%
+to uh the the next session it's for SAP
+you're<00:01:37.759><c> going</c><00:01:37.840><c> to</c><00:01:38.000><c> have</c><00:01:38.159><c> to</c><00:01:38.240><c> do</c><00:01:38.320><c> the</c><00:01:38.560><c> same</c>
+
+00:01:38.630 --> 00:01:38.640 align:start position:0%
+you're going to have to do the same
+ 
+
+00:01:38.640 --> 00:01:40.789 align:start position:0%
+you're going to have to do the same
+thing<00:01:38.799><c> and</c><00:01:39.040><c> then</c><00:01:39.200><c> you</c><00:01:39.360><c> can</c><00:01:39.759><c> see</c><00:01:40.079><c> you</c><00:01:40.320><c> can</c><00:01:40.479><c> see</c>
+
+00:01:40.789 --> 00:01:40.799 align:start position:0%
+thing and then you can see you can see
+ 
+
+00:01:40.799 --> 00:01:43.350 align:start position:0%
+thing and then you can see you can see
+you<00:01:40.960><c> know</c><00:01:41.360><c> how</c><00:01:41.600><c> how</c><00:01:41.920><c> the</c><00:01:42.240><c> uh</c><00:01:42.320><c> the</c><00:01:42.560><c> master</c><00:01:42.960><c> data</c>
+
+00:01:43.350 --> 00:01:43.360 align:start position:0%
+you know how how the uh the master data
+ 
+
+00:01:43.360 --> 00:01:45.990 align:start position:0%
+you know how how the uh the master data
+or<00:01:43.520><c> or</c><00:01:43.840><c> where</c><00:01:44.159><c> where</c><00:01:44.479><c> is</c><00:01:44.960><c> how</c><00:01:45.200><c> the</c><00:01:45.439><c> system</c><00:01:45.759><c> is</c>
+
+00:01:45.990 --> 00:01:46.000 align:start position:0%
+or or where where is how the system is
+ 
+
+00:01:46.000 --> 00:01:48.310 align:start position:0%
+or or where where is how the system is
+designed<00:01:46.560><c> you</c><00:01:46.720><c> know</c><00:01:46.880><c> in</c><00:01:47.119><c> comparison</c><00:01:47.520><c> with</c><00:01:47.759><c> ERP</c>
+
+00:01:48.310 --> 00:01:48.320 align:start position:0%
+designed you know in comparison with ERP
+ 
+
+00:01:48.320 --> 00:01:51.030 align:start position:0%
+designed you know in comparison with ERP
+next<00:01:48.880><c> I</c><00:01:49.119><c> think</c><00:01:49.200><c> that</c><00:01:49.360><c> might</c><00:01:49.520><c> be</c><00:01:49.680><c> a</c><00:01:49.840><c> good</c><00:01:50.240><c> um</c><00:01:50.799><c> a</c>
+
+00:01:51.030 --> 00:01:51.040 align:start position:0%
+next I think that might be a good um a
+ 
+
+00:01:51.040 --> 00:01:52.630 align:start position:0%
+next I think that might be a good um a
+good<00:01:51.200><c> learning</c><00:01:51.351><c> [snorts]</c><00:01:51.520><c> experience</c><00:01:52.079><c> okay</c>
+
+00:01:52.630 --> 00:01:52.640 align:start position:0%
+good learning [snorts] experience okay
+ 
+
+00:01:52.640 --> 00:01:54.630 align:start position:0%
+good learning [snorts] experience okay
+and<00:01:52.799><c> then</c><00:01:53.040><c> once</c><00:01:53.439><c> you</c><00:01:53.600><c> configure</c><00:01:54.079><c> the</c><00:01:54.240><c> the</c>
+
+00:01:54.630 --> 00:01:54.640 align:start position:0%
+and then once you configure the the
+ 
+
+00:01:54.640 --> 00:01:56.710 align:start position:0%
+and then once you configure the the
+system<00:01:55.040><c> for</c><00:01:55.439><c> a</c><00:01:55.680><c> business</c><00:01:56.000><c> process</c><00:01:56.399><c> then</c><00:01:56.560><c> you</c>
+
+00:01:56.710 --> 00:01:56.720 align:start position:0%
+system for a business process then you
+ 
+
+00:01:56.720 --> 00:01:59.910 align:start position:0%
+system for a business process then you
+can<00:01:56.960><c> start</c><00:01:57.280><c> running</c><00:01:57.759><c> the</c><00:01:58.079><c> key</c><00:01:58.320><c> operations</c><00:01:59.759><c> uh</c>
+
+00:01:59.910 --> 00:01:59.920 align:start position:0%
+can start running the key operations uh
+ 
+
+00:01:59.920 --> 00:02:01.910 align:start position:0%
+can start running the key operations uh
+which<00:02:00.240><c> is</c><00:02:00.640><c> basically</c><00:02:01.040><c> just</c><00:02:01.280><c> going</c><00:02:01.520><c> through</c>
+
+00:02:01.910 --> 00:02:01.920 align:start position:0%
+which is basically just going through
+ 
+
+00:02:01.920 --> 00:02:03.749 align:start position:0%
+which is basically just going through
+the<00:02:02.399><c> uh</c><00:02:02.640><c> the</c><00:02:02.880><c> process</c><00:02:03.280><c> that</c><00:02:03.439><c> we've</c><00:02:03.600><c> been</c>
+
+00:02:03.749 --> 00:02:03.759 align:start position:0%
+the uh the process that we've been
+ 
+
+00:02:03.759 --> 00:02:06.709 align:start position:0%
+the uh the process that we've been
+through<00:02:04.240><c> the</c><00:02:04.560><c> purchase</c><00:02:05.040><c> the</c><00:02:05.280><c> sell</c><00:02:06.079><c> uh</c><00:02:06.479><c> today</c>
+
+00:02:06.709 --> 00:02:06.719 align:start position:0%
+through the purchase the sell uh today
+ 
+
+00:02:06.719 --> 00:02:08.229 align:start position:0%
+through the purchase the sell uh today
+we're<00:02:06.960><c> going</c><00:02:06.960><c> to</c><00:02:07.040><c> go</c><00:02:07.200><c> through</c><00:02:07.360><c> inventory</c><00:02:07.840><c> ries</c>
+
+00:02:08.229 --> 00:02:08.239 align:start position:0%
+we're going to go through inventory ries
+ 
+
+00:02:08.239 --> 00:02:10.790 align:start position:0%
+we're going to go through inventory ries
+and<00:02:08.479><c> also</c><00:02:08.959><c> manufacturing</c><00:02:09.759><c> if</c><00:02:10.160><c> uh</c><00:02:10.239><c> if</c><00:02:10.479><c> that's</c>
+
+00:02:10.790 --> 00:02:10.800 align:start position:0%
+and also manufacturing if uh if that's
+ 
+
+00:02:10.800 --> 00:02:12.550 align:start position:0%
+and also manufacturing if uh if that's
+what<00:02:11.039><c> you</c><00:02:11.200><c> choose</c><00:02:11.440><c> to</c><00:02:11.599><c> do.</c><00:02:12.000><c> You</c><00:02:12.160><c> know,</c><00:02:12.239><c> you</c><00:02:12.480><c> can</c>
+
+00:02:12.550 --> 00:02:12.560 align:start position:0%
+what you choose to do. You know, you can
+ 
+
+00:02:12.560 --> 00:02:14.710 align:start position:0%
+what you choose to do. You know, you can
+have<00:02:12.800><c> company</c><00:02:13.120><c> that</c><00:02:13.599><c> buy</c><00:02:13.920><c> things</c><00:02:14.160><c> and</c><00:02:14.480><c> sell</c>
+
+00:02:14.710 --> 00:02:14.720 align:start position:0%
+have company that buy things and sell
+ 
+
+00:02:14.720 --> 00:02:17.270 align:start position:0%
+have company that buy things and sell
+things.<00:02:15.120><c> But</c><00:02:15.280><c> if</c><00:02:15.520><c> you</c><00:02:15.920><c> decide</c><00:02:16.239><c> to</c><00:02:16.560><c> produce</c>
+
+00:02:17.270 --> 00:02:17.280 align:start position:0%
+things. But if you decide to produce
+ 
+
+00:02:17.280 --> 00:02:20.150 align:start position:0%
+things. But if you decide to produce
+goods<00:02:17.760><c> and</c><00:02:18.160><c> products,</c><00:02:18.640><c> then</c><00:02:19.360><c> this</c><00:02:19.599><c> thing</c><00:02:19.840><c> is</c>
+
+00:02:20.150 --> 00:02:20.160 align:start position:0%
+goods and products, then this thing is
+ 
+
+00:02:20.160 --> 00:02:23.030 align:start position:0%
+goods and products, then this thing is
+pretty<00:02:20.640><c> uh</c><00:02:21.200><c> pretty</c><00:02:21.520><c> detailed</c><00:02:22.319><c> uh</c><00:02:22.400><c> and</c><00:02:22.560><c> and</c><00:02:22.640><c> and</c>
+
+00:02:23.030 --> 00:02:23.040 align:start position:0%
+pretty uh pretty detailed uh and and and
+ 
+
+00:02:23.040 --> 00:02:25.670 align:start position:0%
+pretty uh pretty detailed uh and and and
+can<00:02:23.440><c> uh</c><00:02:23.520><c> go</c><00:02:23.680><c> into</c><00:02:23.920><c> a</c><00:02:24.160><c> lot</c><00:02:24.239><c> of</c><00:02:24.560><c> uh</c><00:02:25.200><c> interesting</c>
+
+00:02:25.670 --> 00:02:25.680 align:start position:0%
+can uh go into a lot of uh interesting
+ 
+
+00:02:25.680 --> 00:02:29.110 align:start position:0%
+can uh go into a lot of uh interesting
+cases.<00:02:26.400><c> Okay.</c><00:02:26.959><c> And</c><00:02:27.200><c> also</c><00:02:28.000><c> uh</c><00:02:28.400><c> next</c><00:02:28.640><c> time</c><00:02:28.879><c> we're</c>
+
+00:02:29.110 --> 00:02:29.120 align:start position:0%
+cases. Okay. And also uh next time we're
+ 
+
+00:02:29.120 --> 00:02:31.589 align:start position:0%
+cases. Okay. And also uh next time we're
+going<00:02:29.200><c> to</c><00:02:29.440><c> do</c><00:02:29.680><c> the</c><00:02:30.080><c> big</c><00:02:30.319><c> big</c><00:02:30.640><c> module</c><00:02:31.200><c> human</c>
+
+00:02:31.589 --> 00:02:31.599 align:start position:0%
+going to do the big big module human
+ 
+
+00:02:31.599 --> 00:02:33.750 align:start position:0%
+going to do the big big module human
+resources.<00:02:32.400><c> That's</c><00:02:32.800><c> uh</c><00:02:32.879><c> that's</c><00:02:33.120><c> a</c><00:02:33.360><c> really</c><00:02:33.519><c> big</c>
+
+00:02:33.750 --> 00:02:33.760 align:start position:0%
+resources. That's uh that's a really big
+ 
+
+00:02:33.760 --> 00:02:36.550 align:start position:0%
+resources. That's uh that's a really big
+one<00:02:34.160><c> and</c><00:02:34.400><c> again</c><00:02:34.800><c> human</c><00:02:35.360><c> is</c><00:02:35.760><c> the</c><00:02:36.080><c> hardest</c><00:02:36.400><c> thing</c>
+
+00:02:36.550 --> 00:02:36.560 align:start position:0%
+one and again human is the hardest thing
+ 
+
+00:02:36.560 --> 00:02:39.030 align:start position:0%
+one and again human is the hardest thing
+to<00:02:36.800><c> manage.</c><00:02:37.360><c> So</c><00:02:37.680><c> HR</c><00:02:38.080><c> is</c><00:02:38.319><c> the</c><00:02:38.480><c> biggest</c><00:02:38.720><c> thing.</c>
+
+00:02:39.030 --> 00:02:39.040 align:start position:0%
+to manage. So HR is the biggest thing.
+ 
+
+00:02:39.040 --> 00:02:41.430 align:start position:0%
+to manage. So HR is the biggest thing.
+Okay.<00:02:39.680><c> All</c><00:02:39.680><c> right.</c><00:02:40.000><c> So</c><00:02:40.400><c> uh</c><00:02:40.560><c> I</c><00:02:40.800><c> want</c><00:02:40.879><c> you</c><00:02:41.040><c> to</c><00:02:41.280><c> run</c>
+
+00:02:41.430 --> 00:02:41.440 align:start position:0%
+Okay. All right. So uh I want you to run
+ 
+
+00:02:41.440 --> 00:02:43.350 align:start position:0%
+Okay. All right. So uh I want you to run
+through<00:02:41.680><c> key</c><00:02:41.920><c> operations</c><00:02:42.480><c> and</c><00:02:42.800><c> you</c><00:02:42.959><c> know</c><00:02:43.120><c> you</c>
+
+00:02:43.350 --> 00:02:43.360 align:start position:0%
+through key operations and you know you
+ 
+
+00:02:43.360 --> 00:02:46.309 align:start position:0%
+through key operations and you know you
+can<00:02:43.519><c> you</c><00:02:43.760><c> can</c><00:02:43.920><c> go</c><00:02:44.239><c> easy</c><00:02:44.720><c> on</c><00:02:44.959><c> in</c><00:02:45.360><c> in</c><00:02:45.519><c> terms</c><00:02:45.840><c> of</c>
+
+00:02:46.309 --> 00:02:46.319 align:start position:0%
+can you can go easy on in in terms of
+ 
+
+00:02:46.319 --> 00:02:49.110 align:start position:0%
+can you can go easy on in in terms of
+everything<00:02:46.879><c> went</c><00:02:47.200><c> according</c><00:02:47.519><c> to</c><00:02:47.760><c> plan</c><00:02:48.400><c> but</c><00:02:48.879><c> uh</c>
+
+00:02:49.110 --> 00:02:49.120 align:start position:0%
+everything went according to plan but uh
+ 
+
+00:02:49.120 --> 00:02:51.350 align:start position:0%
+everything went according to plan but uh
+I<00:02:49.360><c> will</c><00:02:49.599><c> give</c><00:02:49.760><c> you</c><00:02:50.080><c> you</c><00:02:50.239><c> know</c><00:02:50.480><c> extra</c><00:02:51.040><c> extra</c>
+
+00:02:51.350 --> 00:02:51.360 align:start position:0%
+I will give you you know extra extra
+ 
+
+00:02:51.360 --> 00:02:54.390 align:start position:0%
+I will give you you know extra extra
+points<00:02:51.680><c> if</c><00:02:51.920><c> you</c><00:02:52.480><c> try</c><00:02:52.800><c> to</c><00:02:53.280><c> think</c><00:02:53.519><c> about</c><00:02:53.840><c> the</c><00:02:54.000><c> the</c>
+
+00:02:54.390 --> 00:02:54.400 align:start position:0%
+points if you try to think about the the
+ 
+
+00:02:54.400 --> 00:02:56.390 align:start position:0%
+points if you try to think about the the
+thing<00:02:54.560><c> that</c><00:02:54.800><c> can</c><00:02:54.959><c> go</c><00:02:55.120><c> wrong.</c><00:02:55.840><c> For</c><00:02:55.920><c> example,</c>
+
+00:02:56.390 --> 00:02:56.400 align:start position:0%
+thing that can go wrong. For example,
+ 
+
+00:02:56.400 --> 00:02:58.070 align:start position:0%
+thing that can go wrong. For example,
+what<00:02:56.560><c> if</c><00:02:56.720><c> the</c><00:02:56.959><c> customer</c><00:02:57.280><c> doesn't</c><00:02:57.599><c> pay?</c><00:02:58.000><c> What</c>
+
+00:02:58.070 --> 00:02:58.080 align:start position:0%
+what if the customer doesn't pay? What
+ 
+
+00:02:58.080 --> 00:03:00.470 align:start position:0%
+what if the customer doesn't pay? What
+if<00:02:58.239><c> the</c><00:02:58.480><c> customer</c><00:02:58.879><c> wants</c><00:02:59.200><c> to</c><00:02:59.599><c> have</c><00:03:00.000><c> multiple</c>
+
+00:03:00.470 --> 00:03:00.480 align:start position:0%
+if the customer wants to have multiple
+ 
+
+00:03:00.480 --> 00:03:02.710 align:start position:0%
+if the customer wants to have multiple
+payments?<00:03:01.120><c> What</c><00:03:01.200><c> if</c><00:03:01.360><c> they</c><00:03:01.599><c> want</c><00:03:02.239><c> uh</c><00:03:02.400><c> you</c><00:03:02.560><c> know</c>
+
+00:03:02.710 --> 00:03:02.720 align:start position:0%
+payments? What if they want uh you know
+ 
+
+00:03:02.720 --> 00:03:04.630 align:start position:0%
+payments? What if they want uh you know
+multiple<00:03:03.120><c> delivery?</c><00:03:03.680><c> what</c><00:03:03.840><c> if</c><00:03:04.000><c> they</c><00:03:04.239><c> return</c>
+
+00:03:04.630 --> 00:03:04.640 align:start position:0%
+multiple delivery? what if they return
+ 
+
+00:03:04.640 --> 00:03:07.190 align:start position:0%
+multiple delivery? what if they return
+things<00:03:04.879><c> and</c><00:03:05.120><c> things</c><00:03:05.280><c> like</c><00:03:05.599><c> so</c><00:03:06.080><c> the</c><00:03:06.319><c> more</c><00:03:06.959><c> I</c>
+
+00:03:07.190 --> 00:03:07.200 align:start position:0%
+things and things like so the more I
+ 
+
+00:03:07.200 --> 00:03:09.190 align:start position:0%
+things and things like so the more I
+kind<00:03:07.360><c> of</c><00:03:07.440><c> like</c><00:03:07.680><c> age</c><00:03:08.000><c> cases</c><00:03:08.400><c> that</c><00:03:08.640><c> you</c><00:03:08.800><c> include</c>
+
+00:03:09.190 --> 00:03:09.200 align:start position:0%
+kind of like age cases that you include
+ 
+
+00:03:09.200 --> 00:03:12.790 align:start position:0%
+kind of like age cases that you include
+I<00:03:09.440><c> guess</c><00:03:09.519><c> the</c><00:03:09.760><c> more</c><00:03:10.400><c> um</c><00:03:11.200><c> the</c><00:03:11.440><c> more</c><00:03:11.599><c> points</c><00:03:12.159><c> uh</c><00:03:12.319><c> I</c>
+
+00:03:12.790 --> 00:03:12.800 align:start position:0%
+I guess the more um the more points uh I
+ 
+
+00:03:12.800 --> 00:03:14.949 align:start position:0%
+I guess the more um the more points uh I
+will<00:03:13.040><c> be</c><00:03:13.200><c> rewarded</c><00:03:13.920><c> for</c><00:03:14.080><c> for</c><00:03:14.400><c> your</c><00:03:14.560><c> project.</c>
+
+00:03:14.949 --> 00:03:14.959 align:start position:0%
+will be rewarded for for your project.
+ 
+
+00:03:14.959 --> 00:03:17.430 align:start position:0%
+will be rewarded for for your project.
+So<00:03:15.760><c> uh</c><00:03:15.920><c> make</c><00:03:16.080><c> it</c><00:03:16.319><c> a</c><00:03:16.400><c> little</c><00:03:16.640><c> more</c><00:03:16.800><c> realistic</c>
+
+00:03:17.430 --> 00:03:17.440 align:start position:0%
+So uh make it a little more realistic
+ 
+
+00:03:17.440 --> 00:03:19.830 align:start position:0%
+So uh make it a little more realistic
+rather<00:03:17.680><c> than</c><00:03:17.920><c> just</c><00:03:18.640><c> very</c><00:03:18.959><c> simple</c><00:03:19.280><c> cases</c><00:03:19.680><c> that</c>
+
+00:03:19.830 --> 00:03:19.840 align:start position:0%
+rather than just very simple cases that
+ 
+
+00:03:19.840 --> 00:03:21.509 align:start position:0%
+rather than just very simple cases that
+I<00:03:20.080><c> present</c><00:03:20.239><c> you</c><00:03:20.480><c> in</c><00:03:20.640><c> classes</c><00:03:21.040><c> that</c><00:03:21.280><c> will</c><00:03:21.360><c> be</c>
+
+00:03:21.509 --> 00:03:21.519 align:start position:0%
+I present you in classes that will be
+ 
+
+00:03:21.519 --> 00:03:24.149 align:start position:0%
+I present you in classes that will be
+the<00:03:21.680><c> best.</c><00:03:22.000><c> Okay.</c><00:03:22.720><c> All</c><00:03:22.720><c> right.</c><00:03:23.040><c> And</c><00:03:23.440><c> uh</c><00:03:23.920><c> since</c>
+
+00:03:24.149 --> 00:03:24.159 align:start position:0%
+the best. Okay. All right. And uh since
+ 
+
+00:03:24.159 --> 00:03:26.790 align:start position:0%
+the best. Okay. All right. And uh since
+this<00:03:24.400><c> is</c><00:03:24.879><c> uh</c><00:03:25.200><c> software</c><00:03:25.680><c> for</c><00:03:26.080><c> accountants,</c>
+
+00:03:26.790 --> 00:03:26.800 align:start position:0%
+this is uh software for accountants,
+ 
+
+00:03:26.800 --> 00:03:30.550 align:start position:0%
+this is uh software for accountants,
+right?<00:03:27.200><c> So</c><00:03:27.680><c> I</c><00:03:28.000><c> want</c><00:03:28.080><c> you</c><00:03:28.319><c> to</c><00:03:28.720><c> uh</c><00:03:29.280><c> maybe</c><00:03:30.159><c> take</c><00:03:30.319><c> a</c>
+
+00:03:30.550 --> 00:03:30.560 align:start position:0%
+right? So I want you to uh maybe take a
+ 
+
+00:03:30.560 --> 00:03:33.750 align:start position:0%
+right? So I want you to uh maybe take a
+look<00:03:30.799><c> take</c><00:03:31.440><c> a</c><00:03:31.599><c> special</c><00:03:32.159><c> uh</c><00:03:32.319><c> notice</c><00:03:32.799><c> on</c><00:03:33.280><c> what's</c>
+
+00:03:33.750 --> 00:03:33.760 align:start position:0%
+look take a special uh notice on what's
+ 
+
+00:03:33.760 --> 00:03:36.470 align:start position:0%
+look take a special uh notice on what's
+happening<00:03:34.400><c> under</c><00:03:34.640><c> the</c><00:03:34.879><c> hood</c><00:03:35.440><c> in</c><00:03:35.760><c> terms</c><00:03:35.920><c> of</c><00:03:36.159><c> the</c>
+
+00:03:36.470 --> 00:03:36.480 align:start position:0%
+happening under the hood in terms of the
+ 
+
+00:03:36.480 --> 00:03:38.550 align:start position:0%
+happening under the hood in terms of the
+accounting<00:03:36.879><c> ledger.</c><00:03:37.599><c> Okay.</c><00:03:37.920><c> So</c><00:03:38.080><c> whatever</c><00:03:38.400><c> you</c>
+
+00:03:38.550 --> 00:03:38.560 align:start position:0%
+accounting ledger. Okay. So whatever you
+ 
+
+00:03:38.560 --> 00:03:41.910 align:start position:0%
+accounting ledger. Okay. So whatever you
+do<00:03:39.440><c> uh</c><00:03:39.840><c> pay</c><00:03:40.080><c> attention</c><00:03:40.480><c> to</c><00:03:40.720><c> what's</c><00:03:41.040><c> happening</c>
+
+00:03:41.910 --> 00:03:41.920 align:start position:0%
+do uh pay attention to what's happening
+ 
+
+00:03:41.920 --> 00:03:44.229 align:start position:0%
+do uh pay attention to what's happening
+and<00:03:42.400><c> in</c><00:03:42.720><c> terms</c><00:03:42.879><c> of</c><00:03:43.120><c> accounting</c><00:03:43.599><c> ledgers</c><00:03:44.000><c> and</c>
+
+00:03:44.229 --> 00:03:44.239 align:start position:0%
+and in terms of accounting ledgers and
+ 
+
+00:03:44.239 --> 00:03:46.390 align:start position:0%
+and in terms of accounting ledgers and
+also<00:03:44.480><c> the</c><00:03:44.720><c> financial</c><00:03:45.280><c> reports.</c><00:03:46.000><c> Okay.</c><00:03:46.239><c> And</c>
+
+00:03:46.390 --> 00:03:46.400 align:start position:0%
+also the financial reports. Okay. And
+ 
+
+00:03:46.400 --> 00:03:48.390 align:start position:0%
+also the financial reports. Okay. And
+see<00:03:46.560><c> if</c><00:03:46.720><c> it</c><00:03:46.959><c> makes</c><00:03:47.120><c> sense</c><00:03:47.360><c> in</c><00:03:47.680><c> terms</c><00:03:47.920><c> of</c><00:03:48.159><c> what</c>
+
+00:03:48.390 --> 00:03:48.400 align:start position:0%
+see if it makes sense in terms of what
+ 
+
+00:03:48.400 --> 00:03:51.750 align:start position:0%
+see if it makes sense in terms of what
+you<00:03:48.640><c> are</c><00:03:49.120><c> your</c><00:03:49.440><c> expertise.</c><00:03:50.080><c> Okay?</c><00:03:50.799><c> And</c><00:03:51.120><c> I</c><00:03:51.280><c> I</c><00:03:51.599><c> do</c>
+
+00:03:51.750 --> 00:03:51.760 align:start position:0%
+you are your expertise. Okay? And I I do
+ 
+
+00:03:51.760 --> 00:03:53.830 align:start position:0%
+you are your expertise. Okay? And I I do
+want<00:03:51.920><c> you</c><00:03:52.080><c> to</c><00:03:52.239><c> make</c><00:03:52.400><c> a</c><00:03:52.640><c> comment</c><00:03:52.959><c> on</c><00:03:53.360><c> you</c><00:03:53.519><c> know</c>
+
+00:03:53.830 --> 00:03:53.840 align:start position:0%
+want you to make a comment on you know
+ 
+
+00:03:53.840 --> 00:03:55.750 align:start position:0%
+want you to make a comment on you know
+when<00:03:54.080><c> I</c><00:03:54.239><c> do</c><00:03:54.400><c> this</c><00:03:54.799><c> you</c><00:03:54.959><c> know</c><00:03:55.040><c> and</c><00:03:55.280><c> I</c><00:03:55.519><c> see</c>
+
+00:03:55.750 --> 00:03:55.760 align:start position:0%
+when I do this you know and I see
+ 
+
+00:03:55.760 --> 00:03:57.990 align:start position:0%
+when I do this you know and I see
+something<00:03:56.159><c> happening</c><00:03:56.640><c> and</c><00:03:57.120><c> that</c><00:03:57.439><c> makes</c><00:03:57.680><c> sense</c>
+
+00:03:57.990 --> 00:03:58.000 align:start position:0%
+something happening and that makes sense
+ 
+
+00:03:58.000 --> 00:04:00.630 align:start position:0%
+something happening and that makes sense
+or<00:03:58.799><c> if</c><00:03:59.040><c> it's</c><00:03:59.439><c> uh</c><00:03:59.599><c> if</c><00:03:59.760><c> it</c><00:04:00.000><c> doesn't</c><00:04:00.159><c> make</c><00:04:00.319><c> sense</c>
+
+00:04:00.630 --> 00:04:00.640 align:start position:0%
+or if it's uh if it doesn't make sense
+ 
+
+00:04:00.640 --> 00:04:03.589 align:start position:0%
+or if it's uh if it doesn't make sense
+then<00:04:01.040><c> we</c><00:04:01.280><c> should</c><00:04:01.439><c> be</c><00:04:01.599><c> aware</c><00:04:01.840><c> of</c><00:04:01.920><c> it</c><00:04:02.239><c> right</c><00:04:02.799><c> so</c>
+
+00:04:03.589 --> 00:04:03.599 align:start position:0%
+then we should be aware of it right so
+ 
+
+00:04:03.599 --> 00:04:05.350 align:start position:0%
+then we should be aware of it right so
+uh<00:04:03.680><c> that</c><00:04:03.840><c> that</c><00:04:04.159><c> is</c><00:04:04.319><c> a</c><00:04:04.480><c> special</c><00:04:04.879><c> thing</c><00:04:05.040><c> that</c><00:04:05.200><c> I</c>
+
+00:04:05.350 --> 00:04:05.360 align:start position:0%
+uh that that is a special thing that I
+ 
+
+00:04:05.360 --> 00:04:07.990 align:start position:0%
+uh that that is a special thing that I
+ask<00:04:05.519><c> for</c><00:04:05.680><c> you</c><00:04:05.920><c> for</c><00:04:06.080><c> for</c><00:04:06.400><c> this</c><00:04:06.640><c> class</c><00:04:07.280><c> okay</c><00:04:07.840><c> and</c>
+
+00:04:07.990 --> 00:04:08.000 align:start position:0%
+ask for you for for this class okay and
+ 
+
+00:04:08.000 --> 00:04:09.750 align:start position:0%
+ask for you for for this class okay and
+and<00:04:08.239><c> let's</c><00:04:08.400><c> go</c><00:04:08.480><c> into</c><00:04:08.720><c> more</c><00:04:08.959><c> details</c><00:04:09.280><c> on</c><00:04:09.439><c> on</c>
+
+00:04:09.750 --> 00:04:09.760 align:start position:0%
+and let's go into more details on on
+ 
+
+00:04:09.760 --> 00:04:12.949 align:start position:0%
+and let's go into more details on on
+what<00:04:09.920><c> you</c><00:04:10.239><c> you</c><00:04:10.480><c> will</c><00:04:10.720><c> be</c><00:04:10.879><c> doing</c><00:04:11.280><c> okay</c><00:04:12.239><c> uh</c><00:04:12.480><c> so</c><00:04:12.640><c> so</c>
+
+00:04:12.949 --> 00:04:12.959 align:start position:0%
+what you you will be doing okay uh so so
+ 
+
+00:04:12.959 --> 00:04:15.190 align:start position:0%
+what you you will be doing okay uh so so
+first<00:04:13.280><c> the</c><00:04:13.439><c> the</c><00:04:13.840><c> selection</c><00:04:14.239><c> for</c><00:04:14.480><c> the</c><00:04:14.640><c> business</c>
+
+00:04:15.190 --> 00:04:15.200 align:start position:0%
+first the the selection for the business
+ 
+
+00:04:15.200 --> 00:04:17.909 align:start position:0%
+first the the selection for the business
+again<00:04:15.519><c> can</c><00:04:15.760><c> be</c><00:04:15.920><c> real</c><00:04:16.320><c> or</c><00:04:16.560><c> fictional</c><00:04:17.600><c> could</c><00:04:17.840><c> be</c>
+
+00:04:17.909 --> 00:04:17.919 align:start position:0%
+again can be real or fictional could be
+ 
+
+00:04:17.919 --> 00:04:19.349 align:start position:0%
+again can be real or fictional could be
+your<00:04:18.160><c> family</c><00:04:18.479><c> business</c><00:04:18.880><c> could</c><00:04:19.040><c> be</c><00:04:19.120><c> something</c>
+
+00:04:19.349 --> 00:04:19.359 align:start position:0%
+your family business could be something
+ 
+
+00:04:19.359 --> 00:04:21.990 align:start position:0%
+your family business could be something
+else<00:04:19.759><c> Okay.</c><00:04:20.400><c> And</c><00:04:20.720><c> usually</c><00:04:21.120><c> you</c><00:04:21.359><c> have</c><00:04:21.519><c> to</c><00:04:21.840><c> pick</c>
+
+00:04:21.990 --> 00:04:22.000 align:start position:0%
+else Okay. And usually you have to pick
+ 
+
+00:04:22.000 --> 00:04:24.230 align:start position:0%
+else Okay. And usually you have to pick
+the<00:04:22.240><c> type,</c><00:04:22.639><c> right?</c><00:04:22.880><c> It's</c><00:04:23.040><c> going</c><00:04:23.120><c> to</c><00:04:23.199><c> be</c><00:04:23.440><c> trade,</c>
+
+00:04:24.230 --> 00:04:24.240 align:start position:0%
+the type, right? It's going to be trade,
+ 
+
+00:04:24.240 --> 00:04:26.310 align:start position:0%
+the type, right? It's going to be trade,
+just<00:04:24.639><c> buy</c><00:04:24.960><c> things</c><00:04:25.120><c> and</c><00:04:25.360><c> tell</c><00:04:25.680><c> sell</c><00:04:25.919><c> things.</c>
+
+00:04:26.310 --> 00:04:26.320 align:start position:0%
+just buy things and tell sell things.
+ 
+
+00:04:26.320 --> 00:04:28.550 align:start position:0%
+just buy things and tell sell things.
+And<00:04:26.960><c> uh</c><00:04:27.040><c> if</c><00:04:27.199><c> you</c><00:04:27.360><c> want</c><00:04:27.440><c> to</c><00:04:27.520><c> go</c><00:04:27.680><c> into</c><00:04:28.240><c> you</c><00:04:28.400><c> want</c>
+
+00:04:28.550 --> 00:04:28.560 align:start position:0%
+And uh if you want to go into you want
+ 
+
+00:04:28.560 --> 00:04:29.830 align:start position:0%
+And uh if you want to go into you want
+to<00:04:28.639><c> be</c><00:04:28.800><c> more</c><00:04:28.960><c> challenging,</c><00:04:29.440><c> you</c><00:04:29.600><c> can</c><00:04:29.680><c> do</c>
+
+00:04:29.830 --> 00:04:29.840 align:start position:0%
+to be more challenging, you can do
+ 
+
+00:04:29.840 --> 00:04:32.790 align:start position:0%
+to be more challenging, you can do
+manufacturings<00:04:30.639><c> too.</c><00:04:31.040><c> Okay?</c><00:04:31.600><c> Or</c><00:04:31.759><c> or</c><00:04:32.160><c> both</c><00:04:32.560><c> or</c>
+
+00:04:32.790 --> 00:04:32.800 align:start position:0%
+manufacturings too. Okay? Or or both or
+ 
+
+00:04:32.800 --> 00:04:34.629 align:start position:0%
+manufacturings too. Okay? Or or both or
+even<00:04:33.040><c> do</c><00:04:33.280><c> services.</c><00:04:33.840><c> You</c><00:04:33.919><c> know,</c><00:04:34.080><c> services</c>
+
+00:04:34.629 --> 00:04:34.639 align:start position:0%
+even do services. You know, services
+ 
+
+00:04:34.639 --> 00:04:37.189 align:start position:0%
+even do services. You know, services
+also<00:04:35.199><c> uh</c><00:04:35.680><c> quite</c><00:04:36.000><c> challenge</c><00:04:36.400><c> because</c><00:04:36.880><c> uh</c><00:04:36.960><c> not</c>
+
+00:04:37.189 --> 00:04:37.199 align:start position:0%
+also uh quite challenge because uh not
+ 
+
+00:04:37.199 --> 00:04:39.830 align:start position:0%
+also uh quite challenge because uh not
+not<00:04:37.440><c> challenge</c><00:04:37.759><c> but</c><00:04:38.080><c> it</c><00:04:38.400><c> require</c><00:04:38.800><c> a</c><00:04:39.120><c> different</c>
+
+00:04:39.830 --> 00:04:39.840 align:start position:0%
+not challenge but it require a different
+ 
+
+00:04:39.840 --> 00:04:42.310 align:start position:0%
+not challenge but it require a different
+uh<00:04:40.240><c> handling</c><00:04:40.800><c> of</c><00:04:41.040><c> the</c><00:04:41.280><c> stock</c><00:04:41.600><c> because</c><00:04:42.000><c> usually</c>
+
+00:04:42.310 --> 00:04:42.320 align:start position:0%
+uh handling of the stock because usually
+ 
+
+00:04:42.320 --> 00:04:44.390 align:start position:0%
+uh handling of the stock because usually
+you<00:04:42.560><c> don't</c><00:04:42.960><c> keep</c><00:04:43.280><c> track</c><00:04:43.520><c> of</c><00:04:43.919><c> how</c><00:04:44.160><c> many</c>
+
+00:04:44.390 --> 00:04:44.400 align:start position:0%
+you don't keep track of how many
+ 
+
+00:04:44.400 --> 00:04:46.790 align:start position:0%
+you don't keep track of how many
+services<00:04:44.800><c> you</c><00:04:45.040><c> have</c><00:04:45.120><c> in</c><00:04:45.280><c> your</c><00:04:45.440><c> warehouse.</c><00:04:46.560><c> But</c>
+
+00:04:46.790 --> 00:04:46.800 align:start position:0%
+services you have in your warehouse. But
+ 
+
+00:04:46.800 --> 00:04:48.629 align:start position:0%
+services you have in your warehouse. But
+can<00:04:46.960><c> be</c><00:04:47.120><c> a</c><00:04:47.360><c> little</c><00:04:47.440><c> bit</c><00:04:47.600><c> more</c><00:04:48.160><c> can</c><00:04:48.320><c> be</c>
+
+00:04:48.629 --> 00:04:48.639 align:start position:0%
+can be a little bit more can be
+ 
+
+00:04:48.639 --> 00:04:50.710 align:start position:0%
+can be a little bit more can be
+different.<00:04:49.040><c> Okay.</c><00:04:49.360><c> like</c><00:04:49.759><c> hotel</c><00:04:50.400><c> you</c><00:04:50.479><c> want</c><00:04:50.639><c> to</c>
+
+00:04:50.710 --> 00:04:50.720 align:start position:0%
+different. Okay. like hotel you want to
+ 
+
+00:04:50.720 --> 00:04:53.430 align:start position:0%
+different. Okay. like hotel you want to
+do<00:04:50.880><c> hotel</c><00:04:51.360><c> that</c><00:04:51.919><c> that's</c><00:04:52.320><c> possible</c><00:04:52.880><c> okay</c><00:04:53.280><c> you</c>
+
+00:04:53.430 --> 00:04:53.440 align:start position:0%
+do hotel that that's possible okay you
+ 
+
+00:04:53.440 --> 00:04:55.909 align:start position:0%
+do hotel that that's possible okay you
+know<00:04:54.080><c> uh</c><00:04:54.240><c> basic</c><00:04:54.639><c> process</c><00:04:54.960><c> flow</c><00:04:55.360><c> okay</c><00:04:55.600><c> from</c>
+
+00:04:55.909 --> 00:04:55.919 align:start position:0%
+know uh basic process flow okay from
+ 
+
+00:04:55.919 --> 00:04:58.230 align:start position:0%
+know uh basic process flow okay from
+purchase<00:04:56.400><c> delivery</c><00:04:57.199><c> uh</c><00:04:57.440><c> cash</c><00:04:57.759><c> collection</c>
+
+00:04:58.230 --> 00:04:58.240 align:start position:0%
+purchase delivery uh cash collection
+ 
+
+00:04:58.240 --> 00:05:00.310 align:start position:0%
+purchase delivery uh cash collection
+things<00:04:58.479><c> like</c><00:04:58.560><c> that</c><00:04:58.880><c> all</c><00:04:58.880><c> right</c><00:04:59.440><c> and</c><00:04:59.840><c> uh</c><00:05:00.000><c> if</c><00:05:00.240><c> you</c>
+
+00:05:00.310 --> 00:05:00.320 align:start position:0%
+things like that all right and uh if you
+ 
+
+00:05:00.320 --> 00:05:03.350 align:start position:0%
+things like that all right and uh if you
+want<00:05:00.479><c> to</c><00:05:00.800><c> be</c><00:05:01.680><c> uh</c><00:05:01.840><c> I</c><00:05:02.080><c> guess</c><00:05:02.639><c> you</c><00:05:02.800><c> know</c><00:05:03.120><c> if</c><00:05:03.280><c> you</c>
+
+00:05:03.350 --> 00:05:03.360 align:start position:0%
+want to be uh I guess you know if you
+ 
+
+00:05:03.360 --> 00:05:04.790 align:start position:0%
+want to be uh I guess you know if you
+want<00:05:03.440><c> to</c><00:05:03.520><c> base</c><00:05:03.759><c> your</c><00:05:03.919><c> company</c><00:05:04.160><c> in</c><00:05:04.320><c> Thailand</c>
+
+00:05:04.790 --> 00:05:04.800 align:start position:0%
+want to base your company in Thailand
+ 
+
+00:05:04.800 --> 00:05:05.990 align:start position:0%
+want to base your company in Thailand
+you<00:05:04.960><c> don't</c><00:05:05.040><c> have</c><00:05:05.199><c> to</c><00:05:05.280><c> do</c><00:05:05.440><c> anything</c><00:05:05.680><c> much</c>
+
+00:05:05.990 --> 00:05:06.000 align:start position:0%
+you don't have to do anything much
+ 
+
+00:05:06.000 --> 00:05:08.870 align:start position:0%
+you don't have to do anything much
+because<00:05:06.320><c> I</c><00:05:06.800><c> set</c><00:05:06.960><c> it</c><00:05:07.120><c> up</c><00:05:07.840><c> uh</c><00:05:07.919><c> the</c><00:05:08.080><c> the</c><00:05:08.400><c> system</c>
+
+00:05:08.870 --> 00:05:08.880 align:start position:0%
+because I set it up uh the the system
+ 
+
+00:05:08.880 --> 00:05:12.550 align:start position:0%
+because I set it up uh the the system
+based<00:05:09.120><c> on</c><00:05:09.360><c> Thai</c><00:05:09.840><c> currency</c><00:05:10.800><c> and</c><00:05:11.520><c> and</c><00:05:11.680><c> the</c><00:05:11.919><c> Thai</c>
+
+00:05:12.550 --> 00:05:12.560 align:start position:0%
+based on Thai currency and and the Thai
+ 
+
+00:05:12.560 --> 00:05:14.550 align:start position:0%
+based on Thai currency and and the Thai
+um<00:05:12.720><c> I</c><00:05:12.960><c> guess</c><00:05:13.039><c> the</c><00:05:13.199><c> the</c><00:05:13.440><c> local</c><00:05:13.680><c> the</c><00:05:13.919><c> local</c><00:05:14.400><c> for</c>
+
+00:05:14.550 --> 00:05:14.560 align:start position:0%
+um I guess the the local the local for
+ 
+
+00:05:14.560 --> 00:05:16.950 align:start position:0%
+um I guess the the local the local for
+for<00:05:14.880><c> Thailand</c><00:05:15.759><c> uh</c><00:05:15.840><c> if</c><00:05:16.000><c> you</c><00:05:16.160><c> want</c><00:05:16.240><c> to</c><00:05:16.320><c> do</c><00:05:16.479><c> some</c>
+
+00:05:16.950 --> 00:05:16.960 align:start position:0%
+for Thailand uh if you want to do some
+ 
+
+00:05:16.960 --> 00:05:19.510 align:start position:0%
+for Thailand uh if you want to do some
+uh<00:05:17.199><c> any</c><00:05:17.440><c> other</c><00:05:17.759><c> currency</c><00:05:18.560><c> uh</c><00:05:18.639><c> the</c><00:05:18.960><c> system</c>
+
+00:05:19.510 --> 00:05:19.520 align:start position:0%
+uh any other currency uh the system
+ 
+
+00:05:19.520 --> 00:05:21.670 align:start position:0%
+uh any other currency uh the system
+supported.<00:05:20.479><c> Uh</c><00:05:20.720><c> you</c><00:05:20.880><c> have</c><00:05:21.039><c> to</c><00:05:21.120><c> do</c><00:05:21.280><c> a</c><00:05:21.520><c> little</c>
+
+00:05:21.670 --> 00:05:21.680 align:start position:0%
+supported. Uh you have to do a little
+ 
+
+00:05:21.680 --> 00:05:23.830 align:start position:0%
+supported. Uh you have to do a little
+more<00:05:22.240><c> customization</c><00:05:22.880><c> at</c><00:05:23.120><c> the</c><00:05:23.360><c> beginning</c><00:05:23.600><c> like</c>
+
+00:05:23.830 --> 00:05:23.840 align:start position:0%
+more customization at the beginning like
+ 
+
+00:05:23.840 --> 00:05:26.710 align:start position:0%
+more customization at the beginning like
+what<00:05:24.160><c> currency</c><00:05:24.639><c> should</c><00:05:24.880><c> be</c><00:05:25.680><c> uh</c><00:05:25.840><c> the</c><00:05:26.160><c> country</c>
+
+00:05:26.710 --> 00:05:26.720 align:start position:0%
+what currency should be uh the country
+ 
+
+00:05:26.720 --> 00:05:28.629 align:start position:0%
+what currency should be uh the country
+local<00:05:27.120><c> and</c><00:05:27.360><c> things</c><00:05:27.520><c> like</c><00:05:27.680><c> that.</c><00:05:27.919><c> Uh</c><00:05:28.240><c> feel</c><00:05:28.400><c> free</c>
+
+00:05:28.629 --> 00:05:28.639 align:start position:0%
+local and things like that. Uh feel free
+ 
+
+00:05:28.639 --> 00:05:31.590 align:start position:0%
+local and things like that. Uh feel free
+to<00:05:28.880><c> ask</c><00:05:29.120><c> me</c><00:05:29.680><c> you</c><00:05:29.840><c> know</c><00:05:30.320><c> outside</c><00:05:30.720><c> the</c><00:05:30.960><c> hours</c><00:05:31.280><c> to</c>
+
+00:05:31.590 --> 00:05:31.600 align:start position:0%
+to ask me you know outside the hours to
+ 
+
+00:05:31.600 --> 00:05:34.390 align:start position:0%
+to ask me you know outside the hours to
+to<00:05:31.680><c> to</c><00:05:32.160><c> help</c><00:05:32.320><c> you</c><00:05:32.560><c> set</c><00:05:32.720><c> up</c><00:05:33.440><c> uh</c><00:05:33.759><c> to</c><00:05:33.919><c> tell</c><00:05:34.080><c> you</c><00:05:34.240><c> the</c>
+
+00:05:34.390 --> 00:05:34.400 align:start position:0%
+to to help you set up uh to tell you the
+ 
+
+00:05:34.400 --> 00:05:36.629 align:start position:0%
+to to help you set up uh to tell you the
+truth.<00:05:34.639><c> I</c><00:05:34.880><c> haven't</c><00:05:35.120><c> tried</c><00:05:35.280><c> that</c><00:05:35.600><c> myself</c><00:05:36.080><c> but</c><00:05:36.320><c> I</c>
+
+00:05:36.629 --> 00:05:36.639 align:start position:0%
+truth. I haven't tried that myself but I
+ 
+
+00:05:36.639 --> 00:05:38.629 align:start position:0%
+truth. I haven't tried that myself but I
+you<00:05:36.800><c> know</c><00:05:37.039><c> I</c><00:05:37.280><c> I'm</c><00:05:37.600><c> willing</c><00:05:37.840><c> to</c><00:05:38.000><c> give</c><00:05:38.160><c> it</c><00:05:38.240><c> a</c><00:05:38.479><c> try</c>
+
+00:05:38.629 --> 00:05:38.639 align:start position:0%
+you know I I'm willing to give it a try
+ 
+
+00:05:38.639 --> 00:05:41.189 align:start position:0%
+you know I I'm willing to give it a try
+if<00:05:38.880><c> you</c><00:05:38.960><c> want</c><00:05:39.120><c> to</c><00:05:39.360><c> maybe</c><00:05:39.680><c> set</c><00:05:39.919><c> your</c><00:05:40.160><c> company</c><00:05:41.120><c> uh</c>
+
+00:05:41.189 --> 00:05:41.199 align:start position:0%
+if you want to maybe set your company uh
+ 
+
+00:05:41.199 --> 00:05:43.189 align:start position:0%
+if you want to maybe set your company uh
+for<00:05:41.440><c> like</c><00:05:41.680><c> other</c><00:05:42.000><c> countries</c><00:05:42.479><c> based</c><00:05:42.720><c> on</c><00:05:42.880><c> other</c>
+
+00:05:43.189 --> 00:05:43.199 align:start position:0%
+for like other countries based on other
+ 
+
+00:05:43.199 --> 00:05:45.670 align:start position:0%
+for like other countries based on other
+countries.<00:05:43.840><c> you</c><00:05:43.919><c> know</c><00:05:44.479><c> and</c><00:05:44.639><c> and</c><00:05:45.039><c> you</c><00:05:45.280><c> know</c>
+
+00:05:45.670 --> 00:05:45.680 align:start position:0%
+countries. you know and and you know
+ 
+
+00:05:45.680 --> 00:05:48.150 align:start position:0%
+countries. you know and and you know
+what<00:05:45.919><c> I</c><00:05:46.080><c> can</c><00:05:46.240><c> do</c><00:05:46.479><c> is</c><00:05:46.800><c> also</c><00:05:47.199><c> to</c><00:05:47.440><c> set</c><00:05:47.600><c> up</c><00:05:47.759><c> the</c><00:05:47.919><c> new</c>
+
+00:05:48.150 --> 00:05:48.160 align:start position:0%
+what I can do is also to set up the new
+ 
+
+00:05:48.160 --> 00:05:50.870 align:start position:0%
+what I can do is also to set up the new
+system<00:05:48.400><c> for</c><00:05:48.639><c> you</c><00:05:49.600><c> uh</c><00:05:49.919><c> right</c><00:05:50.160><c> at</c><00:05:50.320><c> the</c><00:05:50.479><c> beginning</c>
+
+00:05:50.870 --> 00:05:50.880 align:start position:0%
+system for you uh right at the beginning
+ 
+
+00:05:50.880 --> 00:05:53.510 align:start position:0%
+system for you uh right at the beginning
+that<00:05:51.120><c> based</c><00:05:51.440><c> on</c><00:05:51.840><c> another</c><00:05:52.240><c> local</c><00:05:53.120><c> that</c><00:05:53.360><c> will</c><00:05:53.440><c> be</c>
+
+00:05:53.510 --> 00:05:53.520 align:start position:0%
+that based on another local that will be
+ 
+
+00:05:53.520 --> 00:05:55.510 align:start position:0%
+that based on another local that will be
+another<00:05:53.840><c> way</c><00:05:54.000><c> to</c><00:05:54.160><c> go</c><00:05:54.400><c> because</c><00:05:54.720><c> when</c><00:05:54.960><c> I</c><00:05:55.120><c> set</c><00:05:55.360><c> up</c>
+
+00:05:55.510 --> 00:05:55.520 align:start position:0%
+another way to go because when I set up
+ 
+
+00:05:55.520 --> 00:05:57.909 align:start position:0%
+another way to go because when I set up
+your<00:05:55.840><c> the</c><00:05:55.919><c> the</c><00:05:56.400><c> site</c><00:05:56.560><c> for</c><00:05:56.720><c> you</c><00:05:56.960><c> I</c><00:05:57.120><c> have</c><00:05:57.280><c> to</c><00:05:57.440><c> pick</c>
+
+00:05:57.909 --> 00:05:57.919 align:start position:0%
+your the the site for you I have to pick
+ 
+
+00:05:57.919 --> 00:05:59.670 align:start position:0%
+your the the site for you I have to pick
+the<00:05:58.000><c> the</c><00:05:58.400><c> country</c><00:05:58.720><c> first</c><00:05:59.039><c> and</c><00:05:59.280><c> I</c><00:05:59.440><c> pick</c>
+
+00:05:59.670 --> 00:05:59.680 align:start position:0%
+the the country first and I pick
+ 
+
+00:05:59.680 --> 00:06:01.430 align:start position:0%
+the the country first and I pick
+Thailand<00:06:00.080><c> for</c><00:06:00.240><c> obvious</c><00:06:00.639><c> reason</c><00:06:00.960><c> but</c><00:06:01.199><c> I</c><00:06:01.360><c> can</c>
+
+00:06:01.430 --> 00:06:01.440 align:start position:0%
+Thailand for obvious reason but I can
+ 
+
+00:06:01.440 --> 00:06:03.590 align:start position:0%
+Thailand for obvious reason but I can
+always<00:06:01.680><c> pick</c><00:06:01.919><c> another</c><00:06:02.240><c> country</c><00:06:02.560><c> if</c><00:06:02.800><c> you</c><00:06:02.960><c> want</c>
+
+00:06:03.590 --> 00:06:03.600 align:start position:0%
+always pick another country if you want
+ 
+
+00:06:03.600 --> 00:06:05.749 align:start position:0%
+always pick another country if you want
+and<00:06:03.919><c> actually</c><00:06:04.240><c> that</c><00:06:04.400><c> will</c><00:06:04.560><c> be</c><00:06:04.880><c> uh</c><00:06:05.360><c> that</c><00:06:05.600><c> might</c>
+
+00:06:05.749 --> 00:06:05.759 align:start position:0%
+and actually that will be uh that might
+ 
+
+00:06:05.759 --> 00:06:07.909 align:start position:0%
+and actually that will be uh that might
+be<00:06:05.919><c> interesting</c><00:06:06.560><c> to</c><00:06:06.800><c> see</c><00:06:07.120><c> you</c><00:06:07.199><c> know</c><00:06:07.360><c> what</c><00:06:07.520><c> you</c>
+
+00:06:07.909 --> 00:06:07.919 align:start position:0%
+be interesting to see you know what you
+ 
+
+00:06:07.919 --> 00:06:10.390 align:start position:0%
+be interesting to see you know what you
+uh<00:06:08.080><c> came</c><00:06:08.319><c> up</c><00:06:08.560><c> with</c><00:06:08.880><c> with</c><00:06:09.120><c> the</c><00:06:09.440><c> uh</c><00:06:09.600><c> the</c><00:06:09.840><c> other</c>
+
+00:06:10.390 --> 00:06:10.400 align:start position:0%
+uh came up with with the uh the other
+ 
+
+00:06:10.400 --> 00:06:13.909 align:start position:0%
+uh came up with with the uh the other
+local<00:06:11.039><c> okay</c><00:06:12.000><c> so</c><00:06:12.800><c> talk</c><00:06:12.960><c> to</c><00:06:13.039><c> me</c><00:06:13.199><c> about</c><00:06:13.440><c> that.</c>
+
+00:06:13.909 --> 00:06:13.919 align:start position:0%
+local okay so talk to me about that.
+ 
+
+00:06:13.919 --> 00:06:18.230 align:start position:0%
+local okay so talk to me about that.
+Okay.<00:06:15.360><c> All</c><00:06:15.360><c> right.</c><00:06:15.759><c> Uh</c><00:06:16.160><c> so</c><00:06:16.400><c> master</c><00:06:16.880><c> data</c><00:06:17.280><c> setup</c>
+
+00:06:18.230 --> 00:06:18.240 align:start position:0%
+Okay. All right. Uh so master data setup
+ 
+
+00:06:18.240 --> 00:06:21.670 align:start position:0%
+Okay. All right. Uh so master data setup
+uh<00:06:18.720><c> basically</c><00:06:19.280><c> company</c><00:06:20.560><c> uh</c><00:06:20.880><c> right</c><00:06:21.120><c> now</c><00:06:21.520><c> you</c>
+
+00:06:21.670 --> 00:06:21.680 align:start position:0%
+uh basically company uh right now you
+ 
+
+00:06:21.680 --> 00:06:23.670 align:start position:0%
+uh basically company uh right now you
+know<00:06:21.840><c> in</c><00:06:22.080><c> all</c><00:06:22.240><c> the</c><00:06:22.400><c> sites</c><00:06:22.800><c> there</c><00:06:23.199><c> has</c><00:06:23.440><c> to</c><00:06:23.520><c> be</c>
+
+00:06:23.670 --> 00:06:23.680 align:start position:0%
+know in all the sites there has to be
+ 
+
+00:06:23.680 --> 00:06:26.469 align:start position:0%
+know in all the sites there has to be
+one<00:06:23.919><c> company</c><00:06:24.639><c> uh</c><00:06:24.720><c> as</c><00:06:24.960><c> a</c><00:06:25.120><c> default</c><00:06:25.919><c> but</c><00:06:26.160><c> if</c><00:06:26.319><c> you</c>
+
+00:06:26.469 --> 00:06:26.479 align:start position:0%
+one company uh as a default but if you
+ 
+
+00:06:26.479 --> 00:06:28.390 align:start position:0%
+one company uh as a default but if you
+want<00:06:26.639><c> to</c><00:06:26.720><c> do</c><00:06:26.960><c> multi-</c><00:06:27.520><c> company</c><00:06:28.160><c> there's</c>
+
+00:06:28.390 --> 00:06:28.400 align:start position:0%
+want to do multi- company there's
+ 
+
+00:06:28.400 --> 00:06:30.070 align:start position:0%
+want to do multi- company there's
+nothing<00:06:28.720><c> prevent</c><00:06:29.039><c> you</c><00:06:29.199><c> from</c><00:06:29.360><c> doing</c><00:06:29.600><c> that</c><00:06:29.840><c> you</c>
+
+00:06:30.070 --> 00:06:30.080 align:start position:0%
+nothing prevent you from doing that you
+ 
+
+00:06:30.080 --> 00:06:32.469 align:start position:0%
+nothing prevent you from doing that you
+can<00:06:30.160><c> just</c><00:06:30.400><c> add</c><00:06:30.720><c> new</c><00:06:30.960><c> company</c><00:06:31.759><c> each</c><00:06:32.080><c> company</c>
+
+00:06:32.469 --> 00:06:32.479 align:start position:0%
+can just add new company each company
+ 
+
+00:06:32.479 --> 00:06:34.309 align:start position:0%
+can just add new company each company
+will<00:06:32.720><c> have</c><00:06:32.880><c> a</c><00:06:33.120><c> different</c><00:06:33.680><c> uh</c><00:06:33.840><c> accounting</c>
+
+00:06:34.309 --> 00:06:34.319 align:start position:0%
+will have a different uh accounting
+ 
+
+00:06:34.319 --> 00:06:36.469 align:start position:0%
+will have a different uh accounting
+ledger<00:06:34.960><c> stock</c><00:06:35.280><c> ledger</c><00:06:35.680><c> and</c><00:06:35.919><c> everything</c>
+
+00:06:36.469 --> 00:06:36.479 align:start position:0%
+ledger stock ledger and everything
+ 
+
+00:06:36.479 --> 00:06:39.830 align:start position:0%
+ledger stock ledger and everything
+separated<00:06:37.280><c> although</c><00:06:37.680><c> it's</c><00:06:37.919><c> in</c><00:06:38.160><c> the</c><00:06:38.400><c> same</c><00:06:39.360><c> uh</c><00:06:39.600><c> I</c>
+
+00:06:39.830 --> 00:06:39.840 align:start position:0%
+separated although it's in the same uh I
+ 
+
+00:06:39.840 --> 00:06:42.629 align:start position:0%
+separated although it's in the same uh I
+guess<00:06:40.080><c> the</c><00:06:40.479><c> same</c><00:06:40.720><c> application</c><00:06:41.759><c> you</c><00:06:42.000><c> can</c><00:06:42.080><c> do</c>
+
+00:06:42.629 --> 00:06:42.639 align:start position:0%
+guess the same application you can do
+ 
+
+00:06:42.639 --> 00:06:45.909 align:start position:0%
+guess the same application you can do
+multi-comp<00:06:43.520><c> business</c><00:06:43.919><c> too</c><00:06:44.319><c> okay</c><00:06:45.440><c> uh</c><00:06:45.600><c> cost</c>
+
+00:06:45.909 --> 00:06:45.919 align:start position:0%
+multi-comp business too okay uh cost
+ 
+
+00:06:45.919 --> 00:06:48.230 align:start position:0%
+multi-comp business too okay uh cost
+center<00:06:46.240><c> and</c><00:06:46.560><c> project</c><00:06:47.039><c> uh</c><00:06:47.199><c> we'll</c><00:06:47.440><c> go</c><00:06:47.600><c> to</c><00:06:48.080><c> uh</c>
+
+00:06:48.230 --> 00:06:48.240 align:start position:0%
+center and project uh we'll go to uh
+ 
+
+00:06:48.240 --> 00:06:50.710 align:start position:0%
+center and project uh we'll go to uh
+cost<00:06:48.479><c> center</c><00:06:48.880><c> I</c><00:06:49.120><c> mentioned</c><00:06:49.919><c> uh</c><00:06:50.080><c> already</c><00:06:50.400><c> last</c>
+
+00:06:50.710 --> 00:06:50.720 align:start position:0%
+cost center I mentioned uh already last
+ 
+
+00:06:50.720 --> 00:06:52.870 align:start position:0%
+cost center I mentioned uh already last
+time<00:06:51.039><c> but</c><00:06:51.360><c> hopefully</c><00:06:51.759><c> we'll</c><00:06:52.160><c> have</c><00:06:52.400><c> time</c><00:06:52.560><c> to</c><00:06:52.720><c> go</c>
+
+00:06:52.870 --> 00:06:52.880 align:start position:0%
+time but hopefully we'll have time to go
+ 
+
+00:06:52.880 --> 00:06:56.070 align:start position:0%
+time but hopefully we'll have time to go
+to<00:06:53.120><c> projects</c><00:06:53.919><c> uh</c><00:06:54.080><c> maybe</c><00:06:54.400><c> next</c><00:06:54.720><c> time</c><00:06:55.120><c> if</c><00:06:55.520><c> uh</c><00:06:55.680><c> HR</c>
+
+00:06:56.070 --> 00:06:56.080 align:start position:0%
+to projects uh maybe next time if uh HR
+ 
+
+00:06:56.080 --> 00:06:58.629 align:start position:0%
+to projects uh maybe next time if uh HR
+module<00:06:56.479><c> went</c><00:06:56.720><c> well</c><00:06:57.280><c> okay</c><00:06:57.600><c> if</c><00:06:57.759><c> not</c><00:06:58.160><c> you</c><00:06:58.319><c> know</c>
+
+00:06:58.629 --> 00:06:58.639 align:start position:0%
+module went well okay if not you know
+ 
+
+00:06:58.639 --> 00:07:01.029 align:start position:0%
+module went well okay if not you know
+doesn't<00:06:59.039><c> doesn't</c><00:06:59.680><c> it's</c><00:06:59.919><c> not</c><00:07:00.080><c> that</c><00:07:00.479><c> important</c>
+
+00:07:01.029 --> 00:07:01.039 align:start position:0%
+doesn't doesn't it's not that important
+ 
+
+00:07:01.039 --> 00:07:03.990 align:start position:0%
+doesn't doesn't it's not that important
+I<00:07:01.280><c> guess</c><00:07:01.440><c> for</c><00:07:01.599><c> for</c><00:07:01.840><c> this</c><00:07:02.080><c> class</c><00:07:02.479><c> okay</c><00:07:03.360><c> uh</c><00:07:03.680><c> you</c>
+
+00:07:03.990 --> 00:07:04.000 align:start position:0%
+I guess for for this class okay uh you
+ 
+
+00:07:04.000 --> 00:07:06.309 align:start position:0%
+I guess for for this class okay uh you
+probably<00:07:04.400><c> should</c><00:07:04.639><c> do</c><00:07:04.960><c> items</c><00:07:05.440><c> and</c><00:07:05.599><c> warehouse</c>
+
+00:07:06.309 --> 00:07:06.319 align:start position:0%
+probably should do items and warehouse
+ 
+
+00:07:06.319 --> 00:07:07.990 align:start position:0%
+probably should do items and warehouse
+uh<00:07:06.479><c> which</c><00:07:06.639><c> is</c><00:07:06.880><c> which</c><00:07:07.120><c> we</c><00:07:07.360><c> will</c><00:07:07.599><c> talk</c><00:07:07.759><c> about</c>
+
+00:07:07.990 --> 00:07:08.000 align:start position:0%
+uh which is which we will talk about
+ 
+
+00:07:08.000 --> 00:07:10.950 align:start position:0%
+uh which is which we will talk about
+today<00:07:08.319><c> it's</c><00:07:08.479><c> a</c><00:07:08.720><c> stock</c><00:07:08.960><c> module</c><00:07:09.840><c> okay</c><00:07:10.479><c> and</c><00:07:10.639><c> then</c>
+
+00:07:10.950 --> 00:07:10.960 align:start position:0%
+today it's a stock module okay and then
+ 
+
+00:07:10.960 --> 00:07:14.390 align:start position:0%
+today it's a stock module okay and then
+customer<00:07:11.360><c> and</c><00:07:11.680><c> supplier</c><00:07:12.319><c> and</c><00:07:13.280><c> uh</c><00:07:13.440><c> I</c><00:07:13.840><c> recommend</c>
+
+00:07:14.390 --> 00:07:14.400 align:start position:0%
+customer and supplier and uh I recommend
+ 
+
+00:07:14.400 --> 00:07:16.390 align:start position:0%
+customer and supplier and uh I recommend
+trying<00:07:14.720><c> to</c><00:07:15.039><c> dive</c><00:07:15.280><c> into</c><00:07:15.599><c> HR</c><00:07:16.000><c> a</c><00:07:16.160><c> little</c><00:07:16.240><c> bit</c>
+
+00:07:16.390 --> 00:07:16.400 align:start position:0%
+trying to dive into HR a little bit
+ 
+
+00:07:16.400 --> 00:07:18.550 align:start position:0%
+trying to dive into HR a little bit
+because<00:07:16.800><c> HR</c><00:07:17.440><c> is</c><00:07:17.759><c> probably</c><00:07:18.080><c> the</c><00:07:18.400><c> most</c>
+
+00:07:18.550 --> 00:07:18.560 align:start position:0%
+because HR is probably the most
+ 
+
+00:07:18.560 --> 00:07:21.270 align:start position:0%
+because HR is probably the most
+complicated<00:07:19.120><c> of</c><00:07:19.360><c> all.</c><00:07:20.319><c> Human</c><00:07:20.720><c> is</c><00:07:20.960><c> very</c>
+
+00:07:21.270 --> 00:07:21.280 align:start position:0%
+complicated of all. Human is very
+ 
+
+00:07:21.280 --> 00:07:25.430 align:start position:0%
+complicated of all. Human is very
+complicated.<00:07:22.160><c> Okay.</c><00:07:22.560><c> So,</c><00:07:23.599><c> uh</c><00:07:23.840><c> try</c><00:07:24.160><c> try</c><00:07:24.319><c> try</c><00:07:25.360><c> uh</c>
+
+00:07:25.430 --> 00:07:25.440 align:start position:0%
+complicated. Okay. So, uh try try try uh
+ 
+
+00:07:25.440 --> 00:07:27.350 align:start position:0%
+complicated. Okay. So, uh try try try uh
+to<00:07:25.680><c> some</c><00:07:25.919><c> extent</c><00:07:26.319><c> I</c><00:07:26.479><c> would</c><00:07:26.639><c> I</c><00:07:26.800><c> would</c><00:07:26.960><c> I</c><00:07:27.199><c> would</c>
+
+00:07:27.350 --> 00:07:27.360 align:start position:0%
+to some extent I would I would I would
+ 
+
+00:07:27.360 --> 00:07:30.309 align:start position:0%
+to some extent I would I would I would
+say.<00:07:27.759><c> Okay.</c><00:07:28.800><c> All</c><00:07:28.880><c> right.</c><00:07:29.199><c> Um</c><00:07:29.520><c> and</c><00:07:29.840><c> then</c><00:07:30.080><c> you</c>
+
+00:07:30.309 --> 00:07:30.319 align:start position:0%
+say. Okay. All right. Um and then you
+ 
+
+00:07:30.319 --> 00:07:33.270 align:start position:0%
+say. Okay. All right. Um and then you
+know<00:07:30.800><c> uh</c><00:07:31.120><c> for</c><00:07:32.000><c> especially</c><00:07:32.400><c> for</c><00:07:32.639><c> this</c><00:07:32.880><c> class</c>
+
+00:07:33.270 --> 00:07:33.280 align:start position:0%
+know uh for especially for this class
+ 
+
+00:07:33.280 --> 00:07:35.270 align:start position:0%
+know uh for especially for this class
+which<00:07:33.520><c> is</c><00:07:33.919><c> accountant</c><00:07:34.479><c> right.</c><00:07:34.720><c> So</c><00:07:34.880><c> I</c><00:07:35.039><c> want</c><00:07:35.199><c> you</c>
+
+00:07:35.270 --> 00:07:35.280 align:start position:0%
+which is accountant right. So I want you
+ 
+
+00:07:35.280 --> 00:07:37.510 align:start position:0%
+which is accountant right. So I want you
+to<00:07:35.440><c> pay</c><00:07:35.680><c> attention</c><00:07:36.000><c> to</c><00:07:36.240><c> the</c><00:07:36.960><c> accounting</c>
+
+00:07:37.510 --> 00:07:37.520 align:start position:0%
+to pay attention to the accounting
+ 
+
+00:07:37.520 --> 00:07:39.830 align:start position:0%
+to pay attention to the accounting
+ledger<00:07:37.919><c> and</c><00:07:38.319><c> reports</c><00:07:38.960><c> you</c><00:07:39.120><c> know</c><00:07:39.360><c> and</c><00:07:39.520><c> all</c><00:07:39.680><c> of</c>
+
+00:07:39.830 --> 00:07:39.840 align:start position:0%
+ledger and reports you know and all of
+ 
+
+00:07:39.840 --> 00:07:41.510 align:start position:0%
+ledger and reports you know and all of
+this<00:07:40.160><c> maybe</c><00:07:40.400><c> you</c><00:07:40.560><c> should</c><00:07:40.720><c> mention</c><00:07:40.960><c> that</c><00:07:41.280><c> after</c>
+
+00:07:41.510 --> 00:07:41.520 align:start position:0%
+this maybe you should mention that after
+ 
+
+00:07:41.520 --> 00:07:43.909 align:start position:0%
+this maybe you should mention that after
+you<00:07:41.759><c> do</c><00:07:41.919><c> this</c><00:07:42.160><c> operation</c><00:07:43.120><c> and</c><00:07:43.360><c> then</c><00:07:43.520><c> what</c><00:07:43.759><c> are</c>
+
+00:07:43.909 --> 00:07:43.919 align:start position:0%
+you do this operation and then what are
+ 
+
+00:07:43.919 --> 00:07:46.150 align:start position:0%
+you do this operation and then what are
+the<00:07:44.319><c> uh</c><00:07:44.880><c> the</c><00:07:45.120><c> results</c><00:07:45.440><c> in</c><00:07:45.680><c> terms</c><00:07:45.840><c> of</c><00:07:45.919><c> the</c>
+
+00:07:46.150 --> 00:07:46.160 align:start position:0%
+the uh the results in terms of the
+ 
+
+00:07:46.160 --> 00:07:48.390 align:start position:0%
+the uh the results in terms of the
+reports<00:07:46.560><c> financial</c><00:07:47.039><c> reports</c><00:07:47.440><c> that</c><00:07:47.599><c> you</c><00:07:47.759><c> found</c>
+
+00:07:48.390 --> 00:07:48.400 align:start position:0%
+reports financial reports that you found
+ 
+
+00:07:48.400 --> 00:07:50.550 align:start position:0%
+reports financial reports that you found
+and<00:07:48.720><c> whether</c><00:07:49.120><c> it</c><00:07:49.599><c> you</c><00:07:49.759><c> know</c><00:07:49.919><c> you</c><00:07:50.240><c> expect</c>
+
+00:07:50.550 --> 00:07:50.560 align:start position:0%
+and whether it you know you expect
+ 
+
+00:07:50.560 --> 00:07:53.189 align:start position:0%
+and whether it you know you expect
+something<00:07:50.800><c> like</c><00:07:50.960><c> this</c><00:07:51.199><c> or</c><00:07:51.440><c> or</c><00:07:51.840><c> not</c><00:07:52.240><c> okay</c><00:07:52.960><c> and</c>
+
+00:07:53.189 --> 00:07:53.199 align:start position:0%
+something like this or or not okay and
+ 
+
+00:07:53.199 --> 00:07:54.629 align:start position:0%
+something like this or or not okay and
+if<00:07:53.599><c> you</c><00:07:53.759><c> know</c><00:07:53.840><c> if</c><00:07:54.000><c> there's</c><00:07:54.240><c> something</c><00:07:54.479><c> else</c>
+
+00:07:54.629 --> 00:07:54.639 align:start position:0%
+if you know if there's something else
+ 
+
+00:07:54.639 --> 00:07:56.869 align:start position:0%
+if you know if there's something else
+that<00:07:54.879><c> you</c><00:07:55.039><c> want</c><00:07:55.360><c> and</c><00:07:55.840><c> it's</c><00:07:56.080><c> not</c><00:07:56.319><c> available</c>
+
+00:07:56.869 --> 00:07:56.879 align:start position:0%
+that you want and it's not available
+ 
+
+00:07:56.879 --> 00:07:58.710 align:start position:0%
+that you want and it's not available
+then<00:07:57.120><c> maybe</c><00:07:57.280><c> you</c><00:07:57.520><c> can</c><00:07:57.759><c> uh</c><00:07:57.919><c> you</c><00:07:58.080><c> can</c><00:07:58.160><c> discuss</c>
+
+00:07:58.710 --> 00:07:58.720 align:start position:0%
+then maybe you can uh you can discuss
+ 
+
+00:07:58.720 --> 00:08:01.029 align:start position:0%
+then maybe you can uh you can discuss
+you<00:07:58.879><c> know</c><00:07:58.960><c> I'm</c><00:07:59.120><c> I'm</c><00:07:59.440><c> very</c><00:08:00.240><c> interested</c><00:08:00.639><c> to</c><00:08:00.879><c> see</c>
+
+00:08:01.029 --> 00:08:01.039 align:start position:0%
+you know I'm I'm very interested to see
+ 
+
+00:08:01.039 --> 00:08:04.390 align:start position:0%
+you know I'm I'm very interested to see
+what<00:08:01.280><c> your</c><00:08:01.919><c> findings</c><00:08:02.400><c> are.</c><00:08:02.879><c> Okay.</c><00:08:03.599><c> And</c><00:08:04.000><c> again</c>
+
+00:08:04.390 --> 00:08:04.400 align:start position:0%
+what your findings are. Okay. And again
+ 
+
+00:08:04.400 --> 00:08:06.790 align:start position:0%
+what your findings are. Okay. And again
+determine<00:08:04.879><c> if</c><00:08:05.039><c> the</c><00:08:05.280><c> report</c><00:08:05.599><c> is</c><00:08:06.319><c> uh</c><00:08:06.479><c> is</c>
+
+00:08:06.790 --> 00:08:06.800 align:start position:0%
+determine if the report is uh is
+ 
+
+00:08:06.800 --> 00:08:08.950 align:start position:0%
+determine if the report is uh is
+accurate<00:08:07.280><c> or</c><00:08:07.520><c> not.</c><00:08:07.840><c> Right.</c><00:08:08.319><c> And</c><00:08:08.479><c> then</c><00:08:08.720><c> is</c>
+
+00:08:08.950 --> 00:08:08.960 align:start position:0%
+accurate or not. Right. And then is
+ 
+
+00:08:08.960 --> 00:08:11.430 align:start position:0%
+accurate or not. Right. And then is
+there<00:08:09.199><c> any</c><00:08:09.520><c> room</c><00:08:09.840><c> for</c><00:08:10.080><c> mistakes</c><00:08:10.639><c> or</c><00:08:10.879><c> fraud?</c>
+
+00:08:11.430 --> 00:08:11.440 align:start position:0%
+there any room for mistakes or fraud?
+ 
+
+00:08:11.440 --> 00:08:13.670 align:start position:0%
+there any room for mistakes or fraud?
+Right.<00:08:11.759><c> Because</c><00:08:12.000><c> usually</c><00:08:12.400><c> ERP</c><00:08:12.960><c> is</c><00:08:13.280><c> built</c><00:08:13.440><c> in</c>
+
+00:08:13.670 --> 00:08:13.680 align:start position:0%
+Right. Because usually ERP is built in
+ 
+
+00:08:13.680 --> 00:08:15.990 align:start position:0%
+Right. Because usually ERP is built in
+such<00:08:13.759><c> a</c><00:08:14.000><c> way</c><00:08:14.080><c> that</c><00:08:14.319><c> it</c><00:08:14.560><c> pre</c><00:08:14.800><c> it</c><00:08:15.039><c> makes</c><00:08:15.599><c> it</c><00:08:15.840><c> make</c>
+
+00:08:15.990 --> 00:08:16.000 align:start position:0%
+such a way that it pre it makes it make
+ 
+
+00:08:16.000 --> 00:08:18.629 align:start position:0%
+such a way that it pre it makes it make
+the<00:08:16.319><c> process</c><00:08:16.800><c> easier</c><00:08:17.520><c> you</c><00:08:17.680><c> know</c><00:08:18.080><c> like</c><00:08:18.319><c> rather</c>
+
+00:08:18.629 --> 00:08:18.639 align:start position:0%
+the process easier you know like rather
+ 
+
+00:08:18.639 --> 00:08:20.469 align:start position:0%
+the process easier you know like rather
+than<00:08:18.800><c> just</c><00:08:19.039><c> typing</c><00:08:19.520><c> everything</c><00:08:19.919><c> into</c><00:08:20.240><c> the</c>
+
+00:08:20.469 --> 00:08:20.479 align:start position:0%
+than just typing everything into the
+ 
+
+00:08:20.479 --> 00:08:23.270 align:start position:0%
+than just typing everything into the
+journal<00:08:20.800><c> entry</c><00:08:21.280><c> which</c><00:08:22.160><c> required</c><00:08:22.639><c> a</c><00:08:22.960><c> lot</c><00:08:23.039><c> of</c>
+
+00:08:23.270 --> 00:08:23.280 align:start position:0%
+journal entry which required a lot of
+ 
+
+00:08:23.280 --> 00:08:25.430 align:start position:0%
+journal entry which required a lot of
+you<00:08:23.520><c> know</c><00:08:24.080><c> concentration</c><00:08:24.720><c> to</c><00:08:25.039><c> make</c><00:08:25.199><c> things</c>
+
+00:08:25.430 --> 00:08:25.440 align:start position:0%
+you know concentration to make things
+ 
+
+00:08:25.440 --> 00:08:27.430 align:start position:0%
+you know concentration to make things
+correct<00:08:25.840><c> right</c><00:08:26.160><c> everything's</c><00:08:26.639><c> go</c><00:08:26.800><c> through</c>
+
+00:08:27.430 --> 00:08:27.440 align:start position:0%
+correct right everything's go through
+ 
+
+00:08:27.440 --> 00:08:29.350 align:start position:0%
+correct right everything's go through
+purchase<00:08:27.919><c> order</c><00:08:28.240><c> purchase</c><00:08:28.720><c> invoice</c><00:08:29.120><c> and</c>
+
+00:08:29.350 --> 00:08:29.360 align:start position:0%
+purchase order purchase invoice and
+ 
+
+00:08:29.360 --> 00:08:31.029 align:start position:0%
+purchase order purchase invoice and
+things<00:08:29.520><c> like</c><00:08:29.680><c> that.</c><00:08:29.919><c> That's</c><00:08:30.240><c> the</c><00:08:30.479><c> pro</c><00:08:30.720><c> that</c><00:08:30.960><c> is</c>
+
+00:08:31.029 --> 00:08:31.039 align:start position:0%
+things like that. That's the pro that is
+ 
+
+00:08:31.039 --> 00:08:33.990 align:start position:0%
+things like that. That's the pro that is
+a<00:08:31.280><c> process</c><00:08:31.599><c> that</c><00:08:32.479><c> make</c><00:08:32.719><c> the</c><00:08:33.039><c> accounting</c><00:08:33.839><c> uh</c>
+
+00:08:33.990 --> 00:08:34.000 align:start position:0%
+a process that make the accounting uh
+ 
+
+00:08:34.000 --> 00:08:36.310 align:start position:0%
+a process that make the accounting uh
+less<00:08:34.240><c> daunting.</c><00:08:35.200><c> But</c><00:08:35.360><c> then</c><00:08:35.680><c> maybe</c><00:08:36.000><c> I'm</c>
+
+00:08:36.310 --> 00:08:36.320 align:start position:0%
+less daunting. But then maybe I'm
+ 
+
+00:08:36.320 --> 00:08:38.949 align:start position:0%
+less daunting. But then maybe I'm
+interested<00:08:36.719><c> to</c><00:08:36.959><c> see</c><00:08:37.120><c> if</c><00:08:37.360><c> you</c><00:08:38.240><c> identify</c><00:08:38.719><c> a</c>
+
+00:08:38.949 --> 00:08:38.959 align:start position:0%
+interested to see if you identify a
+ 
+
+00:08:38.959 --> 00:08:40.630 align:start position:0%
+interested to see if you identify a
+certain<00:08:39.279><c> places</c><00:08:39.599><c> where</c><00:08:39.919><c> people</c><00:08:40.159><c> can</c><00:08:40.399><c> actually</c>
+
+00:08:40.630 --> 00:08:40.640 align:start position:0%
+certain places where people can actually
+ 
+
+00:08:40.640 --> 00:08:43.029 align:start position:0%
+certain places where people can actually
+make<00:08:40.880><c> mistakes.</c><00:08:41.839><c> Okay.</c><00:08:42.080><c> So</c><00:08:42.240><c> that</c><00:08:42.640><c> another</c>
+
+00:08:43.029 --> 00:08:43.039 align:start position:0%
+make mistakes. Okay. So that another
+ 
+
+00:08:43.039 --> 00:08:45.110 align:start position:0%
+make mistakes. Okay. So that another
+thing<00:08:43.200><c> if</c><00:08:43.440><c> you</c><00:08:44.000><c> you</c><00:08:44.320><c> can</c><00:08:44.399><c> comment</c><00:08:44.720><c> on</c><00:08:44.880><c> that</c>
+
+00:08:45.110 --> 00:08:45.120 align:start position:0%
+thing if you you can comment on that
+ 
+
+00:08:45.120 --> 00:08:49.110 align:start position:0%
+thing if you you can comment on that
+that<00:08:45.279><c> will</c><00:08:45.440><c> be</c><00:08:46.080><c> pretty</c><00:08:46.399><c> awesome.</c><00:08:46.959><c> Okay.</c>
+
+00:08:49.110 --> 00:08:49.120 align:start position:0%
+that will be pretty awesome. Okay.
+ 
+
+00:08:49.120 --> 00:08:50.790 align:start position:0%
+that will be pretty awesome. Okay.
+All<00:08:49.200><c> right.</c><00:08:49.519><c> So</c><00:08:49.760><c> the</c><00:08:50.000><c> format</c><00:08:50.399><c> for</c><00:08:50.560><c> the</c>
+
+00:08:50.790 --> 00:08:50.800 align:start position:0%
+All right. So the format for the
+ 
+
+00:08:50.800 --> 00:08:53.509 align:start position:0%
+All right. So the format for the
+presentation<00:08:51.600><c> uh</c><00:08:51.760><c> it</c><00:08:51.920><c> would</c><00:08:52.080><c> be</c><00:08:52.399><c> in</c><00:08:52.640><c> class</c><00:08:53.279><c> and</c>
+
+00:08:53.509 --> 00:08:53.519 align:start position:0%
+presentation uh it would be in class and
+ 
+
+00:08:53.519 --> 00:08:56.230 align:start position:0%
+presentation uh it would be in class and
+that's<00:08:53.839><c> going</c><00:08:54.000><c> to</c><00:08:54.160><c> be</c><00:08:55.040><c> we</c><00:08:55.440><c> we</c><00:08:55.600><c> have</c><00:08:55.760><c> plenty</c><00:08:56.000><c> of</c>
+
+00:08:56.230 --> 00:08:56.240 align:start position:0%
+that's going to be we we have plenty of
+ 
+
+00:08:56.240 --> 00:08:58.150 align:start position:0%
+that's going to be we we have plenty of
+time.<00:08:56.640><c> So</c><00:08:56.800><c> I'm</c><00:08:57.040><c> not</c><00:08:57.200><c> going</c><00:08:57.360><c> to</c><00:08:57.519><c> put</c><00:08:57.680><c> some</c><00:08:58.000><c> time</c>
+
+00:08:58.150 --> 00:08:58.160 align:start position:0%
+time. So I'm not going to put some time
+ 
+
+00:08:58.160 --> 00:09:00.550 align:start position:0%
+time. So I'm not going to put some time
+limit<00:08:58.480><c> on</c><00:08:58.640><c> you</c><00:08:59.040><c> like</c><00:08:59.279><c> a</c><00:08:59.440><c> strict</c><00:08:59.760><c> time</c><00:09:00.000><c> limit.</c>
+
+00:09:00.550 --> 00:09:00.560 align:start position:0%
+limit on you like a strict time limit.
+ 
+
+00:09:00.560 --> 00:09:03.190 align:start position:0%
+limit on you like a strict time limit.
+Okay.<00:09:01.200><c> But</c><00:09:01.600><c> just</c><00:09:01.839><c> for</c><00:09:02.080><c> the</c><00:09:02.480><c> uh</c><00:09:02.720><c> you</c><00:09:02.880><c> know</c><00:09:02.959><c> just</c>
+
+00:09:03.190 --> 00:09:03.200 align:start position:0%
+Okay. But just for the uh you know just
+ 
+
+00:09:03.200 --> 00:09:05.670 align:start position:0%
+Okay. But just for the uh you know just
+for<00:09:03.360><c> a</c><00:09:03.519><c> number</c><00:09:03.760><c> then</c><00:09:04.080><c> maybe</c><00:09:04.399><c> 15</c><00:09:04.800><c> 15</c><00:09:05.200><c> to</c><00:09:05.440><c> 20</c>
+
+00:09:05.670 --> 00:09:05.680 align:start position:0%
+for a number then maybe 15 15 to 20
+ 
+
+00:09:05.680 --> 00:09:07.910 align:start position:0%
+for a number then maybe 15 15 to 20
+minutes<00:09:05.920><c> would</c><00:09:06.160><c> would</c><00:09:06.399><c> suffice.</c><00:09:07.120><c> Okay.</c><00:09:07.680><c> I</c>
+
+00:09:07.910 --> 00:09:07.920 align:start position:0%
+minutes would would suffice. Okay. I
+ 
+
+00:09:07.920 --> 00:09:10.230 align:start position:0%
+minutes would would suffice. Okay. I
+mean<00:09:08.080><c> that's</c><00:09:08.480><c> including</c><00:09:09.440><c> questions</c><00:09:09.920><c> and</c>
+
+00:09:10.230 --> 00:09:10.240 align:start position:0%
+mean that's including questions and
+ 
+
+00:09:10.240 --> 00:09:12.630 align:start position:0%
+mean that's including questions and
+everything.<00:09:11.040><c> So</c><00:09:11.360><c> m</c><00:09:11.600><c> so</c><00:09:11.839><c> maybe</c><00:09:12.080><c> I</c><00:09:12.320><c> would</c><00:09:12.480><c> say</c>
+
+00:09:12.630 --> 00:09:12.640 align:start position:0%
+everything. So m so maybe I would say
+ 
+
+00:09:12.640 --> 00:09:14.710 align:start position:0%
+everything. So m so maybe I would say
+around<00:09:13.200><c> you</c><00:09:13.360><c> know</c><00:09:13.600><c> no</c><00:09:13.920><c> longer</c><00:09:14.160><c> than</c><00:09:14.399><c> 15</c>
+
+00:09:14.710 --> 00:09:14.720 align:start position:0%
+around you know no longer than 15
+ 
+
+00:09:14.720 --> 00:09:17.670 align:start position:0%
+around you know no longer than 15
+minutes<00:09:14.959><c> would</c><00:09:15.200><c> be</c><00:09:15.920><c> appropriate</c><00:09:16.560><c> for</c><00:09:17.360><c> most</c><00:09:17.600><c> of</c>
+
+00:09:17.670 --> 00:09:17.680 align:start position:0%
+minutes would be appropriate for most of
+ 
+
+00:09:17.680 --> 00:09:20.550 align:start position:0%
+minutes would be appropriate for most of
+the<00:09:17.920><c> presentation.</c><00:09:18.480><c> I</c><00:09:18.640><c> I</c><00:09:18.720><c> I</c><00:09:19.200><c> saw</c><00:09:20.000><c> longer</c><00:09:20.399><c> than</c>
+
+00:09:20.550 --> 00:09:20.560 align:start position:0%
+the presentation. I I I saw longer than
+ 
+
+00:09:20.560 --> 00:09:23.829 align:start position:0%
+the presentation. I I I saw longer than
+that<00:09:21.120><c> yeah</c><00:09:22.160><c> I</c><00:09:22.320><c> I</c><00:09:22.560><c> guess</c><00:09:22.720><c> it</c><00:09:22.959><c> will</c><00:09:23.120><c> be</c><00:09:23.440><c> uh</c><00:09:23.600><c> too</c>
+
+00:09:23.829 --> 00:09:23.839 align:start position:0%
+that yeah I I guess it will be uh too
+ 
+
+00:09:23.839 --> 00:09:26.389 align:start position:0%
+that yeah I I guess it will be uh too
+much<00:09:24.080><c> right.</c><00:09:24.640><c> And</c><00:09:24.880><c> then</c><00:09:25.360><c> uh</c><00:09:25.519><c> the</c><00:09:25.839><c> date</c><00:09:26.160><c> would</c>
+
+00:09:26.389 --> 00:09:26.399 align:start position:0%
+much right. And then uh the date would
+ 
+
+00:09:26.399 --> 00:09:30.389 align:start position:0%
+much right. And then uh the date would
+be<00:09:26.720><c> 15</c><00:09:27.200><c> of</c><00:09:27.440><c> January.</c><00:09:28.640><c> So</c><00:09:29.440><c> uh</c><00:09:29.760><c> next</c><00:09:30.000><c> week</c><00:09:30.320><c> that</c>
+
+00:09:30.389 --> 00:09:30.399 align:start position:0%
+be 15 of January. So uh next week that
+ 
+
+00:09:30.399 --> 00:09:33.910 align:start position:0%
+be 15 of January. So uh next week that
+would<00:09:30.560><c> be</c><00:09:30.640><c> no</c><00:09:30.959><c> class</c><00:09:31.839><c> obviously</c><00:09:32.480><c> right</c><00:09:33.519><c> and</c>
+
+00:09:33.910 --> 00:09:33.920 align:start position:0%
+would be no class obviously right and
+ 
+
+00:09:33.920 --> 00:09:35.990 align:start position:0%
+would be no class obviously right and
+the<00:09:34.240><c> week</c><00:09:34.480><c> after</c><00:09:34.880><c> that</c><00:09:35.120><c> will</c><00:09:35.279><c> be</c><00:09:35.440><c> the</c><00:09:35.680><c> last</c>
+
+00:09:35.990 --> 00:09:36.000 align:start position:0%
+the week after that will be the last
+ 
+
+00:09:36.000 --> 00:09:38.630 align:start position:0%
+the week after that will be the last
+kind<00:09:36.160><c> of</c><00:09:36.240><c> like</c><00:09:36.480><c> the</c><00:09:36.800><c> the</c><00:09:37.120><c> core</c><00:09:37.839><c> uh</c><00:09:38.080><c> the</c><00:09:38.320><c> core</c>
+
+00:09:38.630 --> 00:09:38.640 align:start position:0%
+kind of like the the core uh the core
+ 
+
+00:09:38.640 --> 00:09:40.230 align:start position:0%
+kind of like the the core uh the core
+the<00:09:38.880><c> core</c><00:09:39.200><c> information</c><00:09:39.680><c> which</c><00:09:39.920><c> is</c><00:09:40.080><c> going</c><00:09:40.160><c> to</c>
+
+00:09:40.230 --> 00:09:40.240 align:start position:0%
+the core information which is going to
+ 
+
+00:09:40.240 --> 00:09:43.030 align:start position:0%
+the core information which is going to
+be<00:09:40.399><c> HR</c><00:09:40.800><c> module</c><00:09:41.519><c> and</c><00:09:41.680><c> then</c><00:09:41.920><c> the</c><00:09:42.160><c> week</c><00:09:42.399><c> after</c><00:09:42.880><c> so</c>
+
+00:09:43.030 --> 00:09:43.040 align:start position:0%
+be HR module and then the week after so
+ 
+
+00:09:43.040 --> 00:09:45.110 align:start position:0%
+be HR module and then the week after so
+that's<00:09:43.279><c> going</c><00:09:43.279><c> to</c><00:09:43.360><c> be</c><00:09:43.519><c> the</c><00:09:43.680><c> 15</c><00:09:44.240><c> uh</c><00:09:44.320><c> the</c><00:09:44.560><c> January</c>
+
+00:09:45.110 --> 00:09:45.120 align:start position:0%
+that's going to be the 15 uh the January
+ 
+
+00:09:45.120 --> 00:09:48.470 align:start position:0%
+that's going to be the 15 uh the January
+15.<00:09:46.000><c> Okay.</c><00:09:46.800><c> And</c><00:09:47.120><c> you</c><00:09:47.279><c> know</c><00:09:47.760><c> probably</c><00:09:48.080><c> it's</c><00:09:48.320><c> not</c>
+
+00:09:48.470 --> 00:09:48.480 align:start position:0%
+15. Okay. And you know probably it's not
+ 
+
+00:09:48.480 --> 00:09:49.990 align:start position:0%
+15. Okay. And you know probably it's not
+going<00:09:48.560><c> to</c><00:09:48.720><c> take</c><00:09:48.880><c> the</c><00:09:49.120><c> whole</c><00:09:49.279><c> class.</c><00:09:49.680><c> So</c><00:09:49.839><c> I</c>
+
+00:09:49.990 --> 00:09:50.000 align:start position:0%
+going to take the whole class. So I
+ 
+
+00:09:50.000 --> 00:09:51.670 align:start position:0%
+going to take the whole class. So I
+might<00:09:50.160><c> I</c><00:09:50.399><c> might</c><00:09:50.560><c> just</c><00:09:50.720><c> throw</c><00:09:50.959><c> in</c><00:09:51.279><c> you</c><00:09:51.360><c> know</c><00:09:51.519><c> a</c>
+
+00:09:51.670 --> 00:09:51.680 align:start position:0%
+might I might just throw in you know a
+ 
+
+00:09:51.680 --> 00:09:53.990 align:start position:0%
+might I might just throw in you know a
+little<00:09:51.920><c> customization</c><00:09:53.040><c> technique</c><00:09:53.519><c> for</c><00:09:53.680><c> the</c>
+
+00:09:53.990 --> 00:09:54.000 align:start position:0%
+little customization technique for the
+ 
+
+00:09:54.000 --> 00:09:56.630 align:start position:0%
+little customization technique for the
+uh<00:09:54.160><c> system</c><00:09:54.800><c> in</c><00:09:55.120><c> the</c><00:09:55.279><c> end</c><00:09:55.440><c> but</c><00:09:55.680><c> I</c><00:09:55.839><c> want</c><00:09:55.920><c> you</c><00:09:56.080><c> to</c>
+
+00:09:56.630 --> 00:09:56.640 align:start position:0%
+uh system in the end but I want you to
+ 
+
+00:09:56.640 --> 00:09:58.790 align:start position:0%
+uh system in the end but I want you to
+you<00:09:56.800><c> know</c><00:09:56.959><c> spend</c><00:09:57.200><c> the</c><00:09:57.440><c> time</c><00:09:58.320><c> uh</c><00:09:58.480><c> you</c><00:09:58.560><c> know</c>
+
+00:09:58.790 --> 00:09:58.800 align:start position:0%
+you know spend the time uh you know
+ 
+
+00:09:58.800 --> 00:10:00.710 align:start position:0%
+you know spend the time uh you know
+talking<00:09:59.040><c> about</c><00:09:59.360><c> what</c><00:09:59.600><c> you</c><00:09:59.760><c> found</c><00:10:00.160><c> that</c><00:10:00.399><c> that's</c>
+
+00:10:00.710 --> 00:10:00.720 align:start position:0%
+talking about what you found that that's
+ 
+
+00:10:00.720 --> 00:10:03.110 align:start position:0%
+talking about what you found that that's
+the<00:10:00.880><c> main</c><00:10:01.360><c> uh</c><00:10:01.600><c> topic</c><00:10:01.920><c> for</c><00:10:02.160><c> that</c><00:10:02.560><c> uh</c><00:10:02.720><c> particular</c>
+
+00:10:03.110 --> 00:10:03.120 align:start position:0%
+the main uh topic for that uh particular
+ 
+
+00:10:03.120 --> 00:10:05.990 align:start position:0%
+the main uh topic for that uh particular
+class.<00:10:03.600><c> Okay.</c><00:10:04.160><c> And</c><00:10:04.320><c> and</c><00:10:04.800><c> 15th</c><00:10:05.200><c> of</c><00:10:05.360><c> January</c>
+
+00:10:05.990 --> 00:10:06.000 align:start position:0%
+class. Okay. And and 15th of January
+ 
+
+00:10:06.000 --> 00:10:07.509 align:start position:0%
+class. Okay. And and 15th of January
+will<00:10:06.240><c> be</c><00:10:06.399><c> the</c><00:10:06.560><c> last</c><00:10:06.800><c> week</c><00:10:07.040><c> that</c><00:10:07.279><c> we're</c>
+
+00:10:07.509 --> 00:10:07.519 align:start position:0%
+will be the last week that we're
+ 
+
+00:10:07.519 --> 00:10:09.829 align:start position:0%
+will be the last week that we're
+together.<00:10:08.000><c> So</c><00:10:08.240><c> then</c><00:10:08.320><c> the</c><00:10:08.640><c> week</c><00:10:08.880><c> after</c><00:10:09.680><c> that</c>
+
+00:10:09.829 --> 00:10:09.839 align:start position:0%
+together. So then the week after that
+ 
+
+00:10:09.839 --> 00:10:12.150 align:start position:0%
+together. So then the week after that
+will<00:10:10.000><c> be</c><00:10:10.160><c> the</c><00:10:10.480><c> new</c><00:10:10.880><c> instructor</c><00:10:11.519><c> that</c><00:10:11.760><c> will</c><00:10:12.000><c> be</c>
+
+00:10:12.150 --> 00:10:12.160 align:start position:0%
+will be the new instructor that will be
+ 
+
+00:10:12.160 --> 00:10:15.030 align:start position:0%
+will be the new instructor that will be
+giving<00:10:12.320><c> you</c><00:10:12.800><c> SAP</c><00:10:13.519><c> tutorial.</c><00:10:14.560><c> It</c><00:10:14.720><c> will</c><00:10:14.880><c> be</c>
+
+00:10:15.030 --> 00:10:15.040 align:start position:0%
+giving you SAP tutorial. It will be
+ 
+
+00:10:15.040 --> 00:10:16.710 align:start position:0%
+giving you SAP tutorial. It will be
+nice.<00:10:15.279><c> Actually,</c><00:10:15.839><c> if</c><00:10:16.000><c> I</c><00:10:16.160><c> have</c><00:10:16.240><c> time,</c><00:10:16.399><c> I</c><00:10:16.560><c> will</c>
+
+00:10:16.710 --> 00:10:16.720 align:start position:0%
+nice. Actually, if I have time, I will
+ 
+
+00:10:16.720 --> 00:10:18.389 align:start position:0%
+nice. Actually, if I have time, I will
+come<00:10:16.800><c> and</c><00:10:16.959><c> sit</c><00:10:17.120><c> in</c><00:10:17.360><c> because</c><00:10:17.519><c> I</c><00:10:17.680><c> want</c><00:10:17.760><c> to</c><00:10:17.920><c> see</c>
+
+00:10:18.389 --> 00:10:18.399 align:start position:0%
+come and sit in because I want to see
+ 
+
+00:10:18.399 --> 00:10:19.910 align:start position:0%
+come and sit in because I want to see
+what's<00:10:18.640><c> the</c><00:10:18.880><c> difference</c><00:10:19.200><c> between,</c><00:10:19.680><c> you</c><00:10:19.760><c> know,</c>
+
+00:10:19.910 --> 00:10:19.920 align:start position:0%
+what's the difference between, you know,
+ 
+
+00:10:19.920 --> 00:10:21.910 align:start position:0%
+what's the difference between, you know,
+like<00:10:20.079><c> something</c><00:10:20.320><c> like</c><00:10:20.560><c> open</c><00:10:20.800><c> source</c><00:10:21.120><c> ERP</c>
+
+00:10:21.910 --> 00:10:21.920 align:start position:0%
+like something like open source ERP
+ 
+
+00:10:21.920 --> 00:10:24.470 align:start position:0%
+like something like open source ERP
+compared<00:10:22.320><c> to</c><00:10:22.720><c> SAP</c><00:10:23.519><c> because</c><00:10:23.760><c> I</c><00:10:23.839><c> I</c><00:10:24.160><c> don't</c><00:10:24.320><c> I</c>
+
+00:10:24.470 --> 00:10:24.480 align:start position:0%
+compared to SAP because I I don't I
+ 
+
+00:10:24.480 --> 00:10:26.310 align:start position:0%
+compared to SAP because I I don't I
+never<00:10:24.640><c> had</c><00:10:24.800><c> a</c><00:10:24.959><c> chance</c><00:10:25.120><c> to</c><00:10:25.279><c> do</c><00:10:25.360><c> it</c><00:10:25.600><c> because</c><00:10:25.760><c> I</c><00:10:26.000><c> I</c>
+
+00:10:26.310 --> 00:10:26.320 align:start position:0%
+never had a chance to do it because I I
+ 
+
+00:10:26.320 --> 00:10:28.069 align:start position:0%
+never had a chance to do it because I I
+cannot<00:10:26.640><c> pay</c><00:10:26.800><c> for</c><00:10:26.959><c> it.</c><00:10:27.120><c> It's</c><00:10:27.279><c> too</c><00:10:27.519><c> expensive.</c>
+
+00:10:28.069 --> 00:10:28.079 align:start position:0%
+cannot pay for it. It's too expensive.
+ 
+
+00:10:28.079 --> 00:10:30.069 align:start position:0%
+cannot pay for it. It's too expensive.
+So,<00:10:28.160><c> I</c><00:10:28.399><c> never</c><00:10:28.560><c> use</c><00:10:28.800><c> it.</c><00:10:29.120><c> So,</c><00:10:29.519><c> I'm</c><00:10:29.760><c> kind</c><00:10:29.920><c> of</c>
+
+00:10:30.069 --> 00:10:30.079 align:start position:0%
+So, I never use it. So, I'm kind of
+ 
+
+00:10:30.079 --> 00:10:32.470 align:start position:0%
+So, I never use it. So, I'm kind of
+interested<00:10:30.480><c> to</c><00:10:30.720><c> see</c><00:10:31.040><c> okay</c><00:10:31.519><c> if</c><00:10:31.839><c> I</c><00:10:32.000><c> have</c><00:10:32.160><c> time,</c>
+
+00:10:32.470 --> 00:10:32.480 align:start position:0%
+interested to see okay if I have time,
+ 
+
+00:10:32.480 --> 00:10:36.870 align:start position:0%
+interested to see okay if I have time,
+right?<00:10:32.800><c> Okay.</c><00:10:33.600><c> Um</c><00:10:34.000><c> and</c><00:10:34.240><c> then</c><00:10:34.880><c> uh</c><00:10:35.200><c> I</c><00:10:35.839><c> I</c><00:10:36.320><c> so</c><00:10:36.560><c> so</c><00:10:36.800><c> I</c>
+
+00:10:36.870 --> 00:10:36.880 align:start position:0%
+right? Okay. Um and then uh I I so so I
+ 
+
+00:10:36.880 --> 00:10:39.829 align:start position:0%
+right? Okay. Um and then uh I I so so I
+guess<00:10:37.600><c> I</c><00:10:37.760><c> I</c><00:10:38.079><c> want</c><00:10:38.240><c> to</c><00:10:38.399><c> ask</c><00:10:38.640><c> you</c><00:10:38.880><c> this</c><00:10:39.200><c> because</c>
+
+00:10:39.829 --> 00:10:39.839 align:start position:0%
+guess I I want to ask you this because
+ 
+
+00:10:39.839 --> 00:10:41.509 align:start position:0%
+guess I I want to ask you this because
+uh<00:10:39.920><c> it</c><00:10:40.160><c> would</c><00:10:40.320><c> be</c><00:10:40.399><c> nice</c><00:10:40.560><c> if</c><00:10:40.800><c> you</c><00:10:40.959><c> can</c><00:10:41.120><c> present</c>
+
+00:10:41.509 --> 00:10:41.519 align:start position:0%
+uh it would be nice if you can present
+ 
+
+00:10:41.519 --> 00:10:43.670 align:start position:0%
+uh it would be nice if you can present
+from<00:10:41.760><c> the</c><00:10:41.920><c> central</c><00:10:42.320><c> laptop.</c><00:10:42.959><c> For</c><00:10:43.040><c> example,</c><00:10:43.440><c> my</c>
+
+00:10:43.670 --> 00:10:43.680 align:start position:0%
+from the central laptop. For example, my
+ 
+
+00:10:43.680 --> 00:10:46.550 align:start position:0%
+from the central laptop. For example, my
+laptop.<00:10:44.640><c> So</c><00:10:45.120><c> if</c><00:10:45.279><c> you</c><00:10:45.440><c> can</c><00:10:45.760><c> if</c><00:10:45.920><c> you</c><00:10:46.079><c> can</c><00:10:46.399><c> you</c>
+
+00:10:46.550 --> 00:10:46.560 align:start position:0%
+laptop. So if you can if you can you
+ 
+
+00:10:46.560 --> 00:10:48.790 align:start position:0%
+laptop. So if you can if you can you
+know<00:10:46.720><c> can</c><00:10:46.959><c> you</c><00:10:47.120><c> put</c><00:10:47.360><c> everything</c><00:10:47.680><c> into</c><00:10:48.399><c> usually</c>
+
+00:10:48.790 --> 00:10:48.800 align:start position:0%
+know can you put everything into usually
+ 
+
+00:10:48.800 --> 00:10:51.110 align:start position:0%
+know can you put everything into usually
+Canva<00:10:49.760><c> like</c><00:10:50.000><c> including</c><00:10:50.399><c> if</c><00:10:50.560><c> you</c><00:10:50.640><c> have</c><00:10:50.800><c> video</c>
+
+00:10:51.110 --> 00:10:51.120 align:start position:0%
+Canva like including if you have video
+ 
+
+00:10:51.120 --> 00:10:52.710 align:start position:0%
+Canva like including if you have video
+and<00:10:51.360><c> everything</c><00:10:51.680><c> just</c><00:10:51.839><c> put</c><00:10:52.000><c> it</c><00:10:52.160><c> online</c><00:10:52.560><c> and</c>
+
+00:10:52.710 --> 00:10:52.720 align:start position:0%
+and everything just put it online and
+ 
+
+00:10:52.720 --> 00:10:54.710 align:start position:0%
+and everything just put it online and
+then<00:10:52.959><c> just</c><00:10:53.120><c> send</c><00:10:53.279><c> me</c><00:10:53.360><c> the</c><00:10:53.600><c> link</c><00:10:54.240><c> uh</c><00:10:54.320><c> and</c><00:10:54.560><c> then</c>
+
+00:10:54.710 --> 00:10:54.720 align:start position:0%
+then just send me the link uh and then
+ 
+
+00:10:54.720 --> 00:10:56.870 align:start position:0%
+then just send me the link uh and then
+I'll<00:10:54.880><c> just</c><00:10:55.040><c> open</c><00:10:55.279><c> the</c><00:10:55.440><c> format</c><00:10:55.760><c> on</c><00:10:56.000><c> my</c><00:10:56.240><c> laptop.</c>
+
+00:10:56.870 --> 00:10:56.880 align:start position:0%
+I'll just open the format on my laptop.
+ 
+
+00:10:56.880 --> 00:10:58.230 align:start position:0%
+I'll just open the format on my laptop.
+If<00:10:57.120><c> you</c><00:10:57.279><c> don't</c><00:10:57.440><c> have</c><00:10:57.519><c> any</c><00:10:57.839><c> special</c>
+
+00:10:58.230 --> 00:10:58.240 align:start position:0%
+If you don't have any special
+ 
+
+00:10:58.240 --> 00:11:01.190 align:start position:0%
+If you don't have any special
+requirement<00:10:58.880><c> I</c><00:10:59.839><c> uh</c><00:11:00.000><c> I'm</c><00:11:00.160><c> I'm</c><00:11:00.480><c> asking</c><00:11:00.720><c> you</c><00:11:00.959><c> if</c>
+
+00:11:01.190 --> 00:11:01.200 align:start position:0%
+requirement I uh I'm I'm asking you if
+ 
+
+00:11:01.200 --> 00:11:03.670 align:start position:0%
+requirement I uh I'm I'm asking you if
+that's<00:11:01.680><c> uh</c><00:11:02.000><c> that's</c><00:11:02.320><c> okay</c><00:11:02.959><c> that's</c><00:11:03.200><c> an</c><00:11:03.440><c> okay</c>
+
+00:11:03.670 --> 00:11:03.680 align:start position:0%
+that's uh that's okay that's an okay
+ 
+
+00:11:03.680 --> 00:11:06.069 align:start position:0%
+that's uh that's okay that's an okay
+format<00:11:04.000><c> for</c><00:11:04.160><c> you</c><00:11:04.640><c> present</c><00:11:05.040><c> from</c><00:11:05.200><c> my</c><00:11:05.360><c> laptop.</c>
+
+00:11:06.069 --> 00:11:06.079 align:start position:0%
+format for you present from my laptop.
+ 
+
+00:11:06.079 --> 00:11:09.110 align:start position:0%
+format for you present from my laptop.
+Okay.<00:11:06.720><c> And</c><00:11:06.959><c> in</c><00:11:07.120><c> that</c><00:11:07.360><c> way</c><00:11:08.000><c> uh</c><00:11:08.079><c> I</c><00:11:08.399><c> can</c><00:11:08.640><c> uh</c><00:11:08.800><c> record</c>
+
+00:11:09.110 --> 00:11:09.120 align:start position:0%
+Okay. And in that way uh I can uh record
+ 
+
+00:11:09.120 --> 00:11:10.949 align:start position:0%
+Okay. And in that way uh I can uh record
+the<00:11:09.360><c> screen</c><00:11:09.519><c> and</c><00:11:09.760><c> your</c><00:11:10.079><c> voice</c><00:11:10.320><c> for</c><00:11:10.800><c> uh</c>
+
+00:11:10.949 --> 00:11:10.959 align:start position:0%
+the screen and your voice for uh
+ 
+
+00:11:10.959 --> 00:11:13.509 align:start position:0%
+the screen and your voice for uh
+internal<00:11:11.440><c> review</c><00:11:12.240><c> because</c><00:11:12.480><c> I</c><00:11:12.720><c> think</c><00:11:12.880><c> the</c><00:11:13.279><c> uh</c>
+
+00:11:13.509 --> 00:11:13.519 align:start position:0%
+internal review because I think the uh
+ 
+
+00:11:13.519 --> 00:11:15.509 align:start position:0%
+internal review because I think the uh
+the<00:11:13.760><c> the</c><00:11:14.079><c> head</c><00:11:14.320><c> of</c><00:11:14.480><c> the</c><00:11:14.720><c> department</c><00:11:15.200><c> want</c>
+
+00:11:15.509 --> 00:11:15.519 align:start position:0%
+the the head of the department want
+ 
+
+00:11:15.519 --> 00:11:18.069 align:start position:0%
+the the head of the department want
+probably<00:11:16.480><c> want</c><00:11:16.800><c> some</c><00:11:17.120><c> you</c><00:11:17.360><c> know</c><00:11:17.519><c> record</c><00:11:17.839><c> of</c>
+
+00:11:18.069 --> 00:11:18.079 align:start position:0%
+probably want some you know record of
+ 
+
+00:11:18.079 --> 00:11:20.870 align:start position:0%
+probably want some you know record of
+your<00:11:18.480><c> performance.</c><00:11:19.120><c> So</c><00:11:19.360><c> I</c><00:11:19.600><c> will</c><00:11:20.160><c> ask</c><00:11:20.480><c> you</c><00:11:20.640><c> so</c>
+
+00:11:20.870 --> 00:11:20.880 align:start position:0%
+your performance. So I will ask you so
+ 
+
+00:11:20.880 --> 00:11:22.550 align:start position:0%
+your performance. So I will ask you so
+this<00:11:21.040><c> one</c><00:11:21.200><c> will</c><00:11:21.360><c> not</c><00:11:21.519><c> be</c><00:11:21.600><c> shared.</c><00:11:22.000><c> Okay</c><00:11:22.480><c> just</c>
+
+00:11:22.550 --> 00:11:22.560 align:start position:0%
+this one will not be shared. Okay just
+ 
+
+00:11:22.560 --> 00:11:25.190 align:start position:0%
+this one will not be shared. Okay just
+for<00:11:22.800><c> internal</c><00:11:23.200><c> review</c><00:11:24.000><c> okay</c><00:11:24.560><c> so</c><00:11:24.800><c> that</c><00:11:24.959><c> that's</c>
+
+00:11:25.190 --> 00:11:25.200 align:start position:0%
+for internal review okay so that that's
+ 
+
+00:11:25.200 --> 00:11:26.790 align:start position:0%
+for internal review okay so that that's
+why<00:11:25.360><c> it</c><00:11:25.519><c> will</c><00:11:25.680><c> be</c><00:11:25.760><c> better</c><00:11:26.000><c> to</c><00:11:26.240><c> present</c><00:11:26.560><c> from</c>
+
+00:11:26.790 --> 00:11:26.800 align:start position:0%
+why it will be better to present from
+ 
+
+00:11:26.800 --> 00:11:28.710 align:start position:0%
+why it will be better to present from
+the<00:11:27.040><c> central</c><00:11:27.360><c> laptop</c><00:11:27.760><c> instead</c><00:11:28.160><c> of</c><00:11:28.480><c> your</c>
+
+00:11:28.710 --> 00:11:28.720 align:start position:0%
+the central laptop instead of your
+ 
+
+00:11:28.720 --> 00:11:31.430 align:start position:0%
+the central laptop instead of your
+laptop.<00:11:29.760><c> Okay.</c><00:11:30.079><c> So</c><00:11:30.240><c> no</c><00:11:30.480><c> no</c><00:11:30.800><c> your</c><00:11:31.040><c> face</c><00:11:31.279><c> will</c>
+
+00:11:31.430 --> 00:11:31.440 align:start position:0%
+laptop. Okay. So no no your face will
+ 
+
+00:11:31.440 --> 00:11:33.110 align:start position:0%
+laptop. Okay. So no no your face will
+not<00:11:31.519><c> be</c><00:11:31.680><c> on</c><00:11:31.760><c> the</c><00:11:31.920><c> video</c><00:11:32.160><c> just</c><00:11:32.320><c> the</c><00:11:32.560><c> screen</c><00:11:32.880><c> and</c>
+
+00:11:33.110 --> 00:11:33.120 align:start position:0%
+not be on the video just the screen and
+ 
+
+00:11:33.120 --> 00:11:36.150 align:start position:0%
+not be on the video just the screen and
+your<00:11:33.360><c> voice</c><00:11:33.760><c> that's</c><00:11:34.079><c> all.</c><00:11:34.720><c> Okay.</c><00:11:35.839><c> Right.</c>
+
+00:11:36.150 --> 00:11:36.160 align:start position:0%
+your voice that's all. Okay. Right.
+ 
+
+00:11:36.160 --> 00:11:40.230 align:start position:0%
+your voice that's all. Okay. Right.
+Good.
+
+00:11:40.230 --> 00:11:40.240 align:start position:0%
+ 
+ 
+
+00:11:40.240 --> 00:11:43.269 align:start position:0%
+ 
+Okay.<00:11:40.640><c> And</c><00:11:41.040><c> uh</c><00:11:41.519><c> after</c><00:11:41.920><c> you</c><00:11:42.720><c> uh</c><00:11:42.880><c> do</c><00:11:43.040><c> the</c>
+
+00:11:43.269 --> 00:11:43.279 align:start position:0%
+Okay. And uh after you uh do the
+ 
+
+00:11:43.279 --> 00:11:45.670 align:start position:0%
+Okay. And uh after you uh do the
+presentation<00:11:44.320><c> maybe</c><00:11:45.200><c> uh</c><00:11:45.279><c> there</c><00:11:45.519><c> are</c>
+
+00:11:45.670 --> 00:11:45.680 align:start position:0%
+presentation maybe uh there are
+ 
+
+00:11:45.680 --> 00:11:47.750 align:start position:0%
+presentation maybe uh there are
+something<00:11:45.920><c> you</c><00:11:46.160><c> have</c><00:11:46.240><c> to</c><00:11:46.399><c> submit</c><00:11:46.880><c> for</c><00:11:47.200><c> to</c><00:11:47.440><c> me.</c>
+
+00:11:47.750 --> 00:11:47.760 align:start position:0%
+something you have to submit for to me.
+ 
+
+00:11:47.760 --> 00:11:49.509 align:start position:0%
+something you have to submit for to me.
+So<00:11:48.320><c> you</c><00:11:48.480><c> know</c><00:11:48.800><c> you're</c><00:11:48.959><c> going</c><00:11:49.120><c> to</c><00:11:49.200><c> have</c><00:11:49.360><c> the</c>
+
+00:11:49.509 --> 00:11:49.519 align:start position:0%
+So you know you're going to have the
+ 
+
+00:11:49.519 --> 00:11:51.509 align:start position:0%
+So you know you're going to have the
+live<00:11:49.760><c> ERP</c><00:11:50.320><c> next</c><00:11:50.560><c> instance.</c><00:11:50.959><c> So</c><00:11:51.279><c> you</c><00:11:51.440><c> don't</c>
+
+00:11:51.509 --> 00:11:51.519 align:start position:0%
+live ERP next instance. So you don't
+ 
+
+00:11:51.519 --> 00:11:53.350 align:start position:0%
+live ERP next instance. So you don't
+have<00:11:51.680><c> to</c><00:11:51.760><c> submit</c><00:11:52.079><c> anything</c><00:11:52.399><c> because</c><00:11:52.959><c> you</c><00:11:53.200><c> are</c>
+
+00:11:53.350 --> 00:11:53.360 align:start position:0%
+have to submit anything because you are
+ 
+
+00:11:53.360 --> 00:11:56.310 align:start position:0%
+have to submit anything because you are
+working<00:11:53.600><c> on</c><00:11:53.839><c> the</c><00:11:54.160><c> live</c><00:11:54.560><c> instance</c><00:11:55.200><c> anyway.</c><00:11:56.160><c> But</c>
+
+00:11:56.310 --> 00:11:56.320 align:start position:0%
+working on the live instance anyway. But
+ 
+
+00:11:56.320 --> 00:11:58.870 align:start position:0%
+working on the live instance anyway. But
+then<00:11:56.480><c> that's</c><00:11:56.720><c> for</c><00:11:56.880><c> me</c><00:11:57.040><c> to</c><00:11:57.279><c> review.</c><00:11:57.839><c> Okay.</c><00:11:58.640><c> Uh</c>
+
+00:11:58.870 --> 00:11:58.880 align:start position:0%
+then that's for me to review. Okay. Uh
+ 
+
+00:11:58.880 --> 00:12:00.710 align:start position:0%
+then that's for me to review. Okay. Uh
+and<00:11:59.120><c> if</c><00:11:59.279><c> you</c><00:11:59.440><c> made</c><00:11:59.680><c> presentation</c><00:12:00.320><c> can</c><00:12:00.480><c> you</c>
+
+00:12:00.710 --> 00:12:00.720 align:start position:0%
+and if you made presentation can you
+ 
+
+00:12:00.720 --> 00:12:04.550 align:start position:0%
+and if you made presentation can you
+make<00:12:00.959><c> into</c><00:12:01.279><c> PDF?</c><00:12:01.760><c> Send</c><00:12:01.920><c> it</c><00:12:02.000><c> to</c><00:12:02.160><c> me.</c><00:12:02.640><c> uh</c><00:12:03.200><c> the</c><00:12:04.160><c> uh</c>
+
+00:12:04.550 --> 00:12:04.560 align:start position:0%
+make into PDF? Send it to me. uh the uh
+ 
+
+00:12:04.560 --> 00:12:07.910 align:start position:0%
+make into PDF? Send it to me. uh the uh
+I<00:12:04.800><c> guess</c><00:12:05.680><c> um</c><00:12:06.079><c> I</c><00:12:06.320><c> don't</c><00:12:06.480><c> want</c><00:12:06.639><c> to</c><00:12:07.200><c> uh</c><00:12:07.360><c> be</c><00:12:07.600><c> dealing</c>
+
+00:12:07.910 --> 00:12:07.920 align:start position:0%
+I guess um I don't want to uh be dealing
+ 
+
+00:12:07.920 --> 00:12:09.990 align:start position:0%
+I guess um I don't want to uh be dealing
+with<00:12:08.079><c> Canva.</c><00:12:08.720><c> It's</c><00:12:08.880><c> just</c><00:12:09.040><c> too</c><00:12:09.279><c> complicated.</c>
+
+00:12:09.990 --> 00:12:10.000 align:start position:0%
+with Canva. It's just too complicated.
+ 
+
+00:12:10.000 --> 00:12:12.870 align:start position:0%
+with Canva. It's just too complicated.
+So<00:12:10.320><c> if</c><00:12:10.560><c> we</c><00:12:10.800><c> only</c><00:12:11.040><c> have</c><00:12:11.279><c> seven</c><00:12:11.760><c> students,</c><00:12:12.240><c> just</c>
+
+00:12:12.870 --> 00:12:12.880 align:start position:0%
+So if we only have seven students, just
+ 
+
+00:12:12.880 --> 00:12:14.870 align:start position:0%
+So if we only have seven students, just
+uh<00:12:12.959><c> send</c><00:12:13.200><c> me</c><00:12:13.360><c> through</c><00:12:13.600><c> Microsoft</c><00:12:14.079><c> Team</c><00:12:14.399><c> chat.</c>
+
+00:12:14.870 --> 00:12:14.880 align:start position:0%
+uh send me through Microsoft Team chat.
+ 
+
+00:12:14.880 --> 00:12:19.030 align:start position:0%
+uh send me through Microsoft Team chat.
+That<00:12:15.040><c> will</c><00:12:15.200><c> be</c><00:12:15.920><c> suffice.</c><00:12:16.639><c> Okay.</c><00:12:17.519><c> So</c><00:12:18.399><c> uh</c><00:12:18.800><c> at</c>
+
+00:12:19.030 --> 00:12:19.040 align:start position:0%
+That will be suffice. Okay. So uh at
+ 
+
+00:12:19.040 --> 00:12:20.790 align:start position:0%
+That will be suffice. Okay. So uh at
+some<00:12:19.279><c> point</c><00:12:19.519><c> after</c><00:12:19.920><c> presentation,</c><00:12:20.480><c> you</c><00:12:20.720><c> can</c>
+
+00:12:20.790 --> 00:12:20.800 align:start position:0%
+some point after presentation, you can
+ 
+
+00:12:20.800 --> 00:12:23.110 align:start position:0%
+some point after presentation, you can
+send<00:12:20.959><c> me</c><00:12:21.360><c> you</c><00:12:21.519><c> can</c><00:12:21.600><c> even</c><00:12:21.760><c> send</c><00:12:22.000><c> me</c><00:12:22.160><c> before</c><00:12:22.959><c> uh</c>
+
+00:12:23.110 --> 00:12:23.120 align:start position:0%
+send me you can even send me before uh
+ 
+
+00:12:23.120 --> 00:12:25.590 align:start position:0%
+send me you can even send me before uh
+but<00:12:23.680><c> I</c><00:12:23.920><c> I</c><00:12:24.240><c> will</c><00:12:24.399><c> need</c><00:12:24.639><c> the</c><00:12:25.040><c> uh</c><00:12:25.360><c> the</c>
+
+00:12:25.590 --> 00:12:25.600 align:start position:0%
+but I I will need the uh the
+ 
+
+00:12:25.600 --> 00:12:28.710 align:start position:0%
+but I I will need the uh the
+presentation<00:12:26.320><c> slide,</c><00:12:26.959><c> you</c><00:12:27.200><c> know.</c><00:12:27.519><c> Uh</c><00:12:28.160><c> as</c><00:12:28.320><c> PDF</c>
+
+00:12:28.710 --> 00:12:28.720 align:start position:0%
+presentation slide, you know. Uh as PDF
+ 
+
+00:12:28.720 --> 00:12:31.590 align:start position:0%
+presentation slide, you know. Uh as PDF
+would<00:12:28.959><c> be</c><00:12:29.040><c> the</c><00:12:29.120><c> the</c><00:12:29.440><c> best</c><00:12:29.600><c> way.</c><00:12:30.320><c> Okay.</c><00:12:31.600><c> All</c>
+
+00:12:31.590 --> 00:12:31.600 align:start position:0%
+would be the the best way. Okay. All
+ 
+
+00:12:31.600 --> 00:12:34.550 align:start position:0%
+would be the the best way. Okay. All
+right.<00:12:32.000><c> And</c><00:12:32.160><c> then</c><00:12:32.399><c> how</c><00:12:32.639><c> do</c><00:12:32.800><c> I</c><00:12:33.279><c> evaluate</c><00:12:33.839><c> this</c>
+
+00:12:34.550 --> 00:12:34.560 align:start position:0%
+right. And then how do I evaluate this
+ 
+
+00:12:34.560 --> 00:12:37.670 align:start position:0%
+right. And then how do I evaluate this
+uh<00:12:34.800><c> this</c><00:12:35.200><c> particular</c><00:12:36.000><c> work?</c><00:12:36.639><c> Uh</c><00:12:36.959><c> that</c><00:12:37.120><c> will</c><00:12:37.360><c> be</c>
+
+00:12:37.670 --> 00:12:37.680 align:start position:0%
+uh this particular work? Uh that will be
+ 
+
+00:12:37.680 --> 00:12:40.870 align:start position:0%
+uh this particular work? Uh that will be
+business<00:12:38.079><c> scenario.</c><00:12:38.880><c> Okay,</c><00:12:39.279><c> 20%</c><00:12:40.000><c> and</c><00:12:40.320><c> then</c>
+
+00:12:40.870 --> 00:12:40.880 align:start position:0%
+business scenario. Okay, 20% and then
+ 
+
+00:12:40.880 --> 00:12:43.350 align:start position:0%
+business scenario. Okay, 20% and then
+the<00:12:41.120><c> master</c><00:12:41.519><c> data.</c><00:12:42.079><c> Okay,</c><00:12:42.320><c> so</c><00:12:42.720><c> make</c><00:12:42.880><c> sure</c><00:12:43.120><c> it</c>
+
+00:12:43.350 --> 00:12:43.360 align:start position:0%
+the master data. Okay, so make sure it
+ 
+
+00:12:43.360 --> 00:12:45.829 align:start position:0%
+the master data. Okay, so make sure it
+looks<00:12:44.000><c> you</c><00:12:44.160><c> know</c><00:12:44.480><c> somewhat</c><00:12:45.040><c> realistic,</c><00:12:45.680><c> you</c>
+
+00:12:45.829 --> 00:12:45.839 align:start position:0%
+looks you know somewhat realistic, you
+ 
+
+00:12:45.839 --> 00:12:48.230 align:start position:0%
+looks you know somewhat realistic, you
+know,<00:12:46.000><c> not</c><00:12:46.160><c> just</c><00:12:46.320><c> like</c><00:12:46.560><c> customer</c><00:12:46.959><c> A</c><00:12:47.360><c> which</c><00:12:47.600><c> is</c>
+
+00:12:48.230 --> 00:12:48.240 align:start position:0%
+know, not just like customer A which is
+ 
+
+00:12:48.240 --> 00:12:50.870 align:start position:0%
+know, not just like customer A which is
+very<00:12:48.639><c> fictional,</c><00:12:49.279><c> right?</c><00:12:49.760><c> So</c><00:12:50.000><c> try</c><00:12:50.240><c> try</c><00:12:50.560><c> to</c><00:12:50.720><c> be</c>
+
+00:12:50.870 --> 00:12:50.880 align:start position:0%
+very fictional, right? So try try to be
+ 
+
+00:12:50.880 --> 00:12:53.509 align:start position:0%
+very fictional, right? So try try to be
+as<00:12:51.200><c> realistic</c><00:12:51.680><c> as</c><00:12:51.839><c> you</c><00:12:52.000><c> want</c><00:12:52.399><c> as</c><00:12:52.639><c> you</c><00:12:52.800><c> can</c><00:12:52.959><c> be</c>
+
+00:12:53.509 --> 00:12:53.519 align:start position:0%
+as realistic as you want as you can be
+ 
+
+00:12:53.519 --> 00:12:56.150 align:start position:0%
+as realistic as you want as you can be
+and<00:12:53.839><c> then</c><00:12:54.000><c> the</c><00:12:54.480><c> uh</c><00:12:54.800><c> the</c><00:12:54.959><c> the</c><00:12:55.120><c> the</c><00:12:55.600><c> process</c><00:12:55.920><c> that</c>
+
+00:12:56.150 --> 00:12:56.160 align:start position:0%
+and then the uh the the the process that
+ 
+
+00:12:56.160 --> 00:12:58.389 align:start position:0%
+and then the uh the the the process that
+you<00:12:56.320><c> simulate</c><00:12:56.800><c> like</c><00:12:57.040><c> the</c><00:12:57.200><c> sale</c><00:12:57.600><c> then</c><00:12:57.839><c> purchase</c>
+
+00:12:58.389 --> 00:12:58.399 align:start position:0%
+you simulate like the sale then purchase
+ 
+
+00:12:58.399 --> 00:13:01.030 align:start position:0%
+you simulate like the sale then purchase
+and<00:12:58.639><c> things</c><00:12:58.800><c> like</c><00:12:58.959><c> that.</c><00:12:59.360><c> Okay.</c><00:13:00.000><c> And</c><00:13:00.240><c> then</c><00:13:00.880><c> uh</c>
+
+00:13:01.030 --> 00:13:01.040 align:start position:0%
+and things like that. Okay. And then uh
+ 
+
+00:13:01.040 --> 00:13:03.910 align:start position:0%
+and things like that. Okay. And then uh
+I'm<00:13:01.279><c> also</c><00:13:01.600><c> looking</c><00:13:01.839><c> for</c><00:13:02.399><c> your</c><00:13:03.040><c> analysis</c><00:13:03.680><c> of</c>
+
+00:13:03.910 --> 00:13:03.920 align:start position:0%
+I'm also looking for your analysis of
+ 
+
+00:13:03.920 --> 00:13:06.629 align:start position:0%
+I'm also looking for your analysis of
+the<00:13:04.240><c> accounting</c><00:13:04.720><c> to</c><00:13:05.040><c> see</c><00:13:05.360><c> if</c><00:13:05.600><c> you</c><00:13:06.000><c> uh</c><00:13:06.399><c> can</c>
+
+00:13:06.629 --> 00:13:06.639 align:start position:0%
+the accounting to see if you uh can
+ 
+
+00:13:06.639 --> 00:13:08.069 align:start position:0%
+the accounting to see if you uh can
+relate<00:13:07.040><c> what</c><00:13:07.279><c> you</c><00:13:07.440><c> are</c><00:13:07.519><c> doing</c><00:13:07.680><c> back</c><00:13:07.920><c> to</c>
+
+00:13:08.069 --> 00:13:08.079 align:start position:0%
+relate what you are doing back to
+ 
+
+00:13:08.079 --> 00:13:09.990 align:start position:0%
+relate what you are doing back to
+whatever<00:13:08.399><c> you</c><00:13:08.639><c> learned</c><00:13:09.040><c> your</c><00:13:09.279><c> expertise</c><00:13:09.839><c> so</c>
+
+00:13:09.990 --> 00:13:10.000 align:start position:0%
+whatever you learned your expertise so
+ 
+
+00:13:10.000 --> 00:13:12.150 align:start position:0%
+whatever you learned your expertise so
+far.<00:13:10.320><c> So</c><00:13:10.560><c> I'm</c><00:13:10.720><c> I'm</c><00:13:10.880><c> I'm</c><00:13:11.360><c> interested</c><00:13:11.839><c> to</c><00:13:12.000><c> see</c>
+
+00:13:12.150 --> 00:13:12.160 align:start position:0%
+far. So I'm I'm I'm interested to see
+ 
+
+00:13:12.160 --> 00:13:15.030 align:start position:0%
+far. So I'm I'm I'm interested to see
+that<00:13:12.720><c> and</c><00:13:13.040><c> also</c><00:13:13.440><c> just</c><00:13:13.680><c> the</c><00:13:14.240><c> not</c><00:13:14.480><c> maybe</c><00:13:14.720><c> not</c><00:13:14.880><c> the</c>
+
+00:13:15.030 --> 00:13:15.040 align:start position:0%
+that and also just the not maybe not the
+ 
+
+00:13:15.040 --> 00:13:16.470 align:start position:0%
+that and also just the not maybe not the
+team<00:13:15.279><c> work</c><00:13:15.440><c> because</c><00:13:15.680><c> this</c><00:13:15.839><c> is</c><00:13:16.000><c> individual</c>
+
+00:13:16.470 --> 00:13:16.480 align:start position:0%
+team work because this is individual
+ 
+
+00:13:16.480 --> 00:13:18.150 align:start position:0%
+team work because this is individual
+project<00:13:16.800><c> but</c><00:13:17.040><c> just</c><00:13:17.200><c> the</c><00:13:17.440><c> presentation</c>
+
+00:13:18.150 --> 00:13:18.160 align:start position:0%
+project but just the presentation
+ 
+
+00:13:18.160 --> 00:13:22.310 align:start position:0%
+project but just the presentation
+quality<00:13:18.800><c> overall.</c><00:13:19.920><c> Okay.</c>
+
+00:13:22.310 --> 00:13:22.320 align:start position:0%
+quality overall. Okay.
+ 
+
+00:13:22.320 --> 00:13:25.190 align:start position:0%
+quality overall. Okay.
+Okay.<00:13:22.639><c> So</c><00:13:23.120><c> uh</c><00:13:23.360><c> if</c><00:13:23.680><c> you</c><00:13:23.920><c> ever</c><00:13:24.240><c> run</c><00:13:24.480><c> into</c><00:13:24.959><c> a</c>
+
+00:13:25.190 --> 00:13:25.200 align:start position:0%
+Okay. So uh if you ever run into a
+ 
+
+00:13:25.200 --> 00:13:28.150 align:start position:0%
+Okay. So uh if you ever run into a
+problem<00:13:25.600><c> and</c><00:13:26.000><c> you</c><00:13:26.320><c> want</c><00:13:26.480><c> to</c><00:13:26.720><c> reset</c><00:13:27.200><c> your</c><00:13:27.600><c> ERP</c>
+
+00:13:28.150 --> 00:13:28.160 align:start position:0%
+problem and you want to reset your ERP
+ 
+
+00:13:28.160 --> 00:13:30.550 align:start position:0%
+problem and you want to reset your ERP
+instance<00:13:28.800><c> so</c><00:13:29.120><c> feel</c><00:13:29.279><c> free</c><00:13:29.519><c> to</c><00:13:29.680><c> contact</c><00:13:30.000><c> me.</c><00:13:30.399><c> So</c>
+
+00:13:30.550 --> 00:13:30.560 align:start position:0%
+instance so feel free to contact me. So
+ 
+
+00:13:30.560 --> 00:13:33.350 align:start position:0%
+instance so feel free to contact me. So
+I<00:13:30.800><c> guess</c><00:13:30.880><c> for</c><00:13:31.120><c> me</c><00:13:31.680><c> the</c><00:13:32.000><c> best</c><00:13:32.160><c> way</c><00:13:32.800><c> uh</c><00:13:32.959><c> would</c><00:13:33.200><c> be</c>
+
+00:13:33.350 --> 00:13:33.360 align:start position:0%
+I guess for me the best way uh would be
+ 
+
+00:13:33.360 --> 00:13:35.509 align:start position:0%
+I guess for me the best way uh would be
+through<00:13:33.600><c> the</c><00:13:33.839><c> uh</c><00:13:34.000><c> Microsoft</c><00:13:34.480><c> team</c><00:13:34.800><c> chat.</c>
+
+00:13:35.509 --> 00:13:35.519 align:start position:0%
+through the uh Microsoft team chat.
+ 
+
+00:13:35.519 --> 00:13:36.870 align:start position:0%
+through the uh Microsoft team chat.
+Okay.<00:13:35.760><c> Just</c><00:13:35.920><c> mention</c><00:13:36.240><c> that</c><00:13:36.399><c> you</c><00:13:36.560><c> are</c><00:13:36.639><c> from</c>
+
+00:13:36.870 --> 00:13:36.880 align:start position:0%
+Okay. Just mention that you are from
+ 
+
+00:13:36.880 --> 00:13:39.350 align:start position:0%
+Okay. Just mention that you are from
+this<00:13:37.040><c> class</c><00:13:37.680><c> and</c><00:13:37.920><c> I</c><00:13:38.160><c> can</c><00:13:38.240><c> do</c><00:13:38.560><c> uh</c><00:13:38.639><c> I</c><00:13:38.959><c> can</c><00:13:39.120><c> set</c>
+
+00:13:39.350 --> 00:13:39.360 align:start position:0%
+this class and I can do uh I can set
+ 
+
+00:13:39.360 --> 00:13:42.470 align:start position:0%
+this class and I can do uh I can set
+things<00:13:39.600><c> for</c><00:13:39.760><c> you.</c><00:13:40.320><c> Okay.</c><00:13:41.200><c> Uh</c><00:13:41.920><c> yeah</c><00:13:42.160><c> I</c><00:13:42.399><c> think</c>
+
+00:13:42.470 --> 00:13:42.480 align:start position:0%
+things for you. Okay. Uh yeah I think
+ 
+
+00:13:42.480 --> 00:13:44.790 align:start position:0%
+things for you. Okay. Uh yeah I think
+that's<00:13:42.800><c> for</c><00:13:43.040><c> the</c><00:13:43.519><c> presentation.</c><00:13:44.160><c> So</c><00:13:44.399><c> you</c><00:13:44.560><c> do</c>
+
+00:13:44.790 --> 00:13:44.800 align:start position:0%
+that's for the presentation. So you do
+ 
+
+00:13:44.800 --> 00:13:46.629 align:start position:0%
+that's for the presentation. So you do
+have<00:13:45.120><c> couple</c><00:13:45.360><c> weeks</c><00:13:45.600><c> to</c><00:13:45.760><c> do.</c><00:13:46.000><c> I</c><00:13:46.160><c> just</c><00:13:46.320><c> want</c><00:13:46.399><c> to</c>
+
+00:13:46.629 --> 00:13:46.639 align:start position:0%
+have couple weeks to do. I just want to
+ 
+
+00:13:46.639 --> 00:13:48.870 align:start position:0%
+have couple weeks to do. I just want to
+let<00:13:46.720><c> you</c><00:13:46.959><c> know</c><00:13:47.440><c> uh</c><00:13:47.600><c> in</c><00:13:47.839><c> advance</c><00:13:48.320><c> because</c><00:13:48.639><c> we're</c>
+
+00:13:48.870 --> 00:13:48.880 align:start position:0%
+let you know uh in advance because we're
+ 
+
+00:13:48.880 --> 00:13:50.470 align:start position:0%
+let you know uh in advance because we're
+going<00:13:48.959><c> to</c><00:13:49.040><c> have</c><00:13:49.200><c> like</c><00:13:49.360><c> new</c><00:13:49.600><c> year</c><00:13:49.839><c> stuff.</c><00:13:50.160><c> So</c>
+
+00:13:50.470 --> 00:13:50.480 align:start position:0%
+going to have like new year stuff. So
+ 
+
+00:13:50.480 --> 00:13:53.030 align:start position:0%
+going to have like new year stuff. So
+you<00:13:50.639><c> know</c><00:13:50.959><c> spend</c><00:13:51.279><c> some</c><00:13:51.519><c> time</c><00:13:52.000><c> celebrating</c><00:13:52.639><c> but</c>
+
+00:13:53.030 --> 00:13:53.040 align:start position:0%
+you know spend some time celebrating but
+ 
+
+00:13:53.040 --> 00:13:56.230 align:start position:0%
+you know spend some time celebrating but
+think<00:13:53.360><c> about</c><00:13:54.079><c> ERP</c><00:13:55.200><c> just</c><00:13:55.440><c> for</c><00:13:55.600><c> a</c><00:13:55.760><c> little</c><00:13:55.920><c> bit</c>
+
+00:13:56.230 --> 00:13:56.240 align:start position:0%
+think about ERP just for a little bit
+ 
+
+00:13:56.240 --> 00:13:57.910 align:start position:0%
+think about ERP just for a little bit
+that<00:13:56.399><c> will</c><00:13:56.560><c> be</c><00:13:56.800><c> uh</c><00:13:56.880><c> that</c><00:13:57.040><c> would</c><00:13:57.199><c> be</c><00:13:57.279><c> awesome.</c>
+
+00:13:57.910 --> 00:13:57.920 align:start position:0%
+that will be uh that would be awesome.
+ 
+
+00:13:57.920 --> 00:14:00.710 align:start position:0%
+that will be uh that would be awesome.
+Okay
+
+00:14:00.710 --> 00:14:00.720 align:start position:0%
+Okay
+ 
+
+00:14:00.720 --> 00:14:01.670 align:start position:0%
+Okay
+team<00:14:00.959><c> work</c>
+
+00:14:01.670 --> 00:14:01.680 align:start position:0%
+team work
+ 
+
+00:14:01.680 --> 00:14:03.509 align:start position:0%
+team work
+&gt;&gt; uh<00:14:01.760><c> sorry</c><00:14:02.079><c> team</c><00:14:02.320><c> work</c><00:14:02.560><c> I</c><00:14:02.720><c> should</c><00:14:02.959><c> delete</c><00:14:03.199><c> that.</c>
+
+00:14:03.509 --> 00:14:03.519 align:start position:0%
+&gt;&gt; uh sorry team work I should delete that.
+ 
+
+00:14:03.519 --> 00:14:07.990 align:start position:0%
+&gt;&gt; uh sorry team work I should delete that.
+No<00:14:03.680><c> team</c><00:14:03.920><c> work</c><00:14:04.320><c> in</c><00:14:04.560><c> individual</c><00:14:05.199><c> project.</c><00:14:06.000><c> Okay</c>
+
+00:14:07.990 --> 00:14:08.000 align:start position:0%
+No team work in individual project. Okay
+ 
+
+00:14:08.000 --> 00:14:10.710 align:start position:0%
+No team work in individual project. Okay
+that<00:14:08.240><c> that's</c><00:14:08.480><c> that's</c><00:14:08.800><c> the</c><00:14:09.040><c> old</c><00:14:09.199><c> one.</c><00:14:09.440><c> Okay.</c>
+
+00:14:10.710 --> 00:14:10.720 align:start position:0%
+that that's that's the old one. Okay.
+ 
+
+00:14:10.720 --> 00:14:13.829 align:start position:0%
+that that's that's the old one. Okay.
+Okay.<00:14:11.519><c> Uh</c><00:14:12.480><c> I</c><00:14:12.800><c> guess</c><00:14:13.120><c> uh</c><00:14:13.199><c> if</c><00:14:13.360><c> you</c><00:14:13.519><c> have</c><00:14:13.680><c> any</c>
+
+00:14:13.829 --> 00:14:13.839 align:start position:0%
+Okay. Uh I guess uh if you have any
+ 
+
+00:14:13.839 --> 00:14:15.910 align:start position:0%
+Okay. Uh I guess uh if you have any
+question<00:14:14.160><c> you</c><00:14:14.320><c> can</c><00:14:14.399><c> ask</c><00:14:14.639><c> me</c><00:14:14.880><c> anytime.</c><00:14:15.600><c> Okay.</c>
+
+00:14:15.910 --> 00:14:15.920 align:start position:0%
+question you can ask me anytime. Okay.
+ 
+
+00:14:15.920 --> 00:14:17.910 align:start position:0%
+question you can ask me anytime. Okay.
+But<00:14:16.079><c> this</c><00:14:16.399><c> just</c><00:14:16.639><c> want</c><00:14:16.800><c> to</c><00:14:17.360><c> uh</c><00:14:17.519><c> get</c><00:14:17.680><c> it</c>
+
+00:14:17.910 --> 00:14:17.920 align:start position:0%
+But this just want to uh get it
+ 
+
+00:14:17.920 --> 00:14:22.279 align:start position:0%
+But this just want to uh get it
+everything<00:14:18.320><c> sorted</c><00:14:18.639><c> out</c><00:14:18.800><c> first.</c><00:14:19.279><c> Okay.</c>
+
